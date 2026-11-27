@@ -136,16 +136,6 @@ group = "type0"
 order = 10
 
 [[chapter]]
-file = "agriculture"
-background = "#2F5A2C"
-texture = "agriculture"
-kind = "generated"
-group = "systems"
-order = 11
-layout = "layered"
-banner = "agriculture"
-
-[[chapter]]
 file = "bees"
 background = "#8A6A1C"
 texture = "bees"

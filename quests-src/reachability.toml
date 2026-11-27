@@ -5,7 +5,8 @@
 [world]
 # Dimensions the player can reach from the first day. Ores and bedrock fluids of these dimensions count as minable.
 # Other dimensions open when a quest the player has done has a dimension task for them.
-dimensions = ["minecraft:overworld", "minecraft:the_nether"]
+# The Nether stays closed until Mars opens Type I (D-453).
+dimensions = ["minecraft:overworld"]
 
 # Things gathered by hand: blocks, plants and mob drops. Glob patterns are allowed.
 items = [
