@@ -89,6 +89,12 @@ class Model:
             item = "q:" + machine["item"]
             types = machine["types"]
             path = machine["item"].split(":", 1)[1]
+            # A GTCEu transformer of tier T steps 4 A of tier T-1 up to 1 A of tier T: a built transformer turns
+            # the power of the tier below into power of its own tier.
+            if "_transformer_" in path and 1 <= machine["tier"] <= MAX_TIER:
+                tier = machine["tier"]
+                self.rule([(item,), (f"p:{tier - 1}",)], [f"p:{tier}"], "transformer")
+                continue
             if set(types) & generator_types:
                 tier = machine["tier"]
                 if machine["multiblock"]:

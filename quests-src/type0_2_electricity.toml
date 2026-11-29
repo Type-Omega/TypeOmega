@@ -275,7 +275,7 @@ Needed for: Chemistry · Chlor-Alkali, Chemistry · Sodium Persulfate, Chemistry
 key = "ponte_cloro"
 title = "Chemistry · Chlor-Alkali"
 role = "side"
-deps = ["eletrolisador"]
+deps = ["eletrolisador", "centrifuga"]
 subtitle = "Bridge"
 icon = "gtceu:sodium_hydroxide_dust"
 x = 2.5
@@ -408,7 +408,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "coletor"
 title = "LV Gas Collector"
 role = "side"
-deps = ["bomba"]
+deps = ["bomba", "type0_3_blast_furnace:cortadora"]
 subtitle = "Machine"
 icon = "gtceu:lv_gas_collector"
 x = 12.5
@@ -456,7 +456,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "jetpack"
 title = "Liquid Fuel Jetpack"
 role = "side"
-deps = ["bomba"]
+deps = ["bomba", "exit"]
 subtitle = "Material"
 icon = "gtceu:liquid_fuel_jetpack"
 x = 15.0
@@ -794,7 +794,7 @@ Needed for: Logic Processor and Calculation Processor.
 key = "processador"
 title = "Logic Processor"
 role = "side"
-deps = ["laser", "prensas", "solda"]
+deps = ["laser", "prensas", "solda", "exit"]
 subtitle = "Material"
 icon = "ae2:logic_processor"
 x = 25.0
@@ -905,7 +905,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "corte_grande"
 title = "Large Steam Cutting"
 role = "side"
-deps = ["vapor_ou_eu", "type0_1_steam_steel:esteira_hid"]
+deps = ["vapor_ou_eu", "type0_1_steam_steel:esteira_hid", "type0_1_steam_steel:braco_hid"]
 subtitle = "Multiblock"
 icon = "gtna:large_steam_cutting"
 x = 2.5
@@ -985,7 +985,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "peneira_grande"
 title = "Large Steam Sifter"
 role = "side"
-deps = ["peneira"]
+deps = ["peneira", "type0_1_steam_steel:pistao_hid"]
 subtitle = "Multiblock"
 icon = "gtna:large_steam_sifter"
 x = 17.5
@@ -1001,7 +1001,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "torno_grande"
 title = "Large Steam Lathe"
 role = "side"
-deps = ["formas", "type0_1_steam_steel:bomba_hid"]
+deps = ["formas", "type0_1_steam_steel:bomba_hid", "type0_1_steam_steel:pistao_hid"]
 subtitle = "Multiblock"
 icon = "gtna:large_steam_lathe"
 x = 17.5

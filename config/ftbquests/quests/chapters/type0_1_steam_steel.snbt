@@ -1097,8 +1097,7 @@
 		}
 		{
 			dependencies: [
-				"50EF7B4DD553FCF4"
-				"0959C50D8804C302"
+				"6DD3FF83516104EC"
 			]
 			description: [
 				"{typeomega.quest.77B373DD210F836C.desc.0}"
@@ -1988,6 +1987,7 @@
 			dependencies: [
 				"2240016D4F2F00F9"
 				"731EC2164C9362FD"
+				"6DD3FF83516104EC"
 			]
 			description: [
 				"{typeomega.quest.5EFBE58F1CFBB6A5.desc.0}"
@@ -2012,6 +2012,7 @@
 			title: "{typeomega.quest.5EFBE58F1CFBB6A5.title}"
 			x: 30.0d
 			y: -5.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -2300,6 +2301,7 @@
 			dependencies: [
 				"3D576F72224F7FFD"
 				"69B5E42EDE84D9AA"
+				"5037147169AA551D"
 			]
 			description: [
 				"{typeomega.quest.675852E9FEC00322.desc.0}"

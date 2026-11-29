@@ -302,6 +302,7 @@
 		{
 			dependencies: [
 				"7682D6FC240F6F43"
+				"57BD216C289EF5FA"
 			]
 			description: [
 				"{typeomega.quest.3ACAC3D46989934B.desc.0}"
@@ -493,7 +494,6 @@
 		{
 			dependencies: [
 				"7762D8B3A833FDF0"
-				"1FB54A02C5238DE7"
 			]
 			description: [
 				"{typeomega.quest.68E9692F12971271.desc.0}"
@@ -518,7 +518,6 @@
 		}
 		{
 			dependencies: [
-				"7682D6FC240F6F43"
 				"7762D8B3A833FDF0"
 			]
 			description: [
@@ -603,7 +602,6 @@
 		{
 			dependencies: [
 				"34D68453EBB8630A"
-				"1152F3AEC309C8C8"
 			]
 			description: [
 				"{typeomega.quest.68801CCADCB51423.desc.0}"
@@ -660,6 +658,7 @@
 			dependencies: [
 				"3825BFF26088344B"
 				"675852E9FEC00322"
+				"68E9692F12971271"
 			]
 			description: [
 				"{typeomega.quest.3D52E65AA7B083D8.desc.0}"
@@ -689,6 +688,7 @@
 				"3825BFF26088344B"
 				"51217F9B23470AF9"
 				"38405D3C982D41BD"
+				"1FB54A02C5238DE7"
 			]
 			description: [
 				"{typeomega.quest.5A4B22AD97B52D4D.desc.0}"
@@ -806,6 +806,7 @@
 		{
 			dependencies: [
 				"57BD216C289EF5FA"
+				"7682D6FC240F6F43"
 			]
 			description: [
 				"{typeomega.quest.20AEB7859BE1F396.desc.0}"
@@ -829,17 +830,19 @@
 			title: "{typeomega.quest.20AEB7859BE1F396.title}"
 			x: 10.0d
 			y: -10.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
-				"5FCC9B4C8CC08783"
+				"59557BA3E17B5A83"
+				"11B1D953F675D865"
 			]
 			description: [
 				"{typeomega.quest.42B6BF594E3CB09B.desc.0}"
 				""
 				"{typeomega.quest.42B6BF594E3CB09B.desc.2}"
 			]
-			icon: "gtceu:sodium_persulfate_bucket"
+			icon: "gtceu:iron_iii_chloride_bucket"
 			id: "42B6BF594E3CB09B"
 			rewards: [ ]
 			shape: "octagon"
@@ -848,7 +851,7 @@
 			tasks: [
 				{
 					amount: 1000L
-					fluid: "gtceu:sodium_persulfate"
+					fluid: "gtceu:iron_iii_chloride"
 					id: "6451057CB23C8222"
 					type: "fluid"
 				}
@@ -889,7 +892,6 @@
 				"20AEB7859BE1F396"
 				"7855371D01D29EE0"
 				"42B6BF594E3CB09B"
-				"11B1D953F675D865"
 			]
 			description: [
 				"{typeomega.quest.4A8EB48685AF515F.desc.0}"
@@ -1002,6 +1004,8 @@
 		{
 			dependencies: [
 				"51217F9B23470AF9"
+				"59557BA3E17B5A83"
+				"11B1D953F675D865"
 			]
 			description: [
 				"{typeomega.quest.27681F504A4B0195.desc.0}"
@@ -1342,7 +1346,6 @@
 		}
 		{
 			dependencies: [
-				"191DDE67898C4659"
 				"0E52A4BF27ACBCB3"
 				"63FB11D186E7E528"
 			]

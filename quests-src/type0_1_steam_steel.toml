@@ -567,7 +567,7 @@ Needed for: Steam Macerator, Steam Forge Hammer and Steam Extractor.
 key = "forja"
 title = "Steam Forge Hammer"
 role = "side"
-deps = ["pistao", "casco"]
+deps = ["pistao", "casco", "compressor"]
 subtitle = "Machine"
 icon = "gtceu:lp_steam_forge_hammer"
 x = 5.0
@@ -632,7 +632,7 @@ Needed for: Clay Compound.
 key = "composto_argila"
 title = "Clay Compound"
 role = "side"
-deps = ["forno_tijolos"]
+deps = ["forno_tijolos", "macerador"]
 subtitle = "Material"
 icon = "gtna:clay_compound_ingot"
 x = 12.5
@@ -1051,7 +1051,7 @@ Needed for: First Circuit.
 key = "placa_resina"
 title = "Resin Circuit Board"
 role = "side"
-deps = ["fio_cobre", "resina"]
+deps = ["fio_cobre", "resina", "compressor"]
 subtitle = "Material"
 icon = "gtceu:resin_printed_circuit_board"
 x = 30.0
@@ -1230,7 +1230,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "esteira_hid"
 title = "Hydraulic Conveyor"
 role = "side"
-deps = ["placa_borracha", "motor_hid"]
+deps = ["placa_borracha", "motor_hid", "composto_argila"]
 subtitle = "Material"
 icon = "gtna:hydraulic_conveyor"
 x = 35.0

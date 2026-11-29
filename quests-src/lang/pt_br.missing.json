@@ -1,6 +1,9 @@
 {
  "&e1,000 mB&r of &6Biomass&r per new bee, from the LV Brewery.": "",
+ "Chemistry bridge: &6Iron Dust&r + &e3,000 mB&r of &6Hydrochloric Acid&r from the chlor-alkali line, in the LV Chemical Reactor. It etches the copper off the board. Sodium persulfate does the same job once the Contact acid of 0.4 arrives.": "",
+ "Chemistry · Iron(III) Chloride": "",
  "LV Brewery": "",
  "Plants and &e20 mB&r of water become &6Biomass&r: potatoes, beetroot, cactus, mushrooms.": "",
- "The bee kitchen.": ""
+ "The bee kitchen.": "",
+ "The first &6MV power&r. Feed it the steam of your boilers until the MV Transformer and the gas turbine arrive. Needed for: every MV machine of this chapter.": ""
 }

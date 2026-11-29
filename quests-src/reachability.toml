@@ -12,6 +12,8 @@ dimensions = ["minecraft:overworld"]
 items = [
     "minecraft:*_log", "minecraft:*_sapling", "minecraft:*_leaves", "minecraft:bamboo",
     "gtceu:rubber_log", "gtceu:rubber_sapling", "gtceu:rubber_leaves", "gtceu:sticky_resin",
+    # Vanilla emerald ore spawns in Overworld mountains; the GT emerald vein is in the Nether (closed, D-453).
+    "minecraft:emerald_ore", "minecraft:deepslate_emerald_ore",
     "minecraft:dirt", "minecraft:grass_block", "minecraft:sand", "minecraft:red_sand", "minecraft:gravel",
     "minecraft:flint", "minecraft:clay_ball", "minecraft:clay", "minecraft:stone", "minecraft:cobblestone",
     "minecraft:deepslate", "minecraft:cobbled_deepslate", "minecraft:andesite", "minecraft:diorite",

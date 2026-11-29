@@ -166,7 +166,7 @@ Needed for: Electric Blast Furnace (EBF).
 key = "barramentos"
 title = "LV Buses and Hatches"
 role = "side"
-deps = ["entry"]
+deps = ["entry", "cola"]
 subtitle = "Material"
 icon = "gtceu:lv_input_bus"
 x = 10.0
@@ -360,7 +360,7 @@ Needed for: Large Steam Bath and Gallium and Arsenic.
 key = "banho_vapor"
 title = "Large Steam Bath"
 role = "side"
-deps = ["banho", "type0_1_steam_steel:esteira_hid"]
+deps = ["banho", "type0_1_steam_steel:esteira_hid", "ebf", "oxigenio"]
 subtitle = "Multiblock"
 icon = "gtna:large_steam_bath"
 x = 7.5
@@ -376,7 +376,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "galio"
 title = "Gallium and Arsenic"
 role = "side"
-deps = ["banho", "bauxita", "type0_2_electricity:zinco"]
+deps = ["banho", "bauxita", "type0_2_electricity:zinco", "type0_2_electricity:centrifuga"]
 subtitle = "Material"
 icon = "gtceu:gallium_dust"
 x = 7.5
@@ -440,7 +440,7 @@ Needed for: Phenolic Board.
 key = "fenolica"
 title = "Phenolic Board"
 role = "side"
-deps = ["cola"]
+deps = ["cola", "entry"]
 subtitle = "Material"
 icon = "gtceu:phenolic_circuit_board"
 x = 10.0
@@ -454,18 +454,18 @@ Needed for: Printed Phenolic Board.
 
 [[quest]]
 key = "ponte_persulfato"
-title = "Chemistry · Sodium Persulfate"
+title = "Chemistry · Iron(III) Chloride"
 role = "side"
-deps = ["type0_2_electricity:eletrolisador"]
+deps = ["type0_2_electricity:ponte_cloro", "type0_2_electricity:reator"]
 subtitle = "Bridge"
-icon = "gtceu:sodium_persulfate_bucket"
+icon = "gtceu:iron_iii_chloride_bucket"
 x = 10.0
 y = -12.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:sodium_persulfate", amount = 1000 }]
+task = [{ fluid = "gtceu:iron_iii_chloride", amount = 1000 }]
 text = """
-Chemistry bridge: make the product now; its full line gets a chapter of its own later.
+Chemistry bridge: [item]Iron Dust[/] + [num]3,000 mB[/] of [item]Hydrochloric Acid[/] from the chlor-alkali line, in the LV Chemical Reactor. It etches the copper off the board. Sodium persulfate does the same job once the Contact acid of 0.4 arrives.
 
 Needed for: Printed Phenolic Board.
 """
@@ -555,7 +555,7 @@ Needed for: Gallium and Arsenic and Chemistry · Alumina (Bayer).
 key = "ponte_alumina"
 title = "Chemistry · Alumina (Bayer)"
 role = "side"
-deps = ["bauxita"]
+deps = ["bauxita", "type0_2_electricity:ponte_cloro", "type0_2_electricity:reator"]
 subtitle = "Bridge"
 icon = "typeomega:alumina_dust"
 x = 7.5

@@ -1512,7 +1512,6 @@
 		{
 			dependencies: [
 				"40A07F7EAA8622EA"
-				"59557BA3E17B5A83"
 			]
 			description: [
 				"{typeomega.quest.465CD040F6D37388.desc.0}"

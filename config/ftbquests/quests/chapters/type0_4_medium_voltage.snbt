@@ -71,7 +71,7 @@
 		}
 		{
 			dependencies: [
-				"45F4D3FA62FDF280"
+				"39C2C18884075494"
 			]
 			description: [
 				"{typeomega.quest.3B5D3B035FA1630C.desc.0}"
@@ -174,6 +174,33 @@
 			title: "{typeomega.quest.64DBD22A0E2B2663.title}"
 			x: 5.0d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"64DBD22A0E2B2663"
+			]
+			description: [
+				"{typeomega.quest.39C2C18884075494.desc.0}"
+			]
+			icon: "gtceu:mv_steam_turbine"
+			id: "39C2C18884075494"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.39C2C18884075494.subtitle}"
+			tasks: [
+				{
+					id: "077D51E99C5705EB"
+					type: "item"
+					item: "gtceu:mv_steam_turbine"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.39C2C18884075494.title}"
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -287,6 +314,7 @@
 			dependencies: [
 				"20FB76E2D87F5328"
 				"7DEA308487795A64"
+				"39C2C18884075494"
 			]
 			description: [
 				"{typeomega.quest.6A00F56C2B42C8CB.desc.0}"
@@ -313,7 +341,7 @@
 		}
 		{
 			dependencies: [
-				"45F4D3FA62FDF280"
+				"39C2C18884075494"
 			]
 			description: [
 				"{typeomega.quest.469BC29D567529A4.desc.0}"
@@ -368,7 +396,7 @@
 		}
 		{
 			dependencies: [
-				"64DBD22A0E2B2663"
+				"39C2C18884075494"
 			]
 			description: [
 				"{typeomega.quest.3F959B7ECA7E2421.desc.0}"
@@ -649,6 +677,7 @@
 			dependencies: [
 				"3CD03DE49E30FB04"
 				"7D9B88F65AAE8102"
+				"39C2C18884075494"
 			]
 			description: [
 				"{typeomega.quest.3AD17F0597462DA0.desc.0}"
@@ -1085,7 +1114,7 @@
 		}
 		{
 			dependencies: [
-				"64DBD22A0E2B2663"
+				"39C2C18884075494"
 			]
 			description: [
 				"{typeomega.quest.78A463FA8CC55202.desc.0}"
@@ -1170,6 +1199,7 @@
 			dependencies: [
 				"7D975DF31DC0C447"
 				"7DEA308487795A64"
+				"39C2C18884075494"
 			]
 			description: [
 				"{typeomega.quest.44BF512674D26C3B.desc.0}"
@@ -1427,6 +1457,7 @@
 			dependencies: [
 				"1A438497B6FFE072"
 				"0A9221404FB9FAAF"
+				"4A2305ACB7A1B0C3"
 			]
 			description: [
 				"{typeomega.quest.30B447E7844C3AE7.desc.0}"
@@ -1455,6 +1486,7 @@
 			dependencies: [
 				"30B447E7844C3AE7"
 				"1B227395B85C22B9"
+				"6A00F56C2B42C8CB"
 			]
 			description: [
 				"{typeomega.quest.21D562672AA2B301.desc.0}"
@@ -1482,6 +1514,7 @@
 		{
 			dependencies: [
 				"30B447E7844C3AE7"
+				"6A00F56C2B42C8CB"
 			]
 			description: [
 				"{typeomega.quest.6FE331769B814711.desc.0}"
@@ -1513,11 +1546,13 @@
 			title: "{typeomega.quest.6FE331769B814711.title}"
 			x: 17.5d
 			y: 10.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
 				"30B447E7844C3AE7"
 				"7DF694A02603095E"
+				"6A00F56C2B42C8CB"
 			]
 			description: [
 				"{typeomega.quest.1D2C9335115ACD99.desc.0}"

@@ -37,7 +37,7 @@ Check the Kardashev Meter: Medium Voltage moves your reading up.
 key = "versoes_mv"
 title = "MV Versions"
 role = "side"
-deps = ["entry"]
+deps = ["entry", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_bender"
 x = 2.5
@@ -79,6 +79,23 @@ size = 2.0
 task = [{ item = "gtceu:mv_electric_motor" }]
 text = """
 Needed for: MV Electric Piston, MV Conveyor, MV Electric Pump, MV Mixer, MV Chemical Reactor and MV Gas Turbine.
+"""
+
+[[quest]]
+key = "turbina_vapor_mv"
+title = "MV Steam Turbine"
+role = "side"
+deps = ["motor_mv"]
+subtitle = "Machine"
+icon = "gtceu:mv_steam_turbine"
+x = 5.0
+y = 2.5
+shape = "hexagon"
+size = 1.0
+task = [{ item = "gtceu:mv_steam_turbine" }]
+text = """
+The first [item]MV power[/]. Feed it the steam of your boilers until the MV Transformer and the gas turbine arrive.
+Needed for: every MV machine of this chapter.
 """
 
 [[quest]]
@@ -149,7 +166,7 @@ Needed for: MV Assembler and Component Assembler.
 key = "montadora_mv"
 title = "MV Assembler"
 role = "side"
-deps = ["braco_mv", "esteira_mv"]
+deps = ["braco_mv", "esteira_mv", "turbina_vapor_mv"]
 subtitle = "Milestone"
 icon = "gtceu:mv_assembler"
 x = 12.5
@@ -165,7 +182,7 @@ Needed for: MV Voltage Coil, Transistor, Formation and Annihilation Cores, Capac
 key = "eletrolisador_mv"
 title = "MV Electrolyzer"
 role = "side"
-deps = ["entry"]
+deps = ["entry", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_electrolyzer"
 x = 2.5
@@ -198,7 +215,7 @@ Needed for: Vanadium Steel, Kanthal Dust and Stainless Steel Dust.
 key = "misturador_mv"
 title = "MV Mixer"
 role = "side"
-deps = ["motor_mv"]
+deps = ["motor_mv", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_mixer"
 x = 5.0
@@ -263,7 +280,7 @@ Needed for: MV Cutter.
 key = "cortadora_mv"
 title = "MV Cutter"
 role = "side"
-deps = ["lamina_v", "esteira_mv"]
+deps = ["lamina_v", "esteira_mv", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_cutter"
 x = 12.5
@@ -359,7 +376,7 @@ Needed for: MV Laser Engraver and Component Assembler.
 key = "laser_mv"
 title = "MV Laser Engraver"
 role = "side"
-deps = ["emissor_mv", "pistao_mv"]
+deps = ["emissor_mv", "pistao_mv", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_laser_engraver"
 x = 15.0
@@ -407,7 +424,7 @@ Needed for: ULPIC Chip.
 key = "ilc"
 title = "ILC Chip"
 role = "side"
-deps = ["laser_mv", "wafer", "lente_rubi"]
+deps = ["laser_mv", "wafer", "lente_rubi", "cortadora_mv"]
 subtitle = "Material"
 icon = "gtceu:ilc_wafer"
 x = 17.5
@@ -423,7 +440,7 @@ Needed for: Basic Integrated Circuit.
 key = "ulpic"
 title = "ULPIC Chip"
 role = "side"
-deps = ["wafer", "lente_safira", "laser_mv"]
+deps = ["wafer", "lente_safira", "laser_mv", "cortadora_mv"]
 subtitle = "Material"
 icon = "gtceu:ulpic_wafer"
 x = 17.5
@@ -617,7 +634,7 @@ Needed for: Clean Stainless Steel Casing and HV Stainless Steel Casing.
 key = "reator_mv"
 title = "MV Chemical Reactor"
 role = "side"
-deps = ["motor_mv"]
+deps = ["motor_mv", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_chemical_reactor"
 x = 5.0
@@ -667,7 +684,7 @@ Needed for: Plastic Board.
 key = "banho_mv"
 title = "MV Chemical Bath"
 role = "side"
-deps = ["bomba_mv", "esteira_mv"]
+deps = ["bomba_mv", "esteira_mv", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_chemical_bath"
 x = 10.0
@@ -767,7 +784,7 @@ Needed for: ME Interface and Buses and Pattern Provider and Molecular Assembler.
 key = "interface"
 title = "ME Interface and Buses"
 role = "side"
-deps = ["nucleos"]
+deps = ["nucleos", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:interface"
 x = 17.5
@@ -783,7 +800,7 @@ Make it; later stages use it.
 key = "provedor"
 title = "Pattern Provider and Molecular Assembler"
 role = "side"
-deps = ["nucleos"]
+deps = ["nucleos", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:pattern_provider"
 x = 17.5
@@ -799,7 +816,7 @@ Needed for: First Autocrafting and A Factory in AE2.
 key = "processador_calc"
 title = "Calculation Processor"
 role = "side"
-deps = ["type0_2_electricity:prensas", "type0_3_blast_furnace:montadora_circ"]
+deps = ["type0_2_electricity:prensas", "type0_3_blast_furnace:montadora_circ", "type0_2_electricity:laser"]
 subtitle = "Material"
 icon = "ae2:calculation_processor"
 x = 15.0
@@ -815,7 +832,7 @@ Needed for: Pattern Terminal, Crafting CPU and 4k Cell.
 key = "terminal_padroes"
 title = "Pattern Terminal"
 role = "side"
-deps = ["processador_calc", "type0_2_electricity:terminal"]
+deps = ["processador_calc", "type0_2_electricity:terminal", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:pattern_encoding_terminal"
 x = 17.5
@@ -831,7 +848,7 @@ Needed for: First Autocrafting.
 key = "cpu_crafting"
 title = "Crafting CPU"
 role = "side"
-deps = ["processador_calc"]
+deps = ["processador_calc", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:crafting_unit"
 x = 17.5
@@ -847,7 +864,7 @@ Needed for: First Autocrafting.
 key = "celula_4k"
 title = "4k Cell"
 role = "side"
-deps = ["processador_calc", "type0_2_electricity:drive"]
+deps = ["processador_calc", "type0_2_electricity:drive", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:item_storage_cell_4k"
 x = 15.0
