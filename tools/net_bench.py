@@ -67,7 +67,7 @@ def one(lock: dict, machines: int, seconds: int, factory: str | None = None,
             if machines and not factory:
                 harness.send_command(server, f"typeomegalib bench grid gtceu:lv_electric_furnace {machines} minecraft:sand")
             client.close_all()
-            client.set_cfg(8192 if factory else 4096, "-XX:+UseG1GC -Dtypeomegalib.frameBench=false")
+            client.set_cfg(8192 if factory else 4096, "-XX:+UseG1GC -Domegaqa.frameBench=false")
             cmd = ["prismlauncher", "-d", client.PRISM_DIR, "--launch", client.INSTANCE.name,
                    "--server", "localhost:25565"]
             env = dict(os.environ)

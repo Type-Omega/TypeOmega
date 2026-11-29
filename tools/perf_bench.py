@@ -5,6 +5,8 @@
                         [--tick ns:machine:count[:ns:item] | --factory profile:seed]
                         [--warmup 60] [--ticks 1200] [--jfr-tick OUT.jfr] [--jfr-boot OUT.jfr]
                         [--replace mod=jar] [--remove mod] [--off feature]
+
+`--factory` needs the Omega QA jar (dev only, never in the pack): pass it in an `--extra` folder.
 """
 
 from __future__ import annotations
@@ -132,7 +134,7 @@ def ensure_factory_world(lock: dict, skip: set[str], extra: Path | None, profile
                 raise RuntimeError(f"factory builder server exited early; see {log}")
             text = log.read_text(errors="replace")
             if re.search(r"Done \([\d.]+s\)", text) and "BENCH factory " not in text and not built:
-                send(server, f"typeomegalib bench factory {profile} {seed}")
+                send(server, f"omegaqa bench factory {profile} {seed}")
                 built = True
             if "BENCH factory " in text:
                 ae2_wait = time.time() + 45
@@ -157,7 +159,7 @@ def factory_measure(server: subprocess.Popen, log: Path, spec: str, warmup_s: in
     """Validate >= 95% working machines, warm up, optionally record tick-only JFR, and run mspt."""
     time.sleep(15)
     pos = log.stat().st_size
-    send(server, "typeomegalib bench validate")
+    send(server, "omegaqa bench validate")
     val_pat = re.compile(r"BENCH validate profile=(\S+) seed=(-?\d+) total=(\d+) working=(\d+) pct=([\d.]+) units=(\d+)")
     val_match = None
     deadline = time.time() + 120
