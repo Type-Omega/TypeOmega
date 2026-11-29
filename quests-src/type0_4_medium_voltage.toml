@@ -361,7 +361,7 @@ Needed for: ILC Chip, ULPIC Chip, RAM Chip and CPU Chip.
 key = "esmeralda"
 title = "Flawless Emerald"
 role = "side"
-deps = ["type0_2_electricity:peneira"]
+deps = ["type0_2_electricity:versoes"]
 subtitle = "Material"
 icon = "gtceu:flawless_emerald_gem"
 x = 10.0
@@ -370,6 +370,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:flawless_emerald_gem" }]
 text = """
+Press two emeralds in the LV Compressor.
+
 Needed for: MV Emitter and MV Sensor.
 """
 

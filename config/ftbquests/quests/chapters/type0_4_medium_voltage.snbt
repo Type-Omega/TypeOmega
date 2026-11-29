@@ -647,10 +647,12 @@
 		}
 		{
 			dependencies: [
-				"024D3AC3B1F1CDE3"
+				"185BECDCD039DA87"
 			]
 			description: [
 				"{typeomega.quest.42BC6D69962ABE40.desc.0}"
+				""
+				"{typeomega.quest.42BC6D69962ABE40.desc.2}"
 			]
 			icon: "gtceu:flawless_emerald_gem"
 			id: "42BC6D69962ABE40"
