@@ -46,6 +46,84 @@
 		}
 		{
 			dependencies: [
+				"1F28558BBD5ABB36"
+			]
+			description: [
+				"{typeomega.quest.4271881E64E8D6F1.desc.0}"
+			]
+			icon: "gtceu:hv_mixer"
+			id: "4271881E64E8D6F1"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4271881E64E8D6F1.subtitle}"
+			tasks: [
+				{
+					id: "04578F4788851ECB"
+					type: "item"
+					item: "gtceu:hv_mixer"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "1753E1363255B8DA"
+					type: "item"
+					item: "gtceu:hv_autoclave"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "17928793D9DCFF19"
+					type: "item"
+					item: "gtceu:hv_extractor"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "61A986338FA4DE62"
+					type: "item"
+					item: "gtceu:hv_canner"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4271881E64E8D6F1.title}"
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"44CB086D95D875D4"
+			]
+			description: [
+				"{typeomega.quest.478C815972B678DE.desc.0}"
+			]
+			icon: "gtceu:hv_steam_turbine"
+			id: "478C815972B678DE"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.478C815972B678DE.subtitle}"
+			tasks: [
+				{
+					id: "77454C7EEE131427"
+					type: "item"
+					item: "gtceu:hv_steam_turbine"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.478C815972B678DE.title}"
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
 				"3A61F8B357B47A39"
 			]
 			description: [
@@ -98,7 +176,7 @@
 		}
 		{
 			dependencies: [
-				"44CB086D95D875D4"
+				"478C815972B678DE"
 			]
 			description: [
 				"{typeomega.quest.1F28558BBD5ABB36.desc.0}"
@@ -138,6 +216,7 @@
 			title: "{typeomega.quest.1F28558BBD5ABB36.title}"
 			x: 3.0d
 			y: 2.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -224,6 +303,7 @@
 		{
 			dependencies: [
 				"70447F5D8E3A371E"
+				"78A463FA8CC55202"
 			]
 			description: [
 				"{typeomega.quest.74DF073946E800DD.desc.0}"
@@ -308,6 +388,7 @@
 			dependencies: [
 				"738186822A67033F"
 				"2A7BE8CDAAA15AC7"
+				"478C815972B678DE"
 			]
 			description: [
 				"{typeomega.quest.22D0D19E42F333B1.desc.0}"
@@ -331,6 +412,7 @@
 			title: "{typeomega.quest.22D0D19E42F333B1.title}"
 			x: 10.5d
 			y: -2.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -404,7 +486,7 @@
 		}
 		{
 			dependencies: [
-				"3A61F8B357B47A39"
+				"22D0D19E42F333B1"
 			]
 			description: [
 				"{typeomega.quest.59787607A3146FB1.desc.0}"
@@ -433,7 +515,6 @@
 		{
 			dependencies: [
 				"59787607A3146FB1"
-				"44CB086D95D875D4"
 			]
 			description: [
 				"{typeomega.quest.58B69F32DECBAC26.desc.0}"
@@ -466,12 +547,12 @@
 			title: "{typeomega.quest.58B69F32DECBAC26.title}"
 			x: 10.5d
 			y: 0.0d
-			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
 				"70447F5D8E3A371E"
 				"2A7BE8CDAAA15AC7"
+				"478C815972B678DE"
 			]
 			description: [
 				"{typeomega.quest.2AF997D420ADB7A3.desc.0}"
@@ -495,10 +576,13 @@
 			title: "{typeomega.quest.2AF997D420ADB7A3.title}"
 			x: 8.0d
 			y: 2.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
 				"2AF997D420ADB7A3"
+				"3B5D3B035FA1630C"
+				"78DC450A4F4965D1"
 			]
 			description: [
 				"{typeomega.quest.5ECA2D711C47F7B9.desc.0}"
@@ -552,7 +636,7 @@
 		}
 		{
 			dependencies: [
-				"1BC5E406FFE40EE3"
+				"3A61F8B357B47A39"
 			]
 			description: [
 				"{typeomega.quest.20C8E2796070AE49.desc.0}"
@@ -584,11 +668,13 @@
 			title: "{typeomega.quest.20C8E2796070AE49.title}"
 			x: 10.5d
 			y: 5.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
 				"20C8E2796070AE49"
 				"2A7BE8CDAAA15AC7"
+				"478C815972B678DE"
 			]
 			description: [
 				"{typeomega.quest.1E5A60A9B6AD2F91.desc.0}"
@@ -646,6 +732,7 @@
 		{
 			dependencies: [
 				"58924E6415175FE6"
+				"5477184F53F22640"
 			]
 			description: [
 				"{typeomega.quest.70ED06ECEFC524CB.desc.0}"
@@ -953,7 +1040,7 @@
 		{
 			dependencies: [
 				"5866F5B052CA362A"
-				"44CB086D95D875D4"
+				"478C815972B678DE"
 			]
 			description: [
 				"{typeomega.quest.2A25DDDA023785A9.desc.0}"
@@ -1005,8 +1092,7 @@
 		}
 		{
 			dependencies: [
-				"6A00F56C2B42C8CB"
-				"67BECA99A2CC9560"
+				"3A61F8B357B47A39"
 			]
 			description: [
 				"{typeomega.quest.26AB1911F70FCD57.desc.0}"
@@ -1030,6 +1116,7 @@
 			title: "{typeomega.quest.26AB1911F70FCD57.title}"
 			x: 5.5d
 			y: -15.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1061,7 +1148,7 @@
 		}
 		{
 			dependencies: [
-				"3F959B7ECA7E2421"
+				"3A61F8B357B47A39"
 			]
 			description: [
 				"{typeomega.quest.2929CCDC53E58FDF.desc.0}"
@@ -1093,6 +1180,7 @@
 			title: "{typeomega.quest.2929CCDC53E58FDF.title}"
 			x: 10.5d
 			y: -15.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1127,7 +1215,6 @@
 			dependencies: [
 				"0AA6E7198DC43E75"
 				"58B69F32DECBAC26"
-				"738186822A67033F"
 			]
 			description: [
 				"{typeomega.quest.4A7E4BF9BA8243FE.desc.0}"
@@ -1458,6 +1545,7 @@
 			dependencies: [
 				"74480582A23CD586"
 				"22D0D19E42F333B1"
+				"4271881E64E8D6F1"
 			]
 			description: [
 				"{typeomega.quest.4FC1307D623EB1A0.desc.0}"
@@ -1481,10 +1569,11 @@
 			title: "{typeomega.quest.4FC1307D623EB1A0.title}"
 			x: 20.5d
 			y: -5.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
-				"44CB086D95D875D4"
+				"478C815972B678DE"
 			]
 			description: [
 				"{typeomega.quest.40A07F7EAA8622EA.desc.0}"
@@ -1508,6 +1597,7 @@
 			title: "{typeomega.quest.40A07F7EAA8622EA.title}"
 			x: 5.5d
 			y: 7.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1736,7 +1826,8 @@
 				"47022DC0A95F643C"
 				"4D3AE0AAD24F4479"
 				"776434F27DFAF2F4"
-				"0AA6E7198DC43E75"
+				"4271881E64E8D6F1"
+				"55773C0FE587BE72"
 			]
 			description: [
 				"{typeomega.quest.1F7510E76EBAA11D.desc.0}"

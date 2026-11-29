@@ -70,7 +70,7 @@ Needed for: Printed Epoxy Board.
 key = "titanio_po"
 title = "Magnesium Reduction"
 role = "side"
-deps = ["ticl4", "type0_7_moon:magnesio"]
+deps = ["ticl4", "type0_7_moon:magnesio", "type0_6_power_grid:ponte_ar", "type0_6_power_grid:torre"]
 subtitle = "Material"
 icon = "gtceu:titanium_dust"
 x = 5.5
@@ -344,7 +344,7 @@ Needed for: Zip-D Fuel.
 key = "lox"
 title = "Liquid Oxygen"
 role = "side"
-deps = ["type0_6_power_grid:freezer"]
+deps = ["entry", "type0_6_power_grid:freezer"]
 subtitle = "Material"
 icon = "gtceu:liquid_oxygen_bucket"
 x = 23.0
@@ -520,7 +520,7 @@ Needed for: EV Circuit: Nano Assembly.
 key = "indutor_smd"
 title = "SMD Inductor"
 role = "side"
-deps = ["type0_6_power_grid:smd"]
+deps = ["entry", "type0_6_power_grid:smd"]
 subtitle = "Material"
 icon = "gtceu:smd_inductor"
 x = 10.5
@@ -777,7 +777,7 @@ Needed for: Tritium.
 key = "tritio"
 title = "Tritium"
 role = "side"
-deps = ["deuterio"]
+deps = ["deuterio", "type0_5_end_of_mv:maquinas_minerio"]
 subtitle = "Material"
 icon = "gtceu:tritium_bucket"
 x = 8.0
@@ -811,7 +811,7 @@ Needed for: HV Tokamak.
 key = "bobina"
 title = "MgB₂ Coil"
 role = "side"
-deps = ["type0_6_power_grid:campo_mv"]
+deps = ["entry", "type0_6_power_grid:campo_mv", "titanio"]
 subtitle = "Material"
 icon = "typeomega:tokamak_magnet_coil"
 x = 10.5
@@ -827,7 +827,7 @@ Needed for: HV Tokamak.
 key = "blindagem"
 title = "Neutron Shielding"
 role = "side"
-deps = ["type0_4_medium_voltage:polietileno", "type0_3_blast_furnace:ponte_fluor"]
+deps = ["entry", "type0_4_medium_voltage:polietileno", "type0_3_blast_furnace:ponte_fluor"]
 subtitle = "Material"
 icon = "typeomega:neutron_shield_casing"
 x = 13.0
@@ -843,7 +843,7 @@ Needed for: HV Tokamak.
 key = "helio_liquido"
 title = "Liquid Helium"
 role = "side"
-deps = ["type0_6_power_grid:freezer"]
+deps = ["entry", "type0_6_power_grid:freezer"]
 subtitle = "Material"
 icon = "gtceu:liquid_helium_bucket"
 x = 10.5
@@ -1018,7 +1018,7 @@ Needed for: Tier 2 Rocket.
 key = "foguete_t2"
 title = "Tier 2 Rocket"
 role = "side"
-deps = ["tanque_desh", "motor_desh", "combustivel_t2", "montagem_nano"]
+deps = ["tanque_desh", "motor_desh", "combustivel_t2", "montagem_nano", "type0_4_medium_voltage:versoes_mv"]
 subtitle = "Milestone"
 icon = "ad_astra:tier_2_rocket"
 x = 25.5
@@ -1121,7 +1121,7 @@ x = 33.0
 y = -5.0
 shape = "hexagon"
 size = 3.0
-task = [{ item = "ad_astra:mars_globe" }]
+task = [{ dimension = "ad_astra:mars" }]
 text = """
 Needed for: Type I · Mars.
 """
@@ -1137,7 +1137,7 @@ x = 36.0
 y = -5.0
 shape = "octagon"
 size = 1.0
-task = [{ item = "ad_astra:mars_globe" }]
+task = [{ dimension = "ad_astra:mars" }]
 text = """
 Type I begins with the landing on Mars.
 """

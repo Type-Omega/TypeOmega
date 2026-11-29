@@ -156,6 +156,8 @@ class Model:
         self.world_dimensions = list(config["world"]["dimensions"])
         self.world_items = config["world"]["items"]
         self.dimension_items = config.get("dimension_items", {})
+        # Planet stones host their own ore blocks (gtceu:moon_stone_<material>_ore): the stone of each dimension.
+        self.ore_stones = config.get("ore_stones", {})
         self.world_fluids = config["world"]["fluids"]
 
     # -- recipe parsing
@@ -236,7 +238,9 @@ class Model:
                 seeds.append("f:" + entry["fluid"])  # a fluid drilling rig still has to be reachable
             for material in entry.get("materials", []):
                 namespace, name = material.split(":", 1)
-                for item in (f"{namespace}:raw_{name}", f"{namespace}:{name}_ore"):
+                stones = [f"{namespace}:{stone}_{name}_ore" for d in set(entry["dimensions"]) & set(dimensions)
+                          for stone in self.ore_stones.get(d, [])]
+                for item in (f"{namespace}:raw_{name}", f"{namespace}:{name}_ore", *stones):
                     if item in self.items:
                         seeds.append("i:" + item)
             seeds.extend("i:" + b for b in entry.get("blocks", []) if b in self.items)

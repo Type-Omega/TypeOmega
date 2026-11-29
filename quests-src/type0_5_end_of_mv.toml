@@ -19,6 +19,23 @@ Needed for: Reading 0.5, Pyrolyse Oven and Phosphorus-Doped Boule.
 """
 
 [[quest]]
+key = "envasadora"
+title = "LV Canner"
+role = "side"
+deps = ["entry"]
+subtitle = "Machine"
+icon = "gtceu:lv_canner"
+x = 17.5
+y = 15.0
+shape = "hexagon"
+size = 1.0
+task = [{ item = "gtceu:lv_canner" }]
+text = """
+Fills battery hulls and cells. Every battery from MV on comes out of a canner.
+Needed for: MV and HV Batteries.
+"""
+
+[[quest]]
 key = "leitura_k"
 title = "Reading 0.5"
 role = "hint"
@@ -37,7 +54,7 @@ Check the Kardashev Meter: the end of Medium Voltage moves your reading up.
 key = "lente_esmeralda"
 title = "Emerald Lens"
 role = "side"
-deps = ["type0_2_electricity:formas", "type0_2_electricity:peneira"]
+deps = ["entry", "type0_2_electricity:formas", "type0_2_electricity:peneira"]
 subtitle = "Material"
 icon = "gtceu:emerald_lens"
 x = 2.5
@@ -69,7 +86,7 @@ Needed for: Advanced Integrated Circuit (HV).
 key = "lente_diamante"
 title = "Diamond Lens"
 role = "side"
-deps = ["type0_2_electricity:formas", "type0_2_electricity:peneira"]
+deps = ["entry", "type0_2_electricity:formas", "type0_2_electricity:peneira"]
 subtitle = "Material"
 icon = "gtceu:diamond_lens"
 x = 7.5
@@ -101,7 +118,7 @@ Needed for: Microprocessor.
 key = "electrum"
 title = "Electrum"
 role = "side"
-deps = ["type0_2_electricity:trefila"]
+deps = ["entry", "type0_2_electricity:trefila"]
 subtitle = "Material"
 icon = "gtceu:electrum_ingot"
 x = 5.0
@@ -165,7 +182,7 @@ Needed for: Microprocessor.
 key = "ponte_pvc"
 title = "Chemistry · PVC"
 role = "side"
-deps = ["type0_4_medium_voltage:ponte_etileno", "type0_2_electricity:ponte_cloro"]
+deps = ["entry", "type0_4_medium_voltage:ponte_etileno", "type0_2_electricity:ponte_cloro"]
 subtitle = "Bridge"
 icon = "gtceu:polyvinyl_chloride_bucket"
 x = 2.5
@@ -215,7 +232,7 @@ Needed for: Microprocessor.
 key = "capacitor"
 title = "Capacitor"
 role = "side"
-deps = ["type0_4_medium_voltage:montadora_mv", "type0_4_medium_voltage:polietileno"]
+deps = ["entry", "type0_4_medium_voltage:montadora_mv", "type0_4_medium_voltage:polietileno"]
 subtitle = "Material"
 icon = "gtceu:capacitor"
 x = 10.0
@@ -278,7 +295,7 @@ Make it; later stages use it.
 key = "casco_limpo"
 title = "Clean Stainless Steel Casing"
 role = "side"
-deps = ["type0_4_medium_voltage:inox"]
+deps = ["entry", "type0_4_medium_voltage:inox"]
 subtitle = "Material"
 icon = "gtceu:clean_machine_casing"
 x = 5.0
@@ -294,7 +311,7 @@ Needed for: Ore Processing Plant, Processing Factory Plus, Assembling Factory Pl
 key = "casco_frio"
 title = "Frost Proof Casing"
 role = "side"
-deps = ["type0_3_blast_furnace:aluminio"]
+deps = ["entry", "type0_3_blast_furnace:aluminio"]
 subtitle = "Material"
 icon = "gtceu:frostproof_machine_casing"
 x = 5.0
@@ -310,7 +327,7 @@ Needed for: Ore Processing Plant, Processing Factory Plus, Assembling Factory Pl
 key = "vidro"
 title = "Tempered Glass"
 role = "side"
-deps = ["type0_3_blast_furnace:ebf", "type0_3_blast_furnace:oxigenio"]
+deps = ["entry", "type0_3_blast_furnace:ebf", "type0_3_blast_furnace:oxigenio"]
 subtitle = "Material"
 icon = "gtceu:tempered_glass"
 x = 5.0
@@ -326,7 +343,7 @@ Needed for: Ore Processing Plant and Airlock.
 key = "maquinas_minerio"
 title = "MV Macerator, Ore Washer and Centrifuge"
 role = "side"
-deps = ["type0_4_medium_voltage:pistao_mv"]
+deps = ["entry", "type0_4_medium_voltage:pistao_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_macerator"
 x = 7.5
@@ -373,7 +390,7 @@ Parallel runs several copies of a recipe at once, if the multiblock has the EU f
 key = "caixa_engrenagens"
 title = "Steel Gearbox Casing"
 role = "side"
-deps = ["type0_3_blast_furnace:aco_ebf"]
+deps = ["entry", "type0_3_blast_furnace:aco_ebf"]
 subtitle = "Material"
 icon = "gtceu:steel_gearbox"
 x = 12.5
@@ -389,7 +406,7 @@ Needed for: Processing Factory Plus.
 key = "aco_azul"
 title = "Blue Steel"
 role = "side"
-deps = ["type0_4_medium_voltage:hatch_mv", "type0_4_medium_voltage:banho_mv"]
+deps = ["entry", "type0_4_medium_voltage:hatch_mv", "type0_4_medium_voltage:banho_mv"]
 subtitle = "Material"
 icon = "gtceu:blue_steel_ingot"
 x = 10.0
@@ -486,7 +503,7 @@ Connect the Factory Plus machines to the ME network through Pattern Providers an
 key = "casco_hv"
 title = "HV Stainless Steel Casing"
 role = "side"
-deps = ["type0_4_medium_voltage:inox"]
+deps = ["entry", "type0_4_medium_voltage:inox"]
 subtitle = "Material"
 icon = "gtceu:hv_machine_casing"
 x = 20.0
@@ -500,7 +517,7 @@ Needed for: HV Machine Hull.
 
 [exit]
 title = "HV Machine Hull"
-deps = ["casco_hv", "integrado_avancado"]
+deps = ["casco_hv", "integrado_avancado", "envasadora"]
 subtitle = "Chapter exit"
 icon = "gtceu:hv_machine_hull"
 x = 22.5
@@ -567,7 +584,7 @@ Needed for: Component Assembler.
 key = "fosfeto"
 title = "Manganese Phosphide"
 role = "side"
-deps = ["type0_3_blast_furnace:ebf", "type0_2_electricity:misturador"]
+deps = ["entry", "type0_3_blast_furnace:ebf", "type0_2_electricity:misturador"]
 subtitle = "Material"
 icon = "gtceu:manganese_phosphide_ingot"
 x = 2.5
@@ -631,7 +648,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "sonda"
 title = "MV Fluid Drilling Rig"
 role = "side"
-deps = ["type0_4_medium_voltage:aco_vanadio", "type0_4_medium_voltage:bomba_mv"]
+deps = ["entry", "type0_4_medium_voltage:aco_vanadio", "type0_4_medium_voltage:bomba_mv"]
 subtitle = "Multiblock"
 icon = "gtceu:mv_fluid_drilling_rig"
 x = 12.5
@@ -681,7 +698,7 @@ Needed for: MV Batteries.
 key = "baterias"
 title = "MV Batteries"
 role = "side"
-deps = ["combustao", "type0_2_electricity:sodio"]
+deps = ["combustao", "type0_2_electricity:sodio", "envasadora"]
 subtitle = "Material"
 icon = "gtceu:mv_sodium_battery"
 x = 17.5

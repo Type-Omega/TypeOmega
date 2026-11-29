@@ -34,7 +34,7 @@
 				{
 					id: "5DE7AFA19C335065"
 					type: "item"
-					item: "ad_astra:earth_globe"
+					item: "typeomega:national_dispatch_center"
 					count: 1L
 					consume_items: false
 					match_nbt: false
@@ -154,7 +154,7 @@
 		}
 		{
 			dependencies: [
-				"0AA6E7198DC43E75"
+				"5338B6CDEA75CE2D"
 			]
 			description: [
 				"{typeomega.quest.4F68E3131F7F073C.desc.0}"
@@ -260,7 +260,7 @@
 		}
 		{
 			dependencies: [
-				"130C5B9AD18D33C1"
+				"5338B6CDEA75CE2D"
 				"7CEA7EFEA8E9B256"
 			]
 			description: [
@@ -289,8 +289,6 @@
 		{
 			dependencies: [
 				"6F328ADE33BBF0F9"
-				"1E5A60A9B6AD2F91"
-				"2A25DDDA023785A9"
 			]
 			description: [
 				"{typeomega.quest.3B00BF68C7ECAF16.desc.0}"
@@ -346,7 +344,7 @@
 		}
 		{
 			dependencies: [
-				"5ECA2D711C47F7B9"
+				"5338B6CDEA75CE2D"
 			]
 			description: [
 				"{typeomega.quest.492971F68B4C807D.desc.0}"
@@ -378,6 +376,7 @@
 			title: "{typeomega.quest.492971F68B4C807D.title}"
 			x: 8.0d
 			y: -15.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -775,8 +774,8 @@
 		}
 		{
 			dependencies: [
+				"5338B6CDEA75CE2D"
 				"2165F42A8E2BAB6F"
-				"5477184F53F22640"
 			]
 			description: [
 				"{typeomega.quest.701600AD71BD27C8.desc.0}"
@@ -801,10 +800,11 @@
 			title: "{typeomega.quest.701600AD71BD27C8.title}"
 			x: 0.0d
 			y: 7.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
-				"59557BA3E17B5A83"
+				"5338B6CDEA75CE2D"
 			]
 			description: [
 				"{typeomega.quest.6D9F862A26A00138.desc.0}"
@@ -829,7 +829,7 @@
 		}
 		{
 			dependencies: [
-				"40A07F7EAA8622EA"
+				"5338B6CDEA75CE2D"
 			]
 			description: [
 				"{typeomega.quest.18900879055C34A9.desc.0}"
@@ -853,6 +853,7 @@
 			title: "{typeomega.quest.18900879055C34A9.title}"
 			x: 0.0d
 			y: 10.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -987,7 +988,6 @@
 		{
 			dependencies: [
 				"47C520085794B07E"
-				"456D70AFB9508750"
 			]
 			description: [
 				"{typeomega.quest.3E1B728771C2DC97.desc.0}"
@@ -1215,7 +1215,6 @@
 		{
 			dependencies: [
 				"34DDE54AA6DA7EC2"
-				"1F28558BBD5ABB36"
 			]
 			description: [
 				"{typeomega.quest.3EB1C87DD2D5C8FA.desc.0}"
@@ -1666,7 +1665,6 @@
 		{
 			dependencies: [
 				"15B2651921596619"
-				"55773C0FE587BE72"
 			]
 			description: [
 				"{typeomega.quest.74D47CE3C313CB41.desc.0}"
@@ -1764,7 +1762,7 @@
 		}
 		{
 			dependencies: [
-				"61F656C6F75044AF"
+				"70D272C76EBE8615"
 			]
 			description: [
 				"{typeomega.quest.664C06B0C3936938.desc.0}"
@@ -1791,7 +1789,7 @@
 		}
 		{
 			dependencies: [
-				"16B3216E91914BF7"
+				"662D2472E615B12A"
 			]
 			description: [
 				"{typeomega.quest.6B2B7AFEFBBAF74B.desc.0}"

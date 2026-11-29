@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "ad_astra:earth_globe" }]
+task = [{ item = "typeomega:national_dispatch_center" }]
 text = """
 Needed for: Reading 0.7, Rocket Assembly Casing, Launch Pad, HV Laser Engraver, Nose Cone, Fins and 2 more.
 """
@@ -86,7 +86,7 @@ Needed for: Cosmodrome and Tier 1 Rocket.
 key = "casco_missao"
 title = "Mission Control Casing"
 role = "side"
-deps = ["type0_6_power_grid:workstation"]
+deps = ["entry", "type0_6_power_grid:workstation"]
 subtitle = "Material"
 icon = "typeomega:mission_control_casing"
 x = 9.0
@@ -148,7 +148,7 @@ The mission panel of the Cosmodrome shows the rocket, its fuel and its destinati
 key = "boule_fosforo"
 title = "Phosphorus-Doped Boule"
 role = "side"
-deps = ["type0_5_end_of_mv:entry", "type0_5_end_of_mv:fosfeto"]
+deps = ["entry", "type0_5_end_of_mv:entry", "type0_5_end_of_mv:fosfeto"]
 subtitle = "Material"
 icon = "gtceu:phosphorus_boule"
 x = 3.0
@@ -197,7 +197,7 @@ Needed for: NAND and NOR Memory.
 key = "lentes"
 title = "Grey and Pink Lenses"
 role = "side"
-deps = ["type0_6_power_grid:lente_laranja"]
+deps = ["entry", "type0_6_power_grid:lente_laranja", "type0_4_medium_voltage:versoes_mv", "type0_4_medium_voltage:ponte_contato"]
 subtitle = "Material"
 icon = "gtceu:gray_glass_lens"
 x = 8.0
@@ -437,7 +437,7 @@ Fill the rocket with rocket fuel before you sit in it; an empty rocket does not 
 key = "amonia"
 title = "Chemistry · Ammonia (Haber)"
 role = "side"
-deps = ["type0_6_power_grid:ponte_ar", "type0_6_power_grid:lcr"]
+deps = ["entry", "type0_6_power_grid:ponte_ar", "type0_6_power_grid:lcr"]
 subtitle = "Bridge"
 icon = "gtceu:ammonia_bucket"
 x = 0.0
@@ -456,7 +456,7 @@ Needed for: Monochloramine, Dimethylamine and Dinitrogen Tetroxide.
 key = "hipocloroso"
 title = "Hypochlorous Acid"
 role = "side"
-deps = ["type0_2_electricity:ponte_cloro"]
+deps = ["entry", "type0_2_electricity:ponte_cloro"]
 subtitle = "Material"
 icon = "gtceu:hypochlorous_acid_bucket"
 x = 0.0
@@ -472,7 +472,7 @@ Needed for: Chemistry · Epoxy Resin and Monochloramine.
 key = "metanol"
 title = "Chemistry · Methanol"
 role = "side"
-deps = ["type0_6_power_grid:reator_hv"]
+deps = ["entry", "type0_6_power_grid:reator_hv"]
 subtitle = "Bridge"
 icon = "gtceu:methanol_bucket"
 x = 0.0
@@ -988,7 +988,7 @@ Needed for: 0.8 · EV Motor and Neodymium Magnet.
 key = "ponte_motor_ev"
 title = "0.8 · EV Motor"
 role = "side"
-deps = ["neodimio"]
+deps = ["neodimio", "type0_8_fusion:motor_ev"]
 subtitle = "Bridge"
 icon = "gtceu:ev_electric_motor"
 x = 20.0
@@ -1004,7 +1004,7 @@ Continues in chapter 0.8.
 key = "ponte_t2"
 title = "0.8 · Tier 2 Rocket"
 role = "side"
-deps = ["placa_desh"]
+deps = ["placa_desh", "type0_8_fusion:foguete_t2"]
 subtitle = "Bridge"
 icon = "ad_astra:tier_2_rocket"
 x = 22.5

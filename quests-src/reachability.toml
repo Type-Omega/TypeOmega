@@ -56,6 +56,14 @@ items = ["modernspace:personal_space_portal",
     "gtceu:steel_hammer", "gtceu:steel_knife", "gtceu:steel_mortar", "gtceu:steel_saw", "gtceu:steel_screwdriver",
     "gtceu:steel_wire_cutter", "gtceu:steel_wrench", "gtna:nexus_structure_terminal"]
 
+# The stone each planet's GT ore blocks sit in (gtceu:<stone>_<material>_ore).
+[ore_stones]
+"ad_astra:moon" = ["moon_stone"]
+"ad_astra:mars" = ["mars_stone"]
+"ad_astra:venus" = ["venus_stone"]
+"ad_astra:mercury" = ["mercury_stone"]
+"ad_astra:glacio" = ["glacio_stone"]
+
 [dimension_items]
 "ad_astra:moon" = ["ad_astra:moon_*", "ad_astra:raw_desh", "ad_astra:desh_*", "ad_astra:ice_shard"]
 

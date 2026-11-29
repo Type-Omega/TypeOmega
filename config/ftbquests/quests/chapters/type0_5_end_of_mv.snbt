@@ -49,6 +49,33 @@
 				"130C5B9AD18D33C1"
 			]
 			description: [
+				"{typeomega.quest.065EEB1B27A0AC2F.desc.0}"
+			]
+			icon: "gtceu:lv_canner"
+			id: "065EEB1B27A0AC2F"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.065EEB1B27A0AC2F.subtitle}"
+			tasks: [
+				{
+					id: "1086BDAB5A6DBB13"
+					type: "item"
+					item: "gtceu:lv_canner"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.065EEB1B27A0AC2F.title}"
+			x: 17.5d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"130C5B9AD18D33C1"
+			]
+			description: [
 				"{typeomega.quest.16167407487D5054.desc.0}"
 			]
 			icon: "typeomega:kardashev_meter"
@@ -71,8 +98,7 @@
 		}
 		{
 			dependencies: [
-				"0DD4B553E5ACF7A6"
-				"024D3AC3B1F1CDE3"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.118F870F9DD21D0B.desc.0}"
@@ -100,8 +126,6 @@
 		{
 			dependencies: [
 				"118F870F9DD21D0B"
-				"5A20826BE9E61C15"
-				"3AD17F0597462DA0"
 			]
 			description: [
 				"{typeomega.quest.1BA180445B91FBDB.desc.0}"
@@ -136,8 +160,7 @@
 		}
 		{
 			dependencies: [
-				"0DD4B553E5ACF7A6"
-				"024D3AC3B1F1CDE3"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.413159B92290A4C1.desc.0}"
@@ -161,12 +184,11 @@
 			title: "{typeomega.quest.413159B92290A4C1.title}"
 			x: 7.5d
 			y: -7.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
 				"413159B92290A4C1"
-				"5A20826BE9E61C15"
-				"3AD17F0597462DA0"
 			]
 			description: [
 				"{typeomega.quest.05953928D0515524.desc.0}"
@@ -201,7 +223,7 @@
 		}
 		{
 			dependencies: [
-				"1152F3AEC309C8C8"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.25FA137CAD4AEB43.desc.0}"
@@ -233,12 +255,12 @@
 			title: "{typeomega.quest.25FA137CAD4AEB43.title}"
 			x: 5.0d
 			y: -10.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
 				"1BA180445B91FBDB"
 				"25FA137CAD4AEB43"
-				"023E8B6341875EE0"
 				"34A4A33D59E96717"
 			]
 			description: [
@@ -320,8 +342,7 @@
 		}
 		{
 			dependencies: [
-				"4A6458825C9F79C9"
-				"59557BA3E17B5A83"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.59D725152BF1E4AD.desc.0}"
@@ -349,7 +370,6 @@
 		{
 			dependencies: [
 				"59D725152BF1E4AD"
-				"67BECA99A2CC9560"
 				"78DC450A4F4965D1"
 			]
 			description: [
@@ -404,8 +424,7 @@
 		}
 		{
 			dependencies: [
-				"6A00F56C2B42C8CB"
-				"67BECA99A2CC9560"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.3C8E1004E9A99186.desc.0}"
@@ -429,6 +448,7 @@
 			title: "{typeomega.quest.3C8E1004E9A99186.title}"
 			x: 10.0d
 			y: -5.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -489,7 +509,6 @@
 		{
 			dependencies: [
 				"59D725152BF1E4AD"
-				"191DDE67898C4659"
 			]
 			description: [
 				"{typeomega.quest.5EB7B36448CC56AC.desc.0}"
@@ -524,6 +543,7 @@
 		}
 		{
 			dependencies: [
+				"130C5B9AD18D33C1"
 				"6325F31622384BBB"
 			]
 			description: [
@@ -551,7 +571,7 @@
 		}
 		{
 			dependencies: [
-				"191DDE67898C4659"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.267C6E35C250AD66.desc.0}"
@@ -578,7 +598,7 @@
 		}
 		{
 			dependencies: [
-				"68E9692F12971271"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.75DCDA7326C84559.desc.0}"
@@ -605,7 +625,7 @@
 		}
 		{
 			dependencies: [
-				"7D9B88F65AAE8102"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.52CDA7E7F26CED23.desc.0}"
@@ -652,7 +672,6 @@
 				"267C6E35C250AD66"
 				"75DCDA7326C84559"
 				"52CDA7E7F26CED23"
-				"7D975DF31DC0C447"
 			]
 			description: [
 				"{typeomega.quest.24136ECEAC1270D2.desc.0}"
@@ -704,6 +723,7 @@
 		}
 		{
 			dependencies: [
+				"130C5B9AD18D33C1"
 				"032B5DA0B689B7DE"
 			]
 			description: [
@@ -728,11 +748,11 @@
 			title: "{typeomega.quest.0128ABAEBE252D60.title}"
 			x: 12.5d
 			y: 2.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
-				"1BC5E406FFE40EE3"
-				"44BF512674D26C3B"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.40FC1A5D35713C55.desc.0}"
@@ -756,6 +776,7 @@
 			title: "{typeomega.quest.40FC1A5D35713C55.title}"
 			x: 10.0d
 			y: 7.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -902,6 +923,7 @@
 		}
 		{
 			dependencies: [
+				"130C5B9AD18D33C1"
 				"6325F31622384BBB"
 			]
 			description: [
@@ -926,6 +948,7 @@
 			title: "{typeomega.quest.506D6B98AAAA7B93.title}"
 			x: 20.0d
 			y: 0.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -988,7 +1011,6 @@
 		{
 			dependencies: [
 				"25FA137CAD4AEB43"
-				"42BC6D69962ABE40"
 			]
 			description: [
 				"{typeomega.quest.3B6C47EB4C94904E.desc.0}"
@@ -1016,8 +1038,7 @@
 		}
 		{
 			dependencies: [
-				"6CA0C8722BA7B083"
-				"0894BE8B2745C3C5"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.7CEA7EFEA8E9B256.desc.0}"
@@ -1100,8 +1121,6 @@
 			dependencies: [
 				"726DA437844A9EB6"
 				"3B6C47EB4C94904E"
-				"20FB76E2D87F5328"
-				"3CD03DE49E30FB04"
 			]
 			description: [
 				"{typeomega.quest.72830C4CD02D8FB9.desc.0}"
@@ -1128,8 +1147,7 @@
 		}
 		{
 			dependencies: [
-				"34B9330FFAE12CD3"
-				"7D975DF31DC0C447"
+				"130C5B9AD18D33C1"
 			]
 			description: [
 				"{typeomega.quest.4305C606029937A6.desc.0}"
@@ -1153,6 +1171,7 @@
 			title: "{typeomega.quest.4305C606029937A6.title}"
 			x: 12.5d
 			y: 10.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1213,6 +1232,7 @@
 			dependencies: [
 				"1F6E53847D2635D0"
 				"58924E6415175FE6"
+				"065EEB1B27A0AC2F"
 			]
 			description: [
 				"{typeomega.quest.7E0695B61E847F30.desc.0}"
@@ -1249,6 +1269,7 @@
 			dependencies: [
 				"506D6B98AAAA7B93"
 				"1BDD4DC2EDE6C1E5"
+				"065EEB1B27A0AC2F"
 			]
 			description: [
 				"{typeomega.quest.1D2312B21B27F74A.desc.0}"
@@ -1285,14 +1306,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 86.375d
+			height: 88.625d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/mv.png"
 			order: -100
 			rotation: 0.0d
-			width: 86.375d
+			width: 88.625d
 			x: 11.375d
-			y: 0.0625d
+			y: 1.1875d
 		}
 	]
 }

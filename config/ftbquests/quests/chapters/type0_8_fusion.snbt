@@ -114,6 +114,7 @@
 			dependencies: [
 				"0CC7C326EA22EA0E"
 				"3500AA58C6622A28"
+				"28218EBE936F9C83"
 			]
 			description: [
 				"{typeomega.quest.3326879713EB2348.desc.0}"
@@ -432,7 +433,6 @@
 		{
 			dependencies: [
 				"708E39004F892C66"
-				"01E28A1803F38B4A"
 			]
 			description: [
 				"{typeomega.quest.4D4EDD4BB607C236.desc.0}"
@@ -589,7 +589,7 @@
 		}
 		{
 			dependencies: [
-				"24B8509CC132F0E5"
+				"708E39004F892C66"
 			]
 			description: [
 				"{typeomega.quest.390D6D5C82CDE86D.desc.0}"
@@ -611,12 +611,12 @@
 			title: "{typeomega.quest.390D6D5C82CDE86D.title}"
 			x: 23.0d
 			y: -12.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
 				"49DDA9A1486B2B76"
 				"390D6D5C82CDE86D"
-				"1F28558BBD5ABB36"
 			]
 			description: [
 				"{typeomega.quest.16FF2FD491D612AF.desc.0}"
@@ -890,6 +890,7 @@
 		}
 		{
 			dependencies: [
+				"708E39004F892C66"
 				"52BB45525E5B8C83"
 			]
 			description: [
@@ -1139,7 +1140,6 @@
 			dependencies: [
 				"78F9DFC2D5DF80DB"
 				"7373A50DFF41EAFC"
-				"1F28558BBD5ABB36"
 			]
 			description: [
 				"{typeomega.quest.420ED93BC091AEF0.desc.0}"
@@ -1323,6 +1323,7 @@
 		{
 			dependencies: [
 				"575946E122651A8B"
+				"52CDA7E7F26CED23"
 			]
 			description: [
 				"{typeomega.quest.27938C3E79F8D5CB.desc.0}"
@@ -1376,7 +1377,7 @@
 		}
 		{
 			dependencies: [
-				"55773C0FE587BE72"
+				"511227EBD602283C"
 			]
 			description: [
 				"{typeomega.quest.057171B430001709.desc.0}"
@@ -1400,10 +1401,11 @@
 			title: "{typeomega.quest.057171B430001709.title}"
 			x: 10.5d
 			y: 12.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
-				"67BECA99A2CC9560"
+				"708E39004F892C66"
 			]
 			description: [
 				"{typeomega.quest.19F8B4730DCE70ED.desc.0}"
@@ -1427,10 +1429,11 @@
 			title: "{typeomega.quest.19F8B4730DCE70ED.title}"
 			x: 13.0d
 			y: 15.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
-				"24B8509CC132F0E5"
+				"708E39004F892C66"
 			]
 			description: [
 				"{typeomega.quest.0883B63ECAD7BC52.desc.0}"
@@ -1452,6 +1455,7 @@
 			title: "{typeomega.quest.0883B63ECAD7BC52.title}"
 			x: 10.5d
 			y: 17.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1931,12 +1935,9 @@
 			subtitle: "{typeomega.quest.5E8891169CEF4E1D.subtitle}"
 			tasks: [
 				{
+					dimension: "ad_astra:mars"
 					id: "1C8D0898F5BC58A2"
-					type: "item"
-					item: "ad_astra:mars_globe"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "dimension"
 				}
 			]
 			title: "{typeomega.quest.5E8891169CEF4E1D.title}"
@@ -1960,12 +1961,9 @@
 			subtitle: "{typeomega.quest.788FBA4D18E8D159.subtitle}"
 			tasks: [
 				{
+					dimension: "ad_astra:mars"
 					id: "6E9F32FF7E8884E6"
-					type: "item"
-					item: "ad_astra:mars_globe"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "dimension"
 				}
 			]
 			title: "{typeomega.quest.788FBA4D18E8D159.title}"

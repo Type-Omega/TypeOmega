@@ -19,6 +19,40 @@ Needed for: Reading 0.6, HV Motor, Eye of Ender, HV Batteries, Filter Casing and
 """
 
 [[quest]]
+key = "versoes_hv2"
+title = "More HV Machines"
+role = "side"
+deps = ["versoes_hv", "turbina_vapor_hv"]
+subtitle = "Machine"
+icon = "gtceu:hv_mixer"
+x = 3.0
+y = 5.0
+shape = "hexagon"
+size = 1.0
+task = [{ item = "gtceu:hv_mixer" }, { item = "gtceu:hv_autoclave" }, { item = "gtceu:hv_extractor" }, { item = "gtceu:hv_canner" }]
+text = """
+Four more machines at HV for the Moon and Fusion chapters.
+Needed for: Zip-D fuel (Mixer), carbon fibers and aerogel (Autoclave), Helium-3 from regolith (Extractor), EV batteries (Canner).
+"""
+
+[[quest]]
+key = "turbina_vapor_hv"
+title = "HV Steam Turbine"
+role = "side"
+deps = ["motor_hv"]
+subtitle = "Machine"
+icon = "gtceu:hv_steam_turbine"
+x = 3.0
+y = -2.5
+shape = "hexagon"
+size = 1.0
+task = [{ item = "gtceu:hv_steam_turbine" }]
+text = """
+The first [item]HV power[/], from the steam of your Large Steel Boiler, until the HV Transformer and the Large Steam Turbine arrive.
+Needed for: every HV machine of this chapter.
+"""
+
+[[quest]]
 key = "leitura_k"
 title = "Reading 0.6"
 role = "hint"
@@ -53,7 +87,7 @@ Needed for: HV Machines, HV Piston, HV Conveyor, HV Pump, HV Emitter and Sensor,
 key = "versoes_hv"
 title = "HV Machines"
 role = "side"
-deps = ["motor_hv"]
+deps = ["motor_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_macerator"
 x = 3.0
@@ -118,7 +152,7 @@ Needed for: Chemistry · Silicone Rubber, HV Chemical Bath, Distillation Tower a
 key = "ponte_silicone"
 title = "Chemistry · Silicone Rubber"
 role = "side"
-deps = ["bomba_hv"]
+deps = ["bomba_hv", "type0_4_medium_voltage:reator_mv"]
 subtitle = "Bridge"
 icon = "gtceu:silicone_rubber_ingot"
 x = 5.5
@@ -168,7 +202,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "montadora_hv"
 title = "HV Assembler"
 role = "side"
-deps = ["braco_hv", "esteira_hv"]
+deps = ["braco_hv", "esteira_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_assembler"
 x = 10.5
@@ -216,7 +250,7 @@ Needed for: HV Energy Hatch and HV Dynamo Hatch.
 key = "olho_ender"
 title = "Eye of Ender"
 role = "side"
-deps = ["entry"]
+deps = ["entry", "montadora_hv"]
 subtitle = "Material"
 icon = "minecraft:ender_eye"
 x = 8.0
@@ -250,7 +284,7 @@ Needed for: HV Wireless Energy Hatch, HV Wireless Dynamo, HV Circuit Assembler a
 key = "banho_hv"
 title = "HV Chemical Bath"
 role = "side"
-deps = ["bomba_hv", "esteira_hv"]
+deps = ["bomba_hv", "esteira_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_chemical_bath"
 x = 8.0
@@ -266,7 +300,7 @@ Needed for: Orange Lens.
 key = "lente_laranja"
 title = "Orange Lens"
 role = "side"
-deps = ["banho_hv"]
+deps = ["banho_hv", "type0_4_medium_voltage:versoes_mv", "type0_4_medium_voltage:ponte_contato"]
 subtitle = "Material"
 icon = "gtceu:orange_glass_lens"
 x = 10.5
@@ -298,7 +332,7 @@ Needed for: LPIC Chip.
 key = "aco_vermelho"
 title = "Red Steel"
 role = "side"
-deps = ["type0_4_medium_voltage:hatch_mv"]
+deps = ["entry", "type0_4_medium_voltage:hatch_mv"]
 subtitle = "Material"
 icon = "gtceu:red_steel_ingot"
 x = 10.5
@@ -314,7 +348,7 @@ Needed for: HV Cutter.
 key = "cortadora_hv"
 title = "HV Cutter"
 role = "side"
-deps = ["aco_vermelho", "esteira_hv"]
+deps = ["aco_vermelho", "esteira_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_cutter"
 x = 13.0
@@ -346,7 +380,7 @@ Needed for: HV Energy Hatch, HV Dynamo Hatch and HV Transformer.
 key = "nak"
 title = "Sodium-Potassium Alloy"
 role = "side"
-deps = ["type0_2_electricity:sodio"]
+deps = ["type0_2_electricity:sodio", "lcr"]
 subtitle = "Material"
 icon = "gtceu:sodium_potassium_bucket"
 x = 15.5
@@ -441,7 +475,7 @@ Needed for: National Dispatch Center.
 
 [exit]
 title = "National Dispatch Center"
-deps = ["energy_hatch_hv", "transformador_hv", "baterias_hv", "workstation"]
+deps = ["energy_hatch_hv", "transformador_hv", "baterias_hv", "workstation", "versoes_hv2", "campo_mv"]
 subtitle = "Chapter exit"
 icon = "typeomega:national_dispatch_center"
 x = 23.0
@@ -537,7 +571,7 @@ Needed for: Cleanroom.
 key = "cleanroom"
 title = "Cleanroom"
 role = "side"
-deps = ["casco_filtro", "motor_hv"]
+deps = ["casco_filtro", "motor_hv", "turbina_vapor_hv"]
 subtitle = "Multiblock"
 icon = "gtceu:cleanroom"
 x = 5.5
@@ -568,7 +602,7 @@ The Cleanroom needs filter casings on the ceiling, a sealed room and power; reci
 key = "indutor"
 title = "Inductor"
 role = "side"
-deps = ["type0_4_medium_voltage:montadora_mv", "type0_4_medium_voltage:polietileno"]
+deps = ["entry", "type0_4_medium_voltage:montadora_mv", "type0_4_medium_voltage:polietileno"]
 subtitle = "Material"
 icon = "gtceu:inductor"
 x = 5.5
@@ -600,7 +634,7 @@ Needed for: Workstation (EV).
 key = "liga_azul"
 title = "Blue Alloy"
 role = "side"
-deps = ["type0_4_medium_voltage:misturador_mv"]
+deps = ["entry", "type0_4_medium_voltage:misturador_mv"]
 subtitle = "Material"
 icon = "gtceu:blue_alloy_ingot"
 x = 10.5
@@ -632,7 +666,7 @@ Needed for: National Dispatch Center, HV Circuit Assembler, Distillation Tower, 
 key = "montadora_circ_hv"
 title = "HV Circuit Assembler"
 role = "side"
-deps = ["workstation", "emissor_sensor", "braco_hv"]
+deps = ["workstation", "emissor_sensor", "braco_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_circuit_assembler"
 x = 15.5
@@ -664,7 +698,7 @@ Make it; later stages use it.
 key = "torre"
 title = "Distillation Tower"
 role = "side"
-deps = ["workstation", "bomba_hv", "type0_5_end_of_mv:casco_limpo"]
+deps = ["workstation", "bomba_hv", "type0_5_end_of_mv:casco_limpo", "turbina_vapor_hv"]
 subtitle = "Multiblock"
 icon = "gtceu:distillation_tower"
 x = 15.5
@@ -746,7 +780,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "freezer"
 title = "Vacuum Freezer"
 role = "side"
-deps = ["workstation", "bomba_hv", "type0_5_end_of_mv:casco_frio"]
+deps = ["workstation", "bomba_hv", "type0_5_end_of_mv:casco_frio", "turbina_vapor_hv"]
 subtitle = "Multiblock"
 icon = "gtceu:vacuum_freezer"
 x = 15.5
@@ -828,7 +862,7 @@ Needed for: Nichrome Coil.
 key = "bobina_nicromo"
 title = "Nichrome Coil"
 role = "side"
-deps = ["nicromo", "montadora_hv"]
+deps = ["nicromo", "montadora_hv", "versoes_hv2"]
 subtitle = "Material"
 icon = "gtceu:nichrome_coil_block"
 x = 20.5
@@ -844,7 +878,7 @@ Needed for: Hot Titanium.
 key = "reator_hv"
 title = "HV Chemical Reactor"
 role = "side"
-deps = ["motor_hv"]
+deps = ["motor_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_chemical_reactor"
 x = 5.5

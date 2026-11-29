@@ -46,6 +46,33 @@
 		}
 		{
 			dependencies: [
+				"67BECA99A2CC9560"
+			]
+			description: [
+				"{typeomega.quest.3ABE61227DE2448E.desc.0}"
+			]
+			icon: "gtceu:lv_fluid_solidifier"
+			id: "3ABE61227DE2448E"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3ABE61227DE2448E.subtitle}"
+			tasks: [
+				{
+					id: "745D2E34A302837C"
+					type: "item"
+					item: "gtceu:lv_fluid_solidifier"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3ABE61227DE2448E.title}"
+			x: 7.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
 				"45F4D3FA62FDF280"
 			]
 			description: [
@@ -1608,6 +1635,7 @@
 			dependencies: [
 				"2B4BC5E6AEDC1E44"
 				"023E8B6341875EE0"
+				"3ABE61227DE2448E"
 			]
 			description: [
 				"{typeomega.quest.091B7729E163FF24.desc.0}"
@@ -1633,6 +1661,7 @@
 			title: "{typeomega.quest.091B7729E163FF24.title}"
 			x: 27.5d
 			y: -5.0d
+			hide_dependency_lines: true
 		}
 	]
 	title: "{typeomega.quest.chapter.379593972890903B}"

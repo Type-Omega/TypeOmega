@@ -19,6 +19,23 @@ Needed for: Reading 0.4, MV Versions, Magnetic Steel Rod and MV Electrolyzer.
 """
 
 [[quest]]
+key = "solidificador"
+title = "LV Fluid Solidifier"
+role = "side"
+deps = ["polietileno"]
+subtitle = "Machine"
+icon = "gtceu:lv_fluid_solidifier"
+x = 7.5
+y = 10.0
+shape = "hexagon"
+size = 1.0
+task = [{ item = "gtceu:lv_fluid_solidifier" }]
+text = """
+Molten or liquid plastic into ingots, plates and foil, with a casting mold. Polyethylene and PVC only become parts here.
+Needed for: Plastic Board, Capacitor, PE pipes, PVC foil for every cable from HV on.
+"""
+
+[[quest]]
 key = "leitura_k"
 title = "Reading 0.4"
 role = "hint"
@@ -583,7 +600,7 @@ Needed for: Kanthal Coil.
 
 [exit]
 title = "Kanthal Coil"
-deps = ["kanthal", "integrado_bom"]
+deps = ["kanthal", "integrado_bom", "solidificador"]
 subtitle = "Chapter exit"
 icon = "gtceu:kanthal_coil_block"
 x = 27.5
