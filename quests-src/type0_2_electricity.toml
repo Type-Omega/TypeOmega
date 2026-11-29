@@ -240,22 +240,6 @@ Needed for: Upgrade: Steel Steam Network and LV Battery Buffer.
 """
 
 [[quest]]
-key = "rede_aco"
-title = "Upgrade: Steel Steam Network"
-role = "side"
-deps = ["turbina", "type0_1_steam_steel:rede_vapor"]
-subtitle = "Material"
-icon = "gtna:wireless_steam_output_hatch_steel"
-x = 5.0
-y = -5.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_steam_output_hatch_steel" }, { item = "gtna:wireless_steam_input_hatch_steel" }]
-text = """
-Make it; later stages use it.
-"""
-
-[[quest]]
 key = "buffer"
 title = "LV Battery Buffer"
 role = "side"

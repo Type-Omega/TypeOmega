@@ -871,22 +871,6 @@ Needed for: Team Steam Network.
 """
 
 [[quest]]
-key = "rede_vapor"
-title = "Team Steam Network"
-role = "side"
-deps = ["solar_grande"]
-subtitle = "Material"
-icon = "gtna:wireless_steam_output_hatch"
-x = 25.0
-y = -5.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_steam_output_hatch" }, { item = "gtna:wireless_steam_input_hatch" }]
-text = """
-Needed for: Upgrade: Steel Steam Network.
-"""
-
-[[quest]]
 key = "liga_estanho"
 title = "Tin Alloy"
 role = "side"

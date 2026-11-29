@@ -457,42 +457,6 @@
 		{
 			dependencies: [
 				"7C7C1ADB9251966D"
-				"0C1D590D1F03AC24"
-			]
-			description: [
-				"{typeomega.quest.7C1EA96674BCD0E2.desc.0}"
-			]
-			icon: "gtna:wireless_steam_output_hatch_steel"
-			id: "7C1EA96674BCD0E2"
-			rewards: [ ]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "{typeomega.quest.7C1EA96674BCD0E2.subtitle}"
-			tasks: [
-				{
-					id: "7EE0E3350DBE638A"
-					type: "item"
-					item: "gtna:wireless_steam_output_hatch_steel"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-				{
-					id: "0023844860F9E422"
-					type: "item"
-					item: "gtna:wireless_steam_input_hatch_steel"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.7C1EA96674BCD0E2.title}"
-			x: 5.0d
-			y: -5.0d
-		}
-		{
-			dependencies: [
-				"7C7C1ADB9251966D"
 			]
 			description: [
 				"{typeomega.quest.4514A79F58C6115F.desc.0}"

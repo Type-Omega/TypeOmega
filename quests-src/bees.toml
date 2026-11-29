@@ -51,15 +51,27 @@ A glass bottle on a full nest. Calm the bees with a campfire under it first.
 """
 
 [[quest]]
+key = "brewery"
+title = "LV Brewery"
+role = "side"
+icon = "gtceu:lv_brewery"
+deps = ["entry", "type0_2_electricity:fermentador"]
+subtitle = "The bee kitchen."
+task = [{ item = "gtceu:lv_brewery" }]
+text = """
+Plants and [num]20 mB[/] of water become [item]Biomass[/]: potatoes, beetroot, cactus, mushrooms.
+"""
+
+[[quest]]
 key = "biomass"
 title = "Biomass for Bees"
 role = "side"
 icon = "gtceu:biomass_bucket"
-deps = ["entry", "type0_2_electricity:fermentador"]
+deps = ["brewery"]
 subtitle = "Breakfast."
 task = [{ fluid = "gtceu:biomass", amount = 1000 }]
 text = """
-[num]1,000 mB[/] of [item]Biomass[/] per new bee. The LV Fermenter makes it from plants; Elephant Grass from the Agriculture chapter is the best feed.
+[num]1,000 mB[/] of [item]Biomass[/] per new bee, from the LV Brewery.
 """
 
 [[quest]]

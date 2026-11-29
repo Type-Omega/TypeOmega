@@ -17,6 +17,7 @@
 {"vein":"gtna:planet/bauxite_vein","dimensions":["ad_astra:glacio","ad_astra:mars","ad_astra:mercury","ad_astra:moon","ad_astra:venus"],"materials":["gtceu:bauxite","gtceu:ilmenite","gtceu:aluminium"],"blocks":[]}
 {"vein":"gtceu:manganese_vein","dimensions":["minecraft:the_nether"],"materials":["gtceu:grossular","gtceu:pyrolusite","gtceu:tantalite"],"blocks":[]}
 {"vein":"gtna:planet/pitchblende_vein","dimensions":["ad_astra:glacio","ad_astra:mars","ad_astra:mercury","ad_astra:moon","ad_astra:venus"],"materials":["gtceu:uraninite","gtceu:pitchblende","gtceu:pitchblende"],"blocks":[]}
+{"vein":"typeomega:certus_quartz_vein_ow","dimensions":["minecraft:overworld"],"materials":["gtceu:quartzite","gtceu:certus_quartz","gtceu:barite"],"blocks":[]}
 {"vein":"gtceu:scheelite_vein","dimensions":["minecraft:the_end"],"materials":["gtceu:scheelite","gtceu:tungstate","gtceu:lithium"],"blocks":[]}
 {"vein":"gtceu:galena_vein","dimensions":["minecraft:overworld"],"materials":["gtceu:galena","gtceu:silver","gtceu:lead"],"blocks":[]}
 {"vein":"gtceu:cassiterite_vein","dimensions":["minecraft:overworld"],"materials":["gtceu:tin","gtceu:cassiterite"],"blocks":[]}
@@ -48,6 +49,7 @@
 {"vein":"gtceu:magnetite_vein_ow","dimensions":["minecraft:overworld"],"materials":["gtceu:magnetite","gtceu:vanadium_magnetite","gtceu:gold"],"blocks":[]}
 {"vein":"gtceu:lapis_vein","dimensions":["minecraft:overworld"],"materials":["gtceu:lazurite","gtceu:sodalite","gtceu:lapis","gtceu:calcite"],"blocks":[]}
 {"vein":"gtna:planet/sheldonite_vein","dimensions":["ad_astra:glacio","ad_astra:mars","ad_astra:mercury","ad_astra:moon","ad_astra:venus"],"materials":["gtceu:bornite","gtceu:cooperite","gtceu:platinum","gtceu:palladium"],"blocks":[]}
+{"vein":"typeomega:sphalerite_stibnite_vein_ow","dimensions":["minecraft:overworld"],"materials":["gtceu:sphalerite","gtceu:tetrahedrite","gtceu:stibnite"],"blocks":[]}
 {"vein":"gtceu:mica_vein","dimensions":["minecraft:overworld"],"materials":["gtceu:kyanite","gtceu:mica","gtceu:bauxite","gtceu:pollucite"],"blocks":[]}
 {"vein":"gtna:planet/nickel_vein","dimensions":["ad_astra:glacio","ad_astra:mars","ad_astra:mercury","ad_astra:moon","ad_astra:venus"],"materials":["gtceu:garnierite","gtceu:nickel","gtceu:cobaltite","gtceu:pentlandite"],"blocks":[]}
 {"vein":"gtna:planet/lapis_vein","dimensions":["ad_astra:glacio","ad_astra:mars","ad_astra:mercury","ad_astra:moon","ad_astra:venus"],"materials":["gtceu:lazurite","gtceu:sodalite","gtceu:lapis","gtceu:calcite"],"blocks":[]}
