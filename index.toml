@@ -1293,7 +1293,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "aca985ff263bcf0921073e980c955931cf01ccbba221716efc10a0246da4f327"
+hash = "9c307dcd36024616c4a76f9ceee3ef9b461c13cfed99c074a0d0ceafca4fe18a"
 
 [[files]]
 file = "mods/typeomega-lib-0.8.7.jar"
