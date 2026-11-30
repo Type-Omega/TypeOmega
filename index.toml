@@ -1053,7 +1053,7 @@ metafile = true
 
 [[files]]
 file = "mods/gtna-0.6.2.jar"
-hash = "0e50bb9fe50c0a9a1666a52423c22bf87823f08a43abd2c717a8e19192e82a61"
+hash = "a6788b6b7d2ac1763c3cdc28a74ff86f8578981ea2ed079341bd0374ed10df88"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1321,7 +1321,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "69aa3dd266c2a1ef8f973681175fdadc9f8d766153b8fc478bed0c6108358116"
+hash = "4acda5c75ad1dacd2c924a5534ee7d1bb3de13fae33ba99ff3dc5a276d3b234b"
 
 [[files]]
 file = "mods/typeomega-lib-0.8.8.jar"
