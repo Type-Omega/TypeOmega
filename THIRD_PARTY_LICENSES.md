@@ -41,7 +41,7 @@ No quest text, texture or config was copied from other modpacks (GTO, GTL, GTNH,
 | `constructionwand` | constructionwand-1.20.1-2.15.8.jar | [CurseForge](https://www.curseforge.com/projects/1382688) |
 | `controlling` | Controlling-forge-1.20.1-12.0.2.jar | [CurseForge](https://www.curseforge.com/projects/250398) |
 | `coroutil` | coroutil-forge-1.20.1-1.3.7.jar | [CurseForge](https://www.curseforge.com/projects/237749) |
-| `craftingchain` | craftingchain-0.1.0.jar | [GitHub](https://github.com/Raishxn/CraftingChain/releases/tag/v0.1.0) (shipped in the pack until it is on CurseForge) |
+| `craftingchain` | craftingchain-0.2.0.jar | [GitHub](https://github.com/Raishxn/CraftingChain/releases/tag/v0.1.0) (shipped in the pack until it is on CurseForge) |
 | `craftingtweaks` | craftingtweaks-forge-1.20.1-18.2.9.jar | [CurseForge](https://www.curseforge.com/projects/233071) |
 | `craftpresence` | CraftPresence-2.7.1+1.20.1-forge.jar | [CurseForge](https://www.curseforge.com/projects/297038) |
 | `creativecore` | CreativeCore_FORGE_v2.12.40_mc1.20.1.jar | [CurseForge](https://www.curseforge.com/projects/257814) |

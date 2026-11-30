@@ -782,8 +782,8 @@ hash = "9f2bb57e05bad305f03c25c275c6d11e952835a41b2da68dba10a0bd1f3f6261"
 metafile = true
 
 [[files]]
-file = "mods/craftingchain-0.1.0.jar"
-hash = "818980c159d8b45bfd7fe58f879bae7783b5ed8766c2e6b834650823f2ec1ff3"
+file = "mods/craftingchain-0.2.0.jar"
+hash = "6dea2d3f9ebffbe5e8b6739da9176f3b0d920eb61adc1e19844d727588729c00"
 
 [[files]]
 file = "mods/craftingtweaks.pw.toml"

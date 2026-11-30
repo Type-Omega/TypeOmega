@@ -428,10 +428,10 @@
     },
     {
       "mod_id": "craftingchain",
-      "filename": "craftingchain-0.1.0.jar",
-      "sha256": "818980c159d8b45bfd7fe58f879bae7783b5ed8766c2e6b834650823f2ec1ff3",
+      "filename": "craftingchain-0.2.0.jar",
+      "sha256": "6dea2d3f9ebffbe5e8b6739da9176f3b0d920eb61adc1e19844d727588729c00",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-10-11-craftingchain-0.1.0/craftingchain-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/craftingchain-0.2.0.jar",
       "requires": []
     },
     {
