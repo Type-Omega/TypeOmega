@@ -25,4 +25,15 @@ if [ ! -f run.sh ]; then
     java -jar "$FORGE_JAR" --installServer
 fi
 java -jar "$BOOT_JAR" -g -s server "typeomega-installer/pack/pack.toml"
+
+# Java version: 17 is the minimum, 25 is recommended (D-459: 45 ms/t on Java 25 vs 49 on 21 and 53 on 17 in the
+# reference factory benchmark). G1 is the server collector on every version; ZGC was slower there.
+JAVA_MAJOR="$(java -XshowSettings:properties -version 2>&1 | sed -n 's/^ *java.specification.version = //p')"
+if [ "${JAVA_MAJOR:-0}" -lt 25 ]; then
+    echo "Note: Java ${JAVA_MAJOR:-?} found. It works; Java 25 runs this pack's server about 7-15% faster."
+fi
+# Default memory flags, only when user_jvm_args.txt has no active line yet (never overwrites your settings).
+if ! grep -qv '^[[:space:]]*\(#\|$\)' user_jvm_args.txt 2>/dev/null; then
+    printf '%s\n' "-Xms4G" "-Xmx8G" "-XX:+UseG1GC" >> user_jvm_args.txt
+fi
 echo "Done. Accept the EULA (eula.txt) and start the server with ./run.sh"

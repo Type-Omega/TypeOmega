@@ -32,7 +32,7 @@ Download the latest build from [Releases](https://github.com/Type-Omega/TypeOmeg
 | `GregTech-Infinity-Ascension-server-<version>.zip` | **Dedicated server.** Unzip, run `install.sh` / `install.bat`, see `README-SERVER.md`. |
 | `GregTech-Infinity-Ascension-<version>.mrpack` | **Android** (Amethyst launcher). See the [mobile guide](docs/MOBILE.md). |
 
-**Java 21** and 8 GB of RAM or more are recommended. Java 21 gives steadier frame times than Java 17; the pack also runs on Java 17. Java 25 is not supported yet (spark's profiler crashes on it). In Prism Launcher: *Edit Instance → Settings → Java*, pick a Java 21 install and set the memory there.
+**One pack for every Java version.** Java 17 is the minimum (the CurseForge app's default works as is); **Java 25 is recommended**, and any Java 21 or newer works. The mods are the same on every version, only the Java arguments change (see [Java and memory](#java-and-memory)). In Prism Launcher: *Edit Instance → Settings → Java*, pick the Java install and set the memory there. Java 26 and 27 are not long-term releases; prefer 25.
 
 The pack ships the **CozyUI+** resource pack enabled by default and the **Complementary Reimagined** shaders (pick them in *Video Settings → Shader Packs*; Euphoria Patches are applied on top automatically).
 
@@ -82,7 +82,20 @@ FTB Backups 2 saves the world every 30 minutes (the last 5 are kept) as zips in 
 
 The script lists the backups, newest first, checks the chosen zip against the checksum FTB Backups recorded, and restores the world. The current world is never deleted: it is renamed to `<world>.before-restore-<date>`, so you can undo by swapping the folders back. You can pass a zip directly: `./restore-backup.sh backups/2026-10-11_2-0-0.zip`.
 
-### Recommended client memory settings
+### Java and memory
+
+Measured on the reference factory benchmark (~3,650 working machines, 5 runs each, `tools/perf_bench.py`): server ticks took 45 ms on Java 25, 49 ms on Java 21 and 53 ms on Java 17 (G1, 8 GB). On the client, ZGC removed the garbage-collection stutters (longest pause 173 ms with G1, 0.1 ms with ZGC) but needs room: with 4 GB it was worse than G1.
+
+| Setup | Java arguments |
+| --- | --- |
+| Client, Java 17 | `-XX:+UseG1GC` with 6 GB or more (the defaults below are fine) |
+| Client, Java 21 or newer, 8 GB or more for the game | `-XX:+UseZGC -XX:+ZGenerational` (Java 21-22; on 23+ just `-XX:+UseZGC`) |
+| Client, Java 21 or newer, less than 8 GB | keep G1 |
+| Server, any Java | G1, `-Xms4G -Xmx8G -XX:+UseG1GC` (the server installer adds this) |
+
+Profiling note: spark's profiler crashes the game on Java 25; use Java Flight Recorder (`jcmd <pid> JFR.start`) there.
+
+#### Recommended client memory settings (G1)
 
 Measured on the full pack inside a world (4 GB heap, 2 runs each, `tools/client_bench.py`): process memory went from about 6.0 GB to 4.4 GB with the same live heap and no OutOfMemory.
 
