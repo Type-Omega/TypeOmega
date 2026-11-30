@@ -554,8 +554,8 @@ role = "side"
 deps = ["type0_0_first_fire:redstone"]
 subtitle = "Material"
 icon = "minecraft:piston"
-x = 2.5
-y = 11.5
+x = 5.0
+y = 2.0
 shape = "circle"
 size = 1.0
 task = [{ item = "minecraft:piston" }]

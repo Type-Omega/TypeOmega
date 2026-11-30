@@ -154,10 +154,12 @@
 			subtitle: "{typeomega.quest.2C61BAEEE679316E.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:biomass"
 					id: "0C11431BAD1A1D77"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:biomass_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.2C61BAEEE679316E.title}"

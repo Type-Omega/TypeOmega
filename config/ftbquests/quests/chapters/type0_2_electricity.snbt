@@ -691,10 +691,12 @@
 			subtitle: "{typeomega.quest.7B17CB0E5D619DA8.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:ethanol"
 					id: "79048C19C33EC5D4"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:ethanol_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.7B17CB0E5D619DA8.title}"

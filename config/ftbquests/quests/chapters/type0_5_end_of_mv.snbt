@@ -357,10 +357,12 @@
 			subtitle: "{typeomega.quest.59D725152BF1E4AD.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:polyvinyl_chloride"
 					id: "0274A46A786686A0"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:polyvinyl_chloride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.59D725152BF1E4AD.title}"
@@ -992,16 +994,20 @@
 			subtitle: "{typeomega.quest.251A4CCE03C598DD.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:wood_gas"
 					id: "47822E788F847824"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:wood_gas_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 				{
-					amount: 1000L
-					fluid: "gtceu:biomass"
 					id: "3CDDB6B96DC0F68D"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:biomass_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.251A4CCE03C598DD.title}"
@@ -1191,10 +1197,12 @@
 			subtitle: "{typeomega.quest.60C4FFD5B7F630CD.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:diesel"
 					id: "41DF433E1DECB367"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:diesel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.60C4FFD5B7F630CD.title}"

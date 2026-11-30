@@ -238,10 +238,12 @@
 			subtitle: "{typeomega.quest.35D6E7CBDE41A7C0.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:creosote"
 					id: "167F0029AC39459A"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:creosote_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.35D6E7CBDE41A7C0.title}"
@@ -403,10 +405,12 @@
 			subtitle: "{typeomega.quest.3F45F6394A29C715.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "minecraft:water"
 					id: "76C74345925416CD"
-					type: "fluid"
+					type: "item"
+					item: "minecraft:water_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.3F45F6394A29C715.title}"
@@ -1097,8 +1101,8 @@
 				}
 			]
 			title: "{typeomega.quest.50EF7B4DD553FCF4.title}"
-			x: 2.5d
-			y: 11.5d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [

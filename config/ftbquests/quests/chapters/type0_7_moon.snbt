@@ -791,10 +791,12 @@
 			subtitle: "{typeomega.quest.701600AD71BD27C8.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:ammonia"
 					id: "223C8E2911ADA37A"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:ammonia_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.701600AD71BD27C8.title}"
@@ -817,10 +819,12 @@
 			subtitle: "{typeomega.quest.6D9F862A26A00138.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:hypochlorous_acid"
 					id: "7E5C9078C8AE4E3E"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:hypochlorous_acid_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.6D9F862A26A00138.title}"
@@ -844,10 +848,12 @@
 			subtitle: "{typeomega.quest.18900879055C34A9.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:methanol"
 					id: "6C96A7C2EEF97F17"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:methanol_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.18900879055C34A9.title}"
@@ -871,10 +877,12 @@
 			subtitle: "{typeomega.quest.7869A7F39DC05C05.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:monochloramine"
 					id: "0515473E6D23BF28"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:monochloramine_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.7869A7F39DC05C05.title}"
@@ -897,10 +905,12 @@
 			subtitle: "{typeomega.quest.2AEDE667DC0FCF01.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:dimethylamine"
 					id: "14E93053439C634B"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:dimethylamine_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.2AEDE667DC0FCF01.title}"
@@ -923,10 +933,12 @@
 			subtitle: "{typeomega.quest.6B79AEB627282FA2.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:dimethylhydrazine"
 					id: "32031D6DD967F650"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:dimethylhydrazine_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.6B79AEB627282FA2.title}"
@@ -949,10 +961,12 @@
 			subtitle: "{typeomega.quest.2AB78491D198BB81.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:dinitrogen_tetroxide"
 					id: "09D4780D8FA74409"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:dinitrogen_tetroxide_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.2AB78491D198BB81.title}"
@@ -975,10 +989,12 @@
 			subtitle: "{typeomega.quest.41C28E8DB9484332.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:rocket_fuel"
 					id: "36F92F3C5E16E100"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:rocket_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.41C28E8DB9484332.title}"
@@ -1254,10 +1270,12 @@
 			subtitle: "{typeomega.quest.2E85D7E2D285CDD3.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:helium_3"
 					id: "12ABBF1A8551CD74"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:helium_3_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.2E85D7E2D285CDD3.title}"
@@ -1324,10 +1342,12 @@
 			subtitle: "{typeomega.quest.3F0CB19689D55D7C.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:titanium_tetrachloride"
 					id: "6D574399CBFD645B"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:titanium_tetrachloride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.3F0CB19689D55D7C.title}"
@@ -1349,10 +1369,12 @@
 			subtitle: "{typeomega.quest.65DD81A17537A81B.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:deuterium"
 					id: "35B66638E7C4C1CC"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:deuterium_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.65DD81A17537A81B.title}"
@@ -1532,10 +1554,12 @@
 			subtitle: "{typeomega.quest.0A785151A9F8E1A0.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:oxygen"
 					id: "2B2497E3EA3A6D75"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:oxygen_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.0A785151A9F8E1A0.title}"

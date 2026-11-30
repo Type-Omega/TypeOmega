@@ -506,10 +506,12 @@
 			subtitle: "{typeomega.quest.68E9692F12971271.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:oxygen"
 					id: "0277014FC73674FD"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:oxygen_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.68E9692F12971271.title}"
@@ -793,10 +795,12 @@
 			subtitle: "{typeomega.quest.57BD216C289EF5FA.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:glue"
 					id: "0840F6E4F16FD24A"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:glue_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.57BD216C289EF5FA.title}"
@@ -850,10 +854,12 @@
 			subtitle: "{typeomega.quest.42B6BF594E3CB09B.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:iron_iii_chloride"
 					id: "6451057CB23C8222"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:iron_iii_chloride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.42B6BF594E3CB09B.title}"
@@ -1138,10 +1144,12 @@
 			subtitle: "{typeomega.quest.1BDF049259BC58A5.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:wood_tar"
 					id: "3C624C6F199ED9D0"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:wood_tar_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.1BDF049259BC58A5.title}"
@@ -1193,10 +1201,12 @@
 			subtitle: "{typeomega.quest.7C61E0CAF3E2A6D2.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:oil_heavy"
 					id: "26D20AA61B1ED4A2"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:oil_heavy_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.7C61E0CAF3E2A6D2.title}"

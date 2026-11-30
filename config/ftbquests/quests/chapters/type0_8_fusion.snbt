@@ -23,10 +23,12 @@
 			subtitle: "{typeomega.quest.708E39004F892C66.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:helium_3"
 					id: "58F9555141FE0D71"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:helium_3_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.708E39004F892C66.title}"
@@ -74,10 +76,12 @@
 			subtitle: "{typeomega.quest.0CC7C326EA22EA0E.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:titanium_tetrachloride"
 					id: "51C1A772AD492255"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:titanium_tetrachloride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.0CC7C326EA22EA0E.title}"
@@ -100,10 +104,12 @@
 			subtitle: "{typeomega.quest.39B9FC08F6E0B7E6.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:iron_iii_chloride"
 					id: "0A3CF297923202E4"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:iron_iii_chloride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.39B9FC08F6E0B7E6.title}"
@@ -473,10 +479,12 @@
 			subtitle: "{typeomega.quest.17BAC4416A7B99AF.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "typeomega:boron_trifluoride"
 					id: "169C27EE9D1E71DE"
-					type: "fluid"
+					type: "item"
+					item: "typeomega:boron_trifluoride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.17BAC4416A7B99AF.title}"
@@ -526,10 +534,12 @@
 			subtitle: "{typeomega.quest.75C88560046AB7BF.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "typeomega:diborane"
 					id: "0EF422B655C9EB6B"
-					type: "fluid"
+					type: "item"
+					item: "typeomega:diborane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.75C88560046AB7BF.title}"
@@ -577,10 +587,12 @@
 			subtitle: "{typeomega.quest.49DDA9A1486B2B76.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "typeomega:deshaborane"
 					id: "54A8920E5F96E416"
-					type: "fluid"
+					type: "item"
+					item: "typeomega:deshaborane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.49DDA9A1486B2B76.title}"
@@ -602,10 +614,12 @@
 			subtitle: "{typeomega.quest.390D6D5C82CDE86D.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:liquid_oxygen"
 					id: "6FF90BFA93B229AC"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:liquid_oxygen_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.390D6D5C82CDE86D.title}"
@@ -629,10 +643,12 @@
 			subtitle: "{typeomega.quest.16FF2FD491D612AF.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "typeomega:zip_d_rocket_fuel"
 					id: "1F8E13C034BAC376"
-					type: "fluid"
+					type: "item"
+					item: "typeomega:zip_d_rocket_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.16FF2FD491D612AF.title}"
@@ -1072,10 +1088,12 @@
 			subtitle: "{typeomega.quest.40B4CC410C4481F3.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:nitric_acid"
 					id: "15DFC497A885B74D"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:nitric_acid_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.40B4CC410C4481F3.title}"
@@ -1126,10 +1144,12 @@
 			subtitle: "{typeomega.quest.7373A50DFF41EAFC.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:aqua_regia"
 					id: "021B17B345158CBE"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:aqua_regia_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.7373A50DFF41EAFC.title}"
@@ -1285,10 +1305,12 @@
 			subtitle: "{typeomega.quest.63B863283BC87BBC.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "typeomega:heavy_water"
 					id: "0533B7DAF8F440C4"
-					type: "fluid"
+					type: "item"
+					item: "typeomega:heavy_water_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.63B863283BC87BBC.title}"
@@ -1310,10 +1332,12 @@
 			subtitle: "{typeomega.quest.575946E122651A8B.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:deuterium"
 					id: "5327CA0D401B2343"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:deuterium_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.575946E122651A8B.title}"
@@ -1337,10 +1361,12 @@
 			subtitle: "{typeomega.quest.27938C3E79F8D5CB.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:tritium"
 					id: "156820D2491CEAEB"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:tritium_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.27938C3E79F8D5CB.title}"
@@ -1446,10 +1472,12 @@
 			subtitle: "{typeomega.quest.0883B63ECAD7BC52.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:liquid_helium"
 					id: "3EC4F51962301116"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:liquid_helium_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.0883B63ECAD7BC52.title}"
@@ -1561,10 +1589,12 @@
 			subtitle: "{typeomega.quest.351D0FD4BB6F02BB.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:tritium"
 					id: "688D54034E90931D"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:tritium_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.351D0FD4BB6F02BB.title}"
@@ -1587,10 +1617,12 @@
 			subtitle: "{typeomega.quest.278F5E0DDE1C2535.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:helium_3"
 					id: "7549E3C016214B19"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:helium_3_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.278F5E0DDE1C2535.title}"

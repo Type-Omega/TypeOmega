@@ -745,10 +745,12 @@
 			subtitle: "{typeomega.quest.70ED06ECEFC524CB.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:sodium_potassium"
 					id: "0D99B6C8EA0A6CEF"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:sodium_potassium_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.70ED06ECEFC524CB.title}"
@@ -1310,10 +1312,12 @@
 			subtitle: "{typeomega.quest.23AA613AD2715F79.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:lubricant"
 					id: "21371DA4752A55B3"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:lubricant_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.23AA613AD2715F79.title}"
@@ -1338,10 +1342,12 @@
 			subtitle: "{typeomega.quest.7B1319AA86A6DC20.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:naphtha"
 					id: "471C68C8A7EBE66C"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:naphtha_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.7B1319AA86A6DC20.title}"
@@ -1449,10 +1455,12 @@
 			subtitle: "{typeomega.quest.2165F42A8E2BAB6F.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:liquid_air"
 					id: "7FFD463E246091B9"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:liquid_air_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.2165F42A8E2BAB6F.title}"
@@ -1616,10 +1624,12 @@
 			subtitle: "{typeomega.quest.465CD040F6D37388.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:tetrafluoroethylene"
 					id: "06467BF9D911E018"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:tetrafluoroethylene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.465CD040F6D37388.title}"

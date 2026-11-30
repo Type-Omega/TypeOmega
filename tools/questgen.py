@@ -326,8 +326,14 @@ class Book:
                                 "consume_items": snbt.boolean(task.get("consume", False)),
                                 "match_nbt": snbt.boolean(False)})
                 elif "fluid" in task:
-                    out.append({"amount": long(task.get("amount", 1000)), "fluid": task["fluid"], "id": tid,
-                                "type": "fluid"})
+                    # EN: Playtest 01: the FTB fluid task did not see a filled bucket in the inventory, so a fluid
+                    #     goal asks for its bucket (every fluid of the book has one).
+                    # PT: Partida 01: a tarefa de fluido do FTB não via o balde cheio no inventário, então a meta de
+                    #     fluido pede o balde dele (todo fluido do livro tem um).
+                    # ZH: 试玩 01：FTB 的流体任务识别不到背包里的满桶，因此流体目标改为要求对应的桶（本书所有流体都有桶）。
+                    out.append({"id": tid, "type": "item", "item": task["fluid"] + "_bucket",
+                                "count": long(max(1, task.get("amount", 1000) // 1000)),
+                                "consume_items": snbt.boolean(False), "match_nbt": snbt.boolean(False)})
                 elif "observe" in task:
                     entry = {"icon": task.get("icon", task["observe"]), "id": tid, "observe_type": Raw("0"),
                              "timer": long(task.get("timer", 0)), "to_observe": task["observe"], "type": "observation"}

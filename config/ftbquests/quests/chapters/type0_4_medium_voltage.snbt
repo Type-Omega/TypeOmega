@@ -1213,10 +1213,12 @@
 			subtitle: "{typeomega.quest.78DC450A4F4965D1.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:sulfuric_acid"
 					id: "7DBC84AA575911C0"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:sulfuric_acid_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.78DC450A4F4965D1.title}"
@@ -1272,10 +1274,12 @@
 			subtitle: "{typeomega.quest.4A6458825C9F79C9.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:ethylene"
 					id: "549A703F59C05B26"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:ethylene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.4A6458825C9F79C9.title}"
@@ -1299,10 +1303,12 @@
 			subtitle: "{typeomega.quest.67BECA99A2CC9560.subtitle}"
 			tasks: [
 				{
-					amount: 1000L
-					fluid: "gtceu:polyethylene"
 					id: "3AB33D4F27B473D2"
-					type: "fluid"
+					type: "item"
+					item: "gtceu:polyethylene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.67BECA99A2CC9560.title}"
