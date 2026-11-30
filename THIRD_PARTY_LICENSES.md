@@ -25,6 +25,7 @@ No quest text, texture or config was copied from other modpacks (GTO, GTL, GTNH,
 | `alltheleaks` | alltheleaks-1.1.3+1.20.1-forge.jar | [CurseForge](https://www.curseforge.com/projects/1091339) |
 | `alternate_current` | alternate_current-mc1.20-1.7.0.jar | [CurseForge](https://www.curseforge.com/projects/548115) |
 | `architectury` | architectury-9.2.14-forge.jar | [CurseForge](https://www.curseforge.com/projects/419699) |
+| `better_quest_popup` | BetterQuestPopup-1.20.1-forge-1.1.0.jar | [GitHub](https://github.com/KatatsumuriPan/BetterQuestPopup) (LGPL-2.1, Katatsumuri.pan) |
 | `asynclocator` | async-locator-forge-1.20-1.3.0.jar | [CurseForge](https://www.curseforge.com/projects/625069) |
 | `asyncparticles` | AsyncParticles-20.1.4.0-beta.2+1.20.1.jar | [CurseForge](https://www.curseforge.com/projects/1215753) |
 | `badoptimizations` | BadOptimizations-2.4.1-1.20.1.jar | [CurseForge](https://www.curseforge.com/projects/949555) |

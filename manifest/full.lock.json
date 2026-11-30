@@ -1459,7 +1459,7 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "72f3872084212b0e542668755690694bfe81a4d55b90f5a3f10f332ce830c6ce",
+      "sha256": "fb1abd6e49271caf6c5c2aac8df106aebb8fdc5562d1c5562736c2e330cb981a",
       "source": "local-build",
       "path": "/home/raishxn/MineProjects/GTIA/core/build/libs/typeomega-0.1.0.jar",
       "requires": []
@@ -1541,6 +1541,16 @@
       "project_id": 635427,
       "file_id": 4680832,
       "requires": []
+    },
+    {
+      "mod_id": "better_quest_popup",
+      "filename": "BetterQuestPopup-1.20.1-forge-1.1.0.jar",
+      "sha256": "6e65d4818073b8b8a4de985dabd5a5e0982b6b7d20c70b564578ab86561eb9e0",
+      "source": "local-build",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/BetterQuestPopup-1.20.1-forge-1.1.0.jar",
+      "requires": [
+        "architectury"
+      ]
     }
   ],
   "unresolved_dependencies": [
