@@ -57,6 +57,10 @@ file = "config/badoptimizations.txt"
 hash = "4d104e54c118f7a2698c88267d1fa1d491223b17bcf37582001d716f707f8eea"
 
 [[files]]
+file = "config/better_quest_popup-client.toml"
+hash = "32f7876a5819f3e62bac39a1949477a24e44912b8dd799e9e0bd0239c74a5cae"
+
+[[files]]
 file = "config/buildinggadgets2-common.toml"
 hash = "cd34bf34ff49c47333b435be7523979037df203f9572bfd0ea5b5f961c86445f"
 
@@ -258,7 +262,7 @@ hash = "e758ac293d2a14d75ce92dec3d75e5a49dafb243adc5fd0a39aac7e9cdcc384f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/multiblocks.snbt"
-hash = "0fc665c183fc10baa6f99699b7e2f520d5b74c64356978672be3b3d5517b826e"
+hash = "8454e7060aaae53315a264c8ffd5060bcc09a3b5bcf8e205c9a566e061e73727"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/periodic.snbt"
@@ -438,15 +442,15 @@ hash = "6d220997e67daca2ace45645777d47b57b0b75fa2e9c5db544d95dd5cbd30f3f"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "011e7ce9046f3f931ee153ae427676ef7f1db170e92c87e9f030f67a5cbf4be2"
+hash = "de944a584e79c55cec7bddaf96f501bfc3ecc0b3657edd9ffd5f7215dc826745"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "0c234660696c319503bb6e464ba6fbb48e12a4f6b97cf6e9d731de7f14d0664c"
+hash = "f5f84bbf46a4dbf6ba0a0a50a79d786a0061bb0b32ceab8d3b3b5d2f0dcfc489"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "fb796c0dfff0b543c071e924d6f284981669c6ee61e01b37cab5e06b32804124"
+hash = "08be428a2289d0dd801ac9341c5b325e65c238e80e12dc7498b8871a67381723"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -1305,7 +1309,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "0a6693f847d84e8d9ef95175975ba98a2f97a279846166233ca8a9a8d18d2f74"
+hash = "69aa3dd266c2a1ef8f973681175fdadc9f8d766153b8fc478bed0c6108358116"
 
 [[files]]
 file = "mods/typeomega-lib-0.8.8.jar"
