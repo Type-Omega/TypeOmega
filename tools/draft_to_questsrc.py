@@ -70,7 +70,13 @@ STAND_IN_TASK: set[str] = set()  # stand-ins good enough to ask for as the task 
 ID_ALIAS = {"typeomega:silica_aerogel": "typeomega:silica_aerogel_dust"}
 
 # Tasks that are not "hold the item". (chapter, id) -> task list
-SPECIAL_TASKS = {("t07", "pouso"): [{"dimension": "ad_astra:moon"}]}
+SPECIAL_TASKS = {
+    ("t07", "pouso"): [{"dimension": "ad_astra:moon"}],
+    # Playtest 01 (2026-11-30): the Welcome kit already gives a mining tool, so "Time to Mine" only marks the moment;
+    # sticks stand for wood because they come from any log, and a world without oak must not lock the book.
+    ("t00", "minerar"): [{"checkmark": "Ready to mine"}],
+    ("t00", "madeira"): [{"item": "minecraft:stick", "count": 4}],
+}
 
 # EN: the minimal rewards the decisions name: Coke Oven gives coal (D-411), the Terminal gives the Nexus Structure
 #     Terminal (D-406/D-411), the Personal Dimension gives its two portals (D-408).
@@ -81,6 +87,16 @@ REWARDS = {
     ("t01", "coke_oven"): [{"item": "minecraft:coal", "count": 16}],
     ("t00", "terminal"): [{"item": "gtna:nexus_structure_terminal"}],
     ("t01", "dimensao"): [{"item": "modernspace:personal_space_portal", "count": 2}],
+    # Playtest 01 (2026-11-30): the steel tools of the old starting kits are the rewards of the tool quests, and the
+    # prospector is the charged HV one (1,600,000 EU), given with the indicator rocks.
+    ("t00", "indicadores"): [{"item": "gtceu:prospector.hv", "nbt": "{Charge:1600000L}"}],
+    ("t00", "ferramentas"): [{"item": "gtceu:steel_hammer"}, {"item": "gtceu:steel_file"},
+                             {"item": "gtceu:steel_mortar"}],
+    ("t00", "chave"): [{"item": "gtceu:steel_wrench"}],
+    ("t00", "serra"): [{"item": "gtceu:steel_saw"}],
+    ("t00", "chave_fenda"): [{"item": "gtceu:steel_screwdriver"}],
+    ("t00", "alicate"): [{"item": "gtceu:steel_wire_cutter"}, {"item": "gtceu:steel_knife"},
+                         {"item": "gtceu:steel_crowbar"}, {"item": "gtceu:rubber_mallet"}],
 }
 
 
@@ -92,27 +108,8 @@ REWARDS = {
 #     for the Next Stage" fica de fora: o Kit de Mineração do Welcome (D-348) já o dá. Cada kit fica ao lado da quest.
 # ZH: D-427/D-436：已停用 Start 章节的初始套装，现为 0.0 任务的奖励：钢制工具和少量补给（唯一模式即原普通模式）。
 #     旧的“A Tool for the Next Stage”里的钢制采矿锤不再给出：Welcome 的采矿套装（D-348）已提供。每个套装紧邻其任务。
-_KIT = ("Starting kit.", "Kit inicial.", "起始套装。")
-_TOOLS = ("Tools of the age: steel, built to last the Steam Age.",
-          "Ferramentas da época: aço, feitas para durar a Era do Vapor.",
-          "当前时代的工具：钢制，足以撑过蒸汽时代。")
 KITS = {
     "t00": [
-        {"key": "kit_prospector", "after": "indicadores", "x": -4.5, "y": 10.0, "title": ("Starting Kit", "Kit Inicial", "起始套装"),
-         "reward": [{"item": "gtceu:prospector.lv"}],
-         "texts": (_KIT, (
-             "Claim an LV Prospector. Give it a battery and use it to find ore deposits before you dig long tunnels.",
-             "Pegue um Prospector LV. Coloque uma bateria nele e use-o para achar depósitos de minério antes de cavar túneis longos.",
-             "领取一个 LV 勘探器。装上电池，在挖长隧道之前用它寻找矿床。"))},
-        {"key": "kit_hand_tools", "after": "ferramentas", "x": 3.25, "y": 13.75, "title": ("Starting Kit", "Kit Inicial", "起始套装"),
-         "reward": [{"item": "gtceu:steel_hammer"}, {"item": "gtceu:steel_file"}, {"item": "gtceu:steel_mortar"}],
-         "texts": (_KIT, _TOOLS)},
-        {"key": "kit_tool_set", "after": "alicate", "also": ["chave", "serra"], "x": 4.5, "y": 17.75,
-         "title": ("Starting Kit", "Kit Inicial", "起始套装"),
-         "reward": [{"item": "gtceu:steel_wire_cutter"}, {"item": "gtceu:steel_screwdriver"}, {"item": "gtceu:steel_saw"},
-                    {"item": "gtceu:steel_knife"}, {"item": "gtceu:steel_wrench"}, {"item": "gtceu:steel_crowbar"},
-                    {"item": "gtceu:rubber_mallet"}],
-         "texts": (_KIT, _TOOLS)},
         {"key": "kit_coke", "after": "carvao", "x": 4.0, "y": 10.0,
          "title": ("Coke for the First Boilers", "Coque para as Primeiras Caldeiras", "用于第一批锅炉的焦炭"),
          "reward": [{"item": "gtceu:coke_block", "count": 16}],

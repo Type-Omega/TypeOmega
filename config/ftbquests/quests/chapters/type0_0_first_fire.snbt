@@ -175,7 +175,7 @@
 			description: [
 				"{typeomega.quest.210712FDD8480324.desc.0}"
 			]
-			icon: "gtceu:flint_axe"
+			icon: "gtceu:flint_mortar"
 			id: "210712FDD8480324"
 			rewards: [ ]
 			shape: "circle"
@@ -184,14 +184,6 @@
 			tasks: [
 				{
 					id: "5643BA951D54CFB4"
-					type: "item"
-					item: "gtceu:flint_axe"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-				{
-					id: "32C4EAA1E4B57DE2"
 					type: "item"
 					item: "gtceu:flint_mortar"
 					count: 1L
@@ -220,8 +212,8 @@
 				{
 					id: "7A7AFDAA8B21B1F0"
 					type: "item"
-					item: "minecraft:oak_log"
-					count: 1L
+					item: "minecraft:stick"
+					count: 4L
 					consume_items: false
 					match_nbt: false
 				}
@@ -390,11 +382,8 @@
 			tasks: [
 				{
 					id: "590C52062B663AAE"
-					type: "item"
-					item: "minecraft:iron_pickaxe"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.77C098D4A3FFFC38.task.590C52062B663AAE}"
 				}
 			]
 			title: "{typeomega.quest.77C098D4A3FFFC38.title}"
@@ -411,7 +400,17 @@
 			icon: "gtceu:cassiterite_indicator"
 			id: "7CC6AB08CEB50AFA"
 			optional: true
-			rewards: [ ]
+			rewards: [
+				{
+					id: "50D6A0C75C89BF2F"
+					item: {
+						Count: 1b
+						id: "gtceu:prospector.hv"
+						tag: {Charge:1600000L}
+					}
+					type: "item"
+				}
+			]
 			shape: "diamond"
 			size: 1.0d
 			subtitle: "{typeomega.quest.7CC6AB08CEB50AFA.subtitle}"
@@ -698,7 +697,23 @@
 			]
 			icon: "gtceu:iron_hammer"
 			id: "1E8B2B8F9D36A6DF"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6D3F483FBC1DE856"
+					item: "gtceu:steel_hammer"
+					type: "item"
+				}
+				{
+					id: "41294D7B2AC9B55F"
+					item: "gtceu:steel_file"
+					type: "item"
+				}
+				{
+					id: "2F99D01206A8E3A8"
+					item: "gtceu:steel_mortar"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 2.0d
 			subtitle: "{typeomega.quest.1E8B2B8F9D36A6DF.subtitle}"
@@ -733,7 +748,13 @@
 			]
 			icon: "gtceu:iron_wrench"
 			id: "0C75C356D8235C45"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "4A6F46CD996078F7"
+					item: "gtceu:steel_wrench"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.0C75C356D8235C45.subtitle}"
@@ -761,7 +782,13 @@
 			icon: "gtceu:iron_saw"
 			id: "5431731425AA9939"
 			hide_dependent_lines: true
-			rewards: [ ]
+			rewards: [
+				{
+					id: "654C2B75B0249F47"
+					item: "gtceu:steel_saw"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.5431731425AA9939.subtitle}"
@@ -788,7 +815,13 @@
 			]
 			icon: "gtceu:iron_screwdriver"
 			id: "0DCA2F60EE8BE9ED"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2AC41601D8CD90DF"
+					item: "gtceu:steel_screwdriver"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.0DCA2F60EE8BE9ED.subtitle}"
@@ -842,7 +875,28 @@
 			]
 			icon: "gtceu:iron_wire_cutter"
 			id: "79750C338B0EE976"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3954E0AE866B6A06"
+					item: "gtceu:steel_wire_cutter"
+					type: "item"
+				}
+				{
+					id: "5912EA5D7D9257F5"
+					item: "gtceu:steel_knife"
+					type: "item"
+				}
+				{
+					id: "044FEE8AE351C7D1"
+					item: "gtceu:steel_crowbar"
+					type: "item"
+				}
+				{
+					id: "579A3A2B8A5247A3"
+					item: "gtceu:rubber_mallet"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.79750C338B0EE976.subtitle}"
@@ -948,141 +1002,6 @@
 			title: "{typeomega.quest.0F1792BB4F85D64C.title}"
 			x: 0.0d
 			y: 20.25d
-		}
-		{
-			dependencies: [
-				"7CC6AB08CEB50AFA"
-			]
-			description: [
-				"{typeomega.quest.52F0EE58500632F0.desc.0}"
-			]
-			id: "52F0EE58500632F0"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "6133278C2F56EAD7"
-					item: "gtceu:prospector.lv"
-					type: "item"
-				}
-			]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "{typeomega.quest.52F0EE58500632F0.subtitle}"
-			tasks: [
-				{
-					id: "18051F2EF955726B"
-					type: "checkmark"
-					title: "{typeomega.quest.52F0EE58500632F0.task.18051F2EF955726B}"
-				}
-			]
-			title: "{typeomega.quest.52F0EE58500632F0.title}"
-			x: -4.5d
-			y: 10.0d
-			icon: "gtceu:prospector.lv"
-		}
-		{
-			dependencies: [
-				"1E8B2B8F9D36A6DF"
-			]
-			description: [
-				"{typeomega.quest.1D479D166C9BDE79.desc.0}"
-			]
-			id: "1D479D166C9BDE79"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "2C6327FC39FD95D9"
-					item: "gtceu:steel_hammer"
-					type: "item"
-				}
-				{
-					id: "3761B88F4E78B74D"
-					item: "gtceu:steel_file"
-					type: "item"
-				}
-				{
-					id: "084F4CAEFAD01A5E"
-					item: "gtceu:steel_mortar"
-					type: "item"
-				}
-			]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "{typeomega.quest.1D479D166C9BDE79.subtitle}"
-			tasks: [
-				{
-					id: "22042215A04A7AD1"
-					type: "checkmark"
-					title: "{typeomega.quest.1D479D166C9BDE79.task.22042215A04A7AD1}"
-				}
-			]
-			title: "{typeomega.quest.1D479D166C9BDE79.title}"
-			x: 3.25d
-			y: 13.75d
-			icon: "gtceu:steel_hammer"
-		}
-		{
-			dependencies: [
-				"79750C338B0EE976"
-				"0C75C356D8235C45"
-				"5431731425AA9939"
-			]
-			description: [
-				"{typeomega.quest.4579ED5C07633F87.desc.0}"
-			]
-			id: "4579ED5C07633F87"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					id: "226081765B9D8E5E"
-					item: "gtceu:steel_wire_cutter"
-					type: "item"
-				}
-				{
-					id: "71C4DB8C91276F8C"
-					item: "gtceu:steel_screwdriver"
-					type: "item"
-				}
-				{
-					id: "1E6C9D798F838B89"
-					item: "gtceu:steel_saw"
-					type: "item"
-				}
-				{
-					id: "5E06CEABE922CDA1"
-					item: "gtceu:steel_knife"
-					type: "item"
-				}
-				{
-					id: "2288D38BED631CF9"
-					item: "gtceu:steel_wrench"
-					type: "item"
-				}
-				{
-					id: "74A188F12FE440E8"
-					item: "gtceu:steel_crowbar"
-					type: "item"
-				}
-				{
-					id: "33C4858E9FB6EB5A"
-					item: "gtceu:rubber_mallet"
-					type: "item"
-				}
-			]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "{typeomega.quest.4579ED5C07633F87.subtitle}"
-			tasks: [
-				{
-					id: "54324C8830223848"
-					type: "checkmark"
-					title: "{typeomega.quest.4579ED5C07633F87.task.54324C8830223848}"
-				}
-			]
-			title: "{typeomega.quest.4579ED5C07633F87.title}"
-			x: 1.5d
-			y: 17.75d
-			icon: "gtceu:steel_wire_cutter"
 		}
 		{
 			dependencies: [

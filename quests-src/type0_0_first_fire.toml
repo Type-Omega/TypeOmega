@@ -15,7 +15,7 @@ shape = "circle"
 size = 2.5
 task = [{ item = "minecraft:campfire" }]
 text = """
-Needed for: Map (Xaero), Your Base (FTB Chunks), EMI: Recipes and Uses, Ultimine and Flint Tools.
+Needed for: Map (Xaero), Your Base (FTB Chunks), EMI: Recipes and Uses, Ultimine and Flint Mortar.
 """
 
 [[quest]]
@@ -96,16 +96,16 @@ Make it; later stages use it.
 
 [[quest]]
 key = "pederneira"
-title = "Flint Tools"
+title = "Flint Mortar"
 role = "side"
 deps = ["entry"]
 subtitle = "Material"
-icon = "gtceu:flint_axe"
+icon = "gtceu:flint_mortar"
 x = 0.0
 y = 2.75
 shape = "circle"
 size = 1.5
-task = [{ item = "gtceu:flint_axe" }, { item = "gtceu:flint_mortar" }]
+task = [{ item = "gtceu:flint_mortar" }]
 text = """
 Needed for: Wood.
 """
@@ -121,7 +121,7 @@ x = 0.0
 y = 4.75
 shape = "circle"
 size = 1.0
-task = [{ item = "minecraft:oak_log" }]
+task = [{ item = "minecraft:stick", count = 4 }]
 text = """
 Needed for: Crafting Station and Sticky Resin.
 """
@@ -218,7 +218,7 @@ x = 0.0
 y = 9.75
 shape = "circle"
 size = 2.0
-task = [{ item = "minecraft:iron_pickaxe" }]
+task = [{ checkmark = "Ready to mine" }]
 text = """
 Needed for: Indicator Rocks, Coal, Copper, Tin, First Iron, Redstone and 2 more.
 """
@@ -234,6 +234,7 @@ x = -2.5
 y = 10.0
 shape = "diamond"
 size = 1.0
+reward = [{ item = "gtceu:prospector.hv", nbt = "{Charge:1600000L}" }]
 text = """
 Small rocks on the surface show the ore vein below them; their name tells you which vein it is.
 """
@@ -396,6 +397,7 @@ y = 13.75
 shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:iron_hammer" }, { item = "gtceu:iron_file" }]
+reward = [{ item = "gtceu:steel_hammer" }, { item = "gtceu:steel_file" }, { item = "gtceu:steel_mortar" }]
 text = """
 Needed for: Bronze Plates, Wrench, Saw, Screwdriver, Wrought Iron and Ring, Screw and Rotor.
 """
@@ -412,6 +414,7 @@ y = 16.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_wrench" }]
+reward = [{ item = "gtceu:steel_wrench" }]
 text = """
 Needed for: First Steam Machine.
 """
@@ -429,6 +432,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_saw" }]
 hide_dependents = true
+reward = [{ item = "gtceu:steel_saw" }]
 text = """
 Needed for: Multiblock Terminal.
 """
@@ -445,6 +449,7 @@ y = 16.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_screwdriver" }]
+reward = [{ item = "gtceu:steel_screwdriver" }]
 text = """
 Needed for: Wire Cutter, Primitive Pump and Primitive Blast Furnace.
 """
@@ -477,6 +482,7 @@ y = 17.75
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_wire_cutter" }]
+reward = [{ item = "gtceu:steel_wire_cutter" }, { item = "gtceu:steel_knife" }, { item = "gtceu:steel_crowbar" }, { item = "gtceu:rubber_mallet" }]
 text = """
 Needed for: Copper Wire.
 """
@@ -527,37 +533,6 @@ size = 1.0
 text = """
 Fill a boiler with water before you light it: a hot, dry boiler explodes when water arrives.
 """
-
-[[kit]]
-key = "kit_prospector"
-after = "indicadores"
-x = -4.5
-y = 10.0
-title = "Starting Kit"
-subtitle = "Starting kit."
-text = "Claim an LV Prospector. Give it a battery and use it to find ore deposits before you dig long tunnels."
-reward = [{ item = "gtceu:prospector.lv" }]
-
-[[kit]]
-key = "kit_hand_tools"
-after = "ferramentas"
-x = 3.25
-y = 13.75
-title = "Starting Kit"
-subtitle = "Starting kit."
-text = "Tools of the age: steel, built to last the Steam Age."
-reward = [{ item = "gtceu:steel_hammer" }, { item = "gtceu:steel_file" }, { item = "gtceu:steel_mortar" }]
-
-[[kit]]
-key = "kit_tool_set"
-after = "alicate"
-also = ["chave", "serra"]
-x = 4.5
-y = 17.75
-title = "Starting Kit"
-subtitle = "Starting kit."
-text = "Tools of the age: steel, built to last the Steam Age."
-reward = [{ item = "gtceu:steel_wire_cutter" }, { item = "gtceu:steel_screwdriver" }, { item = "gtceu:steel_saw" }, { item = "gtceu:steel_knife" }, { item = "gtceu:steel_wrench" }, { item = "gtceu:steel_crowbar" }, { item = "gtceu:rubber_mallet" }]
 
 [[kit]]
 key = "kit_coke"

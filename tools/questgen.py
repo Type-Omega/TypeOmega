@@ -306,7 +306,8 @@ class Book:
                 if reward.get("count", 1) > 1:
                     entry["count"] = Raw(str(reward["count"]))
                 entry["id"] = rid
-                entry["item"] = reward["item"]
+                entry["item"] = (reward["item"] if "nbt" not in reward else
+                                 {"Count": Raw("1b"), "id": reward["item"], "tag": Raw(reward["nbt"])})
                 entry["type"] = "item"
                 out.append(entry)
             return out
