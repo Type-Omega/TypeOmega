@@ -173,6 +173,78 @@
 				"58BAAEA01A76B3B1"
 			]
 			description: [
+				"{typeomega.quest.16591B1187907F93.desc.0}"
+				""
+				"{typeomega.quest.16591B1187907F93.desc.2}"
+			]
+			icon: "gtceu:steel_hammer"
+			id: "16591B1187907F93"
+			rewards: [
+				{
+					command: "/typeomega subsidiary choose normal"
+					elevate_perms: true
+					id: "76F14D42CF81838D"
+					silent: true
+					title: "{typeomega.quest.16591B1187907F93.reward.76F14D42CF81838D}"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.16591B1187907F93.subtitle}"
+			tasks: [
+				{
+					id: "0F1D3FEF0E9F55F7"
+					type: "checkmark"
+					title: "{typeomega.quest.16591B1187907F93.task.0F1D3FEF0E9F55F7}"
+				}
+			]
+			title: "{typeomega.quest.16591B1187907F93.title}"
+			x: -1.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"58BAAEA01A76B3B1"
+			]
+			description: [
+				"{typeomega.quest.3FA70542B7EEAF2A.desc.0}"
+				""
+				"{typeomega.quest.3FA70542B7EEAF2A.desc.2}"
+			]
+			icon: "gtceu:neutronium_hammer"
+			id: "3FA70542B7EEAF2A"
+			rewards: [
+				{
+					command: "/typeomega subsidiary choose easy"
+					elevate_perms: true
+					id: "66C73570A5DCA80C"
+					silent: true
+					title: "{typeomega.quest.3FA70542B7EEAF2A.reward.66C73570A5DCA80C}"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3FA70542B7EEAF2A.subtitle}"
+			tasks: [
+				{
+					id: "3AB2C0938D9A9D1E"
+					type: "checkmark"
+					title: "{typeomega.quest.3FA70542B7EEAF2A.task.3AB2C0938D9A9D1E}"
+				}
+			]
+			title: "{typeomega.quest.3FA70542B7EEAF2A.title}"
+			x: 1.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"16591B1187907F93"
+				"3FA70542B7EEAF2A"
+			]
+			dependency_requirement: "one_completed"
+			description: [
 				"{typeomega.quest.210712FDD8480324.desc.0}"
 			]
 			icon: "gtceu:flint_mortar"
@@ -402,13 +474,12 @@
 			optional: true
 			rewards: [
 				{
+					command: "/typeomega subsidiary give prospector"
+					elevate_perms: true
 					id: "50D6A0C75C89BF2F"
-					item: {
-						Count: 1b
-						id: "gtceu:prospector.hv"
-						tag: {Charge:1600000L}
-					}
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.7CC6AB08CEB50AFA.reward.50D6A0C75C89BF2F}"
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -699,19 +770,12 @@
 			id: "1E8B2B8F9D36A6DF"
 			rewards: [
 				{
+					command: "/typeomega subsidiary give hand_tools"
+					elevate_perms: true
 					id: "6D3F483FBC1DE856"
-					item: "gtceu:steel_hammer"
-					type: "item"
-				}
-				{
-					id: "41294D7B2AC9B55F"
-					item: "gtceu:steel_file"
-					type: "item"
-				}
-				{
-					id: "2F99D01206A8E3A8"
-					item: "gtceu:steel_mortar"
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.1E8B2B8F9D36A6DF.reward.6D3F483FBC1DE856}"
+					type: "command"
 				}
 			]
 			shape: "circle"
@@ -750,9 +814,12 @@
 			id: "0C75C356D8235C45"
 			rewards: [
 				{
+					command: "/typeomega subsidiary give wrench"
+					elevate_perms: true
 					id: "4A6F46CD996078F7"
-					item: "gtceu:steel_wrench"
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.0C75C356D8235C45.reward.4A6F46CD996078F7}"
+					type: "command"
 				}
 			]
 			shape: "circle"
@@ -784,9 +851,12 @@
 			hide_dependent_lines: true
 			rewards: [
 				{
+					command: "/typeomega subsidiary give saw"
+					elevate_perms: true
 					id: "654C2B75B0249F47"
-					item: "gtceu:steel_saw"
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.5431731425AA9939.reward.654C2B75B0249F47}"
+					type: "command"
 				}
 			]
 			shape: "circle"
@@ -817,9 +887,12 @@
 			id: "0DCA2F60EE8BE9ED"
 			rewards: [
 				{
+					command: "/typeomega subsidiary give screwdriver"
+					elevate_perms: true
 					id: "2AC41601D8CD90DF"
-					item: "gtceu:steel_screwdriver"
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.0DCA2F60EE8BE9ED.reward.2AC41601D8CD90DF}"
+					type: "command"
 				}
 			]
 			shape: "circle"
@@ -877,24 +950,12 @@
 			id: "79750C338B0EE976"
 			rewards: [
 				{
+					command: "/typeomega subsidiary give wire_tools"
+					elevate_perms: true
 					id: "3954E0AE866B6A06"
-					item: "gtceu:steel_wire_cutter"
-					type: "item"
-				}
-				{
-					id: "5912EA5D7D9257F5"
-					item: "gtceu:steel_knife"
-					type: "item"
-				}
-				{
-					id: "044FEE8AE351C7D1"
-					item: "gtceu:steel_crowbar"
-					type: "item"
-				}
-				{
-					id: "579A3A2B8A5247A3"
-					item: "gtceu:rubber_mallet"
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.79750C338B0EE976.reward.3954E0AE866B6A06}"
+					type: "command"
 				}
 			]
 			shape: "circle"
@@ -1014,10 +1075,12 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
-					count: 16
+					command: "/typeomega subsidiary give coke"
+					elevate_perms: true
 					id: "0158D27AEAEAC9C0"
-					item: "gtceu:coke_block"
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.740B58820F6BD11A.reward.0158D27AEAEAC9C0}"
+					type: "command"
 				}
 			]
 			shape: "diamond"
@@ -1046,10 +1109,12 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
-					count: 16
+					command: "/typeomega subsidiary give bronze"
+					elevate_perms: true
 					id: "565E00AB3A6279EB"
-					item: "gtceu:bronze_ingot"
-					type: "item"
+					silent: true
+					title: "{typeomega.quest.5E5F83145D36BBC8.reward.565E00AB3A6279EB}"
+					type: "command"
 				}
 			]
 			shape: "diamond"

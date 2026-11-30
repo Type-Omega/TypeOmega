@@ -300,6 +300,11 @@ class Book:
                         "title": reward.get("title", "Pick one")}
                     out.append({"id": rid, "table_id": Raw(f"{int(table, 16)}L"), "type": "choice"})
                     continue
+                if "command" in reward:
+                    # Run as the player with raised permission, quietly: the core's /typeomega commands do the work.
+                    out.append({"command": reward["command"], "elevate_perms": snbt.boolean(True), "id": rid,
+                                "silent": snbt.boolean(True), "title": reward.get("title", ""), "type": "command"})
+                    continue
                 if "xp_levels" in reward:
                     out.append({"id": rid, "type": "xp_levels", "xp_levels": Raw(str(reward["xp_levels"]))})
                     continue
@@ -443,8 +448,9 @@ class Book:
             add(key, "side", "spine", 0, 0, kit["title"], kit["subtitle"], kit["text"], check_task(key, "Claim"), gate,
                 rewards=kit["reward"], extra={"x": kit["x"], "y": kit["y"], "shape": "diamond", "size": 1.0,
                                               "hide_lines": True})
-            first = quests[-1]["rewards"][0]["item"]
-            quests[-1]["icon"] = first if isinstance(first, str) else first["id"]
+            first = kit.get("icon") or quests[-1]["rewards"][0].get("item")
+            if first:
+                quests[-1]["icon"] = first if isinstance(first, str) else first["id"]
         return {
             "default_hide_dependency_lines": Raw("false"),
             "default_quest_shape": "circle",
