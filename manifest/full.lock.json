@@ -1459,7 +1459,7 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "fb1abd6e49271caf6c5c2aac8df106aebb8fdc5562d1c5562736c2e330cb981a",
+      "sha256": "25cfc539e15dc8d60ad1670bc7bca58993e0396aeb56df10f732cc6ad60fd288",
       "source": "local-build",
       "path": "/home/raishxn/MineProjects/GTIA/core/build/libs/typeomega-0.1.0.jar",
       "requires": []
