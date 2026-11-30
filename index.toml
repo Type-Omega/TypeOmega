@@ -142,43 +142,51 @@ hash = "1b411abdba711cc22542812c34d840a686c8ff50eac65e3917c8e27934fbdfb3"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_background.gif"
-hash = "a1474100b2e55fce8096c929fc1357a54f4bf3464f5a0560e6302b81c2138c3a"
+hash = "7325cb226f07b5d45a2d4dee83873c2b5da6deba5cc443874cdfe019499e0f1f"
+
+[[files]]
+file = "config/fancymenu/assets/typeomega_background.png"
+hash = "dfec9048c2f788991ff0c31070ee55786712797238d87d1dffa926ba24c0b27d"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_button_hover.png"
-hash = "20fc875b3e1f8c7df6db426c75546225beb715db9fe9bfaf2fefe158702246d2"
+hash = "0e15e0e3d6a85bc828a1738bf31541617b6d3d1ea67ffbea0ed65c7581a6b82a"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_button_normal.png"
-hash = "c62ba9eeb6f207d7dc62c2cf9649ca91677f888d95e25160fbc319a3812e18f1"
+hash = "2d8c7b48427594fdabafa77b3b04d0ff8c9281bb5a8b9d5cfdfc7cef970f89bd"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_discord.png"
-hash = "2b83a10afc0d62292c5e7f81f4db153c742f96b5a8155f84a6e52dfccee18c6d"
+hash = "8a8d09ec0841babf98c2a055ea9cbe67dc3cce9bc73a0d467a55f8d607b773c0"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_discord_hover.png"
-hash = "36f7401383c0bba7cd7ecc77ffeda5fb0a2c1e20d7a69927246c818f37fafc5f"
+hash = "1616ea993d8e6c863e78297f7aad1e6b18d6997485b2e213f2d999d4aba3a9a3"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_emblem.png"
-hash = "2e1c6826744e7fbf971cf50bf2dea9fb9b736aa2b97d98fc574cfcd40da383f0"
+hash = "7df934bd19f0f5155dff03dc3d82f61724d69b970010cf5a383ac57cb2baae20"
+
+[[files]]
+file = "config/fancymenu/assets/typeomega_icon_128.png"
+hash = "c95377abc8643bb9470b1b4a149ef0cee90ea37be05853e9bdd7a9dc5612e56a"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_icon_16.png"
-hash = "131ee1d6e401a9f20d3225e1b0285937eeb253cca4bd458779d2e3ed756e0ac6"
+hash = "9fec6619263c20c86e52fec150e77bb9610ce4bf06b4c870703b4cfd04a0af0c"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_icon_32.png"
-hash = "257b39754352d53ed51fca728e69b52f48bae90df5c0a714dae4a4aa13552c2e"
+hash = "be2be25ad70c8fb61e9b1f639396352670a649165ffea73f8c0a9fd9875c8e9b"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_icon_mac.png"
-hash = "64151f4fc4a25b09d610dff4ad7b6a0dafb6580c5e704617a729ff90be607533"
+hash = "c95377abc8643bb9470b1b4a149ef0cee90ea37be05853e9bdd7a9dc5612e56a"
 
 [[files]]
 file = "config/fancymenu/assets/typeomega_text_logo.png"
-hash = "c0a8ed3d9ccf0aa64b352f5095bd5da5c98bf985b450f86d781f36d60fed9a3d"
+hash = "47483d9e2f48c38c3ca4de1a631d3395f21b4b3142311cca0e4724415cff5ee2"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
@@ -1293,7 +1301,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "9c307dcd36024616c4a76f9ceee3ef9b461c13cfed99c074a0d0ceafca4fe18a"
+hash = "72f3872084212b0e542668755690694bfe81a4d55b90f5a3f10f332ce830c6ce"
 
 [[files]]
 file = "mods/typeomega-lib-0.8.7.jar"
