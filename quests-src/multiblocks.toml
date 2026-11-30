@@ -2,12 +2,6 @@
 # tier: the highest voltage the controller's cheapest recipe needs (its own and its parts'); uhv = UHV and up.
 
 [[multiblock]]
-item = "typeomega:fragment_collector"
-tier = "lv"
-family = "ore"
-text = ["typeomega.machine.fragment_collector.tooltip.main.0", "typeomega.machine.fragment_collector.tooltip.main.1", "typeomega.machine.fragment_collector.tooltip.main.2", "typeomega.machine.fragment_collector.tooltip.main.3"]
-
-[[multiblock]]
 item = "gtceu:bronze_multiblock_tank"
 tier = "steam"
 family = "data"
@@ -35,13 +29,13 @@ text = []
 item = "gtna:leap_forward_one_blast_furnace"
 tier = "steam"
 family = "metal"
-text = ["gtna.machine.leap_forward_one_blast_furnace.tooltip.0", "gtna.machine.leap_forward_one_blast_furnace.tooltip.1", "gtna.machine.leap_forward_one_blast_furnace.tooltip.2", "gtna.machine.leap_forward_one_blast_furnace.tooltip.3", "gtna.machine.leap_forward_one_blast_furnace.tooltip.4", "gtna.machine.leap_forward_one_blast_furnace.tooltip.5", "gtna.machine.leap_forward_one_blast_furnace.tooltip.6", "gtna.machine.leap_forward_one_blast_furnace.tooltip.7", "gtna.machine.leap_forward_one_blast_furnace.tooltip.8", "gtna.machine.leap_forward_one_blast_furnace.tooltip.9", "gtna.machine.leap_forward_one_blast_furnace.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:stone_superheater"
 tier = "steam"
 family = "metal"
-text = ["gtna.machine.stone_superheater.tooltip.0", "gtna.machine.stone_superheater.tooltip.1", "gtna.machine.stone_superheater.tooltip.2", "gtna.machine.stone_superheater.tooltip.3", "gtna.machine.stone_superheater.tooltip.4", "gtna.machine.stone_superheater.tooltip.5", "gtna.machine.stone_superheater.tooltip.6", "gtna.machine.stone_superheater.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtceu:large_maceration_tower"
@@ -53,13 +47,13 @@ text = []
 item = "gtna:duration_tester"
 tier = "steam"
 family = "other"
-text = ["gtna.machine.duration_tester.tooltip.0", "gtna.machine.duration_tester.tooltip.1", "gtna.machine.duration_tester.tooltip.2", "gtna.machine.duration_tester.tooltip.3", "gtna.machine.duration_tester.tooltip.4", "gtna.machine.duration_tester.tooltip.5", "gtna.machine.duration_tester.tooltip.6", "gtna.machine.duration_tester.tooltip.7", "gtna.machine.duration_tester.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:thermal_power_pump"
 tier = "steam"
 family = "other"
-text = ["gtna.machine.thermal_power_pump.tooltip.0", "gtna.machine.thermal_power_pump.tooltip.1", "gtna.machine.thermal_power_pump.tooltip.2", "gtna.machine.thermal_power_pump.tooltip.3", "gtna.machine.thermal_power_pump.tooltip.4", "gtna.machine.thermal_power_pump.tooltip.5", "gtna.machine.thermal_power_pump.tooltip.6", "gtna.machine.thermal_power_pump.tooltip.7", "gtna.machine.thermal_power_pump.tooltip.8", "gtna.machine.thermal_power_pump.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtceu:large_extractor"
@@ -71,13 +65,13 @@ text = []
 item = "gtna:hyper_pressure_reactor"
 tier = "steam"
 family = "processing"
-text = ["gtna.machine.hyper_pressure_reactor.tooltip.0", "gtna.machine.hyper_pressure_reactor.tooltip.1", "gtna.machine.hyper_pressure_reactor.tooltip.2", "gtna.machine.hyper_pressure_reactor.tooltip.3", "gtna.machine.hyper_pressure_reactor.tooltip.4", "gtna.machine.hyper_pressure_reactor.tooltip.5", "gtna.machine.hyper_pressure_reactor.tooltip.6", "gtna.machine.hyper_pressure_reactor.tooltip.7", "gtna.machine.hyper_pressure_reactor.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:superconducting_magnetic_presser"
 tier = "steam"
 family = "processing"
-text = ["gtna.machine.superconducting_magnetic_presser.tooltip.0", "gtna.machine.superconducting_magnetic_presser.tooltip.1", "gtna.machine.superconducting_magnetic_presser.tooltip.2", "gtna.machine.superconducting_magnetic_presser.tooltip.3", "gtna.machine.superconducting_magnetic_presser.tooltip.4", "gtna.machine.superconducting_magnetic_presser.tooltip.5", "gtna.machine.superconducting_magnetic_presser.tooltip.6", "gtna.machine.superconducting_magnetic_presser.tooltip.7", "gtna.machine.superconducting_magnetic_presser.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtceu:coke_oven"
@@ -113,169 +107,163 @@ text = ["gtceu.multiblock.steam_oven.description", "gtceu.machine.steam_oven.too
 item = "gtna:brick_kiln"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.brick_kiln.tooltip.0", "gtna.machine.brick_kiln.tooltip.1", "gtna.machine.brick_kiln.tooltip.2", "gtna.machine.brick_kiln.tooltip.3", "gtna.machine.brick_kiln.tooltip.4", "gtna.machine.brick_kiln.tooltip.5", "gtna.machine.brick_kiln.tooltip.6"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_alloy_smelter"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_alloy_smelter.tooltip.0", "gtna.machine.large_steam_alloy_smelter.tooltip.1", "gtna.machine.large_steam_alloy_smelter.tooltip.2", "gtna.machine.large_steam_alloy_smelter.tooltip.3", "gtna.machine.large_steam_alloy_smelter.tooltip.4", "gtna.machine.large_steam_alloy_smelter.tooltip.5", "gtna.machine.large_steam_alloy_smelter.tooltip.6", "gtna.machine.large_steam_alloy_smelter.tooltip.7", "gtna.machine.large_steam_alloy_smelter.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_bending"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_bending.tooltip.0", "gtna.machine.large_steam_bending.tooltip.1", "gtna.machine.large_steam_bending.tooltip.2", "gtna.machine.large_steam_bending.tooltip.3", "gtna.machine.large_steam_bending.tooltip.4", "gtna.machine.large_steam_bending.tooltip.5", "gtna.machine.large_steam_bending.tooltip.6", "gtna.machine.large_steam_bending.tooltip.7", "gtna.machine.large_steam_bending.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_centrifuge"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_centrifuge.tooltip.0", "gtna.machine.large_steam_centrifuge.tooltip.1", "gtna.machine.large_steam_centrifuge.tooltip.2", "gtna.machine.large_steam_centrifuge.tooltip.3", "gtna.machine.large_steam_centrifuge.tooltip.4", "gtna.machine.large_steam_centrifuge.tooltip.5", "gtna.machine.large_steam_centrifuge.tooltip.6", "gtna.machine.large_steam_centrifuge.tooltip.7", "gtna.machine.large_steam_centrifuge.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_circuit_assembler"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_circuit_assembler.tooltip.0", "gtna.machine.large_steam_circuit_assembler.tooltip.1", "gtna.machine.large_steam_circuit_assembler.tooltip.2", "gtna.machine.large_steam_circuit_assembler.tooltip.3", "gtna.machine.large_steam_circuit_assembler.tooltip.4", "gtna.machine.large_steam_circuit_assembler.tooltip.5", "gtna.machine.large_steam_circuit_assembler.tooltip.6", "gtna.machine.large_steam_circuit_assembler.tooltip.7", "gtna.machine.large_steam_circuit_assembler.tooltip.8", "gtna.machine.large_steam_circuit_assembler.tooltip.9", "gtna.machine.large_steam_circuit_assembler.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_compressor"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_compressor.tooltip.0", "gtna.machine.large_steam_compressor.tooltip.1", "gtna.machine.large_steam_compressor.tooltip.2", "gtna.machine.large_steam_compressor.tooltip.3", "gtna.machine.large_steam_compressor.tooltip.4", "gtna.machine.large_steam_compressor.tooltip.5", "gtna.machine.large_steam_compressor.tooltip.6", "gtna.machine.large_steam_compressor.tooltip.7", "gtna.machine.large_steam_compressor.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_crusher"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_crusher.tooltip.0", "gtna.machine.large_steam_crusher.tooltip.1", "gtna.machine.large_steam_crusher.tooltip.2", "gtna.machine.large_steam_crusher.tooltip.3", "gtna.machine.large_steam_crusher.tooltip.4", "gtna.machine.large_steam_crusher.tooltip.5", "gtna.machine.large_steam_crusher.tooltip.6", "gtna.machine.large_steam_crusher.tooltip.7", "gtna.machine.large_steam_crusher.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_cutting"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_cutting.tooltip.0", "gtna.machine.large_steam_cutting.tooltip.1", "gtna.machine.large_steam_cutting.tooltip.2", "gtna.machine.large_steam_cutting.tooltip.3", "gtna.machine.large_steam_cutting.tooltip.4", "gtna.machine.large_steam_cutting.tooltip.5", "gtna.machine.large_steam_cutting.tooltip.6", "gtna.machine.large_steam_cutting.tooltip.7", "gtna.machine.large_steam_cutting.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_extractor"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_extractor.tooltip.0", "gtna.machine.large_steam_extractor.tooltip.1", "gtna.machine.large_steam_extractor.tooltip.2", "gtna.machine.large_steam_extractor.tooltip.3", "gtna.machine.large_steam_extractor.tooltip.4", "gtna.machine.large_steam_extractor.tooltip.5", "gtna.machine.large_steam_extractor.tooltip.6", "gtna.machine.large_steam_extractor.tooltip.7", "gtna.machine.large_steam_extractor.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_forming_press"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_forming_press.tooltip.0", "gtna.machine.large_steam_forming_press.tooltip.1", "gtna.machine.large_steam_forming_press.tooltip.2", "gtna.machine.large_steam_forming_press.tooltip.3", "gtna.machine.large_steam_forming_press.tooltip.4", "gtna.machine.large_steam_forming_press.tooltip.5", "gtna.machine.large_steam_forming_press.tooltip.6", "gtna.machine.large_steam_forming_press.tooltip.7", "gtna.machine.large_steam_forming_press.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_furnace"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_furnace.tooltip.0", "gtna.machine.large_steam_furnace.tooltip.1", "gtna.machine.large_steam_furnace.tooltip.2", "gtna.machine.large_steam_furnace.tooltip.3", "gtna.machine.large_steam_furnace.tooltip.4", "gtna.machine.large_steam_furnace.tooltip.5", "gtna.machine.large_steam_furnace.tooltip.6", "gtna.machine.large_steam_furnace.tooltip.7", "gtna.machine.large_steam_furnace.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_hammer"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_hammer.tooltip.0", "gtna.machine.large_steam_hammer.tooltip.1", "gtna.machine.large_steam_hammer.tooltip.2", "gtna.machine.large_steam_hammer.tooltip.3", "gtna.machine.large_steam_hammer.tooltip.4", "gtna.machine.large_steam_hammer.tooltip.5", "gtna.machine.large_steam_hammer.tooltip.6", "gtna.machine.large_steam_hammer.tooltip.7", "gtna.machine.large_steam_hammer.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_lathe"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_lathe.tooltip.0", "gtna.machine.large_steam_lathe.tooltip.1", "gtna.machine.large_steam_lathe.tooltip.2", "gtna.machine.large_steam_lathe.tooltip.3", "gtna.machine.large_steam_lathe.tooltip.4", "gtna.machine.large_steam_lathe.tooltip.5", "gtna.machine.large_steam_lathe.tooltip.6", "gtna.machine.large_steam_lathe.tooltip.7", "gtna.machine.large_steam_lathe.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_mixer"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_mixer.tooltip.0", "gtna.machine.large_steam_mixer.tooltip.1", "gtna.machine.large_steam_mixer.tooltip.2", "gtna.machine.large_steam_mixer.tooltip.3", "gtna.machine.large_steam_mixer.tooltip.4", "gtna.machine.large_steam_mixer.tooltip.5", "gtna.machine.large_steam_mixer.tooltip.6", "gtna.machine.large_steam_mixer.tooltip.7", "gtna.machine.large_steam_mixer.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_ore_washer"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_ore_washer.tooltip.0", "gtna.machine.large_steam_ore_washer.tooltip.1", "gtna.machine.large_steam_ore_washer.tooltip.2", "gtna.machine.large_steam_ore_washer.tooltip.3", "gtna.machine.large_steam_ore_washer.tooltip.4", "gtna.machine.large_steam_ore_washer.tooltip.5", "gtna.machine.large_steam_ore_washer.tooltip.6", "gtna.machine.large_steam_ore_washer.tooltip.7", "gtna.machine.large_steam_ore_washer.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_sifter"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_sifter.tooltip.0", "gtna.machine.large_steam_sifter.tooltip.1", "gtna.machine.large_steam_sifter.tooltip.2", "gtna.machine.large_steam_sifter.tooltip.3", "gtna.machine.large_steam_sifter.tooltip.4", "gtna.machine.large_steam_sifter.tooltip.5", "gtna.machine.large_steam_sifter.tooltip.6", "gtna.machine.large_steam_sifter.tooltip.7", "gtna.machine.large_steam_sifter.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_solar_boiler"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_solar_boiler.tooltip.0", "gtna.machine.large_steam_solar_boiler.tooltip.1", "gtna.machine.large_steam_solar_boiler.tooltip.2", "gtna.machine.large_steam_solar_boiler.tooltip.3", "gtna.machine.large_steam_solar_boiler.tooltip.4", "gtna.machine.large_steam_solar_boiler.tooltip.5", "gtna.machine.large_steam_solar_boiler.tooltip.6", "gtna.machine.large_steam_solar_boiler.tooltip.7", "gtna.machine.large_steam_solar_boiler.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_thermal_centrifuge"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_thermal_centrifuge.tooltip.0", "gtna.machine.large_steam_thermal_centrifuge.tooltip.1", "gtna.machine.large_steam_thermal_centrifuge.tooltip.2", "gtna.machine.large_steam_thermal_centrifuge.tooltip.3", "gtna.machine.large_steam_thermal_centrifuge.tooltip.4", "gtna.machine.large_steam_thermal_centrifuge.tooltip.5", "gtna.machine.large_steam_thermal_centrifuge.tooltip.6", "gtna.machine.large_steam_thermal_centrifuge.tooltip.7", "gtna.machine.large_steam_thermal_centrifuge.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_wiremill"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.large_steam_wiremill.tooltip.0", "gtna.machine.large_steam_wiremill.tooltip.1", "gtna.machine.large_steam_wiremill.tooltip.2", "gtna.machine.large_steam_wiremill.tooltip.3", "gtna.machine.large_steam_wiremill.tooltip.4", "gtna.machine.large_steam_wiremill.tooltip.5", "gtna.machine.large_steam_wiremill.tooltip.6", "gtna.machine.large_steam_wiremill.tooltip.7", "gtna.machine.large_steam_wiremill.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:primitive_stone_furnace"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.primitive_stone_furnace.tooltip.0", "gtna.machine.primitive_stone_furnace.tooltip.1", "gtna.machine.primitive_stone_furnace.tooltip.2", "gtna.machine.primitive_stone_furnace.tooltip.3", "gtna.machine.primitive_stone_furnace.tooltip.4", "gtna.machine.primitive_stone_furnace.tooltip.5", "gtna.machine.primitive_stone_furnace.tooltip.6", "gtna.machine.primitive_stone_furnace.tooltip.7", "gtna.machine.primitive_stone_furnace.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_cactus_wonder"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.steam_cactus_wonder.tooltip.0", "gtna.machine.steam_cactus_wonder.tooltip.1", "gtna.machine.steam_cactus_wonder.tooltip.2", "gtna.machine.steam_cactus_wonder.tooltip.3", "gtna.machine.steam_cactus_wonder.tooltip.4", "gtna.machine.steam_cactus_wonder.tooltip.5", "gtna.machine.steam_cactus_wonder.tooltip.6", "gtna.machine.steam_cactus_wonder.tooltip.7", "gtna.machine.steam_cactus_wonder.tooltip.8", "gtna.machine.steam_cactus_wonder.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_cobbler"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.steam_cobbler.tooltip.0", "gtna.machine.steam_cobbler.tooltip.1", "gtna.machine.steam_cobbler.tooltip.2", "gtna.machine.steam_cobbler.tooltip.3", "gtna.machine.steam_cobbler.tooltip.4", "gtna.machine.steam_cobbler.tooltip.5", "gtna.machine.steam_cobbler.tooltip.6", "gtna.machine.steam_cobbler.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_cracking"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.steam_cracking.tooltip.0", "gtna.machine.steam_cracking.tooltip.1", "gtna.machine.steam_cracking.tooltip.2", "gtna.machine.steam_cracking.tooltip.3", "gtna.machine.steam_cracking.tooltip.4", "gtna.machine.steam_cracking.tooltip.5", "gtna.machine.steam_cracking.tooltip.6", "gtna.machine.steam_cracking.tooltip.7", "gtna.machine.steam_cracking.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_manufacturer"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.steam_manufacturer.tooltip.0", "gtna.machine.steam_manufacturer.tooltip.1", "gtna.machine.steam_manufacturer.tooltip.2", "gtna.machine.steam_manufacturer.tooltip.3", "gtna.machine.steam_manufacturer.tooltip.4", "gtna.machine.steam_manufacturer.tooltip.5", "gtna.machine.steam_manufacturer.tooltip.6", "gtna.machine.steam_manufacturer.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_woodcutter"
 tier = "steam"
 family = "steam"
-text = ["gtna.machine.steam_woodcutter.tooltip.0", "gtna.machine.steam_woodcutter.tooltip.1", "gtna.machine.steam_woodcutter.tooltip.2", "gtna.machine.steam_woodcutter.tooltip.3", "gtna.machine.steam_woodcutter.tooltip.4", "gtna.machine.steam_woodcutter.tooltip.5", "gtna.machine.steam_woodcutter.tooltip.6", "gtna.machine.steam_woodcutter.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:eye_of_wood"
 tier = "lv"
 family = "bio"
-text = ["gtna.machine.eye_of_wood.tooltip.0", "gtna.machine.eye_of_wood.tooltip.1", "gtna.machine.eye_of_wood.tooltip.2", "gtna.machine.eye_of_wood.tooltip.3", "gtna.machine.eye_of_wood.tooltip.4", "gtna.machine.eye_of_wood.tooltip.5", "gtna.machine.eye_of_wood.tooltip.6", "gtna.machine.eye_of_wood.tooltip.7", "gtna.machine.eye_of_wood.tooltip.8", "gtna.machine.eye_of_wood.tooltip.9", "gtna.machine.eye_of_wood.tooltip.10", "gtna.machine.eye_of_wood.tooltip.11"]
+text = []
 
 [[multiblock]]
 item = "gtna:industrial_slaughterhouse"
 tier = "lv"
 family = "bio"
-text = ["gtna.machine.industrial_slaughterhouse.tooltip.0", "gtna.machine.industrial_slaughterhouse.tooltip.1", "gtna.machine.industrial_slaughterhouse.tooltip.2", "gtna.machine.industrial_slaughterhouse.tooltip.3", "gtna.machine.industrial_slaughterhouse.tooltip.4", "gtna.machine.industrial_slaughterhouse.tooltip.5", "gtna.machine.industrial_slaughterhouse.tooltip.6", "gtna.machine.industrial_slaughterhouse.tooltip.7", "gtna.machine.industrial_slaughterhouse.tooltip.8", "gtna.machine.industrial_slaughterhouse.tooltip.9"]
-
-[[multiblock]]
-item = "gtna:nexus_flux_matrix"
-tier = "lv"
-family = "data"
-text = ["gtna.machine.nexus_flux_matrix.tooltip.0", "gtna.machine.nexus_flux_matrix.tooltip.1", "gtna.machine.nexus_flux_matrix.tooltip.2", "gtna.machine.nexus_flux_matrix.tooltip.3", "gtna.machine.nexus_flux_matrix.tooltip.4", "gtna.machine.nexus_flux_matrix.tooltip.5", "gtna.machine.nexus_flux_matrix.tooltip.6", "gtna.machine.nexus_flux_matrix.tooltip.7", "gtna.machine.nexus_flux_matrix.tooltip.8", "gtna.machine.nexus_flux_matrix.tooltip.9", "gtna.machine.nexus_flux_matrix.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtceu:electric_blast_furnace"
@@ -287,19 +275,31 @@ text = ["gtceu.multiblock.electric_blast_furnace.description", "gtceu.machine.el
 item = "gtna:dimensionally_transcendent_dirt_forge"
 tier = "lv"
 family = "metal"
-text = ["gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.0", "gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.1", "gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.2", "gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.3", "gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.4", "gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.5", "gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.6", "gtna.machine.dimensionally_transcendent_dirt_forge.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:liquefaction_furnace"
 tier = "lv"
 family = "metal"
-text = ["gtna.machine.liquefaction_furnace.tooltip.0", "gtna.machine.liquefaction_furnace.tooltip.1", "gtna.machine.liquefaction_furnace.tooltip.2", "gtna.machine.liquefaction_furnace.tooltip.3", "gtna.machine.liquefaction_furnace.tooltip.4", "gtna.machine.liquefaction_furnace.tooltip.5", "gtna.machine.liquefaction_furnace.tooltip.6", "gtna.machine.liquefaction_furnace.tooltip.7"]
+text = []
+
+[[multiblock]]
+item = "typeomega:large_furnace"
+tier = "lv"
+family = "metal"
+text = ["typeomega.machine.large_furnace.tooltip.cap", "typeomega.machine.large_furnace.tooltip.humor", "typeomega.machine.large_furnace.tooltip.parallels", "typeomega.machine.large_furnace.tooltip.purpose", "typeomega.machine.large_furnace.tooltip.purpose.parallels"]
+
+[[multiblock]]
+item = "typeomega:fragment_collector"
+tier = "lv"
+family = "other"
+text = ["typeomega.machine.fragment_collector.tooltip.alone", "typeomega.machine.fragment_collector.tooltip.alone.effect", "typeomega.machine.fragment_collector.tooltip.card", "typeomega.machine.fragment_collector.tooltip.card.effect", "typeomega.machine.fragment_collector.tooltip.energy", "typeomega.machine.fragment_collector.tooltip.fragment", "typeomega.machine.fragment_collector.tooltip.humor", "typeomega.machine.fragment_collector.tooltip.keep", "typeomega.machine.fragment_collector.tooltip.never", "typeomega.machine.fragment_collector.tooltip.purpose"]
 
 [[multiblock]]
 item = "gtna:generator_array"
 tier = "lv"
 family = "power"
-text = ["gtna.machine.generator_array.tooltip.0", "gtna.machine.generator_array.tooltip.1", "gtna.machine.generator_array.tooltip.2", "gtna.machine.generator_array.tooltip.3", "gtna.machine.generator_array.tooltip.4", "gtna.machine.generator_array.tooltip.5", "gtna.machine.generator_array.tooltip.6", "gtna.machine.generator_array.tooltip.7", "gtna.machine.generator_array.tooltip.8", "gtna.machine.generator_array.tooltip.9", "gtna.machine.generator_array.tooltip.10", "gtna.machine.generator_array.tooltip.11"]
+text = []
 
 [[multiblock]]
 item = "gtceu:bronze_large_boiler"
@@ -311,103 +311,103 @@ text = []
 item = "gtna:dimensionally_transcendent_steam_oven"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.dimensionally_transcendent_steam_oven.tooltip.0", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.1", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.2", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.3", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.4", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.5", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.6", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.7", "gtna.machine.dimensionally_transcendent_steam_oven.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:infernal_coke_oven"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.infernal_coke_oven.tooltip.0", "gtna.machine.infernal_coke_oven.tooltip.1", "gtna.machine.infernal_coke_oven.tooltip.2", "gtna.machine.infernal_coke_oven.tooltip.3", "gtna.machine.infernal_coke_oven.tooltip.4", "gtna.machine.infernal_coke_oven.tooltip.5", "gtna.machine.infernal_coke_oven.tooltip.6", "gtna.machine.infernal_coke_oven.tooltip.7", "gtna.machine.infernal_coke_oven.tooltip.8", "gtna.machine.infernal_coke_oven.tooltip.9", "gtna.machine.infernal_coke_oven.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_storage_tank"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.large_steam_storage_tank.tooltip.0", "gtna.machine.large_steam_storage_tank.tooltip.1", "gtna.machine.large_steam_storage_tank.tooltip.2", "gtna.machine.large_steam_storage_tank.tooltip.3", "gtna.machine.large_steam_storage_tank.tooltip.4", "gtna.machine.large_steam_storage_tank.tooltip.5", "gtna.machine.large_steam_storage_tank.tooltip.6", "gtna.machine.large_steam_storage_tank.tooltip.7", "gtna.machine.large_steam_storage_tank.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:primitive_distillation_tower"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.primitive_distillation_tower.tooltip.0", "gtna.machine.primitive_distillation_tower.tooltip.1", "gtna.machine.primitive_distillation_tower.tooltip.2", "gtna.machine.primitive_distillation_tower.tooltip.3", "gtna.machine.primitive_distillation_tower.tooltip.4", "gtna.machine.primitive_distillation_tower.tooltip.5", "gtna.machine.primitive_distillation_tower.tooltip.6", "gtna.machine.primitive_distillation_tower.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator.tooltip.0", "gtna.machine.steam_elevator.tooltip.1", "gtna.machine.steam_elevator.tooltip.2", "gtna.machine.steam_elevator.tooltip.3", "gtna.machine.steam_elevator.tooltip.4", "gtna.machine.steam_elevator.tooltip.5", "gtna.machine.steam_elevator.tooltip.6", "gtna.machine.steam_elevator.tooltip.7", "gtna.machine.steam_elevator.tooltip.8", "gtna.machine.steam_elevator.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_apiary_module"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_apiary_module.tooltip.0", "gtna.machine.steam_elevator_apiary_module.tooltip.1", "gtna.machine.steam_elevator_apiary_module.tooltip.2", "gtna.machine.steam_elevator_apiary_module.tooltip.3", "gtna.machine.steam_elevator_apiary_module.tooltip.4", "gtna.machine.steam_elevator_apiary_module.tooltip.5", "gtna.machine.steam_elevator_apiary_module.tooltip.6", "gtna.machine.steam_elevator_apiary_module.tooltip.7", "gtna.machine.steam_elevator_apiary_module.tooltip.8", "gtna.machine.steam_elevator_apiary_module.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_beacon_module_i"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_beacon_module_i.tooltip.0", "gtna.machine.steam_elevator_beacon_module_i.tooltip.1", "gtna.machine.steam_elevator_beacon_module_i.tooltip.2", "gtna.machine.steam_elevator_beacon_module_i.tooltip.3", "gtna.machine.steam_elevator_beacon_module_i.tooltip.4", "gtna.machine.steam_elevator_beacon_module_i.tooltip.5", "gtna.machine.steam_elevator_beacon_module_i.tooltip.6", "gtna.machine.steam_elevator_beacon_module_i.tooltip.7", "gtna.machine.steam_elevator_beacon_module_i.tooltip.8", "gtna.machine.steam_elevator_beacon_module_i.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_beacon_module_ii"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_beacon_module_ii.tooltip.0", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.1", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.2", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.3", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.4", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.5", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.6", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.7", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.8", "gtna.machine.steam_elevator_beacon_module_ii.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_entity_crusher_module_i"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.0", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.1", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.2", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.3", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.4", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.5", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.6", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.7", "gtna.machine.steam_elevator_entity_crusher_module_i.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_greenhouse_module"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_greenhouse_module.tooltip.0", "gtna.machine.steam_elevator_greenhouse_module.tooltip.1", "gtna.machine.steam_elevator_greenhouse_module.tooltip.2", "gtna.machine.steam_elevator_greenhouse_module.tooltip.3", "gtna.machine.steam_elevator_greenhouse_module.tooltip.4", "gtna.machine.steam_elevator_greenhouse_module.tooltip.5", "gtna.machine.steam_elevator_greenhouse_module.tooltip.6", "gtna.machine.steam_elevator_greenhouse_module.tooltip.7", "gtna.machine.steam_elevator_greenhouse_module.tooltip.8", "gtna.machine.steam_elevator_greenhouse_module.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_monster_repellent_module_i"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.0", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.1", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.2", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.3", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.4", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.5", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.6", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.7", "gtna.machine.steam_elevator_monster_repellent_module_i.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_monster_repellent_module_ii"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.0", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.1", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.2", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.3", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.4", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.5", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.6", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.7", "gtna.machine.steam_elevator_monster_repellent_module_ii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_oil_drill_module_i"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_oil_drill_module_i.tooltip.0", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.1", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.2", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.3", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.4", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.5", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.6", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.7", "gtna.machine.steam_elevator_oil_drill_module_i.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_ore_processor_module"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_ore_processor_module.tooltip.0", "gtna.machine.steam_elevator_ore_processor_module.tooltip.1", "gtna.machine.steam_elevator_ore_processor_module.tooltip.2", "gtna.machine.steam_elevator_ore_processor_module.tooltip.3", "gtna.machine.steam_elevator_ore_processor_module.tooltip.4", "gtna.machine.steam_elevator_ore_processor_module.tooltip.5", "gtna.machine.steam_elevator_ore_processor_module.tooltip.6", "gtna.machine.steam_elevator_ore_processor_module.tooltip.7", "gtna.machine.steam_elevator_ore_processor_module.tooltip.8", "gtna.machine.steam_elevator_ore_processor_module.tooltip.9", "gtna.machine.steam_elevator_ore_processor_module.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_weather_module_i"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_weather_module_i.tooltip.0", "gtna.machine.steam_elevator_weather_module_i.tooltip.1", "gtna.machine.steam_elevator_weather_module_i.tooltip.2", "gtna.machine.steam_elevator_weather_module_i.tooltip.3", "gtna.machine.steam_elevator_weather_module_i.tooltip.4", "gtna.machine.steam_elevator_weather_module_i.tooltip.5", "gtna.machine.steam_elevator_weather_module_i.tooltip.6", "gtna.machine.steam_elevator_weather_module_i.tooltip.7", "gtna.machine.steam_elevator_weather_module_i.tooltip.8", "gtna.machine.steam_elevator_weather_module_i.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_item_vault"
 tier = "lv"
 family = "steam"
-text = ["gtna.machine.steam_item_vault.tooltip.0", "gtna.machine.steam_item_vault.tooltip.1", "gtna.machine.steam_item_vault.tooltip.2", "gtna.machine.steam_item_vault.tooltip.3", "gtna.machine.steam_item_vault.tooltip.4", "gtna.machine.steam_item_vault.tooltip.5", "gtna.machine.steam_item_vault.tooltip.6", "gtna.machine.steam_item_vault.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:greenhouse"
 tier = "mv"
 family = "bio"
-text = ["gtna.machine.greenhouse.tooltip.0", "gtna.machine.greenhouse.tooltip.1", "gtna.machine.greenhouse.tooltip.2", "gtna.machine.greenhouse.tooltip.3", "gtna.machine.greenhouse.tooltip.4", "gtna.machine.greenhouse.tooltip.5", "gtna.machine.greenhouse.tooltip.6", "gtna.machine.greenhouse.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtceu:central_monitor"
@@ -425,7 +425,7 @@ text = ["gtceu.multiblock.pyrolyse_oven.description", "gtceu.machine.pyrolyse_ov
 item = "gtna:reaction_furnace"
 tier = "mv"
 family = "metal"
-text = ["gtna.machine.reaction_furnace.tooltip.0", "gtna.machine.reaction_furnace.tooltip.1", "gtna.machine.reaction_furnace.tooltip.2", "gtna.machine.reaction_furnace.tooltip.3", "gtna.machine.reaction_furnace.tooltip.4", "gtna.machine.reaction_furnace.tooltip.5", "gtna.machine.reaction_furnace.tooltip.6", "gtna.machine.reaction_furnace.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtceu:mv_bedrock_ore_miner"
@@ -440,82 +440,112 @@ family = "ore"
 text = ["gtceu.machine.mv_fluid_drilling_rig.tooltip"]
 
 [[multiblock]]
+item = "typeomega:ore_processing_plant"
+tier = "mv"
+family = "ore"
+text = ["typeomega.machine.ore_processing_plant.tooltip.humor", "typeomega.machine.ore_processing_plant.tooltip.no", "typeomega.machine.ore_processing_plant.tooltip.no_hatches", "typeomega.machine.ore_processing_plant.tooltip.parallels", "typeomega.machine.ore_processing_plant.tooltip.purpose", "typeomega.machine.ore_processing_plant.tooltip.purpose.water"]
+
+[[multiblock]]
+item = "typeomega:mixing_plus"
+tier = "mv"
+family = "other"
+text = ["typeomega.machine.mixing_plus.tooltip.humor", "typeomega.machine.mixing_plus.tooltip.purpose"]
+
+[[multiblock]]
+item = "typeomega:processing_plus"
+tier = "mv"
+family = "other"
+text = ["typeomega.machine.processing_plus.tooltip.humor", "typeomega.machine.processing_plus.tooltip.purpose"]
+
+[[multiblock]]
+item = "typeomega:separating_plus"
+tier = "mv"
+family = "other"
+text = ["typeomega.machine.separating_plus.tooltip.humor", "typeomega.machine.separating_plus.tooltip.purpose"]
+
+[[multiblock]]
 item = "gtna:component_assembler"
 tier = "mv"
 family = "processing"
-text = ["gtna.machine.component_assembler.tooltip.0", "gtna.machine.component_assembler.tooltip.1", "gtna.machine.component_assembler.tooltip.2", "gtna.machine.component_assembler.tooltip.3", "gtna.machine.component_assembler.tooltip.4", "gtna.machine.component_assembler.tooltip.5", "gtna.machine.component_assembler.tooltip.6", "gtna.machine.component_assembler.tooltip.7", "gtna.machine.component_assembler.tooltip.8", "gtna.machine.component_assembler.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:universal_factory"
 tier = "mv"
 family = "processing"
-text = ["gtna.machine.universal_factory.tooltip.0", "gtna.machine.universal_factory.tooltip.1", "gtna.machine.universal_factory.tooltip.2", "gtna.machine.universal_factory.tooltip.3", "gtna.machine.universal_factory.tooltip.4", "gtna.machine.universal_factory.tooltip.5", "gtna.machine.universal_factory.tooltip.6", "gtna.machine.universal_factory.tooltip.7", "gtna.machine.universal_factory.tooltip.8", "gtna.machine.universal_factory.tooltip.9"]
+text = []
+
+[[multiblock]]
+item = "typeomega:assembling_plus"
+tier = "mv"
+family = "processing"
+text = ["typeomega.machine.assembling_plus.tooltip.humor", "typeomega.machine.assembling_plus.tooltip.purpose"]
 
 [[multiblock]]
 item = "gtna:large_steam_bath"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.large_steam_bath.tooltip.0", "gtna.machine.large_steam_bath.tooltip.1", "gtna.machine.large_steam_bath.tooltip.2", "gtna.machine.large_steam_bath.tooltip.3", "gtna.machine.large_steam_bath.tooltip.4", "gtna.machine.large_steam_bath.tooltip.5", "gtna.machine.large_steam_bath.tooltip.6", "gtna.machine.large_steam_bath.tooltip.7", "gtna.machine.large_steam_bath.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_steam_extruder"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.large_steam_extruder.tooltip.0", "gtna.machine.large_steam_extruder.tooltip.1", "gtna.machine.large_steam_extruder.tooltip.2", "gtna.machine.large_steam_extruder.tooltip.3", "gtna.machine.large_steam_extruder.tooltip.4", "gtna.machine.large_steam_extruder.tooltip.5", "gtna.machine.large_steam_extruder.tooltip.6", "gtna.machine.large_steam_extruder.tooltip.7", "gtna.machine.large_steam_extruder.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_beacon_module_iii"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_beacon_module_iii.tooltip.0", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.1", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.2", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.3", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.4", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.5", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.6", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.7", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.8", "gtna.machine.steam_elevator_beacon_module_iii.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_bee_breeding_module"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_bee_breeding_module.tooltip.0", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.1", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.2", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.3", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.4", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.5", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.6", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.7", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.8", "gtna.machine.steam_elevator_bee_breeding_module.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_entity_crusher_module_ii"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.0", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.1", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.2", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.3", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.4", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.5", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.6", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.7", "gtna.machine.steam_elevator_entity_crusher_module_ii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_flight_module_i"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_flight_module_i.tooltip.0", "gtna.machine.steam_elevator_flight_module_i.tooltip.1", "gtna.machine.steam_elevator_flight_module_i.tooltip.2", "gtna.machine.steam_elevator_flight_module_i.tooltip.3", "gtna.machine.steam_elevator_flight_module_i.tooltip.4", "gtna.machine.steam_elevator_flight_module_i.tooltip.5", "gtna.machine.steam_elevator_flight_module_i.tooltip.6", "gtna.machine.steam_elevator_flight_module_i.tooltip.7", "gtna.machine.steam_elevator_flight_module_i.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_flight_module_ii"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_flight_module_ii.tooltip.0", "gtna.machine.steam_elevator_flight_module_ii.tooltip.1", "gtna.machine.steam_elevator_flight_module_ii.tooltip.2", "gtna.machine.steam_elevator_flight_module_ii.tooltip.3", "gtna.machine.steam_elevator_flight_module_ii.tooltip.4", "gtna.machine.steam_elevator_flight_module_ii.tooltip.5", "gtna.machine.steam_elevator_flight_module_ii.tooltip.6", "gtna.machine.steam_elevator_flight_module_ii.tooltip.7", "gtna.machine.steam_elevator_flight_module_ii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_monster_repellent_module_iii"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.0", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.1", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.2", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.3", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.4", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.5", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.6", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.7", "gtna.machine.steam_elevator_monster_repellent_module_iii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_oil_drill_module_ii"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.0", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.1", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.2", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.3", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.4", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.5", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.6", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.7", "gtna.machine.steam_elevator_oil_drill_module_ii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_weather_module_ii"
 tier = "mv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_weather_module_ii.tooltip.0", "gtna.machine.steam_elevator_weather_module_ii.tooltip.1", "gtna.machine.steam_elevator_weather_module_ii.tooltip.2", "gtna.machine.steam_elevator_weather_module_ii.tooltip.3", "gtna.machine.steam_elevator_weather_module_ii.tooltip.4", "gtna.machine.steam_elevator_weather_module_ii.tooltip.5", "gtna.machine.steam_elevator_weather_module_ii.tooltip.6", "gtna.machine.steam_elevator_weather_module_ii.tooltip.7", "gtna.machine.steam_elevator_weather_module_ii.tooltip.8", "gtna.machine.steam_elevator_weather_module_ii.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:incubator"
 tier = "hv"
 family = "bio"
-text = ["gtna.machine.incubator.tooltip.0", "gtna.machine.incubator.tooltip.1", "gtna.machine.incubator.tooltip.2", "gtna.machine.incubator.tooltip.3", "gtna.machine.incubator.tooltip.4", "gtna.machine.incubator.tooltip.5", "gtna.machine.incubator.tooltip.6", "gtna.machine.incubator.tooltip.7", "gtna.machine.incubator.tooltip.8", "gtna.machine.incubator.tooltip.9", "gtna.machine.incubator.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtceu:cracker"
@@ -533,7 +563,13 @@ text = ["gtceu.multiblock.large_chemical_reactor.description", "gtceu.machine.la
 item = "gtna:evaporation_plant"
 tier = "hv"
 family = "chemistry"
-text = ["gtna.machine.evaporation_plant.tooltip.0", "gtna.machine.evaporation_plant.tooltip.1", "gtna.machine.evaporation_plant.tooltip.2", "gtna.machine.evaporation_plant.tooltip.3", "gtna.machine.evaporation_plant.tooltip.4", "gtna.machine.evaporation_plant.tooltip.5", "gtna.machine.evaporation_plant.tooltip.6", "gtna.machine.evaporation_plant.tooltip.7", "gtna.machine.evaporation_plant.tooltip.8"]
+text = []
+
+[[multiblock]]
+item = "gtna:nexus_flux_matrix"
+tier = "hv"
+family = "data"
+text = []
 
 [[multiblock]]
 item = "gtceu:multi_smelter"
@@ -560,6 +596,12 @@ family = "other"
 text = ["gtceu.machine.cleanroom.tooltip", "gtceu.machine.cleanroom.tooltip.0", "gtceu.machine.cleanroom.tooltip.1", "gtceu.machine.cleanroom.tooltip.2", "gtceu.machine.cleanroom.tooltip.3", "gtceu.machine.cleanroom.tooltip.4", "gtceu.machine.cleanroom.tooltip.5", "gtceu.machine.cleanroom.tooltip.6", "gtceu.machine.cleanroom.tooltip.7"]
 
 [[multiblock]]
+item = "typeomega:national_dispatch_center"
+tier = "hv"
+family = "other"
+text = ["typeomega.machine.national_dispatch_center.tooltip.gate", "typeomega.machine.national_dispatch_center.tooltip.humor", "typeomega.machine.national_dispatch_center.tooltip.purpose", "typeomega.machine.national_dispatch_center.tooltip.recipe", "typeomega.machine.national_dispatch_center.tooltip.transponder"]
+
+[[multiblock]]
 item = "gtceu:steel_large_boiler"
 tier = "hv"
 family = "power"
@@ -575,7 +617,7 @@ text = ["gtceu.multiblock.implosion_compressor.description", "gtceu.machine.impl
 item = "typeomega:rocket_assembler"
 tier = "hv"
 family = "processing"
-text = ["typeomega.machine.rocket_assembler.tooltip.fact.0", "typeomega.machine.rocket_assembler.tooltip.main.0", "typeomega.machine.rocket_assembler.tooltip.main.1", "typeomega.machine.rocket_assembler.tooltip.requirements.0", "typeomega.machine.rocket_assembler.tooltip.requirements.1", "typeomega.machine.rocket_assembler.tooltip.requirements.2"]
+text = ["typeomega.machine.rocket_assembler.tooltip.humor", "typeomega.machine.rocket_assembler.tooltip.pad", "typeomega.machine.rocket_assembler.tooltip.purpose", "typeomega.machine.rocket_assembler.tooltip.tier_1", "typeomega.machine.rocket_assembler.tooltip.tier_2"]
 
 [[multiblock]]
 item = "gtceu:steam_large_turbine"
@@ -587,37 +629,37 @@ text = []
 item = "gtna:steam_elevator_entity_crusher_module_iii"
 tier = "hv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.0", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.1", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.2", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.3", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.4", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.5", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.6", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.7", "gtna.machine.steam_elevator_entity_crusher_module_iii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_flight_module_iii"
 tier = "hv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_flight_module_iii.tooltip.0", "gtna.machine.steam_elevator_flight_module_iii.tooltip.1", "gtna.machine.steam_elevator_flight_module_iii.tooltip.2", "gtna.machine.steam_elevator_flight_module_iii.tooltip.3", "gtna.machine.steam_elevator_flight_module_iii.tooltip.4", "gtna.machine.steam_elevator_flight_module_iii.tooltip.5", "gtna.machine.steam_elevator_flight_module_iii.tooltip.6", "gtna.machine.steam_elevator_flight_module_iii.tooltip.7", "gtna.machine.steam_elevator_flight_module_iii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_oil_drill_module_iii"
 tier = "hv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.0", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.1", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.2", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.3", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.4", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.5", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.6", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.7", "gtna.machine.steam_elevator_oil_drill_module_iii.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_elevator_weather_module_iii"
 tier = "hv"
 family = "steam"
-text = ["gtna.machine.steam_elevator_weather_module_iii.tooltip.0", "gtna.machine.steam_elevator_weather_module_iii.tooltip.1", "gtna.machine.steam_elevator_weather_module_iii.tooltip.2", "gtna.machine.steam_elevator_weather_module_iii.tooltip.3", "gtna.machine.steam_elevator_weather_module_iii.tooltip.4", "gtna.machine.steam_elevator_weather_module_iii.tooltip.5", "gtna.machine.steam_elevator_weather_module_iii.tooltip.6", "gtna.machine.steam_elevator_weather_module_iii.tooltip.7", "gtna.machine.steam_elevator_weather_module_iii.tooltip.8", "gtna.machine.steam_elevator_weather_module_iii.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_lava_maker"
 tier = "hv"
 family = "steam"
-text = ["gtna.machine.steam_lava_maker.tooltip.0", "gtna.machine.steam_lava_maker.tooltip.1", "gtna.machine.steam_lava_maker.tooltip.2", "gtna.machine.steam_lava_maker.tooltip.3", "gtna.machine.steam_lava_maker.tooltip.4", "gtna.machine.steam_lava_maker.tooltip.5", "gtna.machine.steam_lava_maker.tooltip.6", "gtna.machine.steam_lava_maker.tooltip.7", "gtna.machine.steam_lava_maker.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:fishing_ground"
 tier = "ev"
 family = "bio"
-text = ["gtna.machine.fishing_ground.tooltip.0", "gtna.machine.fishing_ground.tooltip.1", "gtna.machine.fishing_ground.tooltip.2", "gtna.machine.fishing_ground.tooltip.3", "gtna.machine.fishing_ground.tooltip.4", "gtna.machine.fishing_ground.tooltip.5", "gtna.machine.fishing_ground.tooltip.6", "gtna.machine.fishing_ground.tooltip.7", "gtna.machine.fishing_ground.tooltip.8", "gtna.machine.fishing_ground.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtceu:distillation_tower"
@@ -629,7 +671,7 @@ text = ["gtceu.multiblock.distillation_tower.description", "gtceu.machine.distil
 item = "gtna:desulfurizer"
 tier = "ev"
 family = "chemistry"
-text = ["gtna.machine.desulfurizer.tooltip.0", "gtna.machine.desulfurizer.tooltip.1", "gtna.machine.desulfurizer.tooltip.2", "gtna.machine.desulfurizer.tooltip.3", "gtna.machine.desulfurizer.tooltip.4", "gtna.machine.desulfurizer.tooltip.5", "gtna.machine.desulfurizer.tooltip.6", "gtna.machine.desulfurizer.tooltip.7", "gtna.machine.desulfurizer.tooltip.8", "gtna.machine.desulfurizer.tooltip.9", "gtna.machine.desulfurizer.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtceu:alloy_blast_smelter"
@@ -662,16 +704,28 @@ family = "ore"
 text = []
 
 [[multiblock]]
-item = "typeomega:large_fragment_collector"
-tier = "ev"
-family = "ore"
-text = ["typeomega.machine.large_fragment_collector.tooltip.main.0", "typeomega.machine.large_fragment_collector.tooltip.main.1"]
-
-[[multiblock]]
 item = "gtna:void_fluid_drilling_rig"
 tier = "ev"
 family = "ore"
-text = ["gtna.machine.void_fluid_drilling_rig.tooltip.0", "gtna.machine.void_fluid_drilling_rig.tooltip.1", "gtna.machine.void_fluid_drilling_rig.tooltip.2", "gtna.machine.void_fluid_drilling_rig.tooltip.3", "gtna.machine.void_fluid_drilling_rig.tooltip.4", "gtna.machine.void_fluid_drilling_rig.tooltip.5", "gtna.machine.void_fluid_drilling_rig.tooltip.6", "gtna.machine.void_fluid_drilling_rig.tooltip.7", "gtna.machine.void_fluid_drilling_rig.tooltip.8", "gtna.machine.void_fluid_drilling_rig.tooltip.9", "gtna.machine.void_fluid_drilling_rig.tooltip.10"]
+text = []
+
+[[multiblock]]
+item = "typeomega:cosmodrome"
+tier = "ev"
+family = "other"
+text = ["typeomega.machine.cosmodrome.tooltip.humor", "typeomega.machine.cosmodrome.tooltip.link", "typeomega.machine.cosmodrome.tooltip.no_survey", "typeomega.machine.cosmodrome.tooltip.purpose"]
+
+[[multiblock]]
+item = "typeomega:large_fragment_collector"
+tier = "ev"
+family = "other"
+text = ["typeomega.machine.large_fragment_collector.tooltip.energy", "typeomega.machine.large_fragment_collector.tooltip.humor", "typeomega.machine.large_fragment_collector.tooltip.keep", "typeomega.machine.large_fragment_collector.tooltip.parallel", "typeomega.machine.large_fragment_collector.tooltip.purpose"]
+
+[[multiblock]]
+item = "typeomega:tokamak_hv"
+tier = "ev"
+family = "other"
+text = ["typeomega.machine.tokamak_hv.tooltip.closes", "typeomega.machine.tokamak_hv.tooltip.coolant", "typeomega.machine.tokamak_hv.tooltip.cools", "typeomega.machine.tokamak_hv.tooltip.cycle", "typeomega.machine.tokamak_hv.tooltip.dhe3", "typeomega.machine.tokamak_hv.tooltip.dt", "typeomega.machine.tokamak_hv.tooltip.dynamos", "typeomega.machine.tokamak_hv.tooltip.humor", "typeomega.machine.tokamak_hv.tooltip.no", "typeomega.machine.tokamak_hv.tooltip.no_overclock", "typeomega.machine.tokamak_hv.tooltip.start"]
 
 [[multiblock]]
 item = "gtceu:gas_large_turbine"
@@ -695,13 +749,13 @@ text = []
 item = "gtna:compact_hyper_pressure_reactor"
 tier = "ev"
 family = "processing"
-text = ["gtna.machine.compact_hyper_pressure_reactor.tooltip.0", "gtna.machine.compact_hyper_pressure_reactor.tooltip.1", "gtna.machine.compact_hyper_pressure_reactor.tooltip.2", "gtna.machine.compact_hyper_pressure_reactor.tooltip.3", "gtna.machine.compact_hyper_pressure_reactor.tooltip.4", "gtna.machine.compact_hyper_pressure_reactor.tooltip.5", "gtna.machine.compact_hyper_pressure_reactor.tooltip.6", "gtna.machine.compact_hyper_pressure_reactor.tooltip.7", "gtna.machine.compact_hyper_pressure_reactor.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:steam_mega_compressor"
 tier = "ev"
 family = "steam"
-text = ["gtna.machine.steam_mega_compressor.tooltip.0", "gtna.machine.steam_mega_compressor.tooltip.1", "gtna.machine.steam_mega_compressor.tooltip.2", "gtna.machine.steam_mega_compressor.tooltip.3", "gtna.machine.steam_mega_compressor.tooltip.4", "gtna.machine.steam_mega_compressor.tooltip.5", "gtna.machine.steam_mega_compressor.tooltip.6", "gtna.machine.steam_mega_compressor.tooltip.7", "gtna.machine.steam_mega_compressor.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtceu:large_autoclave"
@@ -755,25 +809,25 @@ text = []
 item = "gtna:blaze_blast_furnace"
 tier = "iv"
 family = "metal"
-text = ["gtna.machine.blaze_blast_furnace.tooltip.0", "gtna.machine.blaze_blast_furnace.tooltip.1", "gtna.machine.blaze_blast_furnace.tooltip.2", "gtna.machine.blaze_blast_furnace.tooltip.3", "gtna.machine.blaze_blast_furnace.tooltip.4", "gtna.machine.blaze_blast_furnace.tooltip.5", "gtna.machine.blaze_blast_furnace.tooltip.6", "gtna.machine.blaze_blast_furnace.tooltip.7", "gtna.machine.blaze_blast_furnace.tooltip.8", "gtna.machine.blaze_blast_furnace.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:cold_ice_freezer"
 tier = "iv"
 family = "metal"
-text = ["gtna.machine.cold_ice_freezer.tooltip.0", "gtna.machine.cold_ice_freezer.tooltip.1", "gtna.machine.cold_ice_freezer.tooltip.2", "gtna.machine.cold_ice_freezer.tooltip.3", "gtna.machine.cold_ice_freezer.tooltip.4", "gtna.machine.cold_ice_freezer.tooltip.5", "gtna.machine.cold_ice_freezer.tooltip.6", "gtna.machine.cold_ice_freezer.tooltip.7", "gtna.machine.cold_ice_freezer.tooltip.8", "gtna.machine.cold_ice_freezer.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_pyrolyse_oven"
 tier = "iv"
 family = "metal"
-text = ["gtna.machine.large_pyrolyse_oven.tooltip.0", "gtna.machine.large_pyrolyse_oven.tooltip.1", "gtna.machine.large_pyrolyse_oven.tooltip.2", "gtna.machine.large_pyrolyse_oven.tooltip.3", "gtna.machine.large_pyrolyse_oven.tooltip.4", "gtna.machine.large_pyrolyse_oven.tooltip.5", "gtna.machine.large_pyrolyse_oven.tooltip.6", "gtna.machine.large_pyrolyse_oven.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:vacuum_drying_furnace"
 tier = "iv"
 family = "metal"
-text = ["gtna.machine.vacuum_drying_furnace.tooltip.0", "gtna.machine.vacuum_drying_furnace.tooltip.1", "gtna.machine.vacuum_drying_furnace.tooltip.2", "gtna.machine.vacuum_drying_furnace.tooltip.3", "gtna.machine.vacuum_drying_furnace.tooltip.4", "gtna.machine.vacuum_drying_furnace.tooltip.5", "gtna.machine.vacuum_drying_furnace.tooltip.6", "gtna.machine.vacuum_drying_furnace.tooltip.7", "gtna.machine.vacuum_drying_furnace.tooltip.8", "gtna.machine.vacuum_drying_furnace.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtceu:iv_large_miner"
@@ -797,13 +851,13 @@ text = []
 item = "gtna:integrated_ore_processor"
 tier = "iv"
 family = "ore"
-text = ["gtna.machine.integrated_ore_processor.tooltip.0", "gtna.machine.integrated_ore_processor.tooltip.1", "gtna.machine.integrated_ore_processor.tooltip.2", "gtna.machine.integrated_ore_processor.tooltip.3", "gtna.machine.integrated_ore_processor.tooltip.4", "gtna.machine.integrated_ore_processor.tooltip.5", "gtna.machine.integrated_ore_processor.tooltip.6", "gtna.machine.integrated_ore_processor.tooltip.7", "gtna.machine.integrated_ore_processor.tooltip.8", "gtna.machine.integrated_ore_processor.tooltip.9", "gtna.machine.integrated_ore_processor.tooltip.10", "gtna.machine.integrated_ore_processor.tooltip.11", "gtna.machine.integrated_ore_processor.tooltip.12", "gtna.machine.integrated_ore_processor.tooltip.13", "gtna.machine.integrated_ore_processor.tooltip.14"]
+text = []
 
 [[multiblock]]
 item = "gtna:nexus_me_hypercore"
 tier = "iv"
 family = "ore"
-text = ["gtna.machine.nexus_me_hypercore.tooltip.0", "gtna.machine.nexus_me_hypercore.tooltip.1", "gtna.machine.nexus_me_hypercore.tooltip.2", "gtna.machine.nexus_me_hypercore.tooltip.3", "gtna.machine.nexus_me_hypercore.tooltip.4", "gtna.machine.nexus_me_hypercore.tooltip.5", "gtna.machine.nexus_me_hypercore.tooltip.6", "gtna.machine.nexus_me_hypercore.tooltip.7", "gtna.machine.nexus_me_hypercore.tooltip.8", "gtna.machine.nexus_me_hypercore.tooltip.9", "gtna.machine.nexus_me_hypercore.tooltip.10", "gtna.machine.nexus_me_hypercore.tooltip.11"]
+text = []
 
 [[multiblock]]
 item = "gtceu:large_combustion_engine"
@@ -821,7 +875,7 @@ text = []
 item = "gtna:rocket_large_turbine"
 tier = "iv"
 family = "power"
-text = ["gtna.machine.rocket_large_turbine.tooltip.0", "gtna.machine.rocket_large_turbine.tooltip.1", "gtna.machine.rocket_large_turbine.tooltip.2", "gtna.machine.rocket_large_turbine.tooltip.3", "gtna.machine.rocket_large_turbine.tooltip.4", "gtna.machine.rocket_large_turbine.tooltip.5", "gtna.machine.rocket_large_turbine.tooltip.6", "gtna.machine.rocket_large_turbine.tooltip.7", "gtna.machine.rocket_large_turbine.tooltip.8", "gtna.machine.rocket_large_turbine.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtceu:assembly_line"
@@ -881,19 +935,19 @@ text = []
 item = "gtna:dimensionally_transcendent_steam_boiler"
 tier = "iv"
 family = "steam"
-text = ["gtna.machine.dimensionally_transcendent_steam_boiler.tooltip.0", "gtna.machine.dimensionally_transcendent_steam_boiler.tooltip.1", "gtna.machine.dimensionally_transcendent_steam_boiler.tooltip.2", "gtna.machine.dimensionally_transcendent_steam_boiler.tooltip.3", "gtna.machine.dimensionally_transcendent_steam_boiler.tooltip.4", "gtna.machine.dimensionally_transcendent_steam_boiler.tooltip.5", "gtna.machine.dimensionally_transcendent_steam_boiler.tooltip.6"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_greenhouse"
 tier = "luv"
 family = "bio"
-text = ["gtna.machine.large_greenhouse.tooltip.0", "gtna.machine.large_greenhouse.tooltip.1", "gtna.machine.large_greenhouse.tooltip.2", "gtna.machine.large_greenhouse.tooltip.3", "gtna.machine.large_greenhouse.tooltip.4", "gtna.machine.large_greenhouse.tooltip.5", "gtna.machine.large_greenhouse.tooltip.6", "gtna.machine.large_greenhouse.tooltip.7", "gtna.machine.large_greenhouse.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:chemical_plant"
 tier = "luv"
 family = "chemistry"
-text = ["gtna.machine.chemical_plant.tooltip.0", "gtna.machine.chemical_plant.tooltip.1", "gtna.machine.chemical_plant.tooltip.2", "gtna.machine.chemical_plant.tooltip.3", "gtna.machine.chemical_plant.tooltip.4", "gtna.machine.chemical_plant.tooltip.5", "gtna.machine.chemical_plant.tooltip.6", "gtna.machine.chemical_plant.tooltip.7", "gtna.machine.chemical_plant.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtceu:data_bank"
@@ -911,13 +965,13 @@ text = []
 item = "gtna:industrial_flotation_cell"
 tier = "luv"
 family = "ore"
-text = ["gtna.machine.industrial_flotation_cell.tooltip.0", "gtna.machine.industrial_flotation_cell.tooltip.1", "gtna.machine.industrial_flotation_cell.tooltip.2", "gtna.machine.industrial_flotation_cell.tooltip.3", "gtna.machine.industrial_flotation_cell.tooltip.4", "gtna.machine.industrial_flotation_cell.tooltip.5", "gtna.machine.industrial_flotation_cell.tooltip.6", "gtna.machine.industrial_flotation_cell.tooltip.7", "gtna.machine.industrial_flotation_cell.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:isa_mill"
 tier = "luv"
 family = "ore"
-text = ["gtna.machine.isa_mill.tooltip.0", "gtna.machine.isa_mill.tooltip.1", "gtna.machine.isa_mill.tooltip.2", "gtna.machine.isa_mill.tooltip.3", "gtna.machine.isa_mill.tooltip.4", "gtna.machine.isa_mill.tooltip.5", "gtna.machine.isa_mill.tooltip.6", "gtna.machine.isa_mill.tooltip.7", "gtna.machine.isa_mill.tooltip.8", "gtna.machine.isa_mill.tooltip.9", "gtna.machine.isa_mill.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtceu:active_transformer"
@@ -947,13 +1001,13 @@ text = []
 item = "gtna:advanced_fusion_reactor"
 tier = "luv"
 family = "power"
-text = ["gtna.machine.advanced_fusion_reactor.tooltip.0", "gtna.machine.advanced_fusion_reactor.tooltip.1", "gtna.machine.advanced_fusion_reactor.tooltip.2", "gtna.machine.advanced_fusion_reactor.tooltip.3", "gtna.machine.advanced_fusion_reactor.tooltip.4", "gtna.machine.advanced_fusion_reactor.tooltip.5", "gtna.machine.advanced_fusion_reactor.tooltip.6", "gtna.machine.advanced_fusion_reactor.tooltip.7", "gtna.machine.advanced_fusion_reactor.tooltip.8", "gtna.machine.advanced_fusion_reactor.tooltip.9", "gtna.machine.advanced_fusion_reactor.tooltip.10", "gtna.machine.advanced_fusion_reactor.tooltip.11", "gtna.machine.advanced_fusion_reactor.tooltip.12"]
+text = []
 
 [[multiblock]]
 item = "gtna:fuel_cell_generator"
 tier = "luv"
 family = "power"
-text = ["gtna.machine.fuel_cell_generator.tooltip.0", "gtna.machine.fuel_cell_generator.tooltip.1", "gtna.machine.fuel_cell_generator.tooltip.2", "gtna.machine.fuel_cell_generator.tooltip.3", "gtna.machine.fuel_cell_generator.tooltip.4", "gtna.machine.fuel_cell_generator.tooltip.5", "gtna.machine.fuel_cell_generator.tooltip.6", "gtna.machine.fuel_cell_generator.tooltip.7", "gtna.machine.fuel_cell_generator.tooltip.8", "gtna.machine.fuel_cell_generator.tooltip.9", "gtna.machine.fuel_cell_generator.tooltip.10", "gtna.machine.fuel_cell_generator.tooltip.11", "gtna.machine.fuel_cell_generator.tooltip.12", "gtna.machine.fuel_cell_generator.tooltip.13", "gtna.machine.fuel_cell_generator.tooltip.14", "gtna.machine.fuel_cell_generator.tooltip.15"]
+text = []
 
 [[multiblock]]
 item = "gtceu:power_substation"
@@ -965,19 +1019,19 @@ text = ["gtceu.machine.power_substation.tooltip.0", "gtceu.machine.power_substat
 item = "gtna:supercritical_steam_turbine"
 tier = "luv"
 family = "steam"
-text = ["gtna.machine.supercritical_steam_turbine.tooltip.0", "gtna.machine.supercritical_steam_turbine.tooltip.1", "gtna.machine.supercritical_steam_turbine.tooltip.2", "gtna.machine.supercritical_steam_turbine.tooltip.3", "gtna.machine.supercritical_steam_turbine.tooltip.4", "gtna.machine.supercritical_steam_turbine.tooltip.5", "gtna.machine.supercritical_steam_turbine.tooltip.6", "gtna.machine.supercritical_steam_turbine.tooltip.7", "gtna.machine.supercritical_steam_turbine.tooltip.8", "gtna.machine.supercritical_steam_turbine.tooltip.9", "gtna.machine.supercritical_steam_turbine.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:void_miner_steam_gate_aged"
 tier = "luv"
 family = "steam"
-text = ["gtna.machine.void_miner_steam_gate_aged.tooltip.0", "gtna.machine.void_miner_steam_gate_aged.tooltip.1", "gtna.machine.void_miner_steam_gate_aged.tooltip.2", "gtna.machine.void_miner_steam_gate_aged.tooltip.3", "gtna.machine.void_miner_steam_gate_aged.tooltip.4", "gtna.machine.void_miner_steam_gate_aged.tooltip.5", "gtna.machine.void_miner_steam_gate_aged.tooltip.6", "gtna.machine.void_miner_steam_gate_aged.tooltip.7", "gtna.machine.void_miner_steam_gate_aged.tooltip.8", "gtna.machine.void_miner_steam_gate_aged.tooltip.9", "gtna.machine.void_miner_steam_gate_aged.tooltip.10", "gtna.machine.void_miner_steam_gate_aged.tooltip.11", "gtna.machine.void_miner_steam_gate_aged.tooltip.12"]
+text = []
 
 [[multiblock]]
 item = "gtna:large_incubator"
 tier = "zpm"
 family = "bio"
-text = ["gtna.machine.large_incubator.tooltip.0", "gtna.machine.large_incubator.tooltip.1", "gtna.machine.large_incubator.tooltip.2", "gtna.machine.large_incubator.tooltip.3", "gtna.machine.large_incubator.tooltip.4", "gtna.machine.large_incubator.tooltip.5", "gtna.machine.large_incubator.tooltip.6", "gtna.machine.large_incubator.tooltip.7", "gtna.machine.large_incubator.tooltip.8", "gtna.machine.large_incubator.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtceu:high_performance_computation_array"
@@ -989,7 +1043,7 @@ text = ["gtceu.machine.high_performance_computation_array.tooltip.0", "gtceu.mac
 item = "gtna:me_storage"
 tier = "zpm"
 family = "data"
-text = ["gtna.machine.me_storage.tooltip.0", "gtna.machine.me_storage.tooltip.1", "gtna.machine.me_storage.tooltip.2", "gtna.machine.me_storage.tooltip.3", "gtna.machine.me_storage.tooltip.4", "gtna.machine.me_storage.tooltip.5", "gtna.machine.me_storage.tooltip.6", "gtna.machine.me_storage.tooltip.7", "gtna.machine.me_storage.tooltip.8", "gtna.machine.me_storage.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtceu:mega_blast_furnace"
@@ -1013,13 +1067,13 @@ text = ["gtceu.multiblock.research_station.description", "gtceu.machine.research
 item = "gtna:mega_alloy_blast_smelter"
 tier = "zpm"
 family = "metal"
-text = ["gtna.machine.mega_alloy_blast_smelter.tooltip.0", "gtna.machine.mega_alloy_blast_smelter.tooltip.1", "gtna.machine.mega_alloy_blast_smelter.tooltip.2", "gtna.machine.mega_alloy_blast_smelter.tooltip.3", "gtna.machine.mega_alloy_blast_smelter.tooltip.4", "gtna.machine.mega_alloy_blast_smelter.tooltip.5", "gtna.machine.mega_alloy_blast_smelter.tooltip.6", "gtna.machine.mega_alloy_blast_smelter.tooltip.7", "gtna.machine.mega_alloy_blast_smelter.tooltip.8", "gtna.machine.mega_alloy_blast_smelter.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:nexus_molecular_forge"
 tier = "zpm"
 family = "metal"
-text = ["gtna.machine.nexus_molecular_forge.tooltip.0", "gtna.machine.nexus_molecular_forge.tooltip.1", "gtna.machine.nexus_molecular_forge.tooltip.2", "gtna.machine.nexus_molecular_forge.tooltip.3", "gtna.machine.nexus_molecular_forge.tooltip.4", "gtna.machine.nexus_molecular_forge.tooltip.5", "gtna.machine.nexus_molecular_forge.tooltip.6", "gtna.machine.nexus_molecular_forge.tooltip.7", "gtna.machine.nexus_molecular_forge.tooltip.8", "gtna.machine.nexus_molecular_forge.tooltip.9", "gtna.machine.nexus_molecular_forge.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtceu:zpm_fusion_reactor"
@@ -1031,7 +1085,7 @@ text = ["gtceu.multiblock.zpm_fusion_reactor.description"]
 item = "gtna:large_cracker"
 tier = "uv"
 family = "chemistry"
-text = ["gtna.machine.large_cracker.tooltip.0", "gtna.machine.large_cracker.tooltip.1", "gtna.machine.large_cracker.tooltip.2", "gtna.machine.large_cracker.tooltip.3", "gtna.machine.large_cracker.tooltip.4", "gtna.machine.large_cracker.tooltip.5", "gtna.machine.large_cracker.tooltip.6", "gtna.machine.large_cracker.tooltip.7", "gtna.machine.large_cracker.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtceu:network_switch"
@@ -1049,19 +1103,19 @@ text = []
 item = "gtna:analysis_and_research_center"
 tier = "uv"
 family = "metal"
-text = ["gtna.machine.analysis_and_research_center.tooltip.0", "gtna.machine.analysis_and_research_center.tooltip.1", "gtna.machine.analysis_and_research_center.tooltip.2", "gtna.machine.analysis_and_research_center.tooltip.3", "gtna.machine.analysis_and_research_center.tooltip.4", "gtna.machine.analysis_and_research_center.tooltip.5", "gtna.machine.analysis_and_research_center.tooltip.6", "gtna.machine.analysis_and_research_center.tooltip.7", "gtna.machine.analysis_and_research_center.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:nano_forge"
 tier = "uv"
 family = "metal"
-text = ["gtna.machine.nano_forge.tooltip.0", "gtna.machine.nano_forge.tooltip.1", "gtna.machine.nano_forge.tooltip.2", "gtna.machine.nano_forge.tooltip.3", "gtna.machine.nano_forge.tooltip.4", "gtna.machine.nano_forge.tooltip.5", "gtna.machine.nano_forge.tooltip.6", "gtna.machine.nano_forge.tooltip.7", "gtna.machine.nano_forge.tooltip.8", "gtna.machine.nano_forge.tooltip.9", "gtna.machine.nano_forge.tooltip.10", "gtna.machine.nano_forge.tooltip.11"]
+text = []
 
 [[multiblock]]
 item = "gtna:infinity_fluid_drilling_rig"
 tier = "uv"
 family = "ore"
-text = ["gtna.machine.infinity_fluid_drilling_rig.tooltip.0", "gtna.machine.infinity_fluid_drilling_rig.tooltip.1", "gtna.machine.infinity_fluid_drilling_rig.tooltip.2", "gtna.machine.infinity_fluid_drilling_rig.tooltip.3", "gtna.machine.infinity_fluid_drilling_rig.tooltip.4", "gtna.machine.infinity_fluid_drilling_rig.tooltip.5", "gtna.machine.infinity_fluid_drilling_rig.tooltip.6", "gtna.machine.infinity_fluid_drilling_rig.tooltip.7", "gtna.machine.infinity_fluid_drilling_rig.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtceu:uv_fusion_reactor"
@@ -1073,478 +1127,394 @@ text = ["gtceu.multiblock.uv_fusion_reactor.description"]
 item = "gtna:cracker_hub"
 tier = "uhv"
 family = "chemistry"
-text = ["gtna.machine.cracker_hub.tooltip.0", "gtna.machine.cracker_hub.tooltip.1", "gtna.machine.cracker_hub.tooltip.2", "gtna.machine.cracker_hub.tooltip.3", "gtna.machine.cracker_hub.tooltip.4", "gtna.machine.cracker_hub.tooltip.5", "gtna.machine.cracker_hub.tooltip.6", "gtna.machine.cracker_hub.tooltip.7", "gtna.machine.cracker_hub.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:giant_electrochemical_workstation"
 tier = "uhv"
 family = "chemistry"
-text = ["gtna.machine.giant_electrochemical_workstation.tooltip.0", "gtna.machine.giant_electrochemical_workstation.tooltip.1", "gtna.machine.giant_electrochemical_workstation.tooltip.2", "gtna.machine.giant_electrochemical_workstation.tooltip.3", "gtna.machine.giant_electrochemical_workstation.tooltip.4", "gtna.machine.giant_electrochemical_workstation.tooltip.5", "gtna.machine.giant_electrochemical_workstation.tooltip.6", "gtna.machine.giant_electrochemical_workstation.tooltip.7", "gtna.machine.giant_electrochemical_workstation.tooltip.8", "gtna.machine.giant_electrochemical_workstation.tooltip.9", "gtna.machine.giant_electrochemical_workstation.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:integrated_vapor_deposition_system"
 tier = "uhv"
 family = "chemistry"
-text = ["gtna.machine.integrated_vapor_deposition_system.tooltip.0", "gtna.machine.integrated_vapor_deposition_system.tooltip.1", "gtna.machine.integrated_vapor_deposition_system.tooltip.2", "gtna.machine.integrated_vapor_deposition_system.tooltip.3", "gtna.machine.integrated_vapor_deposition_system.tooltip.4", "gtna.machine.integrated_vapor_deposition_system.tooltip.5", "gtna.machine.integrated_vapor_deposition_system.tooltip.6", "gtna.machine.integrated_vapor_deposition_system.tooltip.7", "gtna.machine.integrated_vapor_deposition_system.tooltip.8", "gtna.machine.integrated_vapor_deposition_system.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:mega_brewer"
 tier = "uhv"
 family = "chemistry"
-text = ["gtna.machine.mega_brewer.tooltip.0", "gtna.machine.mega_brewer.tooltip.1", "gtna.machine.mega_brewer.tooltip.2", "gtna.machine.mega_brewer.tooltip.3", "gtna.machine.mega_brewer.tooltip.4", "gtna.machine.mega_brewer.tooltip.5", "gtna.machine.mega_brewer.tooltip.6", "gtna.machine.mega_brewer.tooltip.7", "gtna.machine.mega_brewer.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:mega_distillery"
 tier = "uhv"
 family = "chemistry"
-text = ["gtna.machine.mega_distillery.tooltip.0", "gtna.machine.mega_distillery.tooltip.1", "gtna.machine.mega_distillery.tooltip.2", "gtna.machine.mega_distillery.tooltip.3", "gtna.machine.mega_distillery.tooltip.4", "gtna.machine.mega_distillery.tooltip.5", "gtna.machine.mega_distillery.tooltip.6", "gtna.machine.mega_distillery.tooltip.7", "gtna.machine.mega_distillery.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:rare_earth_centrifugal"
 tier = "uhv"
 family = "chemistry"
-text = ["gtna.machine.rare_earth_centrifugal.tooltip.0", "gtna.machine.rare_earth_centrifugal.tooltip.1", "gtna.machine.rare_earth_centrifugal.tooltip.2", "gtna.machine.rare_earth_centrifugal.tooltip.3", "gtna.machine.rare_earth_centrifugal.tooltip.4", "gtna.machine.rare_earth_centrifugal.tooltip.5", "gtna.machine.rare_earth_centrifugal.tooltip.6", "gtna.machine.rare_earth_centrifugal.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:space_elevator"
 tier = "uhv"
 family = "chemistry"
-text = ["gtna.machine.space_elevator.tooltip.0", "gtna.machine.space_elevator.tooltip.1", "gtna.machine.space_elevator.tooltip.2", "gtna.machine.space_elevator.tooltip.3", "gtna.machine.space_elevator.tooltip.4", "gtna.machine.space_elevator.tooltip.5", "gtna.machine.space_elevator.tooltip.6", "gtna.machine.space_elevator.tooltip.7", "gtna.machine.space_elevator.tooltip.8", "gtna.machine.space_elevator.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:bec_storage"
 tier = "uhv"
 family = "data"
-text = ["gtna.machine.bec_storage.tooltip.0", "gtna.machine.bec_storage.tooltip.1", "gtna.machine.bec_storage.tooltip.2", "gtna.machine.bec_storage.tooltip.3", "gtna.machine.bec_storage.tooltip.4", "gtna.machine.bec_storage.tooltip.5", "gtna.machine.bec_storage.tooltip.6", "gtna.machine.bec_storage.tooltip.7", "gtna.machine.bec_storage.tooltip.8", "gtna.machine.bec_storage.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:data_center"
 tier = "uhv"
 family = "data"
-text = ["gtna.machine.data_center.tooltip.0", "gtna.machine.data_center.tooltip.1", "gtna.machine.data_center.tooltip.2", "gtna.machine.data_center.tooltip.3", "gtna.machine.data_center.tooltip.4", "gtna.machine.data_center.tooltip.5", "gtna.machine.data_center.tooltip.6", "gtna.machine.data_center.tooltip.7", "gtna.machine.data_center.tooltip.8", "gtna.machine.data_center.tooltip.9", "gtna.machine.data_center.tooltip.10", "gtna.machine.data_center.tooltip.11"]
+text = []
 
 [[multiblock]]
 item = "gtna:compound_extreme_cooling_unit"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.compound_extreme_cooling_unit.tooltip.0", "gtna.machine.compound_extreme_cooling_unit.tooltip.1", "gtna.machine.compound_extreme_cooling_unit.tooltip.2", "gtna.machine.compound_extreme_cooling_unit.tooltip.3", "gtna.machine.compound_extreme_cooling_unit.tooltip.4", "gtna.machine.compound_extreme_cooling_unit.tooltip.5", "gtna.machine.compound_extreme_cooling_unit.tooltip.6", "gtna.machine.compound_extreme_cooling_unit.tooltip.7", "gtna.machine.compound_extreme_cooling_unit.tooltip.8", "gtna.machine.compound_extreme_cooling_unit.tooltip.9", "gtna.machine.compound_extreme_cooling_unit.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:forge_of_gods"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.forge_of_gods.tooltip.0", "gtna.machine.forge_of_gods.tooltip.1", "gtna.machine.forge_of_gods.tooltip.2", "gtna.machine.forge_of_gods.tooltip.3", "gtna.machine.forge_of_gods.tooltip.4", "gtna.machine.forge_of_gods.tooltip.5", "gtna.machine.forge_of_gods.tooltip.6", "gtna.machine.forge_of_gods.tooltip.7", "gtna.machine.forge_of_gods.tooltip.8", "gtna.machine.forge_of_gods.tooltip.9", "gtna.machine.forge_of_gods.tooltip.10", "gtna.machine.forge_of_gods.tooltip.11"]
+text = []
 
 [[multiblock]]
 item = "gtna:giant_sintering_array"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.giant_sintering_array.tooltip.0", "gtna.machine.giant_sintering_array.tooltip.1", "gtna.machine.giant_sintering_array.tooltip.2", "gtna.machine.giant_sintering_array.tooltip.3", "gtna.machine.giant_sintering_array.tooltip.4", "gtna.machine.giant_sintering_array.tooltip.5", "gtna.machine.giant_sintering_array.tooltip.6", "gtna.machine.giant_sintering_array.tooltip.7", "gtna.machine.giant_sintering_array.tooltip.8", "gtna.machine.giant_sintering_array.tooltip.9", "gtna.machine.giant_sintering_array.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:godforge_exotic_module"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.godforge_exotic_module.tooltip.0", "gtna.machine.godforge_exotic_module.tooltip.1", "gtna.machine.godforge_exotic_module.tooltip.2", "gtna.machine.godforge_exotic_module.tooltip.3", "gtna.machine.godforge_exotic_module.tooltip.4", "gtna.machine.godforge_exotic_module.tooltip.5", "gtna.machine.godforge_exotic_module.tooltip.6", "gtna.machine.godforge_exotic_module.tooltip.7", "gtna.machine.godforge_exotic_module.tooltip.8", "gtna.machine.godforge_exotic_module.tooltip.9", "gtna.machine.godforge_exotic_module.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:godforge_molten_module"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.godforge_molten_module.tooltip.0", "gtna.machine.godforge_molten_module.tooltip.1", "gtna.machine.godforge_molten_module.tooltip.2", "gtna.machine.godforge_molten_module.tooltip.3", "gtna.machine.godforge_molten_module.tooltip.4", "gtna.machine.godforge_molten_module.tooltip.5", "gtna.machine.godforge_molten_module.tooltip.6", "gtna.machine.godforge_molten_module.tooltip.7", "gtna.machine.godforge_molten_module.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:godforge_smelting_module"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.godforge_smelting_module.tooltip.0", "gtna.machine.godforge_smelting_module.tooltip.1", "gtna.machine.godforge_smelting_module.tooltip.2", "gtna.machine.godforge_smelting_module.tooltip.3", "gtna.machine.godforge_smelting_module.tooltip.4", "gtna.machine.godforge_smelting_module.tooltip.5", "gtna.machine.godforge_smelting_module.tooltip.6", "gtna.machine.godforge_smelting_module.tooltip.7", "gtna.machine.godforge_smelting_module.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:magnetic_energy_reaction_furnace"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.magnetic_energy_reaction_furnace.tooltip.0", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.1", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.2", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.3", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.4", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.5", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.6", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.7", "gtna.machine.magnetic_energy_reaction_furnace.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:mega_vacuum_drying_furnace"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.mega_vacuum_drying_furnace.tooltip.0", "gtna.machine.mega_vacuum_drying_furnace.tooltip.1", "gtna.machine.mega_vacuum_drying_furnace.tooltip.2", "gtna.machine.mega_vacuum_drying_furnace.tooltip.3", "gtna.machine.mega_vacuum_drying_furnace.tooltip.4", "gtna.machine.mega_vacuum_drying_furnace.tooltip.5", "gtna.machine.mega_vacuum_drying_furnace.tooltip.6", "gtna.machine.mega_vacuum_drying_furnace.tooltip.7", "gtna.machine.mega_vacuum_drying_furnace.tooltip.8", "gtna.machine.mega_vacuum_drying_furnace.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:star_ultimate_material_forge_factory"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.star_ultimate_material_forge_factory.tooltip.0", "gtna.machine.star_ultimate_material_forge_factory.tooltip.1", "gtna.machine.star_ultimate_material_forge_factory.tooltip.2", "gtna.machine.star_ultimate_material_forge_factory.tooltip.3", "gtna.machine.star_ultimate_material_forge_factory.tooltip.4", "gtna.machine.star_ultimate_material_forge_factory.tooltip.5", "gtna.machine.star_ultimate_material_forge_factory.tooltip.6", "gtna.machine.star_ultimate_material_forge_factory.tooltip.7", "gtna.machine.star_ultimate_material_forge_factory.tooltip.8", "gtna.machine.star_ultimate_material_forge_factory.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:super_blast_smelter"
 tier = "uhv"
 family = "metal"
-text = ["gtna.machine.super_blast_smelter.tooltip.0", "gtna.machine.super_blast_smelter.tooltip.1", "gtna.machine.super_blast_smelter.tooltip.2", "gtna.machine.super_blast_smelter.tooltip.3", "gtna.machine.super_blast_smelter.tooltip.4", "gtna.machine.super_blast_smelter.tooltip.5", "gtna.machine.super_blast_smelter.tooltip.6", "gtna.machine.super_blast_smelter.tooltip.7", "gtna.machine.super_blast_smelter.tooltip.8", "gtna.machine.super_blast_smelter.tooltip.9", "gtna.machine.super_blast_smelter.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:advanced_integrated_ore_processor"
 tier = "uhv"
 family = "ore"
-text = ["gtna.machine.advanced_integrated_ore_processor.tooltip.0", "gtna.machine.advanced_integrated_ore_processor.tooltip.1", "gtna.machine.advanced_integrated_ore_processor.tooltip.2", "gtna.machine.advanced_integrated_ore_processor.tooltip.3", "gtna.machine.advanced_integrated_ore_processor.tooltip.4", "gtna.machine.advanced_integrated_ore_processor.tooltip.5", "gtna.machine.advanced_integrated_ore_processor.tooltip.6", "gtna.machine.advanced_integrated_ore_processor.tooltip.7", "gtna.machine.advanced_integrated_ore_processor.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:giant_flotation_tank"
 tier = "uhv"
 family = "ore"
-text = ["gtna.machine.giant_flotation_tank.tooltip.0", "gtna.machine.giant_flotation_tank.tooltip.1", "gtna.machine.giant_flotation_tank.tooltip.2", "gtna.machine.giant_flotation_tank.tooltip.3", "gtna.machine.giant_flotation_tank.tooltip.4", "gtna.machine.giant_flotation_tank.tooltip.5", "gtna.machine.giant_flotation_tank.tooltip.6", "gtna.machine.giant_flotation_tank.tooltip.7", "gtna.machine.giant_flotation_tank.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:mega_wiremill"
 tier = "uhv"
 family = "ore"
-text = ["gtna.machine.mega_wiremill.tooltip.0", "gtna.machine.mega_wiremill.tooltip.1", "gtna.machine.mega_wiremill.tooltip.2", "gtna.machine.mega_wiremill.tooltip.3", "gtna.machine.mega_wiremill.tooltip.4", "gtna.machine.mega_wiremill.tooltip.5", "gtna.machine.mega_wiremill.tooltip.6", "gtna.machine.mega_wiremill.tooltip.7", "gtna.machine.mega_wiremill.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:resource_collection_module"
 tier = "uhv"
 family = "ore"
-text = ["gtna.machine.resource_collection_module.tooltip.0", "gtna.machine.resource_collection_module.tooltip.1", "gtna.machine.resource_collection_module.tooltip.2", "gtna.machine.resource_collection_module.tooltip.3", "gtna.machine.resource_collection_module.tooltip.4", "gtna.machine.resource_collection_module.tooltip.5", "gtna.machine.resource_collection_module.tooltip.6", "gtna.machine.resource_collection_module.tooltip.7"]
-
-[[multiblock]]
-item = "typeomega:birch_world"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.birch_world.tooltip.0", "typeomega.machine.birch_world.tooltip.1", "typeomega.machine.birch_world.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:disintegrator"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.disintegrator.tooltip.0", "typeomega.machine.disintegrator.tooltip.1", "typeomega.machine.disintegrator.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:hraemc"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.hraemc.tooltip.0", "typeomega.machine.hraemc.tooltip.1", "typeomega.machine.hraemc.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:kugelblitz"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.kugelblitz.tooltip.0", "typeomega.machine.kugelblitz.tooltip.1", "typeomega.machine.kugelblitz.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:matrioshka_brain"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.matrioshka_brain.tooltip.0", "typeomega.machine.matrioshka_brain.tooltip.1", "typeomega.machine.matrioshka_brain.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:nidavellir"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.nidavellir.tooltip.0", "typeomega.machine.nidavellir.tooltip.1", "typeomega.machine.nidavellir.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:qso"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.qso.tooltip.0", "typeomega.machine.qso.tooltip.1", "typeomega.machine.qso.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:star_lifter"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.star_lifter.tooltip.0", "typeomega.machine.star_lifter.tooltip.1", "typeomega.machine.star_lifter.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:stellar_engine"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.stellar_engine.tooltip.0", "typeomega.machine.stellar_engine.tooltip.1", "typeomega.machine.stellar_engine.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:stellar_harvester"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.stellar_harvester.tooltip.0", "typeomega.machine.stellar_harvester.tooltip.1", "typeomega.machine.stellar_harvester.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:stellar_hoop"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.stellar_hoop.tooltip.0", "typeomega.machine.stellar_hoop.tooltip.1", "typeomega.machine.stellar_hoop.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:suprashell"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.suprashell.tooltip.0", "typeomega.machine.suprashell.tooltip.1", "typeomega.machine.suprashell.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:system_creator"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.system_creator.tooltip.0", "typeomega.machine.system_creator.tooltip.1", "typeomega.machine.system_creator.tooltip.2"]
-
-[[multiblock]]
-item = "typeomega:yggdrasil"
-tier = "uhv"
-family = "other"
-text = ["typeomega.machine.yggdrasil.tooltip.0", "typeomega.machine.yggdrasil.tooltip.1", "typeomega.machine.yggdrasil.tooltip.2"]
+text = []
 
 [[multiblock]]
 item = "gtna:advanced_hyper_reactor"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.advanced_hyper_reactor.tooltip.0", "gtna.machine.advanced_hyper_reactor.tooltip.1", "gtna.machine.advanced_hyper_reactor.tooltip.2", "gtna.machine.advanced_hyper_reactor.tooltip.3", "gtna.machine.advanced_hyper_reactor.tooltip.4", "gtna.machine.advanced_hyper_reactor.tooltip.5", "gtna.machine.advanced_hyper_reactor.tooltip.6", "gtna.machine.advanced_hyper_reactor.tooltip.7", "gtna.machine.advanced_hyper_reactor.tooltip.8", "gtna.machine.advanced_hyper_reactor.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:antimatter_collider_ring"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.antimatter_collider_ring.tooltip.0", "gtna.machine.antimatter_collider_ring.tooltip.1", "gtna.machine.antimatter_collider_ring.tooltip.2", "gtna.machine.antimatter_collider_ring.tooltip.3", "gtna.machine.antimatter_collider_ring.tooltip.4", "gtna.machine.antimatter_collider_ring.tooltip.5", "gtna.machine.antimatter_collider_ring.tooltip.6", "gtna.machine.antimatter_collider_ring.tooltip.7", "gtna.machine.antimatter_collider_ring.tooltip.8", "gtna.machine.antimatter_collider_ring.tooltip.9", "gtna.machine.antimatter_collider_ring.tooltip.10", "gtna.machine.antimatter_collider_ring.tooltip.11", "gtna.machine.antimatter_collider_ring.tooltip.12"]
+text = []
 
 [[multiblock]]
 item = "gtna:bec_diode"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.bec_diode.tooltip.0", "gtna.machine.bec_diode.tooltip.1", "gtna.machine.bec_diode.tooltip.2", "gtna.machine.bec_diode.tooltip.3", "gtna.machine.bec_diode.tooltip.4", "gtna.machine.bec_diode.tooltip.5", "gtna.machine.bec_diode.tooltip.6", "gtna.machine.bec_diode.tooltip.7", "gtna.machine.bec_diode.tooltip.8", "gtna.machine.bec_diode.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:bec_io_node"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.bec_io_node.tooltip.0", "gtna.machine.bec_io_node.tooltip.1", "gtna.machine.bec_io_node.tooltip.2", "gtna.machine.bec_io_node.tooltip.3", "gtna.machine.bec_io_node.tooltip.4", "gtna.machine.bec_io_node.tooltip.5", "gtna.machine.bec_io_node.tooltip.6", "gtna.machine.bec_io_node.tooltip.7", "gtna.machine.bec_io_node.tooltip.8", "gtna.machine.bec_io_node.tooltip.9", "gtna.machine.bec_io_node.tooltip.10", "gtna.machine.bec_io_node.tooltip.11"]
+text = []
 
 [[multiblock]]
 item = "gtna:crystal_builder"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.crystal_builder.tooltip.0", "gtna.machine.crystal_builder.tooltip.1", "gtna.machine.crystal_builder.tooltip.2", "gtna.machine.crystal_builder.tooltip.3", "gtna.machine.crystal_builder.tooltip.4", "gtna.machine.crystal_builder.tooltip.5", "gtna.machine.crystal_builder.tooltip.6", "gtna.machine.crystal_builder.tooltip.7", "gtna.machine.crystal_builder.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:eye_of_harmony"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.eye_of_harmony.tooltip.0", "gtna.machine.eye_of_harmony.tooltip.1", "gtna.machine.eye_of_harmony.tooltip.2", "gtna.machine.eye_of_harmony.tooltip.3", "gtna.machine.eye_of_harmony.tooltip.4", "gtna.machine.eye_of_harmony.tooltip.5", "gtna.machine.eye_of_harmony.tooltip.6", "gtna.machine.eye_of_harmony.tooltip.7", "gtna.machine.eye_of_harmony.tooltip.8", "gtna.machine.eye_of_harmony.tooltip.9", "gtna.machine.eye_of_harmony.tooltip.10", "gtna.machine.eye_of_harmony.tooltip.11", "gtna.machine.eye_of_harmony.tooltip.12", "gtna.machine.eye_of_harmony.tooltip.13", "gtna.machine.eye_of_harmony.tooltip.14", "gtna.machine.eye_of_harmony.tooltip.15", "gtna.machine.eye_of_harmony.tooltip.16", "gtna.machine.eye_of_harmony.tooltip.17", "gtna.machine.eye_of_harmony.tooltip.18", "gtna.machine.eye_of_harmony.tooltip.19", "gtna.machine.eye_of_harmony.tooltip.20"]
+text = []
 
 [[multiblock]]
 item = "gtna:gemini_containment_system"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.gemini_containment_system.tooltip.0", "gtna.machine.gemini_containment_system.tooltip.1", "gtna.machine.gemini_containment_system.tooltip.2", "gtna.machine.gemini_containment_system.tooltip.3", "gtna.machine.gemini_containment_system.tooltip.4", "gtna.machine.gemini_containment_system.tooltip.5", "gtna.machine.gemini_containment_system.tooltip.6", "gtna.machine.gemini_containment_system.tooltip.7", "gtna.machine.gemini_containment_system.tooltip.8", "gtna.machine.gemini_containment_system.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:hand_of_arachne"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.hand_of_arachne.tooltip.0", "gtna.machine.hand_of_arachne.tooltip.1", "gtna.machine.hand_of_arachne.tooltip.2", "gtna.machine.hand_of_arachne.tooltip.3", "gtna.machine.hand_of_arachne.tooltip.4", "gtna.machine.hand_of_arachne.tooltip.5", "gtna.machine.hand_of_arachne.tooltip.6", "gtna.machine.hand_of_arachne.tooltip.7", "gtna.machine.hand_of_arachne.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:holy_separator"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.holy_separator.tooltip.0", "gtna.machine.holy_separator.tooltip.1", "gtna.machine.holy_separator.tooltip.2", "gtna.machine.holy_separator.tooltip.3", "gtna.machine.holy_separator.tooltip.4", "gtna.machine.holy_separator.tooltip.5", "gtna.machine.holy_separator.tooltip.6", "gtna.machine.holy_separator.tooltip.7", "gtna.machine.holy_separator.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:hyper_reactor"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.hyper_reactor.tooltip.0", "gtna.machine.hyper_reactor.tooltip.1", "gtna.machine.hyper_reactor.tooltip.2", "gtna.machine.hyper_reactor.tooltip.3", "gtna.machine.hyper_reactor.tooltip.4", "gtna.machine.hyper_reactor.tooltip.5", "gtna.machine.hyper_reactor.tooltip.6", "gtna.machine.hyper_reactor.tooltip.7", "gtna.machine.hyper_reactor.tooltip.8", "gtna.machine.hyper_reactor.tooltip.9", "gtna.machine.hyper_reactor.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:kerr_newman_homogenizer"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.kerr_newman_homogenizer.tooltip.0", "gtna.machine.kerr_newman_homogenizer.tooltip.1", "gtna.machine.kerr_newman_homogenizer.tooltip.2", "gtna.machine.kerr_newman_homogenizer.tooltip.3", "gtna.machine.kerr_newman_homogenizer.tooltip.4", "gtna.machine.kerr_newman_homogenizer.tooltip.5", "gtna.machine.kerr_newman_homogenizer.tooltip.6", "gtna.machine.kerr_newman_homogenizer.tooltip.7"]
+text = []
+
+[[multiblock]]
+item = "gtna:large_naquadah_reactor"
+tier = "uhv"
+family = "other"
+text = []
+
+[[multiblock]]
+item = "gtna:naquadah_hyper_reactor"
+tier = "uhv"
+family = "other"
+text = []
 
 [[multiblock]]
 item = "gtna:nyarlathoteps_tentacle"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.nyarlathoteps_tentacle.tooltip.0", "gtna.machine.nyarlathoteps_tentacle.tooltip.1", "gtna.machine.nyarlathoteps_tentacle.tooltip.2", "gtna.machine.nyarlathoteps_tentacle.tooltip.3", "gtna.machine.nyarlathoteps_tentacle.tooltip.4", "gtna.machine.nyarlathoteps_tentacle.tooltip.5", "gtna.machine.nyarlathoteps_tentacle.tooltip.6", "gtna.machine.nyarlathoteps_tentacle.tooltip.7", "gtna.machine.nyarlathoteps_tentacle.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:particle_stream_matrix_filling_machine"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.particle_stream_matrix_filling_machine.tooltip.0", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.1", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.2", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.3", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.4", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.5", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.6", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.7", "gtna.machine.particle_stream_matrix_filling_machine.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:phase_change_cube"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.phase_change_cube.tooltip.0", "gtna.machine.phase_change_cube.tooltip.1", "gtna.machine.phase_change_cube.tooltip.2", "gtna.machine.phase_change_cube.tooltip.3", "gtna.machine.phase_change_cube.tooltip.4", "gtna.machine.phase_change_cube.tooltip.5", "gtna.machine.phase_change_cube.tooltip.6", "gtna.machine.phase_change_cube.tooltip.7", "gtna.machine.phase_change_cube.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:stellar_containment_chamber"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.stellar_containment_chamber.tooltip.0", "gtna.machine.stellar_containment_chamber.tooltip.1", "gtna.machine.stellar_containment_chamber.tooltip.2", "gtna.machine.stellar_containment_chamber.tooltip.3", "gtna.machine.stellar_containment_chamber.tooltip.4", "gtna.machine.stellar_containment_chamber.tooltip.5", "gtna.machine.stellar_containment_chamber.tooltip.6", "gtna.machine.stellar_containment_chamber.tooltip.7", "gtna.machine.stellar_containment_chamber.tooltip.8", "gtna.machine.stellar_containment_chamber.tooltip.9", "gtna.machine.stellar_containment_chamber.tooltip.10", "gtna.machine.stellar_containment_chamber.tooltip.11", "gtna.machine.stellar_containment_chamber.tooltip.12"]
+text = []
 
 [[multiblock]]
 item = "gtna:supercomputing_center"
 tier = "uhv"
 family = "other"
-text = ["gtna.machine.supercomputing_center.tooltip.0", "gtna.machine.supercomputing_center.tooltip.1", "gtna.machine.supercomputing_center.tooltip.2", "gtna.machine.supercomputing_center.tooltip.3", "gtna.machine.supercomputing_center.tooltip.4", "gtna.machine.supercomputing_center.tooltip.5", "gtna.machine.supercomputing_center.tooltip.6", "gtna.machine.supercomputing_center.tooltip.7", "gtna.machine.supercomputing_center.tooltip.8", "gtna.machine.supercomputing_center.tooltip.9", "gtna.machine.supercomputing_center.tooltip.10", "gtna.machine.supercomputing_center.tooltip.11", "gtna.machine.supercomputing_center.tooltip.12", "gtna.machine.supercomputing_center.tooltip.13", "gtna.machine.supercomputing_center.tooltip.14"]
-
-[[multiblock]]
-item = "typeomega:fusion_suppressor"
-tier = "uhv"
-family = "power"
-text = ["typeomega.machine.fusion_suppressor.tooltip.0", "typeomega.machine.fusion_suppressor.tooltip.1", "typeomega.machine.fusion_suppressor.tooltip.2"]
+text = []
 
 [[multiblock]]
 item = "gtna:annihilate_generator"
 tier = "uhv"
 family = "power"
-text = ["gtna.machine.annihilate_generator.tooltip.0", "gtna.machine.annihilate_generator.tooltip.1", "gtna.machine.annihilate_generator.tooltip.2", "gtna.machine.annihilate_generator.tooltip.3", "gtna.machine.annihilate_generator.tooltip.4", "gtna.machine.annihilate_generator.tooltip.5", "gtna.machine.annihilate_generator.tooltip.6", "gtna.machine.annihilate_generator.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:bec_generator"
 tier = "uhv"
 family = "power"
-text = ["gtna.machine.bec_generator.tooltip.0", "gtna.machine.bec_generator.tooltip.1", "gtna.machine.bec_generator.tooltip.2", "gtna.machine.bec_generator.tooltip.3", "gtna.machine.bec_generator.tooltip.4", "gtna.machine.bec_generator.tooltip.5", "gtna.machine.bec_generator.tooltip.6", "gtna.machine.bec_generator.tooltip.7", "gtna.machine.bec_generator.tooltip.8", "gtna.machine.bec_generator.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:dimensionally_transcendent_plasma_forge"
 tier = "uhv"
 family = "power"
-text = ["gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.0", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.1", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.2", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.3", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.4", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.5", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.6", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.7", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.8", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.9", "gtna.machine.dimensionally_transcendent_plasma_forge.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:godforge_plasma_module"
 tier = "uhv"
 family = "power"
-text = ["gtna.machine.godforge_plasma_module.tooltip.0", "gtna.machine.godforge_plasma_module.tooltip.1", "gtna.machine.godforge_plasma_module.tooltip.2", "gtna.machine.godforge_plasma_module.tooltip.3", "gtna.machine.godforge_plasma_module.tooltip.4", "gtna.machine.godforge_plasma_module.tooltip.5", "gtna.machine.godforge_plasma_module.tooltip.6", "gtna.machine.godforge_plasma_module.tooltip.7", "gtna.machine.godforge_plasma_module.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:hyperdimensional_plasma_fusion_core"
 tier = "uhv"
 family = "power"
-text = ["gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.0", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.1", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.2", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.3", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.4", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.5", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.6", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.7", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.8", "gtna.machine.hyperdimensional_plasma_fusion_core.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:lightning_rod"
 tier = "uhv"
 family = "power"
-text = ["gtna.machine.lightning_rod.tooltip.0", "gtna.machine.lightning_rod.tooltip.1", "gtna.machine.lightning_rod.tooltip.2", "gtna.machine.lightning_rod.tooltip.3", "gtna.machine.lightning_rod.tooltip.4", "gtna.machine.lightning_rod.tooltip.5", "gtna.machine.lightning_rod.tooltip.6", "gtna.machine.lightning_rod.tooltip.7", "gtna.machine.lightning_rod.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:transcendent_plasma_mixer"
 tier = "uhv"
 family = "power"
-text = ["gtna.machine.transcendent_plasma_mixer.tooltip.0", "gtna.machine.transcendent_plasma_mixer.tooltip.1", "gtna.machine.transcendent_plasma_mixer.tooltip.2", "gtna.machine.transcendent_plasma_mixer.tooltip.3", "gtna.machine.transcendent_plasma_mixer.tooltip.4", "gtna.machine.transcendent_plasma_mixer.tooltip.5", "gtna.machine.transcendent_plasma_mixer.tooltip.6", "gtna.machine.transcendent_plasma_mixer.tooltip.7", "gtna.machine.transcendent_plasma_mixer.tooltip.8", "gtna.machine.transcendent_plasma_mixer.tooltip.9"]
-
-[[multiblock]]
-item = "typeomega:assembly_yard"
-tier = "uhv"
-family = "processing"
-text = ["typeomega.machine.assembly_yard.tooltip.0", "typeomega.machine.assembly_yard.tooltip.1", "typeomega.machine.assembly_yard.tooltip.2"]
+text = []
 
 [[multiblock]]
 item = "gtna:assembler_module"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.assembler_module.tooltip.0", "gtna.machine.assembler_module.tooltip.1", "gtna.machine.assembler_module.tooltip.2", "gtna.machine.assembler_module.tooltip.3", "gtna.machine.assembler_module.tooltip.4", "gtna.machine.assembler_module.tooltip.5", "gtna.machine.assembler_module.tooltip.6", "gtna.machine.assembler_module.tooltip.7"]
+text = []
 
 [[multiblock]]
 item = "gtna:bec_assembler"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.bec_assembler.tooltip.0", "gtna.machine.bec_assembler.tooltip.1", "gtna.machine.bec_assembler.tooltip.2", "gtna.machine.bec_assembler.tooltip.3", "gtna.machine.bec_assembler.tooltip.4", "gtna.machine.bec_assembler.tooltip.5", "gtna.machine.bec_assembler.tooltip.6", "gtna.machine.bec_assembler.tooltip.7", "gtna.machine.bec_assembler.tooltip.8", "gtna.machine.bec_assembler.tooltip.9", "gtna.machine.bec_assembler.tooltip.10"]
+text = []
 
 [[multiblock]]
 item = "gtna:component_assembly_line"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.component_assembly_line.tooltip.0", "gtna.machine.component_assembly_line.tooltip.1", "gtna.machine.component_assembly_line.tooltip.2", "gtna.machine.component_assembly_line.tooltip.3", "gtna.machine.component_assembly_line.tooltip.4", "gtna.machine.component_assembly_line.tooltip.5", "gtna.machine.component_assembly_line.tooltip.6", "gtna.machine.component_assembly_line.tooltip.7", "gtna.machine.component_assembly_line.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:dimensional_focus_engraving_array"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.dimensional_focus_engraving_array.tooltip.0", "gtna.machine.dimensional_focus_engraving_array.tooltip.1", "gtna.machine.dimensional_focus_engraving_array.tooltip.2", "gtna.machine.dimensional_focus_engraving_array.tooltip.3", "gtna.machine.dimensional_focus_engraving_array.tooltip.4", "gtna.machine.dimensional_focus_engraving_array.tooltip.5", "gtna.machine.dimensional_focus_engraving_array.tooltip.6", "gtna.machine.dimensional_focus_engraving_array.tooltip.7", "gtna.machine.dimensional_focus_engraving_array.tooltip.8", "gtna.machine.dimensional_focus_engraving_array.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:engraving_laser_plant"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.engraving_laser_plant.tooltip.0", "gtna.machine.engraving_laser_plant.tooltip.1", "gtna.machine.engraving_laser_plant.tooltip.2", "gtna.machine.engraving_laser_plant.tooltip.3", "gtna.machine.engraving_laser_plant.tooltip.4", "gtna.machine.engraving_laser_plant.tooltip.5", "gtna.machine.engraving_laser_plant.tooltip.6", "gtna.machine.engraving_laser_plant.tooltip.7", "gtna.machine.engraving_laser_plant.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:extreme_compressor"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.extreme_compressor.tooltip.0", "gtna.machine.extreme_compressor.tooltip.1", "gtna.machine.extreme_compressor.tooltip.2", "gtna.machine.extreme_compressor.tooltip.3", "gtna.machine.extreme_compressor.tooltip.4", "gtna.machine.extreme_compressor.tooltip.5", "gtna.machine.extreme_compressor.tooltip.6", "gtna.machine.extreme_compressor.tooltip.7", "gtna.machine.extreme_compressor.tooltip.8", "gtna.machine.extreme_compressor.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:heavy_rolling"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.heavy_rolling.tooltip.0", "gtna.machine.heavy_rolling.tooltip.1", "gtna.machine.heavy_rolling.tooltip.2", "gtna.machine.heavy_rolling.tooltip.3", "gtna.machine.heavy_rolling.tooltip.4", "gtna.machine.heavy_rolling.tooltip.5", "gtna.machine.heavy_rolling.tooltip.6", "gtna.machine.heavy_rolling.tooltip.7", "gtna.machine.heavy_rolling.tooltip.8", "gtna.machine.heavy_rolling.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:high_energy_laser_lathe"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.high_energy_laser_lathe.tooltip.0", "gtna.machine.high_energy_laser_lathe.tooltip.1", "gtna.machine.high_energy_laser_lathe.tooltip.2", "gtna.machine.high_energy_laser_lathe.tooltip.3", "gtna.machine.high_energy_laser_lathe.tooltip.4", "gtna.machine.high_energy_laser_lathe.tooltip.5", "gtna.machine.high_energy_laser_lathe.tooltip.6", "gtna.machine.high_energy_laser_lathe.tooltip.7", "gtna.machine.high_energy_laser_lathe.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:integrated_assembler"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.integrated_assembler.tooltip.0", "gtna.machine.integrated_assembler.tooltip.1", "gtna.machine.integrated_assembler.tooltip.2", "gtna.machine.integrated_assembler.tooltip.3", "gtna.machine.integrated_assembler.tooltip.4", "gtna.machine.integrated_assembler.tooltip.5", "gtna.machine.integrated_assembler.tooltip.6", "gtna.machine.integrated_assembler.tooltip.7", "gtna.machine.integrated_assembler.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:nanites_circuit_assembly_factory"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.nanites_circuit_assembly_factory.tooltip.0", "gtna.machine.nanites_circuit_assembly_factory.tooltip.1", "gtna.machine.nanites_circuit_assembly_factory.tooltip.2", "gtna.machine.nanites_circuit_assembly_factory.tooltip.3", "gtna.machine.nanites_circuit_assembly_factory.tooltip.4", "gtna.machine.nanites_circuit_assembly_factory.tooltip.5", "gtna.machine.nanites_circuit_assembly_factory.tooltip.6", "gtna.machine.nanites_circuit_assembly_factory.tooltip.7", "gtna.machine.nanites_circuit_assembly_factory.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:neutronium_wire_cutting"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.neutronium_wire_cutting.tooltip.0", "gtna.machine.neutronium_wire_cutting.tooltip.1", "gtna.machine.neutronium_wire_cutting.tooltip.2", "gtna.machine.neutronium_wire_cutting.tooltip.3", "gtna.machine.neutronium_wire_cutting.tooltip.4", "gtna.machine.neutronium_wire_cutting.tooltip.5", "gtna.machine.neutronium_wire_cutting.tooltip.6", "gtna.machine.neutronium_wire_cutting.tooltip.7", "gtna.machine.neutronium_wire_cutting.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:pcb_factory"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.pcb_factory.tooltip.0", "gtna.machine.pcb_factory.tooltip.1", "gtna.machine.pcb_factory.tooltip.2", "gtna.machine.pcb_factory.tooltip.3", "gtna.machine.pcb_factory.tooltip.4", "gtna.machine.pcb_factory.tooltip.5", "gtna.machine.pcb_factory.tooltip.6", "gtna.machine.pcb_factory.tooltip.7", "gtna.machine.pcb_factory.tooltip.8", "gtna.machine.pcb_factory.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:superconducting_electromagnetism"
 tier = "uhv"
 family = "processing"
-text = ["gtna.machine.superconducting_electromagnetism.tooltip.0", "gtna.machine.superconducting_electromagnetism.tooltip.1", "gtna.machine.superconducting_electromagnetism.tooltip.2", "gtna.machine.superconducting_electromagnetism.tooltip.3", "gtna.machine.superconducting_electromagnetism.tooltip.4", "gtna.machine.superconducting_electromagnetism.tooltip.5", "gtna.machine.superconducting_electromagnetism.tooltip.6", "gtna.machine.superconducting_electromagnetism.tooltip.7", "gtna.machine.superconducting_electromagnetism.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:dimensional_rift_gate"
 tier = "uhv"
 family = "space"
-text = ["gtna.machine.dimensional_rift_gate.tooltip.0", "gtna.machine.dimensional_rift_gate.tooltip.1", "gtna.machine.dimensional_rift_gate.tooltip.2", "gtna.machine.dimensional_rift_gate.tooltip.3", "gtna.machine.dimensional_rift_gate.tooltip.4", "gtna.machine.dimensional_rift_gate.tooltip.5", "gtna.machine.dimensional_rift_gate.tooltip.6", "gtna.machine.dimensional_rift_gate.tooltip.7", "gtna.machine.dimensional_rift_gate.tooltip.8", "gtna.machine.dimensional_rift_gate.tooltip.9", "gtna.machine.dimensional_rift_gate.tooltip.10", "gtna.machine.dimensional_rift_gate.tooltip.11", "gtna.machine.dimensional_rift_gate.tooltip.12"]
+text = []
 
 [[multiblock]]
 item = "gtna:dyson_sphere_launch_silo"
 tier = "uhv"
 family = "space"
-text = ["gtna.machine.dyson_sphere_launch_silo.tooltip.0", "gtna.machine.dyson_sphere_launch_silo.tooltip.1", "gtna.machine.dyson_sphere_launch_silo.tooltip.2", "gtna.machine.dyson_sphere_launch_silo.tooltip.3", "gtna.machine.dyson_sphere_launch_silo.tooltip.4", "gtna.machine.dyson_sphere_launch_silo.tooltip.5", "gtna.machine.dyson_sphere_launch_silo.tooltip.6", "gtna.machine.dyson_sphere_launch_silo.tooltip.7", "gtna.machine.dyson_sphere_launch_silo.tooltip.8"]
+text = []
 
 [[multiblock]]
 item = "gtna:dyson_sphere_receiving_station"
 tier = "uhv"
 family = "space"
-text = ["gtna.machine.dyson_sphere_receiving_station.tooltip.0", "gtna.machine.dyson_sphere_receiving_station.tooltip.1", "gtna.machine.dyson_sphere_receiving_station.tooltip.2", "gtna.machine.dyson_sphere_receiving_station.tooltip.3", "gtna.machine.dyson_sphere_receiving_station.tooltip.4", "gtna.machine.dyson_sphere_receiving_station.tooltip.5", "gtna.machine.dyson_sphere_receiving_station.tooltip.6", "gtna.machine.dyson_sphere_receiving_station.tooltip.7", "gtna.machine.dyson_sphere_receiving_station.tooltip.8", "gtna.machine.dyson_sphere_receiving_station.tooltip.9"]
+text = []
 
 [[multiblock]]
 item = "gtna:kinetic_orbital_lance"
 tier = "uhv"
 family = "space"
-text = ["gtna.machine.kinetic_orbital_lance.tooltip.0", "gtna.machine.kinetic_orbital_lance.tooltip.1", "gtna.machine.kinetic_orbital_lance.tooltip.2", "gtna.machine.kinetic_orbital_lance.tooltip.3", "gtna.machine.kinetic_orbital_lance.tooltip.4", "gtna.machine.kinetic_orbital_lance.tooltip.5", "gtna.machine.kinetic_orbital_lance.tooltip.6", "gtna.machine.kinetic_orbital_lance.tooltip.7", "gtna.machine.kinetic_orbital_lance.tooltip.8", "gtna.machine.kinetic_orbital_lance.tooltip.9", "gtna.machine.kinetic_orbital_lance.tooltip.10", "gtna.machine.kinetic_orbital_lance.tooltip.11", "gtna.machine.kinetic_orbital_lance.tooltip.12"]
+text = []
 
 [[multiblock]]
 item = "gtna:space_probe_surface_reception"
 tier = "uhv"
 family = "space"
-text = ["gtna.machine.space_probe_surface_reception.tooltip.0", "gtna.machine.space_probe_surface_reception.tooltip.1", "gtna.machine.space_probe_surface_reception.tooltip.2", "gtna.machine.space_probe_surface_reception.tooltip.3", "gtna.machine.space_probe_surface_reception.tooltip.4", "gtna.machine.space_probe_surface_reception.tooltip.5", "gtna.machine.space_probe_surface_reception.tooltip.6", "gtna.machine.space_probe_surface_reception.tooltip.7", "gtna.machine.space_probe_surface_reception.tooltip.8", "gtna.machine.space_probe_surface_reception.tooltip.9"]
+text = []

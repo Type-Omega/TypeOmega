@@ -950,9 +950,9 @@
     {
       "mod_id": "gtna",
       "filename": "gtna-0.6.2.jar",
-      "sha256": "4b2a2fe3c0acba0cf06e95ec7c1fb66ec820cf490734900b9d0c51cab50ad00f",
+      "sha256": "0e50bb9fe50c0a9a1666a52423c22bf87823f08a43abd2c717a8e19192e82a61",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GregTech-Nexus-Addon/build/libs/gtna-0.6.2.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/gtna-0.6.2.jar",
       "requires": []
     },
     {
@@ -1140,10 +1140,10 @@
     },
     {
       "mod_id": "modernspace",
-      "filename": "modernspace-0.3.1.jar",
-      "sha256": "c0cffd4cf2978625682a6a0576246ae5014c2440297e247e1948102624db4e30",
+      "filename": "modernspace-0.3.2.jar",
+      "sha256": "4a8ea0263a7e85cb5ae65c21094894c820b562954267ac2c7005a745d68019c6",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-10-11-modernspace-0.3.1/modernspace-0.3.1.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/modernspace-0.3.2.jar",
       "requires": []
     },
     {
@@ -1459,9 +1459,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "25cfc539e15dc8d60ad1670bc7bca58993e0396aeb56df10f732cc6ad60fd288",
+      "sha256": "0a6693f847d84e8d9ef95175975ba98a2f97a279846166233ca8a9a8d18d2f74",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA/core/build/libs/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "timestampMs": 1795620283781,
+  "status": "PASSED",
+  "exitCode": 0,
+  "snapshotDir": "/home/raishxn/MineProjects/GTIA/core/build/reports/omegaqa/runtime_snapshot",
+  "snapshotScope": "core_without_agronomica",
+  "checks": {
+    "questgenCheck": {
+      "passed": true,
+      "snapshot": "/home/raishxn/MineProjects/GTIA/modpack/manifest/registry/pack",
+      "output": [
+        "note: type0_8_fusion: line '{gtia.quest.708E39004F892C66.title}' -> '{gtia.quest.40B4CC410C4481F3.title}' is 5.8 long",
+        "note: type0_8_fusion: line '{gtia.quest.44412B93F35916BE.title}' -> '{gtia.quest.4104CCCAEBBE55C1.title}' is 5.6 long",
+        "note: type0_8_fusion: line '{gtia.quest.70D272C76EBE8615.title}' -> '{gtia.quest.4D19CF89FAAC88DF.title}' is 5.6 long",
+        "note: type0_8_fusion: line '{gtia.quest.1DCB8AB60BCA8EB5.title}' -> '{gtia.quest.662D2472E615B12A.title}' is 7.5 long",
+        "note: type0_8_fusion: line '{gtia.quest.4D19CF89FAAC88DF.title}' -> '{gtia.quest.662D2472E615B12A.title}' is 7.9 long",
+        "note: type0_8_fusion: line '{gtia.quest.16FF2FD491D612AF.title}' -> '{gtia.quest.662D2472E615B12A.title}' is 7.5 long",
+        "note: type0_8_fusion: line '{gtia.quest.71DB35961425AB92.title}' -> '{gtia.quest.662D2472E615B12A.title}' is 13.5 long",
+        "note: type0_8_fusion: line '{gtia.quest.511227EBD602283C.title}' -> '{gtia.quest.3BD527060D3E7C21.title}' is 18.2 long",
+        "note: type0_8_fusion: lines '{gtia.quest.71DB35961425AB92.title}' -> '{gtia.quest.662D2472E615B12A.title}' and '{gtia.quest.511227EBD602283C.title}' -> '{gtia.quest.3BD527060D3E7C21.title}' cross",
+        "OK: 14 chapters, 961 quests"
+      ]
+    },
+    "runtimeReachability": {
+      "passed": true,
+      "errors": []
+    },
+    "startQuests": {
+      "passed": true,
+      "output": [
+        "Entry OK: 53 quests (0.0: 38, Welcome: 15), 141 unique chapter/quest/task/reward IDs, no cycles or overlaps; titles, descriptions, icons, the author's Welcome rewards and the Welcome -> 0.0 -> 0.1 links.",
+        "type0_0_first_fire.snbt SHA-256: 00f4249f03ab0109c600a00f0713e1f09341b64e28ed8e67510886665333f8b9"
+      ]
+    },
+    "bannedRecipes": {
+      "passed": true,
+      "violations": []
+    },
+    "duplicationLoops": {
+      "passed": true,
+      "strict": false,
+      "freeDuplicationCount": 0,
+      "totalDetected": 3
+    }
+  },
+  "duplicationLoops": [
+    {
+      "kind": "positive_sum",
+      "cycle": [
+        "i:gtceu:meat_dust",
+        "i:gtceu:tiny_meat_dust",
+        "i:minecraft:cod",
+        "i:gtceu:meat_dust"
+      ],
+      "recipes": [
+        "gtceu:packer/unpackage_meat_tiny_dust",
+        "gtceu:fishing_ground/fishing_ground1",
+        "gtceu:macerator/macerate_fish"
+      ],
+      "factor": 4.5,
+      "net_eu": 2324
+    },
+    {
+      "kind": "positive_sum",
+      "cycle": [
+        "f:minecraft:water",
+        "i:minecraft:sugar_cane",
+        "i:minecraft:sugar",
+        "f:minecraft:water"
+      ],
+      "recipes": [
+        "gtceu:greenhouse/sugar_cane",
+        "gtceu:macerator/macerate_sugar_cane",
+        "gtceu:electrolyzer/sugar_electrolysis"
+      ],
+      "factor": 4.0,
+      "net_eu": 38720
+    },
+    {
+      "kind": "zero_energy",
+      "cycle": [
+        "i:ae2:sky_dust",
+        "i:ae2:sky_stone_block",
+        "i:ae2:sky_dust"
+      ],
+      "recipes": [
+        "ae2:blasting/sky_stone_block",
+        "ae2:inscriber/sky_stone_dust"
+      ],
+      "factor": 1.0,
+      "net_eu": 0
+    }
+  ],
+  "bannedRecipeViolations": []
+}

@@ -86,7 +86,8 @@ SPECIAL_TASKS = {
 REWARDS = {
     ("t01", "coke_oven"): [{"item": "minecraft:coal", "count": 16}],
     ("t00", "terminal"): [{"item": "gtna:nexus_structure_terminal"}],
-    ("t01", "dimensao"): [{"item": "modernspace:personal_space_portal", "count": 2}],
+    ("t01", "dimensao"): [{"item": "modernspace:personal_space_portal", "count": 2},
+                          {"item": "modernspace:portable_central_teleporter"}],
     # Playtest 01 (2026-11-30): the steel tools of the old starting kits are the rewards of the tool quests, and the
     # prospector is the charged HV one (1,600,000 EU), given with the indicator rocks.
     ("t00", "indicadores"): [{"item": "gtceu:prospector.hv", "nbt": "{Charge:1600000L}"}],

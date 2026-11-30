@@ -364,7 +364,7 @@ x = 2.5
 y = 4.0
 shape = "diamond"
 size = 1.0
-reward = [{ item = "modernspace:personal_space_portal", count = 2 }]
+reward = [{ item = "modernspace:personal_space_portal", count = 2 }, { item = "modernspace:portable_central_teleporter" }]
 text = """
 Two portals to your own dimension: build and test your factory there, away from the main world.
 """

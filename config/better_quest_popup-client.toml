@@ -1,0 +1,10 @@
+#Icon size of displayed pop-up item in pixels.
+#Default: 16
+#Range: > 0
+iconSizePx = 32
+#Center x of displayed pop-up.
+#Default: "50%"
+centerX = "50%"
+#Center y of displayed pop-up: about a third down the screen, as in GTNH.
+#Default: "33.3% + 100@ + 1"
+centerY = "30%"

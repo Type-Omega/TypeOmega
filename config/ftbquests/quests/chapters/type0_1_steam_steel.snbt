@@ -735,6 +735,11 @@
 					item: "modernspace:personal_space_portal"
 					type: "item"
 				}
+				{
+					id: "7BEECB420EA61186"
+					item: "modernspace:portable_central_teleporter"
+					type: "item"
+				}
 			]
 			shape: "diamond"
 			size: 1.0d
