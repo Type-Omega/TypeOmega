@@ -699,8 +699,8 @@ hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true
 
 [[files]]
-file = "mods/ascopt-0.2.1.jar"
-hash = "525f14f483dcfa1b23e066254f03fc763c06900ac2bfbe216c06f32a275251e1"
+file = "mods/ascopt-0.2.2.jar"
+hash = "a92545b04f06171845f47931cf8b8e2560f7207969bb25fc63f08407478b2c4c"
 
 [[files]]
 file = "mods/asynclocator.pw.toml"
@@ -1304,8 +1304,8 @@ file = "mods/typeomega-0.1.0.jar"
 hash = "72f3872084212b0e542668755690694bfe81a4d55b90f5a3f10f332ce830c6ce"
 
 [[files]]
-file = "mods/typeomega-lib-0.8.7.jar"
-hash = "d5d470c9bf96c790d5e9d5a18fc0524b8db09d7b105c0a8ecdc7f3c36832f7a2"
+file = "mods/typeomega-lib-0.8.8.jar"
+hash = "6acf4d80f5f25567a971e0c0a584b1f0d3e85b39e5a1128248c2df38b8ae3988"
 
 [[files]]
 file = "mods/unilib.pw.toml"
