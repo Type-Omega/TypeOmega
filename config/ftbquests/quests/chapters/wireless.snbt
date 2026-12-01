@@ -202,6 +202,33 @@
 		}
 		{
 			dependencies: [
+				"29B7D917478172AE"
+			]
+			description: [
+				"{typeomega.quest.29B172050C2B733F.desc.0}"
+			]
+			icon: "gtna:extremely_ultimate_battery"
+			id: "29B172050C2B733F"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.29B172050C2B733F.subtitle}"
+			tasks: [
+				{
+					id: "2360D3EFC837656D"
+					type: "item"
+					item: "gtna:extremely_ultimate_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.29B172050C2B733F.title}"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
 				"265AB5CA2DC90CF1"
 			]
 			description: [
@@ -228,6 +255,87 @@
 			title: "{typeomega.quest.1BC08B2609E636B5.title}"
 			x: 0.5d
 			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6980CEA0B67E7BAC"
+			]
+			description: [
+				"{typeomega.quest.3D846861B6F60FAF.desc.0}"
+			]
+			icon: "gtceu:luv_lapotronic_battery"
+			id: "3D846861B6F60FAF"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3D846861B6F60FAF.subtitle}"
+			tasks: [
+				{
+					id: "52C087597AD8AA6E"
+					type: "item"
+					item: "gtceu:luv_lapotronic_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3D846861B6F60FAF.title}"
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3D846861B6F60FAF"
+			]
+			description: [
+				"{typeomega.quest.271FB50E6BD49FFB.desc.0}"
+			]
+			icon: "gtceu:zpm_lapotronic_battery"
+			id: "271FB50E6BD49FFB"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.271FB50E6BD49FFB.subtitle}"
+			tasks: [
+				{
+					id: "304FC6BF56C8555F"
+					type: "item"
+					item: "gtceu:zpm_lapotronic_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.271FB50E6BD49FFB.title}"
+			x: 0.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"740E3A110547B980"
+			]
+			description: [
+				"{typeomega.quest.29B7D917478172AE.desc.0}"
+			]
+			icon: "gtna:really_ultimate_battery"
+			id: "29B7D917478172AE"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.29B7D917478172AE.subtitle}"
+			tasks: [
+				{
+					id: "732B2D640E34917E"
+					type: "item"
+					item: "gtna:really_ultimate_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.29B7D917478172AE.title}"
+			x: 1.25d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -260,7 +368,7 @@
 				"7F62D852CA352D85"
 			]
 			description: [
-				""
+				"{typeomega.quest.6980CEA0B67E7BAC.desc.0}"
 			]
 			icon: "gtceu:iv_lapotronic_battery"
 			id: "6980CEA0B67E7BAC"
@@ -313,6 +421,33 @@
 		}
 		{
 			dependencies: [
+				"271FB50E6BD49FFB"
+			]
+			description: [
+				"{typeomega.quest.16F19291A7B3F214.desc.0}"
+			]
+			icon: "gtceu:uv_lapotronic_battery"
+			id: "16F19291A7B3F214"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.16F19291A7B3F214.subtitle}"
+			tasks: [
+				{
+					id: "7B2BA7D09FDBC1A6"
+					type: "item"
+					item: "gtceu:uv_lapotronic_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.16F19291A7B3F214.title}"
+			x: 1.75d
+			y: 10.5d
+		}
+		{
+			dependencies: [
 				"1BC08B2609E636B5"
 			]
 			description: [
@@ -337,6 +472,34 @@
 			title: "{typeomega.quest.7B8274B5955A05A9.title}"
 			x: 2.5d
 			y: 4.5d
+		}
+		{
+			dependencies: [
+				"29B172050C2B733F"
+			]
+			description: [
+				"{typeomega.quest.2DDA81A108F691C8.desc.0}"
+			]
+			icon: "gtna:insanely_ultimate_battery"
+			id: "2DDA81A108F691C8"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2DDA81A108F691C8.subtitle}"
+			tasks: [
+				{
+					id: "44F07F0F67ADB497"
+					type: "item"
+					item: "gtna:insanely_ultimate_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2DDA81A108F691C8.title}"
+			x: 2.5d
+			y: 12.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -394,6 +557,60 @@
 			title: "{typeomega.quest.7F62D852CA352D85.title}"
 			x: 3.0d
 			y: 8.0d
+		}
+		{
+			dependencies: [
+				"16F19291A7B3F214"
+			]
+			description: [
+				"{typeomega.quest.740E3A110547B980.desc.0}"
+			]
+			icon: "gtceu:uhv_ultimate_battery"
+			id: "740E3A110547B980"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.740E3A110547B980.subtitle}"
+			tasks: [
+				{
+					id: "7DC3FB4D5E01438B"
+					type: "item"
+					item: "gtceu:uhv_ultimate_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.740E3A110547B980.title}"
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"2DDA81A108F691C8"
+			]
+			description: [
+				""
+			]
+			icon: "gtna:mega_ultimate_battery"
+			id: "1E60F8FCBF5B98EB"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1E60F8FCBF5B98EB.subtitle}"
+			tasks: [
+				{
+					id: "59FAAA35C2292D0A"
+					type: "item"
+					item: "gtna:mega_ultimate_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1E60F8FCBF5B98EB.title}"
+			x: 3.75d
+			y: 11.5d
 		}
 		{
 			dependencies: [
@@ -537,7 +754,7 @@
 				"13402B75888D354A"
 			]
 			description: [
-				""
+				"{typeomega.quest.6C92D7CDD7AB667F.desc.0}"
 			]
 			icon: "gtna:nexus_capacitor_iv"
 			id: "6C92D7CDD7AB667F"
@@ -558,6 +775,249 @@
 			title: "{typeomega.quest.6C92D7CDD7AB667F.title}"
 			x: 7.5d
 			y: 6.5d
+		}
+		{
+			dependencies: [
+				"6C92D7CDD7AB667F"
+			]
+			description: [
+				"{typeomega.quest.0E71ABE72F6B728F.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_luv"
+			id: "0E71ABE72F6B728F"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0E71ABE72F6B728F.subtitle}"
+			tasks: [
+				{
+					id: "187E798FB1A6C509"
+					type: "item"
+					item: "gtna:nexus_capacitor_luv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0E71ABE72F6B728F.title}"
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"0E71ABE72F6B728F"
+			]
+			description: [
+				"{typeomega.quest.3D4570A93369E827.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_zpm"
+			id: "3D4570A93369E827"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3D4570A93369E827.subtitle}"
+			tasks: [
+				{
+					id: "4EF1D9FCC649A634"
+					type: "item"
+					item: "gtna:nexus_capacitor_zpm"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3D4570A93369E827.title}"
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"3D4570A93369E827"
+			]
+			description: [
+				"{typeomega.quest.755B95BF33ADA47C.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_uv"
+			id: "755B95BF33ADA47C"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.755B95BF33ADA47C.subtitle}"
+			tasks: [
+				{
+					id: "5913C3199B7D5EDE"
+					type: "item"
+					item: "gtna:nexus_capacitor_uv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.755B95BF33ADA47C.title}"
+			x: 7.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"755B95BF33ADA47C"
+			]
+			description: [
+				"{typeomega.quest.490287490D718C9C.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_uhv"
+			id: "490287490D718C9C"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.490287490D718C9C.subtitle}"
+			tasks: [
+				{
+					id: "1ADB56E5BC297ED6"
+					type: "item"
+					item: "gtna:nexus_capacitor_uhv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.490287490D718C9C.title}"
+			x: 7.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"490287490D718C9C"
+			]
+			description: [
+				"{typeomega.quest.5D2EED57CD192729.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_uev"
+			id: "5D2EED57CD192729"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5D2EED57CD192729.subtitle}"
+			tasks: [
+				{
+					id: "20DD4D50543C4865"
+					type: "item"
+					item: "gtna:nexus_capacitor_uev"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5D2EED57CD192729.title}"
+			x: 7.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"5D2EED57CD192729"
+			]
+			description: [
+				"{typeomega.quest.5E22AFBF870BB5E6.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_uiv"
+			id: "5E22AFBF870BB5E6"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5E22AFBF870BB5E6.subtitle}"
+			tasks: [
+				{
+					id: "3CD26D7DB174F3F2"
+					type: "item"
+					item: "gtna:nexus_capacitor_uiv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5E22AFBF870BB5E6.title}"
+			x: 7.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"5E22AFBF870BB5E6"
+			]
+			description: [
+				"{typeomega.quest.792B4DEED6731CAC.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_uxv"
+			id: "792B4DEED6731CAC"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.792B4DEED6731CAC.subtitle}"
+			tasks: [
+				{
+					id: "45D35609FD90CEB2"
+					type: "item"
+					item: "gtna:nexus_capacitor_uxv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.792B4DEED6731CAC.title}"
+			x: 7.5d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"792B4DEED6731CAC"
+			]
+			description: [
+				"{typeomega.quest.69734E3841835D23.desc.0}"
+			]
+			icon: "gtna:nexus_capacitor_opv"
+			id: "69734E3841835D23"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.69734E3841835D23.subtitle}"
+			tasks: [
+				{
+					id: "19C0C5D273895E11"
+					type: "item"
+					item: "gtna:nexus_capacitor_opv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.69734E3841835D23.title}"
+			x: 7.5d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"69734E3841835D23"
+			]
+			description: [
+				""
+			]
+			icon: "gtna:nexus_capacitor_max"
+			id: "14174FF94B40A3C9"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.14174FF94B40A3C9.subtitle}"
+			tasks: [
+				{
+					id: "425F047CFF001FE3"
+					type: "item"
+					item: "gtna:nexus_capacitor_max"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.14174FF94B40A3C9.title}"
+			x: 7.5d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -646,7 +1106,7 @@
 				"743CBB040B47448D"
 			]
 			description: [
-				""
+				"{typeomega.quest.2406D13B9CB1C081.desc.0}"
 			]
 			icon: "gtna:wireless_energy_hatch_1a_iv"
 			id: "2406D13B9CB1C081"
@@ -667,6 +1127,277 @@
 			title: "{typeomega.quest.2406D13B9CB1C081.title}"
 			x: 9.5d
 			y: 3.5d
+		}
+		{
+			dependencies: [
+				"2406D13B9CB1C081"
+			]
+			description: [
+				"{typeomega.quest.0CDB48D6D59DD07B.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_luv"
+			id: "0CDB48D6D59DD07B"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0CDB48D6D59DD07B.subtitle}"
+			tasks: [
+				{
+					id: "25A83790167FF94B"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_luv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0CDB48D6D59DD07B.title}"
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"0CDB48D6D59DD07B"
+			]
+			description: [
+				"{typeomega.quest.226FE74A92C83C06.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_zpm"
+			id: "226FE74A92C83C06"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.226FE74A92C83C06.subtitle}"
+			tasks: [
+				{
+					id: "5FDDB1BB103E86DB"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_zpm"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.226FE74A92C83C06.title}"
+			x: 9.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"226FE74A92C83C06"
+			]
+			description: [
+				"{typeomega.quest.7BDE5826E407F3CE.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_uv"
+			id: "7BDE5826E407F3CE"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7BDE5826E407F3CE.subtitle}"
+			tasks: [
+				{
+					id: "263981492F9FF3A6"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_uv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7BDE5826E407F3CE.title}"
+			x: 9.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"7BDE5826E407F3CE"
+			]
+			description: [
+				"{typeomega.quest.0A168EF669C7CF44.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_uhv"
+			id: "0A168EF669C7CF44"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0A168EF669C7CF44.subtitle}"
+			tasks: [
+				{
+					id: "5F55D67E1F94CD4A"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_uhv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0A168EF669C7CF44.title}"
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"0A168EF669C7CF44"
+			]
+			description: [
+				"{typeomega.quest.7F5A956C2E59B9B6.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_uev"
+			id: "7F5A956C2E59B9B6"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7F5A956C2E59B9B6.subtitle}"
+			tasks: [
+				{
+					id: "7951378246DE75D4"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_uev"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7F5A956C2E59B9B6.title}"
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"7F5A956C2E59B9B6"
+			]
+			description: [
+				"{typeomega.quest.7EC5A72F9963C610.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_uiv"
+			id: "7EC5A72F9963C610"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7EC5A72F9963C610.subtitle}"
+			tasks: [
+				{
+					id: "1A2F3864F827D21A"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_uiv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7EC5A72F9963C610.title}"
+			x: 9.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"7EC5A72F9963C610"
+			]
+			description: [
+				"{typeomega.quest.49805CEFCACE0599.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_uxv"
+			id: "49805CEFCACE0599"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.49805CEFCACE0599.subtitle}"
+			tasks: [
+				{
+					id: "0ECD1B5DC82079B1"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_uxv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.49805CEFCACE0599.title}"
+			x: 9.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"49805CEFCACE0599"
+			]
+			description: [
+				"{typeomega.quest.121242B02E65B525.desc.0}"
+			]
+			icon: "gtna:wireless_energy_hatch_1a_opv"
+			id: "121242B02E65B525"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.121242B02E65B525.subtitle}"
+			tasks: [
+				{
+					id: "79BB8A61EFA0C754"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_opv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.121242B02E65B525.title}"
+			x: 9.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"121242B02E65B525"
+			]
+			description: [
+				""
+			]
+			icon: "gtna:wireless_energy_hatch_1a_max"
+			id: "102CF96D4D44A38E"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.102CF96D4D44A38E.subtitle}"
+			tasks: [
+				{
+					id: "72B7FE8016D7BAAA"
+					type: "item"
+					item: "gtna:wireless_energy_hatch_1a_max"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.102CF96D4D44A38E.title}"
+			x: 9.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"0A168EF669C7CF44"
+			]
+			description: [
+				"{typeomega.quest.612A0483370092BE.desc.0}"
+			]
+			icon: "gtna:wireless_energy_network_input_terminal"
+			id: "612A0483370092BE"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{typeomega.quest.612A0483370092BE.subtitle}"
+			tasks: [
+				{
+					id: "362A7EC60B0C19CF"
+					type: "item"
+					item: "gtna:wireless_energy_network_input_terminal"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.612A0483370092BE.title}"
+			x: 9.5d
+			y: 15.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -729,7 +1460,7 @@
 				"4A86920E1DBF434A"
 			]
 			description: [
-				""
+				"{typeomega.quest.3BDDFA84D793BA78.desc.0}"
 			]
 			icon: "gtna:wireless_dynamo_hatch_1a_iv"
 			id: "3BDDFA84D793BA78"
@@ -750,6 +1481,277 @@
 			title: "{typeomega.quest.3BDDFA84D793BA78.title}"
 			x: 11.0d
 			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3BDDFA84D793BA78"
+			]
+			description: [
+				"{typeomega.quest.066B268E1BEDCDDA.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_luv"
+			id: "066B268E1BEDCDDA"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.066B268E1BEDCDDA.subtitle}"
+			tasks: [
+				{
+					id: "7EF3DE3B7CE9B3B9"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_luv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.066B268E1BEDCDDA.title}"
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"066B268E1BEDCDDA"
+			]
+			description: [
+				"{typeomega.quest.2BB92DF4B926D91E.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_zpm"
+			id: "2BB92DF4B926D91E"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2BB92DF4B926D91E.subtitle}"
+			tasks: [
+				{
+					id: "341B868D4457D595"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_zpm"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2BB92DF4B926D91E.title}"
+			x: 11.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"2BB92DF4B926D91E"
+			]
+			description: [
+				"{typeomega.quest.2027A68CE6FA62A2.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_uv"
+			id: "2027A68CE6FA62A2"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2027A68CE6FA62A2.subtitle}"
+			tasks: [
+				{
+					id: "774569C5FADD54D9"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_uv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2027A68CE6FA62A2.title}"
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"2027A68CE6FA62A2"
+			]
+			description: [
+				"{typeomega.quest.4988BC642D9E88D6.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_uhv"
+			id: "4988BC642D9E88D6"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4988BC642D9E88D6.subtitle}"
+			tasks: [
+				{
+					id: "2296BCA0C63F6BEF"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_uhv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4988BC642D9E88D6.title}"
+			x: 11.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"4988BC642D9E88D6"
+			]
+			description: [
+				"{typeomega.quest.4B6BBA7B9B0A0715.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_uev"
+			id: "4B6BBA7B9B0A0715"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4B6BBA7B9B0A0715.subtitle}"
+			tasks: [
+				{
+					id: "2FCDDF0F0F236A75"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_uev"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4B6BBA7B9B0A0715.title}"
+			x: 11.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"4B6BBA7B9B0A0715"
+			]
+			description: [
+				"{typeomega.quest.3B633546F50D6D38.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_uiv"
+			id: "3B633546F50D6D38"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3B633546F50D6D38.subtitle}"
+			tasks: [
+				{
+					id: "097D4FF84ACBF49E"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_uiv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3B633546F50D6D38.title}"
+			x: 11.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"3B633546F50D6D38"
+			]
+			description: [
+				"{typeomega.quest.57DC4A861422E281.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_uxv"
+			id: "57DC4A861422E281"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.57DC4A861422E281.subtitle}"
+			tasks: [
+				{
+					id: "1F0EEE5F707A6B5A"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_uxv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.57DC4A861422E281.title}"
+			x: 11.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"57DC4A861422E281"
+			]
+			description: [
+				"{typeomega.quest.4B5F7C25323284CC.desc.0}"
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_opv"
+			id: "4B5F7C25323284CC"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4B5F7C25323284CC.subtitle}"
+			tasks: [
+				{
+					id: "23FC22F088F1CC61"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_opv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4B5F7C25323284CC.title}"
+			x: 11.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"4B5F7C25323284CC"
+			]
+			description: [
+				""
+			]
+			icon: "gtna:wireless_dynamo_hatch_1a_max"
+			id: "1BD746DDF4DF60A8"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1BD746DDF4DF60A8.subtitle}"
+			tasks: [
+				{
+					id: "3EB66E6DDEEAAEE6"
+					type: "item"
+					item: "gtna:wireless_dynamo_hatch_1a_max"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1BD746DDF4DF60A8.title}"
+			x: 11.0d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"4988BC642D9E88D6"
+			]
+			description: [
+				"{typeomega.quest.3C776CC343A812B1.desc.0}"
+			]
+			icon: "gtna:wireless_energy_network_output_terminal"
+			id: "3C776CC343A812B1"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{typeomega.quest.3C776CC343A812B1.subtitle}"
+			tasks: [
+				{
+					id: "4423290F5D0F02C7"
+					type: "item"
+					item: "gtna:wireless_energy_network_output_terminal"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3C776CC343A812B1.title}"
+			x: 11.0d
+			y: 15.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -870,14 +1872,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 78.5d
+			height: 79.25d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/wireless.png"
 			order: -100
 			rotation: 0.0d
-			width: 78.5d
+			width: 79.25d
 			x: 4.25d
-			y: 3.375d
+			y: 6.625d
 		}
 	]
 }
