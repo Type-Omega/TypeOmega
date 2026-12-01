@@ -3143,5 +3143,9 @@
  "64A Wireless Energy Hatch": "Hatch sem Fio 64A",
  "Needed for: 256A Wireless Energy Hatch.": "Serve para: Hatch sem Fio 256A.",
  "256A Wireless Energy Hatch": "Hatch sem Fio 256A",
- "Wireless": "Sem Fio"
+ "Wireless": "Sem Fio",
+ "Needed for: Steam Output Boost.": "Serve para: Output Boost a Vapor.",
+ "Multiplies what a steam multiblock outputs. Optional, with an honest warning from the Type Omega Compliance Department: this makes the game a lot easier. First playthrough? We recommend leaving it in the box. Veterans who have suffered enough may proceed. Lost suffering is non-refundable.": "Multiplica o que um multibloco a vapor produz. Opcional, com um aviso sincero do Departamento de Conformidade da Type Omega: isto deixa o jogo bem mais fácil. Primeira vez jogando? Recomendamos deixar na caixa. Veteranos que já sofreram o bastante podem prosseguir. Sofrimento perdido não tem reembolso.",
+ "Needed for: Hydraulic Conveyor, Steam Manufacturer, Steam Output Boost.": "Serve para: Esteira Hidráulica, Steam Manufacturer, Output Boost a Vapor.",
+ "Needed for: Vacuum Tube, Wireless Steam: Output, LV Machine Hull.": "Serve para: Válvula Termiônica, Vapor sem Fio: Saída, Casco de Máquina LV."
 }

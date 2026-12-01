@@ -111,62 +111,6 @@
 		}
 		{
 			dependencies: [
-				"16061EF55BA34EF3"
-			]
-			description: [
-				"{typeomega.quest.44C0786964D12BC1.desc.0}"
-				""
-				"{typeomega.quest.44C0786964D12BC1.desc.2}"
-			]
-			icon: "gtna:wireless_steam_output_hatch"
-			id: "44C0786964D12BC1"
-			rewards: [ ]
-			shape: "hexagon"
-			size: 1.25d
-			subtitle: "{typeomega.quest.44C0786964D12BC1.subtitle}"
-			tasks: [
-				{
-					id: "1FE58230D0602C9D"
-					type: "item"
-					item: "gtna:wireless_steam_output_hatch"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.44C0786964D12BC1.title}"
-			x: 22.5d
-			y: 2.25d
-		}
-		{
-			dependencies: [
-				"44C0786964D12BC1"
-			]
-			description: [
-				"{typeomega.quest.6A90AEBF0C438F0F.desc.0}"
-			]
-			icon: "gtna:wireless_steam_input_hatch"
-			id: "6A90AEBF0C438F0F"
-			rewards: [ ]
-			shape: "hexagon"
-			size: 1.25d
-			subtitle: "{typeomega.quest.6A90AEBF0C438F0F.subtitle}"
-			tasks: [
-				{
-					id: "50B07979BCB4823A"
-					type: "item"
-					item: "gtna:wireless_steam_input_hatch"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.6A90AEBF0C438F0F.title}"
-			x: 22.5d
-			y: 3.75d
-		}
-		{
-			dependencies: [
 				"7D9973D7A8A90315"
 			]
 			description: [
@@ -238,6 +182,7 @@
 			]
 			icon: "gtna:output_boost_steam_output_bus"
 			id: "0334BCDCD770E15C"
+			optional: true
 			rewards: [ ]
 			shape: "diamond"
 			size: 1.0d
@@ -1807,6 +1752,62 @@
 			title: "{typeomega.quest.16061EF55BA34EF3.title}"
 			x: 22.5d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"16061EF55BA34EF3"
+			]
+			description: [
+				"{typeomega.quest.44C0786964D12BC1.desc.0}"
+				""
+				"{typeomega.quest.44C0786964D12BC1.desc.2}"
+			]
+			icon: "gtna:wireless_steam_output_hatch"
+			id: "44C0786964D12BC1"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "{typeomega.quest.44C0786964D12BC1.subtitle}"
+			tasks: [
+				{
+					id: "1FE58230D0602C9D"
+					type: "item"
+					item: "gtna:wireless_steam_output_hatch"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.44C0786964D12BC1.title}"
+			x: 22.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"44C0786964D12BC1"
+			]
+			description: [
+				"{typeomega.quest.6A90AEBF0C438F0F.desc.0}"
+			]
+			icon: "gtna:wireless_steam_input_hatch"
+			id: "6A90AEBF0C438F0F"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "{typeomega.quest.6A90AEBF0C438F0F.subtitle}"
+			tasks: [
+				{
+					id: "50B07979BCB4823A"
+					type: "item"
+					item: "gtna:wireless_steam_input_hatch"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6A90AEBF0C438F0F.title}"
+			x: 22.5d
+			y: 3.75d
 		}
 		{
 			dependencies: [

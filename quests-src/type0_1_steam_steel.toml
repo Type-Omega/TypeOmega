@@ -40,40 +40,6 @@ text = """
 """
 
 [[quest]]
-key = "wl_saida"
-title = "Wireless Steam: Output"
-role = "side"
-deps = ["manufacturer"]
-subtitle = "Type Omega"
-icon = "gtna:wireless_steam_output_hatch"
-x = 22.5
-y = 2.25
-shape = "hexagon"
-size = 1.25
-task = [{ item = "gtna:wireless_steam_output_hatch" }]
-text = """
-Boilers send their steam into your team's wireless network; no pipes across the base.
-
-Needed for: Wireless Steam: Input.
-"""
-
-[[quest]]
-key = "wl_entrada"
-title = "Wireless Steam: Input"
-role = "side"
-deps = ["wl_saida"]
-subtitle = "Type Omega"
-icon = "gtna:wireless_steam_input_hatch"
-x = 22.5
-y = 3.75
-shape = "hexagon"
-size = 1.25
-task = [{ item = "gtna:wireless_steam_input_hatch" }]
-text = """
-Machines draw steam from the wireless network.
-"""
-
-[[quest]]
 key = "bus_hatch"
 title = "Steam Buses and Hatches"
 role = "side"
@@ -86,7 +52,7 @@ shape = "pentagon"
 size = 1.5
 task = [{ item = "gtceu:steam_input_bus" }, { item = "gtceu:steam_output_bus" }]
 text = """
-Needed for: Wireless Steam: Output, Steam Output Boost.
+Needed for: Steam Output Boost.
 """
 
 [[quest]]
@@ -130,9 +96,10 @@ x = 1.0
 y = -5.0
 shape = "diamond"
 size = 1.0
+optional = true
 task = [{ item = "gtna:output_boost_steam_output_bus" }]
 text = """
-Multiplies what a steam multiblock outputs.
+Multiplies what a steam multiblock outputs. Optional, with an honest warning from the Type Omega Compliance Department: this makes the game a lot easier. First playthrough? We recommend leaving it in the box. Veterans who have suffered enough may proceed. Lost suffering is non-refundable.
 """
 
 [[quest]]
@@ -957,7 +924,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:hydraulic_arm" }]
 text = """
-Needed for: Hydraulic Conveyor, Steam Manufacturer.
+Needed for: Hydraulic Conveyor, Steam Manufacturer, Steam Output Boost.
 """
 
 [[quest]]
@@ -975,7 +942,41 @@ task = [{ item = "gtna:steam_manufacturer" }]
 text = """
 The bridge to LV: vacuum tubes, resistors, the first LV circuit, the LV motor and the LV hull are made here, no longer on the crafting table.
 
-Needed for: Vacuum Tube, LV Machine Hull.
+Needed for: Vacuum Tube, Wireless Steam: Output, LV Machine Hull.
+"""
+
+[[quest]]
+key = "wl_saida"
+title = "Wireless Steam: Output"
+role = "side"
+deps = ["manufacturer"]
+subtitle = "Type Omega"
+icon = "gtna:wireless_steam_output_hatch"
+x = 22.5
+y = 2.25
+shape = "hexagon"
+size = 1.25
+task = [{ item = "gtna:wireless_steam_output_hatch" }]
+text = """
+Boilers send their steam into your team's wireless network; no pipes across the base.
+
+Needed for: Wireless Steam: Input.
+"""
+
+[[quest]]
+key = "wl_entrada"
+title = "Wireless Steam: Input"
+role = "side"
+deps = ["wl_saida"]
+subtitle = "Type Omega"
+icon = "gtna:wireless_steam_input_hatch"
+x = 22.5
+y = 3.75
+shape = "hexagon"
+size = 1.25
+task = [{ item = "gtna:wireless_steam_input_hatch" }]
+text = """
+Machines draw steam from the wireless network.
 """
 
 [[quest]]

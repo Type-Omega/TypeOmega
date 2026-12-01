@@ -3143,5 +3143,9 @@
  "64A Wireless Energy Hatch": "64A 无线能源仓",
  "Needed for: 256A Wireless Energy Hatch.": "用于：256A 无线能源仓。",
  "256A Wireless Energy Hatch": "256A 无线能源仓",
- "Wireless": "无线"
+ "Wireless": "无线",
+ "Needed for: Steam Output Boost.": "用于：蒸汽产出增幅。",
+ "Multiplies what a steam multiblock outputs. Optional, with an honest warning from the Type Omega Compliance Department: this makes the game a lot easier. First playthrough? We recommend leaving it in the box. Veterans who have suffered enough may proceed. Lost suffering is non-refundable.": "成倍增加蒸汽多方块的产出。可选任务。Type Omega 合规部门的真诚提醒：这会让游戏轻松很多。第一次玩？建议把它留在盒子里。已经吃够苦头的老玩家请便。失去的苦头概不退款。",
+ "Needed for: Hydraulic Conveyor, Steam Manufacturer, Steam Output Boost.": "用于：液压传送带、蒸汽制造厂、蒸汽产出增幅。",
+ "Needed for: Vacuum Tube, Wireless Steam: Output, LV Machine Hull.": "用于：真空管、无线蒸汽：输出、LV机器外壳。"
 }
