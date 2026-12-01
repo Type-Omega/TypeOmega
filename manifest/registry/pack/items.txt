@@ -12369,6 +12369,7 @@ gtna:bedrockium_rod
 gtna:beryllium_vein_essence
 gtna:bioactive_mechanical_casing
 gtna:biocomputer_casing
+gtna:bismuth_bronze_universal_pipe
 gtna:black_dwarf_matter_block
 gtna:black_dwarf_matter_bolt
 gtna:black_dwarf_matter_bucket
@@ -13090,6 +13091,7 @@ gtna:fuel_cell_generator
 gtna:fusion_casing_mk4
 gtna:fusion_casing_mk5
 gtna:galena_vein_essence
+gtna:gallium_universal_pipe
 gtna:garnet_tin_vein_essence
 gtna:garnet_vein_essence
 gtna:gemini_containment_system
@@ -13501,6 +13503,7 @@ gtna:magnetohydrodynamically_constrained_star_matter_rotor
 gtna:magnetohydrodynamically_constrained_star_matter_round
 gtna:magnetohydrodynamically_constrained_star_matter_screw
 gtna:magtech_casing
+gtna:manganese_universal_pipe
 gtna:manganese_vein_essence
 gtna:manganese_vein_ow_essence
 gtna:mar_m_200_steel_block
@@ -13777,6 +13780,7 @@ gtna:overclock_hatch_uv
 gtna:overclock_hatch_uxv
 gtna:overworld_data
 gtna:oxidation_resistant_hastelloy_n_mechanical_casing
+gtna:palladium_universal_pipe
 gtna:parallel_hatch_opv
 gtna:parallel_hatch_uev
 gtna:parallel_hatch_uhv
@@ -13909,6 +13913,7 @@ gtna:remote_graviton_flow_modulator
 gtna:resource_collection_module
 gtna:restraint_device
 gtna:rhenium_reinforced_energy_glass
+gtna:rhodium_universal_pipe
 gtna:rhugnor_block
 gtna:rhugnor_bolt
 gtna:rhugnor_bucket
@@ -15011,6 +15016,7 @@ gtna:wireless_steam_input_hatch
 gtna:wireless_steam_input_hatch_steel
 gtna:wireless_steam_output_hatch
 gtna:wireless_steam_output_hatch_steel
+gtna:yttrium_barium_cuprate_universal_pipe
 gtna:zinc_iodide_energy_release_anode_bucket
 gtna:zinc_iodide_energy_release_cathode_bucket
 gtna:zinc_iodide_energy_storage_anode_bucket
