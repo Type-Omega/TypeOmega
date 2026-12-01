@@ -69,7 +69,7 @@ Needed for: Electric Blast Furnace (EBF) and Two Hatches, One Tier Up.
 key = "cuproniquel"
 title = "Cupronickel"
 role = "side"
-deps = ["entry", "type0_1_steam_steel:invar"]
+deps = ["entry", "type0_1_steam_steel:fundidora"]
 subtitle = "Material"
 icon = "gtceu:cupronickel_ingot"
 x = 2.5
@@ -101,7 +101,7 @@ Needed for: Cupronickel Coil.
 key = "bobina_cupro"
 title = "Cupronickel Coil"
 role = "side"
-deps = ["fio_cupro", "type0_1_steam_steel:liga_estanho"]
+deps = ["fio_cupro", "type0_1_steam_steel:fundidora"]
 subtitle = "Material"
 icon = "gtceu:cupronickel_coil_block"
 x = 7.5
@@ -117,7 +117,7 @@ Needed for: Electric Blast Furnace (EBF).
 key = "invar_placas"
 title = "Invar Plates and Frame"
 role = "side"
-deps = ["entry", "type0_1_steam_steel:invar"]
+deps = ["entry", "type0_1_steam_steel:fundidora"]
 subtitle = "Material"
 icon = "gtceu:invar_plate"
 x = 5.0
@@ -626,7 +626,7 @@ Needed for: Chemistry · Wood Tar and Chemistry · Oil and Sulfur.
 key = "ponte_alcatrao"
 title = "Chemistry · Wood Tar"
 role = "side"
-deps = ["destilaria", "type0_1_steam_steel:creosoto"]
+deps = ["destilaria", "type0_1_steam_steel:forno_coque"]
 subtitle = "Bridge"
 icon = "gtceu:wood_tar_bucket"
 x = 7.5
