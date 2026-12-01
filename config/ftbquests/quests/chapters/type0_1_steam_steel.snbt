@@ -23,6 +23,8 @@
 			]
 			description: [
 				"{typeomega.quest.164B4BE647B71EEA.desc.0}"
+				""
+				"{typeomega.quest.164B4BE647B71EEA.desc.2}"
 			]
 			icon: "gtceu:lp_steam_solid_boiler"
 			id: "164B4BE647B71EEA"
@@ -59,11 +61,6 @@
 					item: "modernspace:personal_space_portal"
 					type: "item"
 				}
-				{
-					id: "7BEECB420EA61186"
-					item: "modernspace:portable_central_teleporter"
-					type: "item"
-				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -71,11 +68,8 @@
 			tasks: [
 				{
 					id: "48D5D673A209BF04"
-					type: "item"
-					item: "modernspace:personal_space_portal"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.6A43F76F3DEA721C.task.48D5D673A209BF04}"
 				}
 			]
 			title: "{typeomega.quest.6A43F76F3DEA721C.title}"
@@ -87,22 +81,25 @@
 				"6A43F76F3DEA721C"
 			]
 			description: [
-				""
+				"{typeomega.quest.4E9835D5028D1852.desc.0}"
 			]
 			icon: "modernspace:portable_central_teleporter"
 			id: "4E9835D5028D1852"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3576DDC82541B175"
+					item: "modernspace:portable_central_teleporter"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.4E9835D5028D1852.subtitle}"
 			tasks: [
 				{
 					id: "6446FC2E0AB6EE26"
-					type: "item"
-					item: "modernspace:portable_central_teleporter"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.4E9835D5028D1852.task.6446FC2E0AB6EE26}"
 				}
 			]
 			title: "{typeomega.quest.4E9835D5028D1852.title}"
@@ -114,7 +111,36 @@
 				"7D9973D7A8A90315"
 			]
 			description: [
+				"{typeomega.quest.7797C45E8479B7BD.desc.0}"
+			]
+			icon: "gtna:manganese_universal_pipe"
+			id: "7797C45E8479B7BD"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7797C45E8479B7BD.subtitle}"
+			tasks: [
+				{
+					id: "76F48183A3EC0B24"
+					type: "item"
+					item: "gtna:manganese_universal_pipe"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7797C45E8479B7BD.title}"
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"7D9973D7A8A90315"
+			]
+			description: [
 				"{typeomega.quest.7A7547F9E1BDC0C0.desc.0}"
+				""
+				"{typeomega.quest.7A7547F9E1BDC0C0.desc.2}"
 			]
 			icon: "gtceu:steam_input_bus"
 			id: "7A7547F9E1BDC0C0"
@@ -150,6 +176,8 @@
 			]
 			description: [
 				"{typeomega.quest.7D9973D7A8A90315.desc.0}"
+				""
+				"{typeomega.quest.7D9973D7A8A90315.desc.2}"
 			]
 			icon: "gtceu:bronze_normal_fluid_pipe"
 			id: "7D9973D7A8A90315"
@@ -174,11 +202,12 @@
 		{
 			dependencies: [
 				"7A7547F9E1BDC0C0"
-				"63096A79570D839C"
 				"0C279A952A81DC96"
 			]
 			description: [
 				"{typeomega.quest.0334BCDCD770E15C.desc.0}"
+				""
+				"{typeomega.quest.0334BCDCD770E15C.desc.2}"
 			]
 			icon: "gtna:output_boost_steam_output_bus"
 			id: "0334BCDCD770E15C"
@@ -204,10 +233,40 @@
 		}
 		{
 			dependencies: [
+				"0334BCDCD770E15C"
+				"125341E0F130BAA9"
+			]
+			description: [
+				"{typeomega.quest.6E48C83D5009E67F.desc.0}"
+			]
+			icon: "gtna:output_boost_steam_fluid_hatch"
+			id: "6E48C83D5009E67F"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6E48C83D5009E67F.subtitle}"
+			tasks: [
+				{
+					id: "67BD04B812D14FA4"
+					type: "item"
+					item: "gtna:output_boost_steam_fluid_hatch"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6E48C83D5009E67F.title}"
+			x: 2.5d
+			y: -5.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
 				"7C516ACFFEF8B426"
 			]
 			description: [
-				""
+				"{typeomega.quest.281C15D78256CEE5.desc.0}"
 			]
 			icon: "gtceu:coke_oven_hatch"
 			id: "281C15D78256CEE5"
@@ -235,6 +294,8 @@
 			]
 			description: [
 				"{typeomega.quest.7C516ACFFEF8B426.desc.0}"
+				""
+				"{typeomega.quest.7C516ACFFEF8B426.desc.2}"
 			]
 			icon: "gtceu:coke_oven"
 			id: "7C516ACFFEF8B426"
@@ -269,6 +330,8 @@
 			]
 			description: [
 				"{typeomega.quest.6AC10718196C8411.desc.0}"
+				""
+				"{typeomega.quest.6AC10718196C8411.desc.2}"
 			]
 			icon: "gtceu:coke_oven_brick"
 			id: "6AC10718196C8411"
@@ -296,6 +359,8 @@
 			]
 			description: [
 				"{typeomega.quest.0FD19E08FEFEAFB6.desc.0}"
+				""
+				"{typeomega.quest.0FD19E08FEFEAFB6.desc.2}"
 			]
 			icon: "gtceu:lp_steam_alloy_smelter"
 			id: "0FD19E08FEFEAFB6"
@@ -323,6 +388,8 @@
 			]
 			description: [
 				"{typeomega.quest.587846968F14AA65.desc.0}"
+				""
+				"{typeomega.quest.587846968F14AA65.desc.2}"
 			]
 			icon: "gtceu:lp_steam_furnace"
 			id: "587846968F14AA65"
@@ -350,6 +417,8 @@
 			]
 			description: [
 				"{typeomega.quest.50EF7B4DD553FCF4.desc.0}"
+				""
+				"{typeomega.quest.50EF7B4DD553FCF4.desc.2}"
 			]
 			icon: "minecraft:piston"
 			id: "50EF7B4DD553FCF4"
@@ -378,6 +447,8 @@
 			]
 			description: [
 				"{typeomega.quest.77B373DD210F836C.desc.0}"
+				""
+				"{typeomega.quest.77B373DD210F836C.desc.2}"
 			]
 			icon: "gtceu:lp_steam_forge_hammer"
 			id: "77B373DD210F836C"
@@ -405,6 +476,8 @@
 			]
 			description: [
 				"{typeomega.quest.2724B083A24C27AA.desc.0}"
+				""
+				"{typeomega.quest.2724B083A24C27AA.desc.2}"
 			]
 			icon: "gtceu:lp_steam_extractor"
 			id: "2724B083A24C27AA"
@@ -433,6 +506,8 @@
 			]
 			description: [
 				"{typeomega.quest.0959C50D8804C302.desc.0}"
+				""
+				"{typeomega.quest.0959C50D8804C302.desc.2}"
 			]
 			icon: "gtceu:steam_machine_casing"
 			id: "0959C50D8804C302"
@@ -460,6 +535,8 @@
 			]
 			description: [
 				"{typeomega.quest.2D7253EF0029E88F.desc.0}"
+				""
+				"{typeomega.quest.2D7253EF0029E88F.desc.2}"
 			]
 			icon: "gtceu:primitive_pump"
 			id: "2D7253EF0029E88F"
@@ -487,6 +564,8 @@
 			]
 			description: [
 				"{typeomega.quest.6DD3FF83516104EC.desc.0}"
+				""
+				"{typeomega.quest.6DD3FF83516104EC.desc.2}"
 			]
 			icon: "gtceu:lp_steam_compressor"
 			id: "6DD3FF83516104EC"
@@ -515,6 +594,8 @@
 			]
 			description: [
 				"{typeomega.quest.203B3D513E0C8E95.desc.0}"
+				""
+				"{typeomega.quest.203B3D513E0C8E95.desc.2}"
 			]
 			icon: "gtceu:steam_oven"
 			id: "203B3D513E0C8E95"
@@ -542,6 +623,8 @@
 			]
 			description: [
 				"{typeomega.quest.1B29C4CBED16529E.desc.0}"
+				""
+				"{typeomega.quest.1B29C4CBED16529E.desc.2}"
 			]
 			icon: "gtceu:lp_steam_macerator"
 			id: "1B29C4CBED16529E"
@@ -569,6 +652,8 @@
 			]
 			description: [
 				"{typeomega.quest.743B12E13BB593D2.desc.0}"
+				""
+				"{typeomega.quest.743B12E13BB593D2.desc.2}"
 			]
 			icon: "gtceu:wrought_iron_plate"
 			id: "743B12E13BB593D2"
@@ -629,6 +714,8 @@
 			]
 			description: [
 				"{typeomega.quest.4346B72442CBDAC2.desc.0}"
+				""
+				"{typeomega.quest.4346B72442CBDAC2.desc.2}"
 			]
 			icon: "gtceu:fireclay_dust"
 			id: "4346B72442CBDAC2"
@@ -656,7 +743,7 @@
 				"63096A79570D839C"
 			]
 			description: [
-				""
+				"{typeomega.quest.3E7EE7C21EDAF10B.desc.0}"
 			]
 			icon: "gtna:large_steam_furnace"
 			id: "3E7EE7C21EDAF10B"
@@ -686,6 +773,8 @@
 			]
 			description: [
 				"{typeomega.quest.38C765ED930DB32A.desc.0}"
+				""
+				"{typeomega.quest.38C765ED930DB32A.desc.2}"
 			]
 			icon: "gtceu:steam_grinder"
 			id: "38C765ED930DB32A"
@@ -711,10 +800,10 @@
 		{
 			dependencies: [
 				"77B373DD210F836C"
-				"63096A79570D839C"
+				"32820CDEC578A20B"
 			]
 			description: [
-				""
+				"{typeomega.quest.4EED8E87A992207C.desc.0}"
 			]
 			icon: "gtna:large_steam_hammer"
 			id: "4EED8E87A992207C"
@@ -744,6 +833,8 @@
 			]
 			description: [
 				"{typeomega.quest.4321142F932C317C.desc.0}"
+				""
+				"{typeomega.quest.4321142F932C317C.desc.2}"
 			]
 			icon: "gtceu:primitive_blast_furnace"
 			id: "4321142F932C317C"
@@ -771,7 +862,7 @@
 				"63096A79570D839C"
 			]
 			description: [
-				""
+				"{typeomega.quest.6B2722D1D7162AEC.desc.0}"
 			]
 			icon: "gtna:large_steam_crusher"
 			id: "6B2722D1D7162AEC"
@@ -792,7 +883,6 @@
 			title: "{typeomega.quest.6B2722D1D7162AEC.title}"
 			x: 12.5d
 			y: 6.0d
-			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -824,15 +914,17 @@
 				}
 			]
 			title: "{typeomega.quest.100ABA861EED40CB.title}"
-			x: 13.75d
+			x: 13.5d
 			y: 0.75d
 		}
 		{
 			dependencies: [
-				"63096A79570D839C"
+				"32820CDEC578A20B"
 			]
 			description: [
 				"{typeomega.quest.423694DE631AB3C6.desc.0}"
+				""
+				"{typeomega.quest.423694DE631AB3C6.desc.2}"
 			]
 			icon: "gtna:large_steam_compressor"
 			id: "423694DE631AB3C6"
@@ -857,37 +949,12 @@
 		}
 		{
 			dependencies: [
-				"48DEACDF775A1B95"
-			]
-			description: [
-				""
-			]
-			icon: "gtna:steam_item_vault"
-			id: "2600E7FB72EB9D38"
-			rewards: [ ]
-			shape: "diamond"
-			size: 1.25d
-			subtitle: "{typeomega.quest.2600E7FB72EB9D38.subtitle}"
-			tasks: [
-				{
-					id: "29F588C1D5497F50"
-					type: "item"
-					item: "gtna:steam_item_vault"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.2600E7FB72EB9D38.title}"
-			x: 14.5d
-			y: 3.5d
-		}
-		{
-			dependencies: [
 				"090F3C43F84DD599"
 			]
 			description: [
 				"{typeomega.quest.69B5E42EDE84D9AA.desc.0}"
+				""
+				"{typeomega.quest.69B5E42EDE84D9AA.desc.2}"
 			]
 			icon: "gtna:hydraulic_motor"
 			id: "69B5E42EDE84D9AA"
@@ -915,6 +982,8 @@
 			]
 			description: [
 				"{typeomega.quest.090F3C43F84DD599.desc.0}"
+				""
+				"{typeomega.quest.090F3C43F84DD599.desc.2}"
 			]
 			icon: "gtceu:steel_ingot"
 			id: "090F3C43F84DD599"
@@ -942,6 +1011,8 @@
 			]
 			description: [
 				"{typeomega.quest.48DEACDF775A1B95.desc.0}"
+				""
+				"{typeomega.quest.48DEACDF775A1B95.desc.2}"
 			]
 			icon: "gtceu:steel_plate"
 			id: "48DEACDF775A1B95"
@@ -968,7 +1039,7 @@
 				"090F3C43F84DD599"
 			]
 			description: [
-				""
+				"{typeomega.quest.2454BA9359607E8D.desc.0}"
 			]
 			icon: "gtceu:lp_steam_rock_crusher"
 			id: "2454BA9359607E8D"
@@ -996,7 +1067,7 @@
 				"423694DE631AB3C6"
 			]
 			description: [
-				""
+				"{typeomega.quest.0C4EDE6C34F05CD8.desc.0}"
 			]
 			icon: "gtna:large_steam_forming_press"
 			id: "0C4EDE6C34F05CD8"
@@ -1023,7 +1094,7 @@
 				"48DEACDF775A1B95"
 			]
 			description: [
-				""
+				"{typeomega.quest.1F37290625D0F9FA.desc.0}"
 			]
 			icon: "gtceu:steel_multiblock_tank"
 			id: "1F37290625D0F9FA"
@@ -1051,6 +1122,8 @@
 			]
 			description: [
 				"{typeomega.quest.731EC2164C9362FD.desc.0}"
+				""
+				"{typeomega.quest.731EC2164C9362FD.desc.2}"
 			]
 			icon: "gtceu:sticky_resin"
 			id: "731EC2164C9362FD"
@@ -1075,10 +1148,12 @@
 		}
 		{
 			dependencies: [
-				"69B5E42EDE84D9AA"
+				"5A81C8BAF3DE72A9"
 			]
 			description: [
 				"{typeomega.quest.32820CDEC578A20B.desc.0}"
+				""
+				"{typeomega.quest.32820CDEC578A20B.desc.2}"
 			]
 			icon: "gtna:hydraulic_piston"
 			id: "32820CDEC578A20B"
@@ -1102,10 +1177,39 @@
 		}
 		{
 			dependencies: [
+				"63096A79570D839C"
+			]
+			description: [
+				"{typeomega.quest.65AE6CC1624C58A1.desc.0}"
+			]
+			icon: "gtna:leap_forward_one_blast_furnace"
+			id: "65AE6CC1624C58A1"
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "{typeomega.quest.65AE6CC1624C58A1.subtitle}"
+			tasks: [
+				{
+					id: "51D595BE55D9BD7E"
+					type: "item"
+					item: "gtna:leap_forward_one_blast_furnace"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.65AE6CC1624C58A1.title}"
+			x: 17.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
 				"0FD19E08FEFEAFB6"
 			]
 			description: [
 				"{typeomega.quest.1C469E2F95EAB539.desc.0}"
+				""
+				"{typeomega.quest.1C469E2F95EAB539.desc.2}"
 			]
 			icon: "gtceu:red_alloy_ingot"
 			id: "1C469E2F95EAB539"
@@ -1129,38 +1233,13 @@
 		}
 		{
 			dependencies: [
-				"63096A79570D839C"
-			]
-			description: [
-				""
-			]
-			icon: "gtna:leap_forward_one_blast_furnace"
-			id: "65AE6CC1624C58A1"
-			rewards: [ ]
-			shape: "diamond"
-			size: 1.5d
-			subtitle: "{typeomega.quest.65AE6CC1624C58A1.subtitle}"
-			tasks: [
-				{
-					id: "51D595BE55D9BD7E"
-					type: "item"
-					item: "gtna:leap_forward_one_blast_furnace"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.65AE6CC1624C58A1.title}"
-			x: 17.75d
-			y: 1.0d
-		}
-		{
-			dependencies: [
 				"2724B083A24C27AA"
 				"731EC2164C9362FD"
 			]
 			description: [
 				"{typeomega.quest.7E59F9814E34CC4D.desc.0}"
+				""
+				"{typeomega.quest.7E59F9814E34CC4D.desc.2}"
 			]
 			icon: "gtceu:raw_rubber_dust"
 			id: "7E59F9814E34CC4D"
@@ -1185,10 +1264,41 @@
 		}
 		{
 			dependencies: [
+				"1E808702A93D657C"
+				"1B29C4CBED16529E"
+			]
+			description: [
+				"{typeomega.quest.5A81C8BAF3DE72A9.desc.0}"
+				""
+				"{typeomega.quest.5A81C8BAF3DE72A9.desc.2}"
+			]
+			icon: "gtna:clay_compound_ingot"
+			id: "5A81C8BAF3DE72A9"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5A81C8BAF3DE72A9.subtitle}"
+			tasks: [
+				{
+					id: "3C58FEB281CDC925"
+					type: "item"
+					item: "gtna:clay_compound_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5A81C8BAF3DE72A9.title}"
+			x: 18.5d
+			y: -2.75d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
 				"63096A79570D839C"
 			]
 			description: [
-				""
+				"{typeomega.quest.08F5D8266B7D69EF.desc.0}"
 			]
 			icon: "gtna:large_steam_centrifuge"
 			id: "08F5D8266B7D69EF"
@@ -1216,6 +1326,8 @@
 			]
 			description: [
 				"{typeomega.quest.3AFE21A6444616BE.desc.0}"
+				""
+				"{typeomega.quest.3AFE21A6444616BE.desc.2}"
 			]
 			icon: "gtceu:red_alloy_single_wire"
 			id: "3AFE21A6444616BE"
@@ -1364,6 +1476,8 @@
 			]
 			description: [
 				"{typeomega.quest.534EC8CA832BE653.desc.0}"
+				""
+				"{typeomega.quest.534EC8CA832BE653.desc.2}"
 			]
 			icon: "gtceu:rubber_plate"
 			id: "534EC8CA832BE653"
@@ -1389,9 +1503,12 @@
 			dependencies: [
 				"7E59F9814E34CC4D"
 				"22DC215279C57978"
+				"0FD19E08FEFEAFB6"
 			]
 			description: [
 				"{typeomega.quest.1C562A93B4539A2A.desc.0}"
+				""
+				"{typeomega.quest.1C562A93B4539A2A.desc.2}"
 			]
 			icon: "gtceu:rubber_ingot"
 			id: "1C562A93B4539A2A"
@@ -1420,6 +1537,8 @@
 			]
 			description: [
 				"{typeomega.quest.3A2208DC38311DE3.desc.0}"
+				""
+				"{typeomega.quest.3A2208DC38311DE3.desc.2}"
 			]
 			icon: "gtna:hydraulic_pump"
 			id: "3A2208DC38311DE3"
@@ -1445,9 +1564,12 @@
 		{
 			dependencies: [
 				"63096A79570D839C"
+				"69B5E42EDE84D9AA"
 			]
 			description: [
+				"{typeomega.quest.1E808702A93D657C.desc.0}"
 				""
+				"{typeomega.quest.1E808702A93D657C.desc.2}"
 			]
 			icon: "gtna:large_steam_mixer"
 			id: "1E808702A93D657C"
@@ -1468,10 +1590,11 @@
 			title: "{typeomega.quest.1E808702A93D657C.title}"
 			x: 19.75d
 			y: -2.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
-				"3A2208DC38311DE3"
+				"090F3C43F84DD599"
 			]
 			description: [
 				"{typeomega.quest.63096A79570D839C.desc.0}"
@@ -1497,34 +1620,6 @@
 			title: "{typeomega.quest.63096A79570D839C.title}"
 			x: 19.75d
 			y: 0.0d
-			hide_dependency_lines: true
-		}
-		{
-			dependencies: [
-				"63096A79570D839C"
-			]
-			description: [
-				"{typeomega.quest.3A6A95B66406088E.desc.0}"
-			]
-			icon: "gtna:large_steam_bath"
-			id: "3A6A95B66406088E"
-			rewards: [ ]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "{typeomega.quest.3A6A95B66406088E.subtitle}"
-			tasks: [
-				{
-					id: "35410DB42EE777E6"
-					type: "item"
-					item: "gtna:large_steam_bath"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.3A6A95B66406088E.title}"
-			x: 19.75d
-			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -1561,10 +1656,10 @@
 		}
 		{
 			dependencies: [
-				"3A6A95B66406088E"
+				"3A2208DC38311DE3"
 			]
 			description: [
-				""
+				"{typeomega.quest.3535486D6D29B264.desc.0}"
 			]
 			icon: "gtna:large_steam_ore_washer"
 			id: "3535486D6D29B264"
@@ -1585,6 +1680,7 @@
 			title: "{typeomega.quest.3535486D6D29B264.title}"
 			x: 20.75d
 			y: 2.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1593,6 +1689,8 @@
 			]
 			description: [
 				"{typeomega.quest.125341E0F130BAA9.desc.0}"
+				""
+				"{typeomega.quest.125341E0F130BAA9.desc.2}"
 			]
 			icon: "gtceu:red_alloy_single_cable"
 			id: "125341E0F130BAA9"
@@ -1617,10 +1715,10 @@
 		}
 		{
 			dependencies: [
-				"63096A79570D839C"
+				"675852E9FEC00322"
 			]
 			description: [
-				""
+				"{typeomega.quest.5F04664C95F41EDC.desc.0}"
 			]
 			icon: "gtna:large_steam_alloy_smelter"
 			id: "5F04664C95F41EDC"
@@ -1647,7 +1745,7 @@
 				"63096A79570D839C"
 			]
 			description: [
-				""
+				"{typeomega.quest.3C4AFDDBE94B05B6.desc.0}"
 			]
 			icon: "gtna:large_steam_solar_boiler"
 			id: "3C4AFDDBE94B05B6"
@@ -1675,6 +1773,8 @@
 			]
 			description: [
 				"{typeomega.quest.22DC215279C57978.desc.0}"
+				""
+				"{typeomega.quest.22DC215279C57978.desc.2}"
 			]
 			icon: "gtceu:sulfur_dust"
 			id: "22DC215279C57978"
@@ -1702,6 +1802,8 @@
 			]
 			description: [
 				"{typeomega.quest.0C279A952A81DC96.desc.0}"
+				""
+				"{typeomega.quest.0C279A952A81DC96.desc.2}"
 			]
 			icon: "gtna:hydraulic_arm"
 			id: "0C279A952A81DC96"
@@ -1725,7 +1827,6 @@
 		}
 		{
 			dependencies: [
-				"63096A79570D839C"
 				"675852E9FEC00322"
 			]
 			description: [
@@ -1812,9 +1913,12 @@
 		{
 			dependencies: [
 				"0C279A952A81DC96"
+				"534EC8CA832BE653"
 			]
 			description: [
 				"{typeomega.quest.675852E9FEC00322.desc.0}"
+				""
+				"{typeomega.quest.675852E9FEC00322.desc.2}"
 			]
 			icon: "gtna:hydraulic_conveyor"
 			id: "675852E9FEC00322"
@@ -1835,6 +1939,7 @@
 			title: "{typeomega.quest.675852E9FEC00322.title}"
 			x: 23.0d
 			y: -3.75d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1877,6 +1982,8 @@
 			]
 			description: [
 				"{typeomega.quest.357AE9759AFE72EF.desc.0}"
+				""
+				"{typeomega.quest.357AE9759AFE72EF.desc.2}"
 			]
 			icon: "gtceu:vacuum_tube"
 			id: "357AE9759AFE72EF"
@@ -1905,6 +2012,8 @@
 			]
 			description: [
 				"{typeomega.quest.2B456C9D8FD56EB8.desc.0}"
+				""
+				"{typeomega.quest.2B456C9D8FD56EB8.desc.2}"
 			]
 			icon: "gtceu:glass_tube"
 			id: "2B456C9D8FD56EB8"
@@ -1930,6 +2039,8 @@
 		{
 			description: [
 				"{typeomega.quest.610CA7ED37D686E5.desc.0}"
+				""
+				"{typeomega.quest.610CA7ED37D686E5.desc.2}"
 			]
 			icon: "minecraft:glass"
 			id: "610CA7ED37D686E5"
@@ -1958,6 +2069,8 @@
 			]
 			description: [
 				"{typeomega.quest.1E5A7FFE981D110B.desc.0}"
+				""
+				"{typeomega.quest.1E5A7FFE981D110B.desc.2}"
 			]
 			icon: "gtceu:lv_machine_hull"
 			id: "1E5A7FFE981D110B"

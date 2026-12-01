@@ -15,10 +15,10 @@ x = -2.0
 y = 0.0
 shape = "hexagon"
 size = 1.5
-task = [{ item = "modernspace:personal_space_portal" }]
-reward = [{ item = "modernspace:personal_space_portal", count = 2 }, { item = "modernspace:portable_central_teleporter" }]
+task = [{ checkmark = "Read and continue" }]
+reward = [{ item = "modernspace:personal_space_portal", count = 2 }]
 text = """
-Two portals to a personal dimension and a portable teleporter: choose the preset in the editor.
+Two &eportals&r to a &6personal dimension&r: choose the preset in the editor. Type Omega real estate, zero rent.
 
 Needed for: Portable Teleporter.
 """
@@ -34,9 +34,26 @@ x = -2.0
 y = 1.5
 shape = "circle"
 size = 1.0
-task = [{ item = "modernspace:portable_central_teleporter" }]
+task = [{ checkmark = "Read and continue" }]
+reward = [{ item = "modernspace:portable_central_teleporter" }]
 text = """
- 
+A &ePortable Teleporter&r, on the house. Opens the central teleporter anywhere, so you stop walking. &aClaim it below.&r
+"""
+
+[[quest]]
+key = "cano_universal"
+title = "Manganese Universal Pipe"
+role = "side"
+deps = ["canos"]
+subtitle = "Steam"
+icon = "gtna:manganese_universal_pipe"
+x = -1.5
+y = -3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtna:manganese_universal_pipe" }]
+text = """
+Items and fluids in one pipe, &e64 of each per second&r. &6Shift + wrench&r on a side marks that block as the source: the pipe pulls from it on its own. Ported from GregTech Odyssey.
 """
 
 [[quest]]
@@ -52,6 +69,8 @@ shape = "pentagon"
 size = 1.5
 task = [{ item = "gtceu:steam_input_bus" }, { item = "gtceu:steam_output_bus" }]
 text = """
+Every steam multiblock eats through &eSteam Input Buses&r and spits through &eSteam Output Buses&r. Corporate calls them "logistics interfaces". Everyone else calls them holes.
+
 Needed for: Steam Output Boost.
 """
 
@@ -68,7 +87,9 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:bronze_normal_fluid_pipe" }]
 text = """
-Needed for: Steam Buses and Hatches.
+&eBronze pipes&r carry steam from the boiler to your machines. Leaks are a feature: they keep the floor humid and the staff alert.
+
+Needed for: Steam Buses and Hatches, Manganese Universal Pipe.
 """
 
 [entry]
@@ -82,6 +103,8 @@ shape = "gear"
 size = 2.0
 task = [{ checkmark = "Read and continue" }]
 text = """
+Welcome to the &6Steam Age&r. Type Omega Industries thanks you for your coal, your time and your lungs. &7(Lungs are not covered by the company health plan.)&r
+
 Needed for: Steam Alloy Smelter, Piston, Steam Furnace, Sticky Resin, Bronze Pipes, Personal Dimension.
 """
 
@@ -99,7 +122,26 @@ size = 1.0
 optional = true
 task = [{ item = "gtna:output_boost_steam_output_bus" }]
 text = """
-Multiplies what a steam multiblock outputs. Optional, with an honest warning from the Type Omega Compliance Department: this makes the game a lot easier. First playthrough? We recommend leaving it in the box. Veterans who have suffered enough may proceed. Lost suffering is non-refundable.
+Multiplies what a steam multiblock outputs. &cOptional&r, with an honest warning from the &6Type Omega Compliance Department&r: this makes the game a lot easier. First playthrough? We recommend leaving it in the box. Veterans who have suffered enough may proceed. &7Lost suffering is non-refundable.&r
+
+Needed for: Steam Fluid Output Boost.
+"""
+
+[[quest]]
+key = "boost_fluido"
+title = "Steam Fluid Output Boost"
+role = "side"
+deps = ["boost", "bomba_hid", "cabo_vermelho"]
+subtitle = "Steam"
+icon = "gtna:output_boost_steam_fluid_hatch"
+x = 2.5
+y = -5.0
+shape = "diamond"
+size = 1.0
+optional = true
+task = [{ item = "gtna:output_boost_steam_fluid_hatch" }]
+text = """
+The fluid version of the Output Boost: multiplies the &efluids&r a steam multiblock produces. &cOptional, same warning: it makes the game a lot easier.&r First playthrough? Leave it in the box.
 """
 
 [[quest]]
@@ -115,7 +157,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:coke_oven_hatch" }]
 text = """
- 
+The &eCoke Oven Hatch&r lets pipes and hoppers handle the oven, so you do not have to.
 """
 
 [[quest]]
@@ -132,6 +174,8 @@ size = 1.5
 task = [{ item = "gtceu:coke_oven" }]
 reward = [{ item = "minecraft:coal", count = 16 }]
 text = """
+Turns coal into &ecoal coke&r and &eCreosote&r. Takes no steam, asks no questions. The best employee you will have this chapter. &aReward: 16 coal to get it going.&r
+
 Needed for: Primitive Blast Furnace, Primitive Pump, Coke Oven Hatch.
 """
 
@@ -148,6 +192,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:coke_oven_bricks" }]
 text = """
+&eCoke Oven Bricks&r. Build the oven out of them; leftovers make great paperweights.
+
 Needed for: Coke Oven.
 """
 
@@ -164,7 +210,9 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:lp_steam_alloy_smelter" }]
 text = """
-Needed for: Red Alloy, Steam Compressor, Bronze Steam Casing, Coke Oven Bricks, Large Steam Alloy Smelter.
+Your first real machine. Two ingredients in, one &ealloy&r out. &eBronze&r, &eRed Alloy&r, &eInvar&r and &eTin Alloy&r all start here.
+
+Needed for: Red Alloy, Steam Compressor, Bronze Steam Casing, Rubber, Coke Oven Bricks, Large Steam Alloy Smelter, Clay Compound.
 """
 
 [[quest]]
@@ -180,6 +228,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lp_steam_furnace" }]
 text = """
+The &eSteam Furnace&r smelts on steam. Same as a furnace, but you get to feel industrial.
+
 Needed for: Steam Oven.
 """
 
@@ -196,6 +246,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "minecraft:piston" }]
 text = """
+A plain &ePiston&r. Several steam machines ask for it.
+
 Needed for: Steam Macerator, Steam Forge Hammer, Steam Extractor.
 """
 
@@ -212,6 +264,8 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:lp_steam_forge_hammer" }]
 text = """
+The &eSteam Forge Hammer&r hits things. Ingots become plates, rocks become gravel. Therapy included.
+
 Needed for: Wrought Iron Plate, Large Steam Hammer.
 """
 
@@ -228,6 +282,8 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:lp_steam_extractor" }]
 text = """
+The &eSteam Extractor&r squeezes the juice out of things. Resin becomes &eraw rubber&r here.
+
 Needed for: Raw Rubber.
 """
 
@@ -244,6 +300,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:steam_machine_casing" }]
 text = """
+The &eBronze Steam Casing&r: the wall of most steam multiblocks. Buy in bulk.
+
 Needed for: Steam Oven, Steam Grinder.
 """
 
@@ -260,6 +318,8 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:primitive_pump" }]
 text = """
+The &ePrimitive Pump&r pulls water out of the ground for free. Free! Accounting is nervous.
+
 Needed for: Hydraulic Pump.
 """
 
@@ -276,6 +336,8 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:lp_steam_compressor" }]
 text = """
+Squeezes things until they give up. &ePlates&r from dusts, &eblocks&r from ingots. HR reminds you it is not for employees.
+
 Needed for: Steam Forge Hammer, Large Steam Compressor, Fireclay.
 """
 
@@ -292,6 +354,8 @@ shape = "diamond"
 size = 1.5
 task = [{ item = "gtceu:steam_oven" }]
 text = """
+The &eSteam Oven&r is a multiblock furnace that smelts many items at once.
+
 Needed for: Large Steam Furnace.
 """
 
@@ -308,7 +372,9 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lp_steam_macerator" }]
 text = """
-Needed for: Steam Grinder, Sulfur.
+The &eSteam Macerator&r grinds ores into dust. Double ore, double happiness.
+
+Needed for: Steam Grinder, Sulfur, Clay Compound.
 """
 
 [[quest]]
@@ -324,6 +390,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:wrought_iron_plate" }]
 text = """
+&eWrought Iron&r: iron that went to the gym. Its plates go into the large steam machines.
+
 Needed for: Subsidy: Wrought Iron.
 """
 
@@ -357,6 +425,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:fireclay_dust" }]
 text = """
+&eFireclay&r: clay that has seen things. The bricks of the &ePrimitive Blast Furnace&r are made of it.
+
 Needed for: Primitive Blast Furnace.
 """
 
@@ -373,7 +443,7 @@ shape = "diamond"
 size = 1.25
 task = [{ item = "gtna:large_steam_furnace" }]
 text = """
- 
+The &eLarge Steam Furnace&r: the GTNA version, with &6parallels&r. Smelting stops being the bottleneck.
 """
 
 [[quest]]
@@ -389,6 +459,8 @@ shape = "diamond"
 size = 1.5
 task = [{ item = "gtceu:steam_grinder" }]
 text = """
+The &eSteam Grinder&r: a multiblock macerator. Bigger, louder, better.
+
 Needed for: Large Steam Crusher.
 """
 
@@ -396,7 +468,7 @@ Needed for: Large Steam Crusher.
 key = "l_forja"
 title = "Large Steam Hammer"
 role = "side"
-deps = ["forja", "precisao"]
+deps = ["forja", "precisao", "pistao_hid"]
 subtitle = "Steam"
 icon = "gtna:large_steam_hammer"
 x = 9.5
@@ -405,7 +477,7 @@ shape = "diamond"
 size = 1.25
 task = [{ item = "gtna:large_steam_hammer" }]
 text = """
- 
+The &eLarge Steam Hammer&r: the Forge Hammer with &6parallels&r and a bigger ego.
 """
 
 [[quest]]
@@ -421,6 +493,8 @@ shape = "hexagon"
 size = 2.0
 task = [{ item = "gtceu:primitive_blast_furnace" }]
 text = """
+Iron and coal in, &eSteel&r out. Slowly. Very slowly. Feed it &ecoal coke&r from the Coke Oven for the best results &7(and the least shame)&r.
+
 Needed for: First Steel.
 """
 
@@ -437,7 +511,7 @@ shape = "diamond"
 size = 1.25
 task = [{ item = "gtna:large_steam_crusher" }]
 text = """
- 
+The &eLarge Steam Crusher&r crushes with &6parallels&r. The ore never saw it coming.
 """
 
 [[quest]]
@@ -447,7 +521,7 @@ role = "side"
 deps = ["aco"]
 subtitle = "Subsidy"
 icon = "gtceu:steel_ingot"
-x = 13.75
+x = 13.5
 y = 0.75
 shape = "octagon"
 size = 1.0
@@ -461,7 +535,7 @@ Starting supplies of your subsidiary mode: Easy gives more.
 key = "l_compressor"
 title = "Large Steam Compressor"
 role = "side"
-deps = ["compressor", "precisao"]
+deps = ["compressor", "precisao", "pistao_hid"]
 subtitle = "Steam"
 icon = "gtna:large_steam_compressor"
 x = 13.75
@@ -470,23 +544,9 @@ shape = "diamond"
 size = 1.25
 task = [{ item = "gtna:large_steam_compressor" }]
 text = """
-Needed for: Large Steam Forming Press.
-"""
+The &eLarge Steam Compressor&r squeezes with &6parallels&r. HR repeats: not for employees.
 
-[[quest]]
-key = "cofre"
-title = "Steam Item Vault"
-role = "side"
-deps = ["placa_aco"]
-subtitle = "Steam"
-icon = "gtna:steam_item_vault"
-x = 14.5
-y = 3.5
-shape = "diamond"
-size = 1.25
-task = [{ item = "gtna:steam_item_vault" }]
-text = """
- 
+Needed for: Large Steam Forming Press.
 """
 
 [[quest]]
@@ -502,7 +562,9 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:hydraulic_motor" }]
 text = """
-Needed for: Hydraulic Piston.
+The &eHydraulic Motor&r: steel, pressure and a lot of noise. The heart of every hydraulic part.
+
+Needed for: Large Steam Mixer, Hydraulic Piston.
 """
 
 [[quest]]
@@ -518,6 +580,8 @@ shape = "gear"
 size = 2.5
 task = [{ item = "gtceu:steel_ingot" }]
 text = """
+&6Steel&r. The material that separates a workshop from a company. Every hydraulic part and every large steam machine asks for it.
+
 Needed for: Steam Rock Crusher, Steel Plate, Leap Forward Blast Furnace, Subsidy: Steel, Hydraulic Motor, Precision Steam Component.
 """
 
@@ -534,7 +598,9 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:steel_plate" }]
 text = """
-Needed for: Empty Mold, Steel Multiblock Tank, Steam Item Vault.
+&eSteel Plates&r: the frame of everything that comes next.
+
+Needed for: Empty Mold, Steel Multiblock Tank.
 """
 
 [[quest]]
@@ -550,14 +616,14 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lp_steam_rock_crusher" }]
 text = """
- 
+The &eSteam Rock Crusher&r makes stone, granite and friends from water and lava. Infinite rock, finite patience.
 """
 
 [[quest]]
 key = "l_prensa"
 title = "Large Steam Forming Press"
 role = "side"
-deps = ["l_compressor"]
+deps = ["l_compressor", "pistao_hid"]
 subtitle = "Steam"
 icon = "gtna:large_steam_forming_press"
 x = 15.5
@@ -566,7 +632,7 @@ shape = "diamond"
 size = 1.25
 task = [{ item = "gtna:large_steam_forming_press" }]
 text = """
- 
+The &eLarge Steam Forming Press&r stamps plates, molds and parts with &6parallels&r.
 """
 
 [[quest]]
@@ -582,7 +648,7 @@ shape = "diamond"
 size = 1.25
 task = [{ item = "gtceu:steel_multiblock_tank" }]
 text = """
- 
+The &eSteel Multiblock Tank&r stores a lot of fluid. Steam buffer, creosote lake, your choice.
 """
 
 [[quest]]
@@ -598,6 +664,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:sticky_resin" }]
 text = """
+&eSticky Resin&r from rubber trees. Tap them with a treetap; they will not complain.
+
 Needed for: Raw Rubber.
 """
 
@@ -605,7 +673,7 @@ Needed for: Raw Rubber.
 key = "pistao_hid"
 title = "Hydraulic Piston"
 role = "side"
-deps = ["motor_hid"]
+deps = ["motor_hid", "composto"]
 subtitle = "Type Omega"
 icon = "gtna:hydraulic_piston"
 x = 17.5
@@ -614,7 +682,25 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:hydraulic_piston" }]
 text = """
-Needed for: Hydraulic Pump, Precision Steam Component.
+The &eHydraulic Piston&r pushes with steam what the LV piston will one day push with electricity.
+
+Needed for: Large Steam Compressor, Large Steam Forming Press, Large Steam Hammer, Hydraulic Pump.
+"""
+
+[[quest]]
+key = "leap"
+title = "Leap Forward Blast Furnace"
+role = "side"
+deps = ["aco", "precisao"]
+subtitle = "Steam"
+icon = "gtna:leap_forward_one_blast_furnace"
+x = 17.5
+y = 0.75
+shape = "diamond"
+size = 1.5
+task = [{ item = "gtna:leap_forward_one_blast_furnace" }]
+text = """
+The &eLeap Forward Blast Furnace&r makes &6Steel&r in bulk on steam. Thirty-two layers of ambition. Built after your first steel.
 """
 
 [[quest]]
@@ -630,23 +716,9 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:red_alloy_ingot" }]
 text = """
-Needed for: Red Alloy Wires.
-"""
+&eRed Alloy&r: copper and redstone, alloyed. Conducts power and good vibes.
 
-[[quest]]
-key = "leap"
-title = "Leap Forward Blast Furnace"
-role = "side"
-deps = ["aco", "precisao"]
-subtitle = "Steam"
-icon = "gtna:leap_forward_one_blast_furnace"
-x = 17.75
-y = 1.0
-shape = "diamond"
-size = 1.5
-task = [{ item = "gtna:leap_forward_one_blast_furnace" }]
-text = """
- 
+Needed for: Red Alloy Wires.
 """
 
 [[quest]]
@@ -662,7 +734,27 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:raw_rubber_dust" }]
 text = """
+&eRaw Rubber&r dust. Not quite rubber yet. Add sulfur.
+
 Needed for: Rubber.
+"""
+
+[[quest]]
+key = "composto"
+title = "Clay Compound"
+role = "side"
+deps = ["l_misturador", "fundidora", "macerador"]
+subtitle = "Steam"
+icon = "gtna:clay_compound_ingot"
+x = 18.5
+y = -2.75
+shape = "circle"
+size = 1.0
+task = [{ item = "gtna:clay_compound_ingot" }]
+text = """
+Flint, clay and stone dust in the &eLarge Steam Mixer&r give &eClay Compound&r dust. The Steam Alloy Smelter turns the dust into a block, and the block back into ingots with an ingot mold.
+
+Needed for: Hydraulic Piston.
 """
 
 [[quest]]
@@ -678,7 +770,7 @@ shape = "diamond"
 size = 1.0
 task = [{ item = "gtna:large_steam_centrifuge" }]
 text = """
- 
+The &eLarge Steam Centrifuge&r spins things apart. Byproducts included at no extra cost.
 """
 
 [[quest]]
@@ -694,6 +786,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:red_alloy_single_wire" }]
 text = """
+&eRed Alloy Wires&r for your first circuits. Do not lick them.
+
 Needed for: Vacuum Tube, Red Alloy Cable.
 """
 
@@ -711,7 +805,7 @@ size = 1.25
 task = [{ item = "gtceu:empty_mold" }]
 reward = [{ item = "gtceu:anvil_casting_mold" }, { item = "gtceu:ball_casting_mold" }, { item = "gtceu:block_casting_mold" }, { item = "gtceu:bottle_casting_mold" }, { item = "gtceu:cylinder_casting_mold" }, { item = "gtceu:gear_casting_mold" }, { item = "gtceu:huge_pipe_casting_mold" }, { item = "gtceu:ingot_casting_mold" }, { item = "gtceu:large_pipe_casting_mold" }, { item = "gtceu:name_casting_mold" }, { item = "gtceu:normal_pipe_casting_mold" }, { item = "gtceu:nugget_casting_mold" }, { item = "gtceu:pill_casting_mold" }, { item = "gtceu:plate_casting_mold" }, { item = "gtceu:rotor_casting_mold" }, { item = "gtceu:small_gear_casting_mold" }, { item = "gtceu:small_pipe_casting_mold" }, { item = "gtceu:tiny_pipe_casting_mold" }]
 text = """
-Make one Empty Mold and claim every casting mold.
+Make one &eEmpty Mold&r and claim &aevery casting mold&r. Type Omega believes in second chances, but not third ones.
 
 Needed for: Glass Tube, Rubber Sheet.
 """
@@ -729,14 +823,16 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:rubber_plate" }]
 text = """
-Needed for: Red Alloy Cable, Subsidy: Rubber.
+A &eRubber Sheet&r. Pumps, cables and conveyors need it.
+
+Needed for: Hydraulic Conveyor, Red Alloy Cable, Subsidy: Rubber.
 """
 
 [[quest]]
 key = "borracha"
 title = "Rubber"
 role = "side"
-deps = ["borracha_crua", "enxofre"]
+deps = ["borracha_crua", "enxofre", "fundidora"]
 subtitle = "Steam"
 icon = "gtceu:rubber_ingot"
 x = 19.5
@@ -745,6 +841,8 @@ shape = "gear"
 size = 2.0
 task = [{ item = "gtceu:rubber_ingot" }]
 text = """
+&eRubber&r. Insulates cables, seals pumps and bounces when dropped.
+
 Needed for: Rubber Sheet.
 """
 
@@ -761,14 +859,16 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:hydraulic_pump" }]
 text = """
-Needed for: Hydraulic Arm, Precision Steam Component.
+The &eHydraulic Pump&r works as a &6cover&r: put it on a machine side and it moves &efluids&r, like the LV pump does. Same recipe as the crafting table, but the &eSteam Manufacturer&r makes more for less.
+
+Needed for: Large Steam Ore Washer, Hydraulic Arm, Steam Fluid Output Boost.
 """
 
 [[quest]]
 key = "l_misturador"
 title = "Large Steam Mixer"
 role = "side"
-deps = ["precisao"]
+deps = ["precisao", "motor_hid"]
 subtitle = "Steam"
 icon = "gtna:large_steam_mixer"
 x = 19.75
@@ -777,14 +877,16 @@ shape = "diamond"
 size = 1.0
 task = [{ item = "gtna:large_steam_mixer" }]
 text = """
- 
+Mixes dusts on steam. The first thing it makes for you is &eClay Compound&r, which every hydraulic part asks for.
+
+Needed for: Clay Compound.
 """
 
 [[quest]]
 key = "precisao"
 title = "Precision Steam Component"
 role = "side"
-deps = ["aco", "pistao_hid", "bomba_hid"]
+deps = ["aco"]
 subtitle = "Type Omega"
 icon = "gtna:precision_steam_component"
 x = 19.75
@@ -793,25 +895,9 @@ shape = "gear"
 size = 1.5
 task = [{ item = "gtna:precision_steam_component" }]
 text = """
-The part every GTNA large steam machine needs.
+The part every GTNA &elarge steam machine&r needs. Precision is relative: it was machined by steam.
 
-Needed for: Large Steam Compressor, Large Steam Mixer, Large Steam Centrifuge, Large Steam Bath, Leap Forward Blast Furnace, Large Steam Alloy Smelter, Large Steam Furnace, Large Steam Crusher, Large Steam Hammer, Steam Manufacturer, Large Steam Solar Boiler, Steam Output Boost.
-"""
-
-[[quest]]
-key = "l_banho"
-title = "Large Steam Bath"
-role = "side"
-deps = ["precisao"]
-subtitle = "Steam"
-icon = "gtna:large_steam_bath"
-x = 19.75
-y = 1.5
-shape = "diamond"
-size = 1.0
-task = [{ item = "gtna:large_steam_bath" }]
-text = """
-Needed for: Large Steam Ore Washer.
+Needed for: Large Steam Compressor, Large Steam Mixer, Large Steam Centrifuge, Leap Forward Blast Furnace, Large Steam Alloy Smelter, Large Steam Furnace, Large Steam Crusher, Large Steam Hammer, Steam Manufacturer, Large Steam Solar Boiler, Steam Output Boost.
 """
 
 [[quest]]
@@ -835,7 +921,7 @@ Starting supplies of your subsidiary mode: Easy gives more.
 key = "l_lavadora"
 title = "Large Steam Ore Washer"
 role = "side"
-deps = ["l_banho"]
+deps = ["bomba_hid"]
 subtitle = "Steam"
 icon = "gtna:large_steam_ore_washer"
 x = 20.75
@@ -844,7 +930,7 @@ shape = "diamond"
 size = 1.0
 task = [{ item = "gtna:large_steam_ore_washer" }]
 text = """
- 
+The &eLarge Steam Ore Washer&r washes crushed ores for more &ebyproducts&r.
 """
 
 [[quest]]
@@ -860,14 +946,16 @@ shape = "gear"
 size = 1.5
 task = [{ item = "gtceu:red_alloy_single_cable" }]
 text = """
-Needed for: LV Machine Hull.
+A &ecable&r is a wire with rubber on. The rubber is the part that keeps you alive.
+
+Needed for: LV Machine Hull, Steam Fluid Output Boost.
 """
 
 [[quest]]
 key = "l_liga"
 title = "Large Steam Alloy Smelter"
 role = "side"
-deps = ["fundidora", "precisao"]
+deps = ["fundidora", "precisao", "esteira_hid"]
 subtitle = "Steam"
 icon = "gtna:large_steam_alloy_smelter"
 x = 21.0
@@ -876,7 +964,7 @@ shape = "diamond"
 size = 1.0
 task = [{ item = "gtna:large_steam_alloy_smelter" }]
 text = """
- 
+The &eLarge Steam Alloy Smelter&r alloys with &6parallels&r. Bronze by the block.
 """
 
 [[quest]]
@@ -892,7 +980,7 @@ shape = "diamond"
 size = 1.0
 task = [{ item = "gtna:large_steam_solar_boiler" }]
 text = """
- 
+The &eLarge Steam Solar Boiler&r makes steam from sunlight. &cDoes not work at night.&r Neither does the staff.
 """
 
 [[quest]]
@@ -908,6 +996,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:sulfur_dust" }]
 text = """
+&eSulfur&r: smells like progress. Needed to vulcanise rubber.
+
 Needed for: Rubber.
 """
 
@@ -924,6 +1014,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:hydraulic_arm" }]
 text = """
+The &eHydraulic Arm&r works as a &6cover&r that moves exact &eitem&r amounts, like the LV robot arm.
+
 Needed for: Hydraulic Conveyor, Steam Manufacturer, Steam Output Boost.
 """
 
@@ -940,7 +1032,7 @@ shape = "gear"
 size = 2.0
 task = [{ item = "gtna:steam_manufacturer" }]
 text = """
-The bridge to LV: vacuum tubes, resistors, the first LV circuit, the LV motor and the LV hull are made here, no longer on the crafting table.
+The bridge to &6LV&r: &evacuum tubes&r, &eresistors&r, the first &eLV circuit&r, the &eLV motor&r and the &eLV hull&r are made here, no longer on the crafting table. It also makes the &ewireless steam hatches&r.
 
 Needed for: Vacuum Tube, Wireless Steam: Output, LV Machine Hull.
 """
@@ -958,7 +1050,7 @@ shape = "hexagon"
 size = 1.25
 task = [{ item = "gtna:wireless_steam_output_hatch" }]
 text = """
-Boilers send their steam into your team's wireless network; no pipes across the base.
+Put the &eOutput&r on the boiler and the &eInput&r on the machine: your whole &6team&r shares one network, no pipes across the base. Made in the &eSteam Manufacturer&r.
 
 Needed for: Wireless Steam: Input.
 """
@@ -976,14 +1068,14 @@ shape = "hexagon"
 size = 1.25
 task = [{ item = "gtna:wireless_steam_input_hatch" }]
 text = """
-Machines draw steam from the wireless network.
+Machines draw steam straight from the &6wireless network&r. The pipe department has been informed and is grieving.
 """
 
 [[quest]]
 key = "esteira_hid"
 title = "Hydraulic Conveyor"
 role = "side"
-deps = ["braco_hid"]
+deps = ["braco_hid", "folha_borracha"]
 subtitle = "Steam"
 icon = "gtna:hydraulic_conveyor"
 x = 23.0
@@ -992,7 +1084,9 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:hydraulic_conveyor" }]
 text = """
-Needed for: Steam Manufacturer.
+The &eHydraulic Conveyor&r works as a &6cover&r that moves &eitems&r in and out of machines, like the LV conveyor. Your arms finally get a break.
+
+Needed for: Large Steam Alloy Smelter, Steam Manufacturer.
 """
 
 [[quest]]
@@ -1025,6 +1119,8 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:vacuum_tube" }]
 text = """
+A &evacuum tube&r: glass, wire and hope. Your first circuit. Frame it.
+
 Needed for: Subsidy: Vacuum Tubes, LV Machine Hull.
 """
 
@@ -1041,6 +1137,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:glass_tube" }]
 text = """
+A &eGlass Tube&r: the body of the vacuum tube.
+
 Needed for: Vacuum Tube.
 """
 
@@ -1057,6 +1155,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "minecraft:glass" }]
 text = """
+&eGlass&r. The tubes need it. Safety goggles too, but those are not in the budget.
+
 Needed for: Glass Tube.
 """
 
@@ -1072,4 +1172,6 @@ size = 3.0
 task = [{ item = "gtceu:lv_machine_hull" }]
 text = """
 Finishes this chapter and opens 0.2 · Electricity.
+
+The &eLV Machine Hull&r. Steam had a good run. Electricity is waiting, and it does not accept coal.
 """

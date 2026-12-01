@@ -121,22 +121,6 @@ Needed for: Wireless Steam, National Dispatch Center, Battery Buffer, Automatic 
 """
 
 [[quest]]
-key = "bat_extremely"
-title = "Extremely Ultimate Battery"
-role = "side"
-deps = ["bat_really"]
-subtitle = "Wireless"
-icon = "gtna:extremely_ultimate_battery"
-x = 0.0
-y = 11.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:extremely_ultimate_battery" }]
-text = """
-Needed for: Insanely Ultimate Battery.
-"""
-
-[[quest]]
 key = "vapor_aco_saida"
 title = "Steel Wireless Steam Output"
 role = "side"
@@ -152,54 +136,6 @@ text = """
 Crafted in the Steam Manufacturer from steel drums and a bronze wireless steam output hatch for higher throughput.
 
 Needed for: Steel Wireless Steam Input.
-"""
-
-[[quest]]
-key = "lap_luv"
-title = "LuV Lapotronic Battery"
-role = "side"
-deps = ["lap_iv"]
-subtitle = "Wireless"
-icon = "gtceu:luv_lapotronic_battery"
-x = 0.5
-y = 8.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:luv_lapotronic_battery" }]
-text = """
-Needed for: ZPM Lapotronic Battery.
-"""
-
-[[quest]]
-key = "lap_zpm"
-title = "ZPM Lapotronic Battery"
-role = "side"
-deps = ["lap_luv"]
-subtitle = "Wireless"
-icon = "gtceu:zpm_lapotronic_battery"
-x = 0.5
-y = 10.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:zpm_lapotronic_battery" }]
-text = """
-Needed for: UV Lapotronic Battery.
-"""
-
-[[quest]]
-key = "bat_really"
-title = "Really Ultimate Battery"
-role = "side"
-deps = ["bat_ult"]
-subtitle = "Wireless"
-icon = "gtna:really_ultimate_battery"
-x = 1.25
-y = 12.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:really_ultimate_battery" }]
-text = """
-Needed for: Extremely Ultimate Battery.
 """
 
 [[quest]]
@@ -233,7 +169,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iv_lapotronic_battery" }]
 text = """
-Needed for: LuV Lapotronic Battery.
+ 
 """
 
 [[quest]]
@@ -255,22 +191,6 @@ Needed for: EV Lapotronic Battery.
 """
 
 [[quest]]
-key = "lap_uv"
-title = "UV Lapotronic Battery"
-role = "side"
-deps = ["lap_zpm"]
-subtitle = "Wireless"
-icon = "gtceu:uv_lapotronic_battery"
-x = 1.75
-y = 10.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:uv_lapotronic_battery" }]
-text = """
-Needed for: UHV Ultimate Battery.
-"""
-
-[[quest]]
 key = "vapor_aco_entrada"
 title = "Steel Wireless Steam Input"
 role = "side"
@@ -284,22 +204,6 @@ size = 1.0
 task = [{ item = "gtna:wireless_steam_input_hatch_steel" }]
 text = """
  
-"""
-
-[[quest]]
-key = "bat_insanely"
-title = "Insanely Ultimate Battery"
-role = "side"
-deps = ["bat_extremely"]
-subtitle = "Wireless"
-icon = "gtna:insanely_ultimate_battery"
-x = 2.5
-y = 12.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:insanely_ultimate_battery" }]
-text = """
-Needed for: Mega Ultimate Battery.
 """
 
 [[quest]]
@@ -334,38 +238,6 @@ size = 1.0
 task = [{ item = "gtceu:ev_lapotronic_battery" }]
 text = """
 Needed for: IV Lapotronic Battery.
-"""
-
-[[quest]]
-key = "bat_ult"
-title = "UHV Ultimate Battery"
-role = "side"
-deps = ["lap_uv"]
-subtitle = "Wireless"
-icon = "gtceu:uhv_ultimate_battery"
-x = 3.0
-y = 10.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:uhv_ultimate_battery" }]
-text = """
-Needed for: Really Ultimate Battery.
-"""
-
-[[quest]]
-key = "bat_mega"
-title = "Mega Ultimate Battery"
-role = "side"
-deps = ["bat_insanely"]
-subtitle = "Wireless"
-icon = "gtna:mega_ultimate_battery"
-x = 3.75
-y = 11.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:mega_ultimate_battery" }]
-text = """
- 
 """
 
 [[quest]]
@@ -463,150 +335,6 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:nexus_capacitor_iv" }]
 text = """
-Needed for: Nexus Capacitor (Superior).
-"""
-
-[[quest]]
-key = "cap_luv"
-title = "Nexus Capacitor (Superior)"
-role = "side"
-deps = ["cap_iv"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_luv"
-x = 7.5
-y = 7.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_luv" }]
-text = """
-Needed for: Nexus Capacitor (Quantum).
-"""
-
-[[quest]]
-key = "cap_zpm"
-title = "Nexus Capacitor (Quantum)"
-role = "side"
-deps = ["cap_luv"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_zpm"
-x = 7.5
-y = 8.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_zpm" }]
-text = """
-Needed for: Nexus Capacitor (Stellar).
-"""
-
-[[quest]]
-key = "cap_uv"
-title = "Nexus Capacitor (Stellar)"
-role = "side"
-deps = ["cap_zpm"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_uv"
-x = 7.5
-y = 9.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_uv" }]
-text = """
-Needed for: Nexus Capacitor (Cosmic).
-"""
-
-[[quest]]
-key = "cap_uhv"
-title = "Nexus Capacitor (Cosmic)"
-role = "side"
-deps = ["cap_uv"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_uhv"
-x = 7.5
-y = 10.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_uhv" }]
-text = """
-Needed for: Nexus Capacitor (Infinite).
-"""
-
-[[quest]]
-key = "cap_uev"
-title = "Nexus Capacitor (Infinite)"
-role = "side"
-deps = ["cap_uhv"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_uev"
-x = 7.5
-y = 11.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_uev" }]
-text = """
-Needed for: Nexus Capacitor (Ultra).
-"""
-
-[[quest]]
-key = "cap_uiv"
-title = "Nexus Capacitor (Ultra)"
-role = "side"
-deps = ["cap_uev"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_uiv"
-x = 7.5
-y = 12.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_uiv" }]
-text = """
-Needed for: Nexus Capacitor (Extreme).
-"""
-
-[[quest]]
-key = "cap_uxv"
-title = "Nexus Capacitor (Extreme)"
-role = "side"
-deps = ["cap_uiv"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_uxv"
-x = 7.5
-y = 13.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_uxv" }]
-text = """
-Needed for: Nexus Capacitor (Omniscient).
-"""
-
-[[quest]]
-key = "cap_opv"
-title = "Nexus Capacitor (Omniscient)"
-role = "side"
-deps = ["cap_uxv"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_opv"
-x = 7.5
-y = 14.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_opv" }]
-text = """
-Needed for: Nexus Capacitor (Omni).
-"""
-
-[[quest]]
-key = "cap_max"
-title = "Nexus Capacitor (Omni)"
-role = "side"
-deps = ["cap_opv"]
-subtitle = "Wireless"
-icon = "gtna:nexus_capacitor_max"
-x = 7.5
-y = 15.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:nexus_capacitor_max" }]
-text = """
  
 """
 
@@ -675,167 +403,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:wireless_energy_hatch_1a_iv" }]
 text = """
-Needed for: LuV Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_luv"
-title = "LuV Wireless Energy Hatch"
-role = "side"
-deps = ["in_iv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_luv"
-x = 9.5
-y = 4.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_luv" }]
-text = """
-Needed for: ZPM Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_zpm"
-title = "ZPM Wireless Energy Hatch"
-role = "side"
-deps = ["in_luv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_zpm"
-x = 9.5
-y = 5.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_zpm" }]
-text = """
-Needed for: UV Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_uv"
-title = "UV Wireless Energy Hatch"
-role = "side"
-deps = ["in_zpm"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_uv"
-x = 9.5
-y = 6.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_uv" }]
-text = """
-Needed for: UHV Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_uhv"
-title = "UHV Wireless Energy Hatch"
-role = "side"
-deps = ["in_uv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_uhv"
-x = 9.5
-y = 7.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_uhv" }]
-text = """
-Needed for: UEV Wireless Energy Hatch, Wireless Energy Network Input Terminal.
-"""
-
-[[quest]]
-key = "in_uev"
-title = "UEV Wireless Energy Hatch"
-role = "side"
-deps = ["in_uhv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_uev"
-x = 9.5
-y = 8.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_uev" }]
-text = """
-Needed for: UIV Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_uiv"
-title = "UIV Wireless Energy Hatch"
-role = "side"
-deps = ["in_uev"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_uiv"
-x = 9.5
-y = 9.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_uiv" }]
-text = """
-Needed for: UXV Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_uxv"
-title = "UXV Wireless Energy Hatch"
-role = "side"
-deps = ["in_uiv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_uxv"
-x = 9.5
-y = 10.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_uxv" }]
-text = """
-Needed for: OpV Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_opv"
-title = "OpV Wireless Energy Hatch"
-role = "side"
-deps = ["in_uxv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_opv"
-x = 9.5
-y = 11.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_opv" }]
-text = """
-Needed for: MAX Wireless Energy Hatch.
-"""
-
-[[quest]]
-key = "in_max"
-title = "MAX Wireless Energy Hatch"
-role = "side"
-deps = ["in_opv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_hatch_1a_max"
-x = 9.5
-y = 12.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_energy_hatch_1a_max" }]
-text = """
  
-"""
-
-[[quest]]
-key = "term_in"
-title = "Wireless Energy Network Input Terminal"
-role = "side"
-deps = ["in_uhv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_network_input_terminal"
-x = 9.5
-y = 15.5
-shape = "hexagon"
-size = 1.5
-task = [{ item = "gtna:wireless_energy_network_input_terminal" }]
-text = """
-High-capacity terminal for feeding large power plants directly into the wireless network.
 """
 
 [[quest]]
@@ -885,167 +453,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtna:wireless_dynamo_hatch_1a_iv" }]
 text = """
-Needed for: LuV Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_luv"
-title = "LuV Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_iv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_luv"
-x = 11.0
-y = 4.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_luv" }]
-text = """
-Needed for: ZPM Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_zpm"
-title = "ZPM Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_luv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_zpm"
-x = 11.0
-y = 5.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_zpm" }]
-text = """
-Needed for: UV Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_uv"
-title = "UV Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_zpm"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_uv"
-x = 11.0
-y = 6.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_uv" }]
-text = """
-Needed for: UHV Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_uhv"
-title = "UHV Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_uv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_uhv"
-x = 11.0
-y = 7.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_uhv" }]
-text = """
-Needed for: UEV Wireless Dynamo Hatch, Wireless Energy Network Output Terminal.
-"""
-
-[[quest]]
-key = "out_uev"
-title = "UEV Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_uhv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_uev"
-x = 11.0
-y = 8.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_uev" }]
-text = """
-Needed for: UIV Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_uiv"
-title = "UIV Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_uev"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_uiv"
-x = 11.0
-y = 9.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_uiv" }]
-text = """
-Needed for: UXV Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_uxv"
-title = "UXV Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_uiv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_uxv"
-x = 11.0
-y = 10.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_uxv" }]
-text = """
-Needed for: OpV Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_opv"
-title = "OpV Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_uxv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_opv"
-x = 11.0
-y = 11.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_opv" }]
-text = """
-Needed for: MAX Wireless Dynamo Hatch.
-"""
-
-[[quest]]
-key = "out_max"
-title = "MAX Wireless Dynamo Hatch"
-role = "side"
-deps = ["out_opv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_dynamo_hatch_1a_max"
-x = 11.0
-y = 12.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:wireless_dynamo_hatch_1a_max" }]
-text = """
  
-"""
-
-[[quest]]
-key = "term_out"
-title = "Wireless Energy Network Output Terminal"
-role = "side"
-deps = ["out_uhv"]
-subtitle = "Wireless"
-icon = "gtna:wireless_energy_network_output_terminal"
-x = 11.0
-y = 15.5
-shape = "hexagon"
-size = 1.5
-task = [{ item = "gtna:wireless_energy_network_output_terminal" }]
-text = """
-High-capacity terminal for drawing large amounts of power directly from the wireless network.
 """
 
 [[quest]]
