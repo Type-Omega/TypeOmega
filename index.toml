@@ -274,7 +274,7 @@ hash = "7f2379b875e58a395951bd07c2ae0911ac1ff55e19ff760a1c0163a9b63313a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
-hash = "b00255fcde21f532da777fc5e82a078f04ae66c879a742846d721ea0df03c247"
+hash = "feaf7cd7e734181bca1278bfae43730eccd2263640532aa9c68bc9f529c5b525"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
@@ -310,7 +310,7 @@ hash = "263573eaa1c89f5477da772b99f3c5a88be4af56d363a8ed4e2b73ea15548c49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wireless.snbt"
-hash = "394185ad85b1bbed1261414bbe58941605add91e85abd03b43c4197379403449"
+hash = "4ad85dc4c901ecf0684afcd9f4b69ae1059225959b9cf2d1d50041f0c949c10d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -462,15 +462,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "a0d7da197d39cde78f14a1e4a6f65d809dbd268a089db86b09411c7652c76da1"
+hash = "dcd2ba0f143fd7f53f6d3d5823f8b3091d946a949c45a89a8bb65135d915b032"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "773f47c417095ce8f4f7dd1fc716788150a41a3e8801137b5b5c20ee3d3870fe"
+hash = "9e1910cc88e0daf1203c5aa5889e82d96ab608b69fdad27ab31e729e5be4aece"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "67fe410d93098d9b0f678305761326443584d02b6477616f91afc18e2e51eabe"
+hash = "b069f6c9c5b36ce77f2784b443ae17203eea75e56e29d56d5fed2453707e69ed"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -1061,7 +1061,7 @@ metafile = true
 
 [[files]]
 file = "mods/gtna-0.6.2.jar"
-hash = "02c08cc091271868cd2d73acbbfedf07d0ac1322e58f8a44b6b861442c48566d"
+hash = "7356dd3af76cc7f4813784c2d3eb3f75d1f0db9f7c6a998f85883f1f31d290f4"
 
 [[files]]
 file = "mods/guideme.pw.toml"
