@@ -1079,6 +1079,7 @@
 {"item":"gtna:wireless_energy_hatch_1a_uxv","tier":12,"multiblock":false,"types":[]}
 {"item":"gtceu:zpm_fluid_passthrough_hatch","tier":7,"multiblock":false,"types":[]}
 {"item":"gtceu:mv_extractor","tier":2,"multiblock":false,"types":["gtceu:extractor"]}
+{"item":"gtna:output_boost_steam_fluid_hatch","tier":0,"multiblock":false,"types":[]}
 {"item":"gtceu:zpm_battery_buffer_4x","tier":7,"multiblock":false,"types":[]}
 {"item":"gtceu:uhv_laser_engraver","tier":9,"multiblock":false,"types":["gtceu:laser_engraver"]}
 {"item":"gtceu:luv_distillery","tier":6,"multiblock":false,"types":["gtceu:distillery"]}

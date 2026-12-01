@@ -13766,6 +13766,7 @@ gtna:output_boost_item_bus_uiv
 gtna:output_boost_item_bus_uv
 gtna:output_boost_item_bus_uxv
 gtna:output_boost_item_bus_zpm
+gtna:output_boost_steam_fluid_hatch
 gtna:output_boost_steam_output_bus
 gtna:overclock_hatch_max
 gtna:overclock_hatch_opv

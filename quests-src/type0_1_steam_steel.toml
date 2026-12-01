@@ -123,7 +123,7 @@ Needed for: Steam Alloy Smelter, Piston, Steam Furnace, Sticky Resin, Bronze Pip
 key = "boost"
 title = "Steam Output Boost"
 role = "side"
-deps = ["bus_hatch", "precisao"]
+deps = ["bus_hatch", "precisao", "braco_hid"]
 subtitle = "Type Omega"
 icon = "gtna:output_boost_steam_output_bus"
 x = 1.0

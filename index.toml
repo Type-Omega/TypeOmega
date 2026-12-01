@@ -274,7 +274,7 @@ hash = "7f2379b875e58a395951bd07c2ae0911ac1ff55e19ff760a1c0163a9b63313a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
-hash = "dab54e3bc7c5cdc87a588708acb8548280cd670b262556cf70780366952db547"
+hash = "83e46c5b569dcf6e27eb5b9b486ffb3d15b85935dc4a094083e9b418edab52fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
@@ -309,6 +309,10 @@ file = "config/ftbquests/quests/chapters/welcome.snbt"
 hash = "263573eaa1c89f5477da772b99f3c5a88be4af56d363a8ed4e2b73ea15548c49"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/wireless.snbt"
+hash = "394185ad85b1bbed1261414bbe58941605add91e85abd03b43c4197379403449"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "0fef376c367cb165e7b886c03ada2a3d32abee8abce89b7bf351edd0d6e196aa"
 
@@ -330,11 +334,15 @@ hash = "06df09f3a34a2cfdcf9b632279e6d5267e3a575031a61421721699175fe8b30a"
 
 [[files]]
 file = "config/gtna.yaml"
-hash = "e183f9e75dbcfeb578a229f1c3e9df57deaf532bd8080abc660bac1f071dd8cb"
+hash = "263fdae5de9d76d5df7440ff71eb16493849195e6df84547dbcc0ae9e51fcce4"
 
 [[files]]
 file = "config/gtna/balance/electric_void_miner.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
+
+[[files]]
+file = "config/gtna/balance/hatches.json"
+hash = "e025c61a8a7d9b5754f00cde340609ef6d179cfd7522fa4db8fe4850bebf1827"
 
 [[files]]
 file = "config/gtna/balance/nexus_flux_matrix.json"
@@ -454,15 +462,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "e5cee1b78e6dbcbbd36875feec0d1e64341bcef1e27c75749318e496ca835311"
+hash = "797da2b527dc40e3d2210ff12ddef1e5a4cc617c72a78d52700942fab869c341"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "9796135d27b3a0e8ec144696984d4f66cc723461604f3b9d6be253cbeb0e4f40"
+hash = "1111299b42958d8f1631d3b3e08385a8637b917c7ea526c5ca094f530e20fb76"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "17f32ee658d4b3a7fc6b100e54cea2a0ee2ba4a1b8b84cd3345a7c009c5a807f"
+hash = "75147a8ae0ab75a9a5666fccaffc13f66d34b61e998dbd1c581523a7079222fd"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -1053,7 +1061,7 @@ metafile = true
 
 [[files]]
 file = "mods/gtna-0.6.2.jar"
-hash = "07d0d7f21bc77897faafd20d67263b2a0a8a51117117ec08b5ff9b5473c8102b"
+hash = "bf17bd5e3b143c2d713401d2a279eec7b2c73d59842ee7d8a7a9f708aa59dfad"
 
 [[files]]
 file = "mods/guideme.pw.toml"
