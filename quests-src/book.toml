@@ -136,6 +136,16 @@ group = "type0"
 order = 10
 
 [[chapter]]
+file = "wireless"
+layout = "fixed"
+background = "#1D5E61"
+texture = "wireless"
+kind = "generated"
+beta = true      # reachability findings are notes until EV+ recipes are wired (D-421)
+group = "systems"
+order = 11
+
+[[chapter]]
 file = "bees"
 background = "#8A6A1C"
 texture = "bees"
