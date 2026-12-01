@@ -50,24 +50,27 @@ def tier_of(eu: int) -> int:
     return tier
 
 
-def available() -> bool:
-    return all((EXPORT / name).exists() for name in ("recipes.jsonl.gz", "machines.jsonl", "worldgen.jsonl",
-                                                     "items.txt", "fluids.txt"))
+def available(export_dir: Path | None = None) -> bool:
+    root = export_dir or EXPORT
+    return all((root / name).exists() for name in ("recipes.jsonl.gz", "machines.jsonl", "worldgen.jsonl",
+                                                    "items.txt", "fluids.txt"))
 
 
 class Model:
-    def __init__(self):
+    def __init__(self, export_dir: Path | None = None):
+        root = export_dir or EXPORT
         config = tomllib.loads(CONFIG.read_text(encoding="utf-8"))
         self.reward_only = set(config.get("reward_only", {}).get("items", []))
-        self.items = set((EXPORT / "items.txt").read_text(encoding="utf-8").split())
-        self.fluids = set((EXPORT / "fluids.txt").read_text(encoding="utf-8").split())
-        self.machines = [json.loads(line) for line in open(EXPORT / "machines.jsonl", encoding="utf-8")]
+        self.items = set((root / "items.txt").read_text(encoding="utf-8").split())
+        self.fluids = set((root / "fluids.txt").read_text(encoding="utf-8").split())
+        self.machines = [json.loads(line) for line in open(root / "machines.jsonl", encoding="utf-8")]
         self.machine_items = {m["item"] for m in self.machines}
-        self.worldgen = [json.loads(line) for line in open(EXPORT / "worldgen.jsonl", encoding="utf-8")]
+        self.worldgen = [json.loads(line) for line in open(root / "worldgen.jsonl", encoding="utf-8")]
         self.tok: dict[str, int] = {}
         self.names: list[str] = []
         self.rules: list[tuple[list[tuple[int, ...]], list[int], str]] = []
-        recipes = [json.loads(line) for line in gzip.open(EXPORT / "recipes.jsonl.gz", "rt", encoding="utf-8")]
+        recipes = [json.loads(line) for line in gzip.open(root / "recipes.jsonl.gz", "rt", encoding="utf-8")]
+        self.recipes = recipes
 
         # which recipe types produce EU, and what each type consumes (a generator or boiler needs one of them)
         generator_types, fuel = set(), {}
@@ -321,12 +324,13 @@ def quest_content(quest: dict) -> tuple[list[str], list[str]]:
     return tasks, rewards
 
 
-def check(quests_by_id: dict[str, dict], names: dict[str, str], stop_at: str | None = None):
+def check(quests_by_id: dict[str, dict], names: dict[str, str], stop_at: str | None = None,
+          export_dir: Path | None = None):
     """Yield (quest id, message) for every task the player cannot do there and every reward from later on.
 
     With `stop_at`, yield (quest id, State) once: what the player has right before that quest.
     """
-    model = Model()
+    model = Model(export_dir)
     # a dimension task opens that dimension's ores and fluids
     for entry_dim in {d for e in model.worldgen for d in e["dimensions"]} - set(model.world_dimensions):
         model.rule([("dim:" + entry_dim,)], model.world_seed([entry_dim]), "dimension " + entry_dim)
@@ -480,13 +484,14 @@ def unbooked_surface(state: State) -> tuple[State, dict[str, int]]:
                 opened[machine] = full.have.count(1) - before
 
 
-def thin(quests_by_id: dict[str, dict], thinnable: set[str], rank: dict[str, int]) -> dict[str, list[str]]:
+def thin(quests_by_id: dict[str, dict], thinnable: set[str], rank: dict[str, int],
+         export_dir: Path | None = None) -> dict[str, list[str]]:
     """D-292: the fewest dependencies each thinnable quest needs, so the book reads as progression lines (GTNH).
 
     Walks the book like `check`. For a quest with several dependencies it tries the closest one alone (highest
     `rank`), then pairs, and keeps a choice only if everything the full set of dependencies made reachable for this
     quest and every quest after it stays reachable. Returns the new dependency lists of the quests it changed."""
-    model = Model()
+    model = Model(export_dir)
     for entry_dim in {d for e in model.worldgen for d in e["dimensions"]} - set(model.world_dimensions):
         model.rule([("dim:" + entry_dim,)], model.world_seed([entry_dim]), "dimension " + entry_dim)
     for quest in quests_by_id.values():
@@ -559,3 +564,111 @@ def thin(quests_by_id: dict[str, dict], thinnable: set[str], rank: dict[str, int
             if children[dep] == 0:
                 del after[dep]
     return changed
+
+
+def _normalized_edges(recipes: list[dict]) -> dict[str, list[tuple[str, float, int, str, str]]]:
+    """Build directed single-consumed-input -> output edges: src -> [(dst, ratio, total_eu, recipe_id, recipe_type)]."""
+    edges: dict[str, list[tuple[str, float, int, str, str]]] = {}
+    for recipe in recipes:
+        rtype = recipe.get("type", "")
+        if rtype.startswith(("minecraft:crafting", "minecraft:stonecutting")):
+            continue
+        consumed: list[tuple[list[str], float]] = []
+        for part in recipe.get("in", []) + recipe.get("tick_in", []):
+            if "eu" in part or "circuit" in part:
+                continue
+            if part.get("chance") == 0:
+                continue
+            if "item" in part and part["item"]:
+                qty = float(part.get("n", 1))
+                consumed.append((["i:" + i for i in part["item"][:1]], qty))
+            elif "fluid" in part and part["fluid"]:
+                qty = float(part.get("mb", 1))
+                consumed.append((["f:" + f for f in part["fluid"][:1]], qty))
+            else:
+                consumed = []
+                break
+        if len(consumed) != 1 or consumed[0][1] <= 0:
+            continue
+        src = consumed[0][0][0]
+        q_in = consumed[0][1]
+        eu_per_tick = Model.recipe_eu(recipe)
+        duration = max(1, int(recipe.get("duration", 1)))
+        total_eu = eu_per_tick * duration
+
+        for part in recipe.get("out", []) + recipe.get("tick_out", []):
+            chance = part.get("chance")
+            max_chance = part.get("max_chance")
+            prob = (float(chance) / float(max_chance)) if (chance is not None and max_chance) else 1.0
+            if prob <= 0:
+                continue
+            if "item" in part and part["item"]:
+                dst = "i:" + part["item"][0]
+                q_out = float(part.get("n", 1)) * prob
+            elif "fluid" in part and part["fluid"]:
+                dst = "f:" + part["fluid"][0]
+                q_out = float(part.get("mb", 1)) * prob
+            else:
+                continue
+            if dst != src and q_out > 0:
+                edges.setdefault(src, []).append((dst, q_out / q_in, total_eu, recipe.get("id", ""), rtype))
+    return edges
+
+
+def detect_duplication_loops(source: Model | Path | None = None, max_depth: int = 4,
+                             max_results: int = 50) -> list[dict]:
+    """Detect positive-sum (>1.0) transformation cycles and suspicious zero-energy cycles in normalized recipes."""
+    if isinstance(source, Model):
+        recipes = source.recipes
+    else:
+        root = source or EXPORT
+        recipes = [json.loads(line) for line in gzip.open(root / "recipes.jsonl.gz", "rt", encoding="utf-8")]
+
+    # Deduplicate parallel edges between (src, dst) keeping max ratio (and lowest EU tie-breaker)
+    raw_edges = _normalized_edges(recipes)
+    best_edges: dict[str, list[tuple[str, float, int, str, str]]] = {}
+    for src, lst in raw_edges.items():
+        by_dst: dict[str, tuple[str, float, int, str, str]] = {}
+        for edge in lst:
+            dst, ratio, eu, rid, rtype = edge
+            prev = by_dst.get(dst)
+            if prev is None or ratio > prev[1] + 1e-9 or (abs(ratio - prev[1]) <= 1e-9 and eu < prev[2]):
+                by_dst[dst] = edge
+        best_edges[src] = sorted(by_dst.values(), key=lambda e: e[0])
+
+    loops: list[dict] = []
+    seen_cycles: set[tuple[str, ...]] = set()
+    nodes = sorted(best_edges)
+
+    def dfs(start: str, cur: str, path: list[str], rec_ids: list[str], rtypes: list[str],
+            factor: float, net_eu: int) -> None:
+        if len(loops) >= max_results:
+            return
+        for dst, ratio, eu, rid, rtype in best_edges.get(cur, ()):
+            new_factor = factor * ratio
+            new_eu = net_eu + eu
+            if dst == start:
+                is_positive = new_factor > 1.0001
+                is_zero_energy = new_eu == 0 and new_factor >= 0.9999 and len(set(rtypes + [rtype])) >= 2
+                if is_positive or is_zero_energy:
+                    canon_idx = min(range(len(path)), key=lambda i: path[i])
+                    canon = tuple(path[canon_idx:] + path[:canon_idx])
+                    if canon not in seen_cycles:
+                        seen_cycles.add(canon)
+                        loops.append({
+                            "kind": "positive_sum" if is_positive else "zero_energy",
+                            "cycle": path + [start],
+                            "recipes": rec_ids + [rid],
+                            "factor": round(new_factor, 6),
+                            "net_eu": new_eu,
+                        })
+            elif dst > start and dst not in path and len(path) < max_depth:
+                dfs(start, dst, path + [dst], rec_ids + [rid], rtypes + [rtype], new_factor, new_eu)
+
+    for start in nodes:
+        dfs(start, start, [start], [], [], 1.0, 0)
+        if len(loops) >= max_results:
+            break
+
+    loops.sort(key=lambda item: (0 if item["kind"] == "positive_sum" else 1, -item["factor"], item["cycle"]))
+    return loops
