@@ -43,11 +43,11 @@ text = """
 key = "wl_saida"
 title = "Wireless Steam: Output"
 role = "side"
-deps = ["bus_hatch"]
+deps = ["manufacturer"]
 subtitle = "Type Omega"
 icon = "gtna:wireless_steam_output_hatch"
-x = -0.75
-y = -5.0
+x = 22.5
+y = 2.25
 shape = "hexagon"
 size = 1.25
 task = [{ item = "gtna:wireless_steam_output_hatch" }]
@@ -64,8 +64,8 @@ role = "side"
 deps = ["wl_saida"]
 subtitle = "Type Omega"
 icon = "gtna:wireless_steam_input_hatch"
-x = 0.0
-y = -6.25
+x = 22.5
+y = 3.75
 shape = "hexagon"
 size = 1.25
 task = [{ item = "gtna:wireless_steam_input_hatch" }]

@@ -111,7 +111,7 @@
 		}
 		{
 			dependencies: [
-				"7A7547F9E1BDC0C0"
+				"16061EF55BA34EF3"
 			]
 			description: [
 				"{typeomega.quest.44C0786964D12BC1.desc.0}"
@@ -135,8 +135,8 @@
 				}
 			]
 			title: "{typeomega.quest.44C0786964D12BC1.title}"
-			x: -0.75d
-			y: -5.0d
+			x: 22.5d
+			y: 2.25d
 		}
 		{
 			dependencies: [
@@ -162,8 +162,8 @@
 				}
 			]
 			title: "{typeomega.quest.6A90AEBF0C438F0F.title}"
-			x: 0.0d
-			y: -6.25d
+			x: 22.5d
+			y: 3.75d
 		}
 		{
 			dependencies: [
@@ -1923,6 +1923,7 @@
 			title: "{typeomega.quest.2B456C9D8FD56EB8.title}"
 			x: 24.75d
 			y: 2.0d
+			hide_dependency_lines: true
 		}
 		{
 			description: [
