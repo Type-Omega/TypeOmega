@@ -274,15 +274,15 @@ hash = "7f2379b875e58a395951bd07c2ae0911ac1ff55e19ff760a1c0163a9b63313a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
-hash = "19cdc5c6e4c774c3c9ed07cb766536c9bdf323a28799e2f87167f79d2f6bc8a7"
+hash = "dab54e3bc7c5cdc87a588708acb8548280cd670b262556cf70780366952db547"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
-hash = "43d50b21fc1f6d80db32d804ca94095909b36c98f3c8a92f89f878d4a166ff74"
+hash = "184f2d39fa07fa8e1452a689b40dadc14fdb43e7761ede9f00c93d223b3402cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_3_blast_furnace.snbt"
-hash = "85b598724bd4c744644944f328c10b17f6a480f592b0b082ebfda5eb5454d1e2"
+hash = "33f95f6a8864f3e5e3e68c9e760676087a5bd6dc43a35aa0e540d9e3fa5ee199"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_4_medium_voltage.snbt"
@@ -454,15 +454,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "de944a584e79c55cec7bddaf96f501bfc3ecc0b3657edd9ffd5f7215dc826745"
+hash = "e5cee1b78e6dbcbbd36875feec0d1e64341bcef1e27c75749318e496ca835311"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "f5f84bbf46a4dbf6ba0a0a50a79d786a0061bb0b32ceab8d3b3b5d2f0dcfc489"
+hash = "9796135d27b3a0e8ec144696984d4f66cc723461604f3b9d6be253cbeb0e4f40"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "08be428a2289d0dd801ac9341c5b325e65c238e80e12dc7498b8871a67381723"
+hash = "17f32ee658d4b3a7fc6b100e54cea2a0ee2ba4a1b8b84cd3345a7c009c5a807f"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -1321,7 +1321,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "4acda5c75ad1dacd2c924a5534ee7d1bb3de13fae33ba99ff3dc5a276d3b234b"
+hash = "02ba978284aeb02d5d276055351599289fc053f27275288dd1964a9dd5ddf975"
 
 [[files]]
 file = "mods/typeomega-lib-0.8.8.jar"
