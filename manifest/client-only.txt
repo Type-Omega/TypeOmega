@@ -6,3 +6,4 @@ nolijium
 fancymenu
 konkrete
 melody
+better_quest_popup  # client GUI popups; crashes a dedicated server (ClientGuiEvent)
