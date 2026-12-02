@@ -407,7 +407,7 @@ y = 7.25
 shape = "octagon"
 size = 1.0
 task = [{ checkmark = "Read and continue" }]
-reward = [{ command = "/typeomega subsidiary give wrought_iron", title = "Subsidy" }]
+reward = [{ command = "/typeomega subsidiary give wrought_iron", title = "Subsidy" , icon = "gtceu:wrought_iron_ingot" }]
 text = """
 Starting supplies of your subsidiary mode: Easy gives more.
 """
@@ -526,7 +526,7 @@ y = 0.75
 shape = "octagon"
 size = 1.0
 task = [{ checkmark = "Read and continue" }]
-reward = [{ command = "/typeomega subsidiary give steel", title = "Subsidy" }]
+reward = [{ command = "/typeomega subsidiary give steel", title = "Subsidy" , icon = "gtceu:steel_ingot" }]
 text = """
 Starting supplies of your subsidiary mode: Easy gives more.
 """
@@ -912,7 +912,7 @@ y = 5.5
 shape = "octagon"
 size = 1.0
 task = [{ checkmark = "Read and continue" }]
-reward = [{ command = "/typeomega subsidiary give rubber", title = "Subsidy" }]
+reward = [{ command = "/typeomega subsidiary give rubber", title = "Subsidy" , icon = "gtceu:rubber_plate" }]
 text = """
 Starting supplies of your subsidiary mode: Easy gives more.
 """
@@ -1101,7 +1101,7 @@ y = -1.5
 shape = "octagon"
 size = 1.0
 task = [{ checkmark = "Read and continue" }]
-reward = [{ command = "/typeomega subsidiary give vacuum_tubes", title = "Subsidy" }]
+reward = [{ command = "/typeomega subsidiary give vacuum_tubes", title = "Subsidy" , icon = "gtceu:vacuum_tube" }]
 text = """
 Starting supplies of your subsidiary mode: Easy gives more.
 """
@@ -1170,8 +1170,11 @@ y = 0.0
 shape = "hexagon"
 size = 3.0
 task = [{ item = "gtceu:lv_machine_hull" }]
+reward = [{ item = "gtna:echoite_vajra" }]
 text = """
 Finishes this chapter and opens 0.2 · Electricity.
+
+The Type Omega rewards the end of the Steam Age with a &dVajra&r.
 
 The &eLV Machine Hull&r. Steam had a good run. Electricity is waiting, and it does not accept coal.
 """

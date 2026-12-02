@@ -106,7 +106,8 @@ y = 2.25
 shape = "diamond"
 size = 1.0
 task = [{ checkmark = "Choose Normal" }]
-reward = [{ command = "/typeomega subsidiary choose normal", title = "Normal mode for your team" }]
+reward = [{ command = "/typeomega subsidiary choose normal", title = "Normal mode for your team", icon = "gtceu:steel_hammer" },
+          { command = "/ftbquests change_progress @s complete {quest:modo_facil}", title = "Locks the Easy choice", icon = "minecraft:barrier" }]
 text = """
 Steel tools and a small stock of coke and bronze come with the tool quests of this chapter.
 
@@ -125,7 +126,8 @@ y = 2.25
 shape = "diamond"
 size = 1.0
 task = [{ checkmark = "Choose Easy" }]
-reward = [{ command = "/typeomega subsidiary choose easy", title = "Easy mode for your team" }]
+reward = [{ command = "/typeomega subsidiary choose easy", title = "Easy mode for your team", icon = "gtceu:neutronium_hammer" },
+          { command = "/ftbquests change_progress @s complete {quest:modo_normal}", title = "Locks the Normal choice", icon = "minecraft:barrier" }]
 text = """
 Neutronium tools that do not wear out, four times the coke and bronze, and iron, copper and tin to start.
 
@@ -273,7 +275,7 @@ x = -2.5
 y = 10.0
 shape = "diamond"
 size = 1.0
-reward = [{ command = "/typeomega subsidiary give prospector", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give prospector", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:prospector.hv" }]
 text = """
 Small rocks on the surface show the ore vein below them; their name tells you which vein it is.
 """
@@ -436,7 +438,7 @@ y = 13.75
 shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:iron_hammer" }, { item = "gtceu:iron_file" }]
-reward = [{ command = "/typeomega subsidiary give hand_tools", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give hand_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_hammer" }]
 text = """
 Needed for: Bronze Plates, Wrench, Saw, Screwdriver, Wrought Iron and Ring, Screw and Rotor.
 """
@@ -453,7 +455,7 @@ y = 16.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_wrench" }]
-reward = [{ command = "/typeomega subsidiary give wrench", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give wrench", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_wrench" }]
 text = """
 Needed for: First Steam Machine.
 """
@@ -471,7 +473,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_saw" }]
 hide_dependents = true
-reward = [{ command = "/typeomega subsidiary give saw", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give saw", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_saw" }]
 text = """
 Needed for: Multiblock Terminal.
 """
@@ -488,7 +490,7 @@ y = 16.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_screwdriver" }]
-reward = [{ command = "/typeomega subsidiary give screwdriver", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give screwdriver", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_screwdriver" }]
 text = """
 Needed for: Wire Cutter, Primitive Pump and Primitive Blast Furnace.
 """
@@ -521,7 +523,7 @@ y = 17.75
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:iron_wire_cutter" }]
-reward = [{ command = "/typeomega subsidiary give wire_tools", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give wire_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_wire_cutter" }]
 text = """
 Needed for: Copper Wire.
 """
@@ -582,7 +584,7 @@ y = 10.0
 title = "Coke for the First Boilers"
 subtitle = "A starting stock of boiler fuel."
 text = "Claim 16 Coke Blocks to light your first boilers. The Coke Oven comes with the next chapter: from there on, fuel is your factory's job."
-reward = [{ command = "/typeomega subsidiary give coke", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give coke", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:coke_block" }]
 
 [[kit]]
 key = "kit_bronze"
@@ -593,4 +595,4 @@ y = 15.5
 title = "Bronze for the First Machines"
 subtitle = "A starting stock of the Steam alloy."
 text = "Claim 16 Bronze Ingots for your first steam machine parts, then make your own from Copper and Tin."
-reward = [{ command = "/typeomega subsidiary give bronze", title = "Starting supplies of your subsidiary mode" }]
+reward = [{ command = "/typeomega subsidiary give bronze", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:bronze_ingot" }]

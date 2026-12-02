@@ -302,8 +302,14 @@ class Book:
                     continue
                 if "command" in reward:
                     # Run as the player with raised permission, quietly: the core's /typeomega commands do the work.
-                    out.append({"command": reward["command"], "elevate_perms": snbt.boolean(True), "id": rid,
-                                "silent": snbt.boolean(True), "title": reward.get("title", ""), "type": "command"})
+                    # {quest:<key>} becomes that quest's id in this chapter (for /ftbquests change_progress), and an
+                    # icon replaces the command block FTB Quests shows by default.
+                    command = re.sub(r"\{quest:([a-z0-9_]+)\}", lambda m: self.qid(file, m.group(1)), reward["command"])
+                    entry = {"command": command, "elevate_perms": snbt.boolean(True), "id": rid,
+                             "silent": snbt.boolean(True), "title": reward.get("title", ""), "type": "command"}
+                    if reward.get("icon"):
+                        entry["icon"] = reward["icon"]
+                    out.append(entry)
                     continue
                 if "xp_levels" in reward:
                     out.append({"id": rid, "type": "xp_levels", "xp_levels": Raw(str(reward["xp_levels"]))})

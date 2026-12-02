@@ -3245,5 +3245,8 @@
  "The &eLV Fluid Hull&r: two pumps and glass. In a &6Stonecutter&r it becomes any fluid LV machine: Canner, Extractor, Fermenter, Mixer, Ore Washer, Chemical Reactor, Pump...": "&eLV 流体机壳&r：两个泵和玻璃。在&6切石机&r中可变为任意 LV 流体类机器：装罐机、提取机、发酵槽、搅拌机、洗矿机、化学反应釜、泵……",
  "The &eLV Thermal Hull&r: four double copper wires of heating. In a &6Stonecutter&r it becomes the Electric Furnace, Alloy Smelter, Extruder, Thermal Centrifuge, Fluid Heater or Arc Furnace.": "&eLV 热能机壳&r：四根用于加热的双铜线。在&6切石机&r中可变为电炉、合金炉、压模器、热力离心机、流体加热器或电弧炉。",
  "The &eLV Electromagnetic Hull&r: tin coils and a magnetic rod. In a &6Stonecutter&r it becomes the Electrolyzer, Polarizer or Electromagnetic Separator.": "&eLV 电磁机壳&r：锡线圈和一根磁化铁杆。在&6切石机&r中可变为电解机、两极磁化机或电磁选矿机。",
- "The &eLV Precision Hull&r: a robot arm and a conveyor. In a &6Stonecutter&r it becomes the &6Assembler&r, the Packer or the Laser Engraver. Scanner and Circuit Assembler keep their own recipes.": "&eLV 精密机壳&r：一个机械臂和一条传送带。在&6切石机&r中可变为&6组装机&r、打包机或激光蚀刻机。扫描仪和电路组装机保留自己的配方。"
+ "The &eLV Precision Hull&r: a robot arm and a conveyor. In a &6Stonecutter&r it becomes the &6Assembler&r, the Packer or the Laser Engraver. Scanner and Circuit Assembler keep their own recipes.": "&eLV 精密机壳&r：一个机械臂和一条传送带。在&6切石机&r中可变为&6组装机&r、打包机或激光蚀刻机。扫描仪和电路组装机保留自己的配方。",
+ "Locks the Easy choice": "锁定简单模式选项",
+ "Locks the Normal choice": "锁定普通模式选项",
+ "The Type Omega rewards the end of the Steam Age with a &dVajra&r.": "Type Omega 以一把&d金刚杵&r奖励蒸汽时代的结束。"
 }

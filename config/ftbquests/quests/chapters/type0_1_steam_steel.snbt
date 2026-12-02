@@ -692,6 +692,7 @@
 					silent: true
 					title: "{typeomega.quest.670FDBEDF78501C2.reward.1CB8A9AE931CD81E}"
 					type: "command"
+					icon: "gtceu:wrought_iron_ingot"
 				}
 			]
 			shape: "octagon"
@@ -901,6 +902,7 @@
 					silent: true
 					title: "{typeomega.quest.100ABA861EED40CB.reward.3415F150A9F098FF}"
 					type: "command"
+					icon: "gtceu:steel_ingot"
 				}
 			]
 			shape: "octagon"
@@ -1638,6 +1640,7 @@
 					silent: true
 					title: "{typeomega.quest.6B9902DC868BE798.reward.119FB4762FDB5EC5}"
 					type: "command"
+					icon: "gtceu:rubber_plate"
 				}
 			]
 			shape: "octagon"
@@ -1958,6 +1961,7 @@
 					silent: true
 					title: "{typeomega.quest.6DF71A86A1EC34B9.reward.295C663A65F2B78B}"
 					type: "command"
+					icon: "gtceu:vacuum_tube"
 				}
 			]
 			shape: "octagon"
@@ -2071,10 +2075,18 @@
 				"{typeomega.quest.1E5A7FFE981D110B.desc.0}"
 				""
 				"{typeomega.quest.1E5A7FFE981D110B.desc.2}"
+				""
+				"{typeomega.quest.1E5A7FFE981D110B.desc.4}"
 			]
 			icon: "gtceu:lv_machine_hull"
 			id: "1E5A7FFE981D110B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7DECEC0832C0DD64"
+					item: "gtna:echoite_vajra"
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.1E5A7FFE981D110B.subtitle}"

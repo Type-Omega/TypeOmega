@@ -187,6 +187,16 @@
 					silent: true
 					title: "{typeomega.quest.16591B1187907F93.reward.76F14D42CF81838D}"
 					type: "command"
+					icon: "gtceu:steel_hammer"
+				}
+				{
+					command: "/ftbquests change_progress @s complete 3FA70542B7EEAF2A"
+					elevate_perms: true
+					id: "7B586D7B3ADD0B65"
+					silent: true
+					title: "{typeomega.quest.16591B1187907F93.reward.7B586D7B3ADD0B65}"
+					type: "command"
+					icon: "minecraft:barrier"
 				}
 			]
 			shape: "diamond"
@@ -222,6 +232,16 @@
 					silent: true
 					title: "{typeomega.quest.3FA70542B7EEAF2A.reward.66C73570A5DCA80C}"
 					type: "command"
+					icon: "gtceu:neutronium_hammer"
+				}
+				{
+					command: "/ftbquests change_progress @s complete 16591B1187907F93"
+					elevate_perms: true
+					id: "097B68DD365AD339"
+					silent: true
+					title: "{typeomega.quest.3FA70542B7EEAF2A.reward.097B68DD365AD339}"
+					type: "command"
+					icon: "minecraft:barrier"
 				}
 			]
 			shape: "diamond"
@@ -480,6 +500,7 @@
 					silent: true
 					title: "{typeomega.quest.7CC6AB08CEB50AFA.reward.50D6A0C75C89BF2F}"
 					type: "command"
+					icon: "gtceu:prospector.hv"
 				}
 			]
 			shape: "diamond"
@@ -776,6 +797,7 @@
 					silent: true
 					title: "{typeomega.quest.1E8B2B8F9D36A6DF.reward.6D3F483FBC1DE856}"
 					type: "command"
+					icon: "gtceu:steel_hammer"
 				}
 			]
 			shape: "circle"
@@ -820,6 +842,7 @@
 					silent: true
 					title: "{typeomega.quest.0C75C356D8235C45.reward.4A6F46CD996078F7}"
 					type: "command"
+					icon: "gtceu:steel_wrench"
 				}
 			]
 			shape: "circle"
@@ -857,6 +880,7 @@
 					silent: true
 					title: "{typeomega.quest.5431731425AA9939.reward.654C2B75B0249F47}"
 					type: "command"
+					icon: "gtceu:steel_saw"
 				}
 			]
 			shape: "circle"
@@ -893,6 +917,7 @@
 					silent: true
 					title: "{typeomega.quest.0DCA2F60EE8BE9ED.reward.2AC41601D8CD90DF}"
 					type: "command"
+					icon: "gtceu:steel_screwdriver"
 				}
 			]
 			shape: "circle"
@@ -956,6 +981,7 @@
 					silent: true
 					title: "{typeomega.quest.79750C338B0EE976.reward.3954E0AE866B6A06}"
 					type: "command"
+					icon: "gtceu:steel_wire_cutter"
 				}
 			]
 			shape: "circle"
@@ -1081,6 +1107,7 @@
 					silent: true
 					title: "{typeomega.quest.740B58820F6BD11A.reward.0158D27AEAEAC9C0}"
 					type: "command"
+					icon: "gtceu:coke_block"
 				}
 			]
 			shape: "diamond"
@@ -1115,6 +1142,7 @@
 					silent: true
 					title: "{typeomega.quest.5E5F83145D36BBC8.reward.565E00AB3A6279EB}"
 					type: "command"
+					icon: "gtceu:bronze_ingot"
 				}
 			]
 			shape: "diamond"
