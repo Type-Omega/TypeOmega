@@ -81,6 +81,10 @@ file = "config/craftingtweaks-common.toml"
 hash = "04a3493f1a07ccd33117de519c82ce4e6465b3e0b28f39919dafd17c3353fc96"
 
 [[files]]
+file = "config/craftpresence.json"
+hash = "fd86549e6af9d9fa03aba121469ac37b6557bbe745988a4b65104f31167cdd1b"
+
+[[files]]
 file = "config/defaultoptions/extra/config/xaerohud.txt"
 hash = "8d13c5f398016036aa4fdefb366ef3926d89f96ca104155bc9f6e5a7ec682ecd"
 
@@ -270,11 +274,11 @@ hash = "d8120682982ada6c64b652555123dee50e96fa16eb58c5324f36b07df5311c1a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_0_first_fire.snbt"
-hash = "7f2379b875e58a395951bd07c2ae0911ac1ff55e19ff760a1c0163a9b63313a7"
+hash = "95edbefd8da161e006d2242d6d6513219bfcd9e185485dc120cd005cfc9fa241"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
-hash = "ac75b95bce077715e5eb73f55549516540de6f77e75db22c836cea4efd2be107"
+hash = "4bb0b87ad17669c40bc6dcd4ad7630043003d96a4376b7ec2cc269303e02c0a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
@@ -462,15 +466,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "240f936f2153ca1b9670a9b4c716369bc8e95ad378d1e122bbdf1cba087181eb"
+hash = "fd5f4e24320a2c2cbc0d68586ecda202f322d891a2b4fbc775b38dd5f9d061d9"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "c32588a3a4f6a8858393c179b052bfbdf0f472404e9d2e61866d278d22653f5e"
+hash = "b522b7984c5b5285c88283dcf5c1a47bed13ed101659d1c488943e179a7cdb31"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "94db7970e7e70bec78d10b4dd65abc0c21eb01603a3588527a4b508baa3dc003"
+hash = "f4a80fbdab5aae2be5ae38488e0b807ba72996cd78fa8e94b7f0bfc8f1771c48"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
