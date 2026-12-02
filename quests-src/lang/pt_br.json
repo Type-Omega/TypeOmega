@@ -3234,5 +3234,16 @@
  "A &evacuum tube&r: glass, wire and hope. Your first circuit. Frame it.": "Uma &eválvula termiônica&r: vidro, fio e esperança. Seu primeiro circuito. Emoldure.",
  "A &eGlass Tube&r: the body of the vacuum tube.": "Um &eTubo de Vidro&r: o corpo da válvula termiônica.",
  "&eGlass&r. The tubes need it. Safety goggles too, but those are not in the budget.": "&eVidro&r. As válvulas precisam. Óculos de proteção também, mas esses não estão no orçamento.",
- "The &eLV Machine Hull&r. Steam had a good run. Electricity is waiting, and it does not accept coal.": "O &eCasco de Máquina LV&r. O vapor teve uma boa carreira. A eletricidade está esperando, e ela não aceita carvão."
+ "The &eLV Machine Hull&r. Steam had a good run. Electricity is waiting, and it does not accept coal.": "O &eCasco de Máquina LV&r. O vapor teve uma boa carreira. A eletricidade está esperando, e ela não aceita carvão.",
+ "LV Mechanical Hull": "Hull Mecânico LV",
+ "LV Fluid Hull": "Hull de Fluidos LV",
+ "LV Thermal Hull": "Hull Térmico LV",
+ "LV Electromagnetic Hull": "Hull Eletromagnético LV",
+ "LV Precision Hull": "Hull de Precisão LV",
+ "Family Hull": "Hull de Família",
+ "The &eLV Mechanical Hull&r: two motors and a piston, built in the &eSteam Manufacturer&r. In a &6Stonecutter&r it becomes any mechanical LV machine: Macerator, Lathe, Bender, Compressor, Wiremill, Centrifuge... Type Omega calls it \"modular manufacturing\". Accounting calls it \"one invoice instead of eleven\".": "O &eHull Mecânico LV&r: dois motores e um pistão, feito no &eSteam Manufacturer&r. Num &6Stonecutter&r ele vira qualquer máquina mecânica LV: Macerator, Lathe, Bender, Compressor, Wiremill, Centrifuge... A Type Omega chama isso de \"manufatura modular\". A contabilidade chama de \"uma nota fiscal em vez de onze\".",
+ "The &eLV Fluid Hull&r: two pumps and glass. In a &6Stonecutter&r it becomes any fluid LV machine: Canner, Extractor, Fermenter, Mixer, Ore Washer, Chemical Reactor, Pump...": "O &eHull de Fluidos LV&r: duas bombas e vidro. Num &6Stonecutter&r ele vira qualquer máquina de fluidos LV: Canner, Extractor, Fermenter, Mixer, Ore Washer, Chemical Reactor, Pump...",
+ "The &eLV Thermal Hull&r: four double copper wires of heating. In a &6Stonecutter&r it becomes the Electric Furnace, Alloy Smelter, Extruder, Thermal Centrifuge, Fluid Heater or Arc Furnace.": "O &eHull Térmico LV&r: quatro fios duplos de cobre para aquecer. Num &6Stonecutter&r ele vira a Electric Furnace, Alloy Smelter, Extruder, Thermal Centrifuge, Fluid Heater ou Arc Furnace.",
+ "The &eLV Electromagnetic Hull&r: tin coils and a magnetic rod. In a &6Stonecutter&r it becomes the Electrolyzer, Polarizer or Electromagnetic Separator.": "O &eHull Eletromagnético LV&r: bobinas de estanho e um bastão magnético. Num &6Stonecutter&r ele vira o Electrolyzer, Polarizer ou Electromagnetic Separator.",
+ "The &eLV Precision Hull&r: a robot arm and a conveyor. In a &6Stonecutter&r it becomes the &6Assembler&r, the Packer or the Laser Engraver. Scanner and Circuit Assembler keep their own recipes.": "O &eHull de Precisão LV&r: um braço robótico e uma esteira. Num &6Stonecutter&r ele vira o &6Assembler&r, o Packer ou a Laser Engraver. Scanner e Circuit Assembler mantêm as receitas próprias."
 }

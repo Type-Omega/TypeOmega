@@ -3234,5 +3234,16 @@
  "A &evacuum tube&r: glass, wire and hope. Your first circuit. Frame it.": "一个&e真空管&r：玻璃、导线和希望。你的第一个电路。裱起来。",
  "A &eGlass Tube&r: the body of the vacuum tube.": "&e玻璃管&r：真空管的外壳。",
  "&eGlass&r. The tubes need it. Safety goggles too, but those are not in the budget.": "&e玻璃&r。真空管需要它。护目镜也需要，但不在预算里。",
- "The &eLV Machine Hull&r. Steam had a good run. Electricity is waiting, and it does not accept coal.": "&eLV 机器外壳&r。蒸汽辉煌过。电力在等你，而它不收煤。"
+ "The &eLV Machine Hull&r. Steam had a good run. Electricity is waiting, and it does not accept coal.": "&eLV 机器外壳&r。蒸汽辉煌过。电力在等你，而它不收煤。",
+ "LV Mechanical Hull": "LV 机械机壳",
+ "LV Fluid Hull": "LV 流体机壳",
+ "LV Thermal Hull": "LV 热能机壳",
+ "LV Electromagnetic Hull": "LV 电磁机壳",
+ "LV Precision Hull": "LV 精密机壳",
+ "Family Hull": "家族机壳",
+ "The &eLV Mechanical Hull&r: two motors and a piston, built in the &eSteam Manufacturer&r. In a &6Stonecutter&r it becomes any mechanical LV machine: Macerator, Lathe, Bender, Compressor, Wiremill, Centrifuge... Type Omega calls it \"modular manufacturing\". Accounting calls it \"one invoice instead of eleven\".": "&eLV 机械机壳&r：两个电动机和一个活塞，在&e蒸汽制造厂&r中制造。在&6切石机&r中可变为任意 LV 机械类机器：研磨机、车床、卷板机、压缩机、拉丝机、离心机……Type Omega 称之为\"模块化制造\"。财务部称之为\"一张发票代替十一张\"。",
+ "The &eLV Fluid Hull&r: two pumps and glass. In a &6Stonecutter&r it becomes any fluid LV machine: Canner, Extractor, Fermenter, Mixer, Ore Washer, Chemical Reactor, Pump...": "&eLV 流体机壳&r：两个泵和玻璃。在&6切石机&r中可变为任意 LV 流体类机器：装罐机、提取机、发酵槽、搅拌机、洗矿机、化学反应釜、泵……",
+ "The &eLV Thermal Hull&r: four double copper wires of heating. In a &6Stonecutter&r it becomes the Electric Furnace, Alloy Smelter, Extruder, Thermal Centrifuge, Fluid Heater or Arc Furnace.": "&eLV 热能机壳&r：四根用于加热的双铜线。在&6切石机&r中可变为电炉、合金炉、压模器、热力离心机、流体加热器或电弧炉。",
+ "The &eLV Electromagnetic Hull&r: tin coils and a magnetic rod. In a &6Stonecutter&r it becomes the Electrolyzer, Polarizer or Electromagnetic Separator.": "&eLV 电磁机壳&r：锡线圈和一根磁化铁杆。在&6切石机&r中可变为电解机、两极磁化机或电磁选矿机。",
+ "The &eLV Precision Hull&r: a robot arm and a conveyor. In a &6Stonecutter&r it becomes the &6Assembler&r, the Packer or the Laser Engraver. Scanner and Circuit Assembler keep their own recipes.": "&eLV 精密机壳&r：一个机械臂和一条传送带。在&6切石机&r中可变为&6组装机&r、打包机或激光蚀刻机。扫描仪和电路组装机保留自己的配方。"
 }

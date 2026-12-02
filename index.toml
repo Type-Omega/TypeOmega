@@ -274,11 +274,11 @@ hash = "7f2379b875e58a395951bd07c2ae0911ac1ff55e19ff760a1c0163a9b63313a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
-hash = "feaf7cd7e734181bca1278bfae43730eccd2263640532aa9c68bc9f529c5b525"
+hash = "ac75b95bce077715e5eb73f55549516540de6f77e75db22c836cea4efd2be107"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
-hash = "184f2d39fa07fa8e1452a689b40dadc14fdb43e7761ede9f00c93d223b3402cf"
+hash = "af65e88487f5612819dee83cc55da8673ba8c312d94ebd5979a726000c1cdb6b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_3_blast_furnace.snbt"
@@ -310,7 +310,7 @@ hash = "263573eaa1c89f5477da772b99f3c5a88be4af56d363a8ed4e2b73ea15548c49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wireless.snbt"
-hash = "4ad85dc4c901ecf0684afcd9f4b69ae1059225959b9cf2d1d50041f0c949c10d"
+hash = "394185ad85b1bbed1261414bbe58941605add91e85abd03b43c4197379403449"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -462,15 +462,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "dcd2ba0f143fd7f53f6d3d5823f8b3091d946a949c45a89a8bb65135d915b032"
+hash = "240f936f2153ca1b9670a9b4c716369bc8e95ad378d1e122bbdf1cba087181eb"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "9e1910cc88e0daf1203c5aa5889e82d96ab608b69fdad27ab31e729e5be4aece"
+hash = "c32588a3a4f6a8858393c179b052bfbdf0f472404e9d2e61866d278d22653f5e"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "b069f6c9c5b36ce77f2784b443ae17203eea75e56e29d56d5fed2453707e69ed"
+hash = "94db7970e7e70bec78d10b4dd65abc0c21eb01603a3588527a4b508baa3dc003"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -727,8 +727,8 @@ hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true
 
 [[files]]
-file = "mods/ascopt-0.2.2.jar"
-hash = "a92545b04f06171845f47931cf8b8e2560f7207969bb25fc63f08407478b2c4c"
+file = "mods/ascopt-0.2.3.jar"
+hash = "2cf41836b3b1323453647916419fc76100f3534f793edfb37be11f7e4bf23c94"
 
 [[files]]
 file = "mods/asynclocator.pw.toml"
@@ -806,8 +806,8 @@ hash = "9f2bb57e05bad305f03c25c275c6d11e952835a41b2da68dba10a0bd1f3f6261"
 metafile = true
 
 [[files]]
-file = "mods/craftingchain-0.2.0.jar"
-hash = "6dea2d3f9ebffbe5e8b6739da9176f3b0d920eb61adc1e19844d727588729c00"
+file = "mods/craftingchain-0.2.1.jar"
+hash = "06cfc1b84ae791ae9743dc39cbea133fea377d0f483cfd5c50540be4f17fe642"
 
 [[files]]
 file = "mods/craftingtweaks.pw.toml"
@@ -1061,7 +1061,7 @@ metafile = true
 
 [[files]]
 file = "mods/gtna-0.6.2.jar"
-hash = "7356dd3af76cc7f4813784c2d3eb3f75d1f0db9f7c6a998f85883f1f31d290f4"
+hash = "25dc2bd322eeef4d9601fc6e033e81c76209ed287df45f307bb2906de26659c5"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1329,7 +1329,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "8792df7d417e8f46b08b0646e4988bd3c5343da407bd2c63760a8ec1c8c9440f"
+hash = "7079e12038082a734f908010fac77494c0d610cdde75d993b5c3ec0075c0f300"
 
 [[files]]
 file = "mods/typeomega-lib-0.8.8.jar"

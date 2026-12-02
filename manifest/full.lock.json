@@ -271,10 +271,10 @@
     },
     {
       "mod_id": "ascopt",
-      "filename": "ascopt-0.2.2.jar",
-      "sha256": "a92545b04f06171845f47931cf8b8e2560f7207969bb25fc63f08407478b2c4c",
+      "filename": "ascopt-0.2.3.jar",
+      "sha256": "2cf41836b3b1323453647916419fc76100f3534f793edfb37be11f7e4bf23c94",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/ascopt-0.2.2.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/ascopt-0.2.3.jar",
       "requires": []
     },
     {
@@ -428,10 +428,10 @@
     },
     {
       "mod_id": "craftingchain",
-      "filename": "craftingchain-0.2.0.jar",
-      "sha256": "6dea2d3f9ebffbe5e8b6739da9176f3b0d920eb61adc1e19844d727588729c00",
+      "filename": "craftingchain-0.2.1.jar",
+      "sha256": "06cfc1b84ae791ae9743dc39cbea133fea377d0f483cfd5c50540be4f17fe642",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/craftingchain-0.2.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/craftingchain-0.2.1.jar",
       "requires": []
     },
     {
@@ -950,9 +950,9 @@
     {
       "mod_id": "gtna",
       "filename": "gtna-0.6.2.jar",
-      "sha256": "7356dd3af76cc7f4813784c2d3eb3f75d1f0db9f7c6a998f85883f1f31d290f4",
+      "sha256": "25dc2bd322eeef4d9601fc6e033e81c76209ed287df45f307bb2906de26659c5",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/gtna-0.6.2.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/gtna-0.6.2.jar",
       "requires": []
     },
     {
@@ -1459,9 +1459,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "8792df7d417e8f46b08b0646e4988bd3c5343da407bd2c63760a8ec1c8c9440f",
+      "sha256": "7079e12038082a734f908010fac77494c0d610cdde75d993b5c3ec0075c0f300",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {
