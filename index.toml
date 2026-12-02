@@ -905,11 +905,6 @@ hash = "0db85b53cd32bb1d23c33273deaef58bd0f0429a180d171e3f02fe0ab86b0fe2"
 metafile = true
 
 [[files]]
-file = "mods/extendedae_plus.pw.toml"
-hash = "eb88a4c61631e30809e5262140f2d4e5a4af7957d83c0ca4fdd223344021441c"
-metafile = true
-
-[[files]]
 file = "mods/extremesoundmuffler.pw.toml"
 hash = "f09a77994d4344c66ce6c81b2835ca459252f98e0a585af44128291df2fd82a1"
 metafile = true

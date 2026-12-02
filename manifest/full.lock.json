@@ -50,7 +50,6 @@
     "expatternprovider",
     "experiencebugfix",
     "explorerscompass",
-    "extendedae_plus",
     "extremesoundmuffler",
     "fabricate",
     "factory_blocks",
@@ -620,18 +619,6 @@
       "project_id": 491794,
       "file_id": 7892927,
       "requires": []
-    },
-    {
-      "mod_id": "extendedae_plus",
-      "filename": "extendedae_plus-1.6.2.jar",
-      "sha256": "c92c4cb6c8c1aab7e60af536096800091d46f2726d2695dec65c8277e1b662ff",
-      "source": "curseforge",
-      "project_id": 1337639,
-      "file_id": 8755058,
-      "requires": [
-        "ae2",
-        "expatternprovider"
-      ]
     },
     {
       "mod_id": "extremesoundmuffler",
