@@ -139,6 +139,7 @@
     "toofast",
     "toolbelt",
     "trashcans",
+    "trofers",
     "typeomega",
     "typeomegalib",
     "unilib",
@@ -1463,6 +1464,18 @@
       "requires": [
         "supermartijn642configlib",
         "supermartijn642corelib"
+      ]
+    },
+    {
+      "mod_id": "trofers",
+      "filename": "trofers-forge-5.0.2.jar",
+      "sha256": "9562fd58639f8e135bb26f888522092c051f8bc3656a8418246c75dbe747eddc",
+      "source": "curseforge",
+      "project_id": 482265,
+      "file_id": 5259004,
+      "requires": [
+        "architectury",
+        "cloth_config"
       ]
     },
     {

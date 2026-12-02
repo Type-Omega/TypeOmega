@@ -92,6 +92,7 @@ No quest text, texture or config was copied from other modpacks (GTO, GTL, GTNH,
 | `gpumemleakfix` | gpumemleakfix-1.20.1-1.8.jar | [CurseForge](https://www.curseforge.com/projects/882495) |
 | `gtceu` | gtceu-1.20.1-7.5.3.jar | [CurseForge](https://www.curseforge.com/projects/890405) |
 | `moldraw` | gtmoldraw-3.4.0.jar | [CurseForge](https://www.curseforge.com/projects/1348330) |
+| `trofers` | trofers-forge-5.0.2.jar | [CurseForge](https://www.curseforge.com/projects/482265) |
 | `typeomega` | typeomega-0.1.0.jar | local build |
 | `gtna` | gtna-0.5.5.jar | [GitHub](https://github.com/Type-Omega/GregTech-Nexus-Addon/releases/tag/v0.5.5) |
 | `guideme` | guideme-20.1.15.jar | [CurseForge](https://www.curseforge.com/projects/1173950) |

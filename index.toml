@@ -1328,6 +1328,11 @@ hash = "0108a1c080b2092b14dd32e6250a60863634a50578b8c081756a615ef7fbf47f"
 metafile = true
 
 [[files]]
+file = "mods/trofers.pw.toml"
+hash = "a2b0b10a541f8a55b36c582725e725fdd44ad259c2a63361b796ac26a07c09a0"
+metafile = true
+
+[[files]]
 file = "mods/typeomega-0.1.0.jar"
 hash = "7079e12038082a734f908010fac77494c0d610cdde75d993b5c3ec0075c0f300"
 
