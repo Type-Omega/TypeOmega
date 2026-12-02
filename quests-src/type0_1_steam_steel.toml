@@ -1170,7 +1170,7 @@ y = 0.0
 shape = "hexagon"
 size = 3.0
 task = [{ item = "gtceu:lv_machine_hull" }]
-reward = [{ item = "gtna:echoite_vajra" }]
+reward = [{ item = "gtna:echoite_vajra" }, { item = "trofers:small_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:steam_age\"}}" }]
 text = """
 Finishes this chapter and opens 0.2 · Electricity.
 

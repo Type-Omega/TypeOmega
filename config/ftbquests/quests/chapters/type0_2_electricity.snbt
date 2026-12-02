@@ -2003,7 +2003,17 @@
 			]
 			icon: "gtceu:lv_assembler"
 			id: "1EE43649788EFF34"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6A3BB4E47222ECE8"
+					item: {
+						Count: 1b
+						id: "trofers:small_plate"
+						tag: {BlockEntityTag:{Trophy:"typeomega:electricity"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.1EE43649788EFF34.subtitle}"

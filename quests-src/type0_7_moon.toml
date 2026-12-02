@@ -641,6 +641,7 @@ y = 0.0
 shape = "hexagon"
 size = 3.0
 task = [{ dimension = "ad_astra:moon" }]
+reward = [{ item = "trofers:medium_pillar", nbt = "{BlockEntityTag:{Trophy:\"typeomega:first_landing\"}}" }]
 text = """
 Finishes this chapter and opens 0.8 · Fusion.
 

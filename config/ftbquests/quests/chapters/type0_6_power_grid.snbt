@@ -1846,7 +1846,17 @@
 			]
 			icon: "typeomega:national_dispatch_center"
 			id: "1F7510E76EBAA11D"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "79D4CA7D7A7339D5"
+					item: {
+						Count: 1b
+						id: "trofers:medium_plate"
+						tag: {BlockEntityTag:{Trophy:"typeomega:power_grid"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.1F7510E76EBAA11D.subtitle}"

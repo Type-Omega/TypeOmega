@@ -765,6 +765,7 @@ y = 0.0
 shape = "hexagon"
 size = 3.0
 task = [{ item = "gtceu:mv_machine_hull" }]
+reward = [{ item = "trofers:medium_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:industrial_steel\"}}" }]
 text = """
 Finishes this chapter and opens 0.4 · Medium Voltage.
 

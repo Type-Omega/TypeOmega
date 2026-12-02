@@ -1361,7 +1361,17 @@
 			]
 			icon: "gtceu:mv_machine_hull"
 			id: "15564BF91174FB74"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "1FCEA383F8F2289F"
+					item: {
+						Count: 1b
+						id: "trofers:medium_plate"
+						tag: {BlockEntityTag:{Trophy:"typeomega:industrial_steel"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.15564BF91174FB74.subtitle}"

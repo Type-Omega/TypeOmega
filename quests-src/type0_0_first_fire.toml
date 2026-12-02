@@ -554,6 +554,7 @@ y = 20.25
 shape = "hexagon"
 size = 3.0
 task = [{ item = "gtceu:lp_steam_solid_boiler" }]
+reward = [{ item = "trofers:small_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:first_fire\"}}" }]
 text = """
 Finishes this chapter and opens 0.1 · Steam and Steel.
 

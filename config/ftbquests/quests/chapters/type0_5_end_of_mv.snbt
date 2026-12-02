@@ -1286,7 +1286,17 @@
 			]
 			icon: "gtceu:hv_machine_hull"
 			id: "1D2312B21B27F74A"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2D6A501D38A4C22A"
+					item: {
+						Count: 1b
+						id: "trofers:medium_plate"
+						tag: {BlockEntityTag:{Trophy:"typeomega:medium_voltage"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.1D2312B21B27F74A.subtitle}"

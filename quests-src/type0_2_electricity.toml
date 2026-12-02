@@ -265,6 +265,7 @@ y = 0.0
 shape = "hexagon"
 size = 3.0
 task = [{ item = "gtceu:lv_assembler" }]
+reward = [{ item = "trofers:small_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:electricity\"}}" }]
 text = """
 Finishes this chapter and opens 0.3 · Blast Furnace.
 

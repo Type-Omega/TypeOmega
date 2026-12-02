@@ -1987,7 +1987,17 @@
 			]
 			icon: "ad_astra:mars_globe"
 			id: "788FBA4D18E8D159"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5AFD519255496F7C"
+					item: {
+						Count: 1b
+						id: "trofers:medium_pillar"
+						tag: {BlockEntityTag:{Trophy:"typeomega:fusion"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.788FBA4D18E8D159.subtitle}"

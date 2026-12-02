@@ -1072,7 +1072,17 @@
 			]
 			icon: "gtceu:lp_steam_solid_boiler"
 			id: "0F1792BB4F85D64C"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6EE39A12FBC63CD3"
+					item: {
+						Count: 1b
+						id: "trofers:small_plate"
+						tag: {BlockEntityTag:{Trophy:"typeomega:first_fire"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.0F1792BB4F85D64C.subtitle}"

@@ -1851,7 +1851,17 @@
 			]
 			icon: "ad_astra:moon_globe"
 			id: "4E58E598E246108B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "338AC79D728208EB"
+					item: {
+						Count: 1b
+						id: "trofers:medium_pillar"
+						tag: {BlockEntityTag:{Trophy:"typeomega:first_landing"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 3.0d
 			subtitle: "{typeomega.quest.4E58E598E246108B.subtitle}"
