@@ -7,3 +7,4 @@ fancymenu
 konkrete
 melody
 better_quest_popup  # client GUI popups; crashes a dedicated server (ClientGuiEvent)
+moldraw  # GregTech Molecule Drawings: tooltip drawings, client only

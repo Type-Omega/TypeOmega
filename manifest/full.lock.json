@@ -104,6 +104,7 @@
     "modernfix",
     "modernspace",
     "modernui",
+    "moldraw",
     "moremorelang",
     "mousetweaks",
     "nanhealthfixer",
@@ -311,6 +312,16 @@
       "project_id": 531761,
       "file_id": 8969708,
       "requires": []
+    },
+    {
+      "mod_id": "better_quest_popup",
+      "filename": "BetterQuestPopup-1.20.1-forge-1.1.0.jar",
+      "sha256": "6e65d4818073b8b8a4de985dabd5a5e0982b6b7d20c70b564578ab86561eb9e0",
+      "source": "local-build",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/BetterQuestPopup-1.20.1-forge-1.1.0.jar",
+      "requires": [
+        "architectury"
+      ]
     },
     {
       "mod_id": "betterp2p",
@@ -1143,6 +1154,17 @@
       "requires": []
     },
     {
+      "mod_id": "moldraw",
+      "filename": "gtmoldraw-3.4.0.jar",
+      "sha256": "ff0716a24d5fc08f1299371f4d88b138495259e1c14744d622ad972298d10d46",
+      "source": "curseforge",
+      "project_id": 1348330,
+      "file_id": 8810504,
+      "requires": [
+        "gtceu"
+      ]
+    },
+    {
       "mod_id": "moremorelang",
       "filename": "moremorelang-1.0.5.jar",
       "sha256": "b540e9619fcaf471086cc98e1bd051312ddf858b3aad1b8f54e2538bb6327c83",
@@ -1528,16 +1550,6 @@
       "project_id": 635427,
       "file_id": 4680832,
       "requires": []
-    },
-    {
-      "mod_id": "better_quest_popup",
-      "filename": "BetterQuestPopup-1.20.1-forge-1.1.0.jar",
-      "sha256": "6e65d4818073b8b8a4de985dabd5a5e0982b6b7d20c70b564578ab86561eb9e0",
-      "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/BetterQuestPopup-1.20.1-forge-1.1.0.jar",
-      "requires": [
-        "architectury"
-      ]
     }
   ],
   "unresolved_dependencies": [

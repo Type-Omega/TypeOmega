@@ -1,0 +1,13 @@
+name = "GregTech Molecule Drawings"
+filename = "gtmoldraw-3.4.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d42f8c9310282f2b47772897a599a25f44a98b80"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8810504
+project-id = 1348330
