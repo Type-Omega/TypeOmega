@@ -116,6 +116,7 @@
     "particlerain",
     "pipez",
     "placebo",
+    "planomega",
     "polyeng",
     "polylib",
     "polymorph",
@@ -1253,6 +1254,14 @@
       "source": "curseforge",
       "project_id": 283644,
       "file_id": 6274231,
+      "requires": []
+    },
+    {
+      "mod_id": "planomega",
+      "filename": "planomega-0.1.0.jar",
+      "sha256": "896c453209480715aa5f2c3ef921d65a76dceeb7c05a4143fb80e675d6f6b19d",
+      "source": "local-build",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-05-planomega/planomega-0.1.0.jar",
       "requires": []
     },
     {

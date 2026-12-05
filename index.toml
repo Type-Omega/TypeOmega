@@ -274,19 +274,19 @@ hash = "d8120682982ada6c64b652555123dee50e96fa16eb58c5324f36b07df5311c1a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_0_first_fire.snbt"
-hash = "95edbefd8da161e006d2242d6d6513219bfcd9e185485dc120cd005cfc9fa241"
+hash = "4a4d02ce7f65fcd57d61a11a2a02619e6f3abb723f84bdfb943311a1f6dc780e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
-hash = "4bb0b87ad17669c40bc6dcd4ad7630043003d96a4376b7ec2cc269303e02c0a8"
+hash = "2fe5a1b15669f2ee8e4d7c68f776569a4209e13df889d76b4cd197491805518b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
-hash = "af65e88487f5612819dee83cc55da8673ba8c312d94ebd5979a726000c1cdb6b"
+hash = "f4a7bac4780fa16d52bf0a451f1d374fff290414ba77f5e88b5fa701bc5fc437"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_3_blast_furnace.snbt"
-hash = "33f95f6a8864f3e5e3e68c9e760676087a5bd6dc43a35aa0e540d9e3fa5ee199"
+hash = "16faf57a536a0dafa874f25fee17422e77de9c43fb2ec2dc690261ed6f9f504f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_4_medium_voltage.snbt"
@@ -294,19 +294,19 @@ hash = "1a8a648ae2940d8cfcaa4eaeb9fa28b2f549fa2def5c71a33f9f4e3f96ce8656"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_5_end_of_mv.snbt"
-hash = "bfd34ee9a157cbdfce61e3dd6ba182aac526c3a0a6a05b9d1e32e7544fff337d"
+hash = "de40cc3eb458b42de0a00f9fc84b45dfae397d3f7a26bff9b02fa7c6e30f25b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_6_power_grid.snbt"
-hash = "9332764053b31139d1731d38fa2a520d57ca3c9a40a888adc21ba99791f9f31b"
+hash = "af2ca9b0cebf2bd48adb262d7e17cdc399cc913134f367af1ad7b9bd9900bc00"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_7_moon.snbt"
-hash = "7b1117111e0bb9f9ee05e47b26fc93d981f7f15c8099ce2f0dbb389a08530205"
+hash = "3cc5cf0c50b7d44bfb5eb27bc02d1e5d089c26596db4057029f7a9e7f44eceda"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_8_fusion.snbt"
-hash = "f4bbb1ad0d541e9be5c9903cca512be7e6acf2bbff83b0eed0c567c178a0acde"
+hash = "a9f9900b4819887e26ae32b5547756ef73ef72e4bfb2a415c561f3beea642fb5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -1220,6 +1220,10 @@ metafile = true
 file = "mods/placebo.pw.toml"
 hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
 metafile = true
+
+[[files]]
+file = "mods/planomega-0.1.0.jar"
+hash = "896c453209480715aa5f2c3ef921d65a76dceeb7c05a4143fb80e675d6f6b19d"
 
 [[files]]
 file = "mods/polyeng.pw.toml"
