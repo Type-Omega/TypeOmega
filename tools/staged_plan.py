@@ -86,6 +86,14 @@ def main() -> int:
     last = [qid for qid in quests if chapter_of[qid] == chapters[-1]]
     later = [qid for qid in quests if qid not in wanted and any(d in last for d in quests[qid].get("dependencies", []))]
     stop = later[0] if later else None
+    if stop is None and last:
+        # EN: nothing comes after the book's last chapter: stop at its quest with the longest prerequisite chain.
+        def chain(qid, memo={}):
+            if qid not in memo:
+                memo[qid] = 0
+                memo[qid] = 1 + max((chain(d) for d in quests[qid].get("dependencies", []) if d in quests), default=0)
+            return memo[qid]
+        stop = max(last, key=chain)
     state = None
     if stop:
         for _qid, s in reach.check(quests, names, stop_at=stop):
