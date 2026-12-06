@@ -579,7 +579,7 @@
  "typeomega.quest.1B227395B85C22B9.desc.0": "Serve para: Terminal de Padrões.",
  "typeomega.quest.3671F97927741757.title": "Vapor ou Elétrico?",
  "typeomega.quest.3671F97927741757.subtitle": "Dica",
- "typeomega.quest.3671F97927741757.desc.0": "As máquinas grandes a vapor do GTNA rodam receitas até 32 EU/t no vapor: dá para manter linhas a vapor junto das elétricas.",
+ "typeomega.quest.3671F97927741757.desc.0": "As máquinas grandes a vapor do GTNA rodam receitas acima do LV no vapor, até o tier da tooltip de cada uma (muitas chegam a &eMV&r no bronze, algumas a &eHV&r com a estrutura toda de aço). O controlador também tem &doverclock a vapor&r: cada passo corta o tempo pela metade e quadruplica a conta de vapor. Dá para manter linhas a vapor junto das elétricas; as caldeiras vão abrir um chamado.",
  "typeomega.quest.3671F97927741757.task.1BBAE00EF664CDBC": "Ler e continuar",
  "typeomega.quest.4F30152C26E39EC0.title": "Bloco de Montagem a Vapor",
  "typeomega.quest.4F30152C26E39EC0.subtitle": "Material",

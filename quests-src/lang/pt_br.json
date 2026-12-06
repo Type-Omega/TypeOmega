@@ -2385,7 +2385,7 @@
  "ME Terminal": "Terminal ME",
  "Needed for: Pattern Terminal.": "Serve para: Terminal de Padrões.",
  "Steam or Electric?": "Vapor ou Elétrico?",
- "The large steam machines of GTNA run recipes up to 32 EU/t on steam: you can keep steam lines alongside electric ones.": "As máquinas grandes a vapor do GTNA rodam receitas até 32 EU/t no vapor: dá para manter linhas a vapor junto das elétricas.",
+ "The large steam machines of GTNA run recipes past LV on steam, up to the tier in each tooltip (many reach &eMV&r in bronze, some &eHV&r once the whole structure is steel). The controller also has a &dsteam overclock&r: each step halves the time and quadruples the steam bill. You can keep steam lines alongside electric ones; the boilers will file a complaint.": "As máquinas grandes a vapor do GTNA rodam receitas acima do LV no vapor, até o tier da tooltip de cada uma (muitas chegam a &eMV&r no bronze, algumas a &eHV&r com a estrutura toda de aço). O controlador também tem &doverclock a vapor&r: cada passo corta o tempo pela metade e quadruplica a conta de vapor. Dá para manter linhas a vapor junto das elétricas; as caldeiras vão abrir um chamado.",
  "Steam Assembly Block": "Bloco de Montagem a Vapor",
  "Needed for: Large Steam Circuit Assembler, Large Steam Centrifuge, Large Steam Mixer and Large Steam Ore Washer.": "Serve para: Large Steam Circuit Assembler, Large Steam Centrifuge, Large Steam Mixer e Large Steam Ore Washer.",
  "Large Steam Circuit Assembler": "Large Steam Circuit Assembler",

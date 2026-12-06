@@ -947,7 +947,7 @@ y = 7.5
 shape = "diamond"
 size = 1.0
 text = """
-The large steam machines of GTNA run recipes up to 32 EU/t on steam: you can keep steam lines alongside electric ones.
+The large steam machines of GTNA run recipes past LV on steam, up to the tier in each tooltip (many reach &eMV&r in bronze, some &eHV&r once the whole structure is steel). The controller also has a &dsteam overclock&r: each step halves the time and quadruples the steam bill. You can keep steam lines alongside electric ones; the boilers will file a complaint.
 """
 
 [[quest]]

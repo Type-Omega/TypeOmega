@@ -579,7 +579,7 @@
  "typeomega.quest.1B227395B85C22B9.desc.0": "Needed for: Pattern Terminal.",
  "typeomega.quest.3671F97927741757.title": "Steam or Electric?",
  "typeomega.quest.3671F97927741757.subtitle": "Tip",
- "typeomega.quest.3671F97927741757.desc.0": "The large steam machines of GTNA run recipes up to 32 EU/t on steam: you can keep steam lines alongside electric ones.",
+ "typeomega.quest.3671F97927741757.desc.0": "The large steam machines of GTNA run recipes past LV on steam, up to the tier in each tooltip (many reach &eMV&r in bronze, some &eHV&r once the whole structure is steel). The controller also has a &dsteam overclock&r: each step halves the time and quadruples the steam bill. You can keep steam lines alongside electric ones; the boilers will file a complaint.",
  "typeomega.quest.3671F97927741757.task.1BBAE00EF664CDBC": "Read and continue",
  "typeomega.quest.4F30152C26E39EC0.title": "Steam Assembly Block",
  "typeomega.quest.4F30152C26E39EC0.subtitle": "Material",

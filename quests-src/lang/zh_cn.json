@@ -2385,7 +2385,7 @@
  "ME Terminal": "ME 终端",
  "Needed for: Pattern Terminal.": "用于：样板终端。",
  "Steam or Electric?": "蒸汽还是电力？",
- "The large steam machines of GTNA run recipes up to 32 EU/t on steam: you can keep steam lines alongside electric ones.": "GTNA 的大型蒸汽机器可用蒸汽运行最高 32 EU/t 的配方：蒸汽产线可以与电力产线并存。",
+ "The large steam machines of GTNA run recipes past LV on steam, up to the tier in each tooltip (many reach &eMV&r in bronze, some &eHV&r once the whole structure is steel). The controller also has a &dsteam overclock&r: each step halves the time and quadruples the steam bill. You can keep steam lines alongside electric ones; the boilers will file a complaint.": "GTNA 的大型蒸汽机器可用蒸汽运行高于 LV 的配方，上限见各自的提示（许多青铜即可达 &eMV&r，部分在全钢结构下可达 &eHV&r）。控制器还有&d蒸汽超频&r：每级时间减半，蒸汽账单翻四倍。蒸汽产线可以与电力产线并存；锅炉会提交投诉。",
  "Steam Assembly Block": "蒸汽装配方块",
  "Needed for: Large Steam Circuit Assembler, Large Steam Centrifuge, Large Steam Mixer and Large Steam Ore Washer.": "用于：大型蒸汽电路组装机、大型蒸汽离心机、大型蒸汽搅拌机、大型蒸汽洗矿机。",
  "Large Steam Circuit Assembler": "大型蒸汽电路组装机",

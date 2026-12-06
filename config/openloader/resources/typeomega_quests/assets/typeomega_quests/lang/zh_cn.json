@@ -579,7 +579,7 @@
  "typeomega.quest.1B227395B85C22B9.desc.0": "用于：样板终端。",
  "typeomega.quest.3671F97927741757.title": "蒸汽还是电力？",
  "typeomega.quest.3671F97927741757.subtitle": "提示",
- "typeomega.quest.3671F97927741757.desc.0": "GTNA 的大型蒸汽机器可用蒸汽运行最高 32 EU/t 的配方：蒸汽产线可以与电力产线并存。",
+ "typeomega.quest.3671F97927741757.desc.0": "GTNA 的大型蒸汽机器可用蒸汽运行高于 LV 的配方，上限见各自的提示（许多青铜即可达 &eMV&r，部分在全钢结构下可达 &eHV&r）。控制器还有&d蒸汽超频&r：每级时间减半，蒸汽账单翻四倍。蒸汽产线可以与电力产线并存；锅炉会提交投诉。",
  "typeomega.quest.3671F97927741757.task.1BBAE00EF664CDBC": "阅读并继续",
  "typeomega.quest.4F30152C26E39EC0.title": "蒸汽装配方块",
  "typeomega.quest.4F30152C26E39EC0.subtitle": "材料",
