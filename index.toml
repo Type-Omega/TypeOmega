@@ -114,7 +114,7 @@ hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
 
 [[files]]
 file = "config/emi.css"
-hash = "713570064e0401adfded747aead2f910a55106692515eba64001fdcb49f99767"
+hash = "92bc1228a990c9864ed7a6780d915c236c25c6d830a16148ab446c25145f2c54"
 
 [[files]]
 file = "config/emi_ores-client.json"
@@ -1222,8 +1222,8 @@ hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
 metafile = true
 
 [[files]]
-file = "mods/planomega-0.1.1.jar"
-hash = "6a2dc6bb8db5bf8b267788b7480797576620b2e7d96c03253c2525f7e5c5831d"
+file = "mods/planomega-0.1.2.jar"
+hash = "e9ff98f11e846be39992b0bdb74d62eaa7402d8885978ead17dc746fc3a48910"
 
 [[files]]
 file = "mods/polyeng.pw.toml"
@@ -1342,7 +1342,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "6cf6f269ba8d26889fff34d54c51bb0276b3832d95a0d1a2064f559c91fda442"
+hash = "52cd1c159fba716798a4d80b80e1ebb35e81a2862f3bbd32dcaca14cad035994"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.10.jar"

@@ -1258,10 +1258,10 @@
     },
     {
       "mod_id": "planomega",
-      "filename": "planomega-0.1.1.jar",
-      "sha256": "6a2dc6bb8db5bf8b267788b7480797576620b2e7d96c03253c2525f7e5c5831d",
+      "filename": "planomega-0.1.2.jar",
+      "sha256": "e9ff98f11e846be39992b0bdb74d62eaa7402d8885978ead17dc746fc3a48910",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06-releases/planomega-0.1.1.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06b-releases/planomega-0.1.2.jar",
       "requires": []
     },
     {
@@ -1490,9 +1490,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "6cf6f269ba8d26889fff34d54c51bb0276b3832d95a0d1a2064f559c91fda442",
+      "sha256": "52cd1c159fba716798a4d80b80e1ebb35e81a2862f3bbd32dcaca14cad035994",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06-releases/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06b-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {

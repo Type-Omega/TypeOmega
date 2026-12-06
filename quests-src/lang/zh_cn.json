@@ -3248,5 +3248,18 @@
  "The &eLV Precision Hull&r: a robot arm and a conveyor. In a &6Stonecutter&r it becomes the &6Assembler&r, the Packer or the Laser Engraver. Scanner and Circuit Assembler keep their own recipes.": "&eLV 精密机壳&r：一个机械臂和一条传送带。在&6切石机&r中可变为&6组装机&r、打包机或激光蚀刻机。扫描仪和电路组装机保留自己的配方。",
  "Locks the Easy choice": "锁定简单模式选项",
  "Locks the Normal choice": "锁定普通模式选项",
- "The Type Omega rewards the end of the Steam Age with a &dVajra&r.": "Type Omega 以一把&d金刚杵&r奖励蒸汽时代的结束。"
+ "The Type Omega rewards the end of the Steam Age with a &dVajra&r.": "Type Omega 以一把&d金刚杵&r奖励蒸汽时代的结束。",
+ "&e1,000 mB&r of &6Biomass&r per new bee, from the LV Brewery.": "每只新蜜蜂需要 &e1,000 mB&r &6生物质&r，来自 LV 酿造室。",
+ "Chemistry bridge: &6Iron Dust&r + &e3,000 mB&r of &6Hydrochloric Acid&r from the chlor-alkali line, in the LV Chemical Reactor. It etches the copper off the board. Sodium persulfate does the same job once the Contact acid of 0.4 arrives.": "化学桥梁：&6铁粉&r + 来自氯碱线的 &e3,000 mB&r &6盐酸&r，在 LV 化学反应釜中反应。它能蚀刻掉电路板上的铜。等 0.4 的接触法硫酸到来后，过硫酸钠也能做同样的事。",
+ "Chemistry · Iron(III) Chloride": "化学 · 氯化铁(III)",
+ "Fills battery hulls and cells. Every battery from MV on comes out of a canner. Needed for: MV and HV Batteries.": "填充电池外壳和单元。从 MV 起，每块电池都出自装罐机。用于：MV 和 HV 电池。",
+ "Four more machines at HV for the Moon and Fusion chapters. Needed for: Zip-D fuel (Mixer), carbon fibers and aerogel (Autoclave), Helium-3 from regolith (Extractor), EV batteries (Canner).": "为月球和聚变章节再准备四台 HV 机器。用于：Zip-D 燃料（搅拌机）、碳纤维和气凝胶（高压釜）、风化层中的氦-3（提取机）、EV 电池（装罐机）。",
+ "LV Brewery": "LV 酿造室",
+ "LV Fluid Solidifier": "LV 流体固化器",
+ "Molten or liquid plastic into ingots, plates and foil, with a casting mold. Polyethylene and PVC only become parts here. Needed for: Plastic Board, Capacitor, PE pipes, PVC foil for every cable from HV on.": "用铸模把熔融或液态塑料制成锭、板和箔。聚乙烯和 PVC 只能在这里变成零件。用于：塑料电路板、电容、PE 管道，以及 HV 起所有线缆所需的 PVC 箔。",
+ "More HV Machines": "更多 HV 机器",
+ "Plants and &e20 mB&r of water become &6Biomass&r: potatoes, beetroot, cactus, mushrooms.": "植物加 &e20 mB&r 水变成 &6生物质&r：马铃薯、甜菜根、仙人掌、蘑菇。",
+ "The bee kitchen.": "蜜蜂的厨房。",
+ "The first &6HV power&r, from the steam of your Large Steel Boiler, until the HV Transformer and the Large Steam Turbine arrive. Needed for: every HV machine of this chapter.": "第一份 &6HV 电力&r，来自大型钢锅炉的蒸汽，直到 HV 变压器和大型蒸汽涡轮到来。用于：本章所有 HV 机器。",
+ "The first &6MV power&r. Feed it the steam of your boilers until the MV Transformer and the gas turbine arrive. Needed for: every MV machine of this chapter.": "第一份 &6MV 电力&r。用锅炉的蒸汽供能，直到 MV 变压器和燃气涡轮到来。用于：本章所有 MV 机器。"
 }

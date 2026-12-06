@@ -3248,5 +3248,18 @@
  "The &eLV Precision Hull&r: a robot arm and a conveyor. In a &6Stonecutter&r it becomes the &6Assembler&r, the Packer or the Laser Engraver. Scanner and Circuit Assembler keep their own recipes.": "O &eHull de Precisão LV&r: um braço robótico e uma esteira. Num &6Stonecutter&r ele vira o &6Assembler&r, o Packer ou a Laser Engraver. Scanner e Circuit Assembler mantêm as receitas próprias.",
  "Locks the Easy choice": "Trava a escolha Fácil",
  "Locks the Normal choice": "Trava a escolha Normal",
- "The Type Omega rewards the end of the Steam Age with a &dVajra&r.": "A Type Omega premia o fim da Era do Vapor com uma &dVajra&r."
+ "The Type Omega rewards the end of the Steam Age with a &dVajra&r.": "A Type Omega premia o fim da Era do Vapor com uma &dVajra&r.",
+ "&e1,000 mB&r of &6Biomass&r per new bee, from the LV Brewery.": "&e1.000 mB&r de &6Biomassa&r por abelha nova, da Cervejaria LV.",
+ "Chemistry bridge: &6Iron Dust&r + &e3,000 mB&r of &6Hydrochloric Acid&r from the chlor-alkali line, in the LV Chemical Reactor. It etches the copper off the board. Sodium persulfate does the same job once the Contact acid of 0.4 arrives.": "Ponte química: &6Pó de Ferro&r + &e3.000 mB&r de &6Ácido Clorídrico&r da linha de cloro-álcali, no Reator Químico LV. Ele corrói o cobre da placa. O persulfato de sódio faz o mesmo trabalho quando o ácido do processo de Contato chegar no 0,4.",
+ "Chemistry · Iron(III) Chloride": "Química · Cloreto de Ferro(III)",
+ "Fills battery hulls and cells. Every battery from MV on comes out of a canner. Needed for: MV and HV Batteries.": "Enche cascos de bateria e células. Toda bateria do MV em diante sai de um enlatador. Necessário para: Baterias MV e HV.",
+ "Four more machines at HV for the Moon and Fusion chapters. Needed for: Zip-D fuel (Mixer), carbon fibers and aerogel (Autoclave), Helium-3 from regolith (Extractor), EV batteries (Canner).": "Mais quatro máquinas HV para os capítulos da Lua e da Fusão. Necessário para: combustível Zip-D (Misturador), fibras de carbono e aerogel (Autoclave), Hélio-3 do regolito (Extrator), baterias EV (Enlatador).",
+ "LV Brewery": "Cervejaria LV",
+ "LV Fluid Solidifier": "Solidificador de Fluidos LV",
+ "Molten or liquid plastic into ingots, plates and foil, with a casting mold. Polyethylene and PVC only become parts here. Needed for: Plastic Board, Capacitor, PE pipes, PVC foil for every cable from HV on.": "Plástico fundido ou líquido vira lingote, placa e folha, com um molde de fundição. Polietileno e PVC só viram peças aqui. Necessário para: Placa de Plástico, Capacitor, canos de PE, folha de PVC de todo cabo do HV em diante.",
+ "More HV Machines": "Mais Máquinas HV",
+ "Plants and &e20 mB&r of water become &6Biomass&r: potatoes, beetroot, cactus, mushrooms.": "Plantas e &e20 mB&r de água viram &6Biomassa&r: batata, beterraba, cacto, cogumelos.",
+ "The bee kitchen.": "A cozinha das abelhas.",
+ "The first &6HV power&r, from the steam of your Large Steel Boiler, until the HV Transformer and the Large Steam Turbine arrive. Needed for: every HV machine of this chapter.": "A primeira &6energia HV&r, do vapor da sua Grande Caldeira de Aço, até chegarem o Transformador HV e a Grande Turbina a Vapor. Necessário para: toda máquina HV deste capítulo.",
+ "The first &6MV power&r. Feed it the steam of your boilers until the MV Transformer and the gas turbine arrive. Needed for: every MV machine of this chapter.": "A primeira &6energia MV&r. Alimente-a com o vapor das suas caldeiras até chegarem o Transformador MV e a turbina a gás. Necessário para: toda máquina MV deste capítulo."
 }
