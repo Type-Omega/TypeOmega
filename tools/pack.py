@@ -48,10 +48,10 @@ BUILT_IN = {"forge", "minecraft"}
 LOCAL_BUILDS = {
     "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT / "core/build/libs/typeomega-0.1.0.jar")),
     "gtna": Path(os.environ.get(
-        "GTNA_JAR", Path.home() / "MineProjects/GregTech-Nexus-Addon/build/libs/gtna-0.6.2.jar")),
+        "GTNA_JAR", Path.home() / "MineProjects/GregTech-Nexus-Addon/build/libs/gtna-0.6.6.jar")),
     # Shared library of the org's mods (D-262); TypeOmega Core and GTNA require it.
     "typeomegalib": Path(os.environ.get(
-        "TYPEOMEGALIB_JAR", Path.home() / "MineProjects/TypeOmega-Lib/build/libs/typeomega-lib-0.8.4.jar")),
+        "TYPEOMEGALIB_JAR", Path.home() / "MineProjects/TypeOmega-Lib/build/libs/typeomega-lib-0.9.10.jar")),
     # Measured performance fixes (D-263).
     "ascopt": Path(os.environ.get(
         "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-10-17-ascopt-0.2.1/ascopt-0.2.1.jar")),

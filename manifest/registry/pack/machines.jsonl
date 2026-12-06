@@ -146,6 +146,7 @@
 {"item":"gtceu:opv_energy_input_hatch_4a","tier":13,"multiblock":false,"types":[]}
 {"item":"gtna:nexus_flux_matrix","tier":0,"multiblock":true,"types":["gtceu:dummy"]}
 {"item":"gtceu:steam_large_turbine","tier":0,"multiblock":true,"types":["gtceu:steam_turbine"]}
+{"item":"typeomega:creative_environment_hatch","tier":14,"multiblock":false,"types":[]}
 {"item":"gtna:wireless_dynamo_hatch_65536a_max","tier":14,"multiblock":false,"types":[]}
 {"item":"typeomega:assembling_plus","tier":0,"multiblock":true,"types":["gtceu:assembler","gtceu:circuit_assembler"]}
 {"item":"gtna:wireless_energy_hatch_64a_hv","tier":3,"multiblock":false,"types":[]}
@@ -1579,6 +1580,7 @@
 {"item":"gtceu:auto_maintenance_hatch","tier":3,"multiblock":false,"types":[]}
 {"item":"gtceu:uiv_energy_output_hatch","tier":11,"multiblock":false,"types":[]}
 {"item":"gtceu:max_battery_buffer_4x","tier":14,"multiblock":false,"types":[]}
+{"item":"typeomega:stellar_chamber","tier":0,"multiblock":true,"types":["gtceu:dummy"]}
 {"item":"gtna:wireless_dynamo_hatch_4a_hv","tier":3,"multiblock":false,"types":[]}
 {"item":"gtna:wireless_energy_hatch_16a_hv","tier":3,"multiblock":false,"types":[]}
 {"item":"typeomega:yggdrasil","tier":0,"multiblock":true,"types":["gtceu:dummy"]}

@@ -949,10 +949,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.2.jar",
-      "sha256": "25dc2bd322eeef4d9601fc6e033e81c76209ed287df45f307bb2906de26659c5",
+      "filename": "gtna-0.6.6.jar",
+      "sha256": "f76dbc473c40612803186c9fe691485d029057114838cc5c8d4ce6e03e7f89e1",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/gtna-0.6.2.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06-releases/gtna-0.6.6.jar",
       "requires": []
     },
     {
@@ -1258,10 +1258,10 @@
     },
     {
       "mod_id": "planomega",
-      "filename": "planomega-0.1.0.jar",
-      "sha256": "896c453209480715aa5f2c3ef921d65a76dceeb7c05a4143fb80e675d6f6b19d",
+      "filename": "planomega-0.1.1.jar",
+      "sha256": "6a2dc6bb8db5bf8b267788b7480797576620b2e7d96c03253c2525f7e5c5831d",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-05-planomega/planomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06-releases/planomega-0.1.1.jar",
       "requires": []
     },
     {
@@ -1490,17 +1490,17 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "7079e12038082a734f908010fac77494c0d610cdde75d993b5c3ec0075c0f300",
+      "sha256": "6cf6f269ba8d26889fff34d54c51bb0276b3832d95a0d1a2064f559c91fda442",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {
       "mod_id": "typeomegalib",
-      "filename": "typeomega-lib-0.8.8.jar",
-      "sha256": "6acf4d80f5f25567a971e0c0a584b1f0d3e85b39e5a1128248c2df38b8ae3988",
+      "filename": "typeomega-lib-0.9.10.jar",
+      "sha256": "cc24813d7e696d9599f047cb01903044cbc2efdad94fe0db298ec3b1ed958682",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/typeomega-lib-0.8.8.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06-releases/typeomega-lib-0.9.10.jar",
       "requires": []
     },
     {
