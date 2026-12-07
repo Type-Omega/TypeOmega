@@ -153,6 +153,8 @@
 			]
 			description: [
 				"{typeomega.quest.44CB086D95D875D4.desc.0}"
+				""
+				"{typeomega.quest.44CB086D95D875D4.desc.2}"
 			]
 			icon: "gtceu:hv_electric_motor"
 			id: "44CB086D95D875D4"
@@ -180,6 +182,8 @@
 			]
 			description: [
 				"{typeomega.quest.1F28558BBD5ABB36.desc.0}"
+				""
+				"{typeomega.quest.1F28558BBD5ABB36.desc.2}"
 			]
 			icon: "gtceu:hv_macerator"
 			id: "1F28558BBD5ABB36"
@@ -224,6 +228,8 @@
 			]
 			description: [
 				"{typeomega.quest.7C75D8A25834AA53.desc.0}"
+				""
+				"{typeomega.quest.7C75D8A25834AA53.desc.2}"
 			]
 			icon: "gtceu:hv_electric_piston"
 			id: "7C75D8A25834AA53"
@@ -251,6 +257,8 @@
 			]
 			description: [
 				"{typeomega.quest.2A7BE8CDAAA15AC7.desc.0}"
+				""
+				"{typeomega.quest.2A7BE8CDAAA15AC7.desc.2}"
 			]
 			icon: "gtceu:hv_conveyor_module"
 			id: "2A7BE8CDAAA15AC7"
@@ -279,6 +287,8 @@
 			]
 			description: [
 				"{typeomega.quest.70447F5D8E3A371E.desc.0}"
+				""
+				"{typeomega.quest.70447F5D8E3A371E.desc.2}"
 			]
 			icon: "gtceu:hv_electric_pump"
 			id: "70447F5D8E3A371E"
@@ -336,6 +346,8 @@
 			]
 			description: [
 				"{typeomega.quest.738186822A67033F.desc.0}"
+				""
+				"{typeomega.quest.738186822A67033F.desc.2}"
 			]
 			icon: "gtceu:hv_robot_arm"
 			id: "738186822A67033F"
@@ -392,6 +404,8 @@
 			]
 			description: [
 				"{typeomega.quest.22D0D19E42F333B1.desc.0}"
+				""
+				"{typeomega.quest.22D0D19E42F333B1.desc.2}"
 			]
 			icon: "gtceu:hv_assembler"
 			id: "22D0D19E42F333B1"
@@ -419,6 +433,8 @@
 			]
 			description: [
 				"{typeomega.quest.52BB45525E5B8C83.desc.0}"
+				""
+				"{typeomega.quest.52BB45525E5B8C83.desc.2}"
 			]
 			icon: "gtceu:smd_resistor"
 			id: "52BB45525E5B8C83"
@@ -462,6 +478,8 @@
 			]
 			description: [
 				"{typeomega.quest.62593CA48D0E3F82.desc.0}"
+				""
+				"{typeomega.quest.62593CA48D0E3F82.desc.2}"
 			]
 			icon: "gtceu:hv_voltage_coil"
 			id: "62593CA48D0E3F82"
@@ -556,6 +574,8 @@
 			]
 			description: [
 				"{typeomega.quest.2AF997D420ADB7A3.desc.0}"
+				""
+				"{typeomega.quest.2AF997D420ADB7A3.desc.2}"
 			]
 			icon: "gtceu:hv_chemical_bath"
 			id: "2AF997D420ADB7A3"
@@ -586,6 +606,8 @@
 			]
 			description: [
 				"{typeomega.quest.5ECA2D711C47F7B9.desc.0}"
+				""
+				"{typeomega.quest.5ECA2D711C47F7B9.desc.2}"
 			]
 			icon: "gtceu:orange_glass_lens"
 			id: "5ECA2D711C47F7B9"
@@ -613,6 +635,8 @@
 			]
 			description: [
 				"{typeomega.quest.0F7F6F5FB7E0BD1D.desc.0}"
+				""
+				"{typeomega.quest.0F7F6F5FB7E0BD1D.desc.2}"
 			]
 			icon: "gtceu:lpic_wafer"
 			id: "0F7F6F5FB7E0BD1D"
@@ -640,6 +664,8 @@
 			]
 			description: [
 				"{typeomega.quest.20C8E2796070AE49.desc.0}"
+				""
+				"{typeomega.quest.20C8E2796070AE49.desc.2}"
 			]
 			icon: "gtceu:red_steel_ingot"
 			id: "20C8E2796070AE49"
@@ -677,6 +703,8 @@
 			]
 			description: [
 				"{typeomega.quest.1E5A60A9B6AD2F91.desc.0}"
+				""
+				"{typeomega.quest.1E5A60A9B6AD2F91.desc.2}"
 			]
 			icon: "gtceu:hv_cutter"
 			id: "1E5A60A9B6AD2F91"
@@ -707,6 +735,8 @@
 			]
 			description: [
 				"{typeomega.quest.0BEEB750535DB630.desc.0}"
+				""
+				"{typeomega.quest.0BEEB750535DB630.desc.2}"
 			]
 			icon: "gtceu:lpic_chip"
 			id: "0BEEB750535DB630"
@@ -736,6 +766,8 @@
 			]
 			description: [
 				"{typeomega.quest.70ED06ECEFC524CB.desc.0}"
+				""
+				"{typeomega.quest.70ED06ECEFC524CB.desc.2}"
 			]
 			icon: "gtceu:sodium_potassium_bucket"
 			id: "70ED06ECEFC524CB"
@@ -765,6 +797,8 @@
 			]
 			description: [
 				"{typeomega.quest.47022DC0A95F643C.desc.0}"
+				""
+				"{typeomega.quest.47022DC0A95F643C.desc.2}"
 			]
 			icon: "gtceu:hv_energy_input_hatch"
 			id: "47022DC0A95F643C"
@@ -793,6 +827,8 @@
 			]
 			description: [
 				"{typeomega.quest.6AB7C87E7ACDF9DA.desc.0}"
+				""
+				"{typeomega.quest.6AB7C87E7ACDF9DA.desc.2}"
 			]
 			icon: "gtceu:hv_energy_output_hatch"
 			id: "6AB7C87E7ACDF9DA"
@@ -847,6 +883,8 @@
 			]
 			description: [
 				"{typeomega.quest.4D3AE0AAD24F4479.desc.0}"
+				""
+				"{typeomega.quest.4D3AE0AAD24F4479.desc.2}"
 			]
 			icon: "gtceu:hv_transformer_1a"
 			id: "4D3AE0AAD24F4479"
@@ -876,6 +914,8 @@
 			]
 			description: [
 				"{typeomega.quest.776434F27DFAF2F4.desc.0}"
+				""
+				"{typeomega.quest.776434F27DFAF2F4.desc.2}"
 			]
 			icon: "gtceu:hv_lithium_battery"
 			id: "776434F27DFAF2F4"
@@ -963,6 +1003,8 @@
 			]
 			description: [
 				"{typeomega.quest.3C2D1FC738BD5E69.desc.0}"
+				""
+				"{typeomega.quest.3C2D1FC738BD5E69.desc.2}"
 			]
 			icon: "gtna:wireless_energy_hatch_1a_hv"
 			id: "3C2D1FC738BD5E69"
@@ -992,6 +1034,8 @@
 			]
 			description: [
 				"{typeomega.quest.56C5B8D2880A85CC.desc.0}"
+				""
+				"{typeomega.quest.56C5B8D2880A85CC.desc.2}"
 			]
 			icon: "gtna:wireless_dynamo_hatch_1a_hv"
 			id: "56C5B8D2880A85CC"
@@ -1048,6 +1092,8 @@
 			]
 			description: [
 				"{typeomega.quest.2A25DDDA023785A9.desc.0}"
+				""
+				"{typeomega.quest.2A25DDDA023785A9.desc.2}"
 			]
 			icon: "gtceu:cleanroom"
 			id: "2A25DDDA023785A9"
@@ -1100,6 +1146,8 @@
 			]
 			description: [
 				"{typeomega.quest.26AB1911F70FCD57.desc.0}"
+				""
+				"{typeomega.quest.26AB1911F70FCD57.desc.2}"
 			]
 			icon: "gtceu:inductor"
 			id: "26AB1911F70FCD57"
@@ -1129,6 +1177,8 @@
 			]
 			description: [
 				"{typeomega.quest.13D45A44B6AE366A.desc.0}"
+				""
+				"{typeomega.quest.13D45A44B6AE366A.desc.2}"
 			]
 			icon: "gtceu:micro_processor_assembly"
 			id: "13D45A44B6AE366A"
@@ -1156,6 +1206,8 @@
 			]
 			description: [
 				"{typeomega.quest.2929CCDC53E58FDF.desc.0}"
+				""
+				"{typeomega.quest.2929CCDC53E58FDF.desc.2}"
 			]
 			icon: "gtceu:blue_alloy_ingot"
 			id: "2929CCDC53E58FDF"
@@ -1194,6 +1246,8 @@
 			]
 			description: [
 				"{typeomega.quest.0AA6E7198DC43E75.desc.0}"
+				""
+				"{typeomega.quest.0AA6E7198DC43E75.desc.2}"
 			]
 			icon: "gtceu:micro_processor_computer"
 			id: "0AA6E7198DC43E75"
@@ -1223,6 +1277,8 @@
 			]
 			description: [
 				"{typeomega.quest.4A7E4BF9BA8243FE.desc.0}"
+				""
+				"{typeomega.quest.4A7E4BF9BA8243FE.desc.2}"
 			]
 			icon: "gtceu:hv_circuit_assembler"
 			id: "4A7E4BF9BA8243FE"
@@ -1280,6 +1336,8 @@
 			]
 			description: [
 				"{typeomega.quest.28218EBE936F9C83.desc.0}"
+				""
+				"{typeomega.quest.28218EBE936F9C83.desc.2}"
 			]
 			icon: "gtceu:distillation_tower"
 			id: "28218EBE936F9C83"
@@ -1418,6 +1476,8 @@
 			]
 			description: [
 				"{typeomega.quest.24B8509CC132F0E5.desc.0}"
+				""
+				"{typeomega.quest.24B8509CC132F0E5.desc.2}"
 			]
 			icon: "gtceu:vacuum_freezer"
 			id: "24B8509CC132F0E5"
@@ -1471,6 +1531,8 @@
 			]
 			description: [
 				"{typeomega.quest.01E28A1803F38B4A.desc.0}"
+				""
+				"{typeomega.quest.01E28A1803F38B4A.desc.2}"
 			]
 			icon: "gtceu:magnesium_diboride_ingot"
 			id: "01E28A1803F38B4A"
@@ -1526,6 +1588,8 @@
 			]
 			description: [
 				"{typeomega.quest.74480582A23CD586.desc.0}"
+				""
+				"{typeomega.quest.74480582A23CD586.desc.2}"
 			]
 			icon: "gtceu:nichrome_ingot"
 			id: "74480582A23CD586"
@@ -1555,6 +1619,8 @@
 			]
 			description: [
 				"{typeomega.quest.4FC1307D623EB1A0.desc.0}"
+				""
+				"{typeomega.quest.4FC1307D623EB1A0.desc.2}"
 			]
 			icon: "gtceu:nichrome_coil_block"
 			id: "4FC1307D623EB1A0"
@@ -1583,6 +1649,8 @@
 			]
 			description: [
 				"{typeomega.quest.40A07F7EAA8622EA.desc.0}"
+				""
+				"{typeomega.quest.40A07F7EAA8622EA.desc.2}"
 			]
 			icon: "gtceu:hv_chemical_reactor"
 			id: "40A07F7EAA8622EA"
@@ -1636,6 +1704,8 @@
 			]
 			description: [
 				"{typeomega.quest.456D70AFB9508750.desc.0}"
+				""
+				"{typeomega.quest.456D70AFB9508750.desc.2}"
 			]
 			icon: "gtceu:polytetrafluoroethylene_ingot"
 			id: "456D70AFB9508750"
@@ -1663,6 +1733,8 @@
 			]
 			description: [
 				"{typeomega.quest.4E855206AB78A60E.desc.0}"
+				""
+				"{typeomega.quest.4E855206AB78A60E.desc.2}"
 			]
 			icon: "gtceu:inert_machine_casing"
 			id: "4E855206AB78A60E"
@@ -1719,6 +1791,8 @@
 			]
 			description: [
 				"{typeomega.quest.5477184F53F22640.desc.0}"
+				""
+				"{typeomega.quest.5477184F53F22640.desc.2}"
 			]
 			icon: "gtceu:large_chemical_reactor"
 			id: "5477184F53F22640"
@@ -1746,6 +1820,8 @@
 			]
 			description: [
 				"{typeomega.quest.3B0326F6ED523439.desc.0}"
+				""
+				"{typeomega.quest.3B0326F6ED523439.desc.2}"
 			]
 			icon: "gtceu:hv_rotor_holder"
 			id: "3B0326F6ED523439"
@@ -1774,6 +1850,8 @@
 			]
 			description: [
 				"{typeomega.quest.1A411E44EE338918.desc.0}"
+				""
+				"{typeomega.quest.1A411E44EE338918.desc.2}"
 			]
 			icon: "gtceu:turbine_rotor"
 			id: "1A411E44EE338918"

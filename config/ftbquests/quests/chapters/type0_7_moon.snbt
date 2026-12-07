@@ -73,6 +73,8 @@
 			]
 			description: [
 				"{typeomega.quest.5EF51793D718B3B5.desc.0}"
+				""
+				"{typeomega.quest.5EF51793D718B3B5.desc.2}"
 			]
 			icon: "typeomega:rocket_assembly_casing"
 			id: "5EF51793D718B3B5"
@@ -100,6 +102,8 @@
 			]
 			description: [
 				"{typeomega.quest.669CAC2BBA747465.desc.0}"
+				""
+				"{typeomega.quest.669CAC2BBA747465.desc.2}"
 			]
 			icon: "ad_astra:launch_pad"
 			id: "669CAC2BBA747465"
@@ -129,6 +133,8 @@
 			]
 			description: [
 				"{typeomega.quest.4BED0AD235FE870E.desc.0}"
+				""
+				"{typeomega.quest.4BED0AD235FE870E.desc.2}"
 			]
 			icon: "typeomega:rocket_assembler"
 			id: "4BED0AD235FE870E"
@@ -156,6 +162,8 @@
 			]
 			description: [
 				"{typeomega.quest.4F68E3131F7F073C.desc.0}"
+				""
+				"{typeomega.quest.4F68E3131F7F073C.desc.2}"
 			]
 			icon: "typeomega:mission_control_casing"
 			id: "4F68E3131F7F073C"
@@ -186,6 +194,8 @@
 			]
 			description: [
 				"{typeomega.quest.5BACF8FD062F8804.desc.0}"
+				""
+				"{typeomega.quest.5BACF8FD062F8804.desc.2}"
 			]
 			icon: "typeomega:cosmodrome"
 			id: "5BACF8FD062F8804"
@@ -264,6 +274,8 @@
 			]
 			description: [
 				"{typeomega.quest.6F328ADE33BBF0F9.desc.0}"
+				""
+				"{typeomega.quest.6F328ADE33BBF0F9.desc.2}"
 			]
 			icon: "gtceu:phosphorus_boule"
 			id: "6F328ADE33BBF0F9"
@@ -292,6 +304,8 @@
 			]
 			description: [
 				"{typeomega.quest.3B00BF68C7ECAF16.desc.0}"
+				""
+				"{typeomega.quest.3B00BF68C7ECAF16.desc.2}"
 			]
 			icon: "gtceu:phosphorus_wafer"
 			id: "3B00BF68C7ECAF16"
@@ -320,6 +334,8 @@
 			]
 			description: [
 				"{typeomega.quest.79988A0480906738.desc.0}"
+				""
+				"{typeomega.quest.79988A0480906738.desc.2}"
 			]
 			icon: "gtceu:hv_laser_engraver"
 			id: "79988A0480906738"
@@ -348,6 +364,8 @@
 			]
 			description: [
 				"{typeomega.quest.492971F68B4C807D.desc.0}"
+				""
+				"{typeomega.quest.492971F68B4C807D.desc.2}"
 			]
 			icon: "gtceu:gray_glass_lens"
 			id: "492971F68B4C807D"
@@ -386,6 +404,8 @@
 			]
 			description: [
 				"{typeomega.quest.7A9D8C5F700415DC.desc.0}"
+				""
+				"{typeomega.quest.7A9D8C5F700415DC.desc.2}"
 			]
 			icon: "gtceu:nand_memory_chip"
 			id: "7A9D8C5F700415DC"
@@ -421,6 +441,8 @@
 			]
 			description: [
 				"{typeomega.quest.44887C6D4339C168.desc.0}"
+				""
+				"{typeomega.quest.44887C6D4339C168.desc.2}"
 			]
 			icon: "gtceu:data_stick"
 			id: "44887C6D4339C168"
@@ -476,6 +498,8 @@
 			]
 			description: [
 				"{typeomega.quest.0AB8BFAF6C72A8F9.desc.0}"
+				""
+				"{typeomega.quest.0AB8BFAF6C72A8F9.desc.2}"
 			]
 			icon: "typeomega:lunar_probe"
 			id: "0AB8BFAF6C72A8F9"
@@ -530,6 +554,8 @@
 			]
 			description: [
 				"{typeomega.quest.0C09B9342F8E9FBE.desc.0}"
+				""
+				"{typeomega.quest.0C09B9342F8E9FBE.desc.2}"
 			]
 			icon: "typeomega:lunar_survey_data"
 			id: "0C09B9342F8E9FBE"
@@ -611,6 +637,8 @@
 			]
 			description: [
 				"{typeomega.quest.5986833D6FB4D370.desc.0}"
+				""
+				"{typeomega.quest.5986833D6FB4D370.desc.2}"
 			]
 			icon: "ad_astra:rocket_fin"
 			id: "5986833D6FB4D370"
@@ -639,6 +667,8 @@
 			]
 			description: [
 				"{typeomega.quest.47C520085794B07E.desc.0}"
+				""
+				"{typeomega.quest.47C520085794B07E.desc.2}"
 			]
 			icon: "ad_astra:gas_tank"
 			id: "47C520085794B07E"
@@ -667,6 +697,8 @@
 			]
 			description: [
 				"{typeomega.quest.395AD746955A5072.desc.0}"
+				""
+				"{typeomega.quest.395AD746955A5072.desc.2}"
 			]
 			icon: "ad_astra:steel_tank"
 			id: "395AD746955A5072"
@@ -694,6 +726,8 @@
 			]
 			description: [
 				"{typeomega.quest.09CA4321E5557835.desc.0}"
+				""
+				"{typeomega.quest.09CA4321E5557835.desc.2}"
 			]
 			icon: "ad_astra:steel_engine"
 			id: "09CA4321E5557835"
@@ -727,6 +761,8 @@
 			]
 			description: [
 				"{typeomega.quest.295C0C94A9E1F1E5.desc.0}"
+				""
+				"{typeomega.quest.295C0C94A9E1F1E5.desc.2}"
 			]
 			icon: "ad_astra:tier_1_rocket"
 			id: "295C0C94A9E1F1E5"
@@ -862,6 +898,8 @@
 			]
 			description: [
 				"{typeomega.quest.7869A7F39DC05C05.desc.0}"
+				""
+				"{typeomega.quest.7869A7F39DC05C05.desc.2}"
 			]
 			icon: "gtceu:monochloramine_bucket"
 			id: "7869A7F39DC05C05"
@@ -890,6 +928,8 @@
 			]
 			description: [
 				"{typeomega.quest.2AEDE667DC0FCF01.desc.0}"
+				""
+				"{typeomega.quest.2AEDE667DC0FCF01.desc.2}"
 			]
 			icon: "gtceu:dimethylamine_bucket"
 			id: "2AEDE667DC0FCF01"
@@ -918,6 +958,8 @@
 			]
 			description: [
 				"{typeomega.quest.6B79AEB627282FA2.desc.0}"
+				""
+				"{typeomega.quest.6B79AEB627282FA2.desc.2}"
 			]
 			icon: "gtceu:dimethylhydrazine_bucket"
 			id: "6B79AEB627282FA2"
@@ -945,6 +987,8 @@
 			]
 			description: [
 				"{typeomega.quest.2AB78491D198BB81.desc.0}"
+				""
+				"{typeomega.quest.2AB78491D198BB81.desc.2}"
 			]
 			icon: "gtceu:dinitrogen_tetroxide_bucket"
 			id: "2AB78491D198BB81"
@@ -974,6 +1018,8 @@
 			]
 			description: [
 				"{typeomega.quest.41C28E8DB9484332.desc.0}"
+				""
+				"{typeomega.quest.41C28E8DB9484332.desc.2}"
 			]
 			icon: "gtceu:rocket_fuel_bucket"
 			id: "41C28E8DB9484332"
@@ -1176,6 +1222,8 @@
 			]
 			description: [
 				"{typeomega.quest.3EB1C87DD2D5C8FA.desc.0}"
+				""
+				"{typeomega.quest.3EB1C87DD2D5C8FA.desc.2}"
 			]
 			icon: "gtceu:hv_extractor"
 			id: "3EB1C87DD2D5C8FA"
@@ -1203,6 +1251,8 @@
 			]
 			description: [
 				"{typeomega.quest.2E85D7E2D285CDD3.desc.0}"
+				""
+				"{typeomega.quest.2E85D7E2D285CDD3.desc.2}"
 			]
 			icon: "gtceu:helium_3_bucket"
 			id: "2E85D7E2D285CDD3"
@@ -1401,6 +1451,8 @@
 			]
 			description: [
 				"{typeomega.quest.16B3216E91914BF7.desc.0}"
+				""
+				"{typeomega.quest.16B3216E91914BF7.desc.2}"
 			]
 			icon: "ad_astra:desh_plate"
 			id: "16B3216E91914BF7"

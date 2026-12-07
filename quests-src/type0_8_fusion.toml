@@ -47,6 +47,8 @@ shape = "circle"
 size = 1.25
 task = [{ fluid = "gtceu:titanium_tetrachloride", amount = 1000 }]
 text = """
+Made in the Large Chemical Reactor (HV) from Rutile Dust, Carbon Dust and Chlorine.
+
 Needed for: Ferric Chloride and Magnesium Reduction.
 """
 
@@ -64,6 +66,8 @@ size = 1.0
 task = [{ fluid = "gtceu:iron_iii_chloride", amount = 1000 }]
 hide_dependents = true
 text = """
+Made in the Chemical Reactor (LV) from Iron Dust and Hydrochloric Acid.
+
 Needed for: Printed Epoxy Board.
 """
 
@@ -80,6 +84,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:titanium_dust" }]
 text = """
+Made in the Chemical Reactor (HV) from Magnesium Dust, Titanium Tetrachloride and Argon.
+
 Needed for: Close the Magnesium Loop and Hot Titanium.
 """
 
@@ -111,6 +117,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hot_titanium_ingot" }]
 text = """
+Made in the Electric Blast Furnace (HV) from Titanium Dust.
+
 Needed for: Titanium.
 """
 
@@ -128,6 +136,8 @@ size = 2.0
 hide_dependents = true
 task = [{ item = "gtceu:titanium_ingot" }]
 text = """
+Made in the Vacuum Freezer (HV) from Hot Titanium.
+
 Needed for: Titanium Tools, Titanium Rotor, EV Machine Hull, EV Motor, Titanium Chamber, Desh Tank and 1 more.
 """
 
@@ -177,6 +187,8 @@ size = 1.5
 task = [{ item = "gtceu:ev_machine_hull" }]
 hide_dependents = true
 text = """
+Crafted from Polyethylene Plate, Titanium Plate, Aluminium Single Cable and Ev Machine Casing.
+
 Needed for: HV Tokamak and EV Vanadium Battery.
 """
 
@@ -194,6 +206,8 @@ size = 1.0
 task = [{ item = "gtceu:hv_polarizer" }]
 hide_lines = true
 text = """
+Crafted from Silver Double Wire, Steel Rod, Gold Single Cable and HV Machine Hull.
+
 Needed for: Neodymium Magnet.
 """
 
@@ -211,6 +225,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:magnetic_neodymium_rod" }]
 text = """
+Made in the Polarizer (HV) from Neodymium Rod.
+
 Needed for: EV Motor.
 """
 
@@ -227,6 +243,8 @@ shape = "circle"
 size = 1.5
 task = [{ item = "gtceu:ev_electric_motor" }]
 text = """
+Crafted from Aluminium Double Cable, Kanthal Double Wire, Titanium Rod and Neodymium Magnet.
+
 Needed for: EV Pump and Desh Engine.
 """
 
@@ -244,6 +262,8 @@ size = 1.0
 task = [{ item = "gtceu:ev_electric_pump" }]
 hide_dependents = true
 text = """
+Crafted from Stainless Steel Screw, Stainless Steel Rotor, Rubber Ring, Titanium Normal Fluid Pipe and EV Motor.
+
 Needed for: HV Tokamak.
 """
 
@@ -277,6 +297,8 @@ shape = "circle"
 size = 1.0
 task = [{ fluid = "typeomega:boron_trifluoride", amount = 1000 }]
 text = """
+Made in the Large Chemical Reactor (MV) from Boric Acid Dust and Hydrofluoric Acid.
+
 Needed for: Diborane.
 """
 
@@ -293,6 +315,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "typeomega:sodium_borohydride_dust" }]
 text = """
+Made in the Chemical Reactor (HV) from Sodium Hydride Dust and Trimethyl Borate.
+
 Needed for: Diborane.
 """
 
@@ -309,6 +333,8 @@ shape = "circle"
 size = 1.25
 task = [{ fluid = "typeomega:diborane", amount = 1000 }]
 text = """
+Made in the Large Chemical Reactor (HV) from Boron Trichloride and Hydrogen.
+
 Needed for: Close the Boron Loop and Deshaborane.
 """
 
@@ -340,6 +366,8 @@ shape = "circle"
 size = 1.5
 task = [{ fluid = "typeomega:deshaborane", amount = 1000 }]
 text = """
+Made in the Chemical Reactor (HV) from Desh Dust and Diborane.
+
 Needed for: Zip-D Fuel.
 """
 
@@ -357,6 +385,8 @@ size = 1.0
 hide_lines = true
 task = [{ fluid = "gtceu:liquid_oxygen", amount = 1000 }]
 text = """
+Made in the Vacuum Freezer (EV) from Oxygen.
+
 Needed for: Zip-D Fuel.
 """
 
@@ -373,6 +403,8 @@ shape = "circle"
 size = 1.5
 task = [{ fluid = "typeomega:zip_d_rocket_fuel", amount = 1000 }]
 text = """
+Made in the Mixer (HV) from Deshaborane and Liquid Oxygen.
+
 Needed for: Tier 2 Rocket.
 """
 
@@ -389,6 +421,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:epoxy_plate" }]
 text = """
+Made in the Extruder (MV) from Epoxy Dust and Plate Extruder Mold.
+
 Needed for: Epoxy Circuit Board.
 """
 
@@ -405,6 +439,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:epoxy_circuit_board" }]
 text = """
+Made in the Chemical Reactor (LV) from Epoxy Plate, Gold Foil and Sulfuric Acid.
+
 Needed for: Printed Epoxy Board.
 """
 
@@ -421,6 +457,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:epoxy_printed_circuit_board" }]
 text = """
+Made in the Chemical Reactor (LV) from Epoxy Circuit Board, Electrum Foil and Iron III Chloride.
+
 Needed for: Nano Processor and Data Orb.
 """
 
@@ -437,6 +475,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:carbon_fibers" }]
 text = """
+Made in the Autoclave (LV) from Carbon Dust and Polyethylene.
+
 Needed for: Nano CPU Wafer.
 """
 
@@ -470,6 +510,8 @@ shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:nano_cpu_wafer" }]
 text = """
+Made in the Chemical Reactor (EV) from CPU Chip, Carbon Fibers and Glowstone.
+
 Needed for: Two Hatches, Now in EV and Nano CPU Chip.
 """
 
@@ -501,6 +543,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:nano_cpu_chip" }]
 text = """
+Made in the Cutter (HV) from Nano CPU Wafer and Lubricant.
+
 Needed for: Nano Processor.
 """
 
@@ -517,6 +561,8 @@ shape = "circle"
 size = 1.5
 task = [{ item = "gtceu:nano_processor" }]
 text = """
+Made in the Circuit Assembler (HV) from Printed Epoxy Board, Nano CPU Chip, SMD Components, Smd Capacitor, Smd Transistor and Fine Electrum Wire.
+
 Needed for: EV Circuit: Nano Assembly.
 """
 
@@ -534,6 +580,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:smd_inductor" }]
 text = """
+Made in the Assembler (HV) from Nickel Zinc Ferrite Ring, Fine Tantalum Wire and Polyethylene.
+
 Needed for: EV Circuit: Nano Assembly.
 """
 
@@ -550,6 +598,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:nano_processor_assembly" }]
 text = """
+Made in the Circuit Assembler (HV) from Printed Epoxy Board, Nano Processor, SMD Inductor, Smd Capacitor, Ram Chip and Fine Electrum Wire.
+
 Needed for: Nano Supercomputer (IV), HV Tokamak and Tier 2 Rocket.
 """
 
@@ -566,6 +616,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:smd_diode" }]
 text = """
+Made in the Assembler (HV) from Gallium Arsenide Dust, Fine Platinum Wire and Polyethylene.
+
 Needed for: Nano Supercomputer (IV).
 """
 
@@ -582,6 +634,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:nano_processor_computer" }]
 text = """
+Made in the Circuit Assembler (HV) from Printed Epoxy Board, EV Circuit: Nano Assembly, SMD Diode, Nor Memory Chip, Ram Chip and Fine Electrum Wire.
+
 Needed for: Nano Mainframe (LuV).
 """
 
@@ -615,6 +669,8 @@ size = 1.25
 task = [{ item = "gtceu:data_orb" }]
 hide_dependents = true
 text = """
+Made in the Research Station (LV) from Wireless Dynamo Hatch 4096a Lv.
+
 Needed for: Mars Probe.
 """
 
@@ -632,6 +688,8 @@ size = 1.0
 hide_lines = true
 task = [{ fluid = "gtceu:nitric_acid", amount = 1000 }]
 text = """
+Made in the Centrifuge (LV) from Nitration Mixture.
+
 Needed for: Platinum Group Sludge and Aqua Regia.
 """
 
@@ -664,6 +722,8 @@ shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:aqua_regia", amount = 1000 }]
 text = """
+Made in the Mixer (LV) from Nitric Acid and Hydrochloric Acid.
+
 Needed for: Separate the Platinum Group.
 """
 
@@ -696,6 +756,8 @@ shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:platinum_dust" }]
 text = """
+Made in the Centrifuge (ULV) from Pure Platinum Dust.
+
 Needed for: SMD Diode and Data Orb.
 """
 
@@ -712,6 +774,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:palladium_dust" }]
 text = """
+Made in the Centrifuge (ULV) from Pure Palladium Dust.
+
 Needed for: Rhodium, Osmium and Iridium Wait.
 """
 
@@ -776,6 +840,8 @@ shape = "circle"
 size = 1.25
 task = [{ fluid = "gtceu:deuterium", amount = 1000 }]
 text = """
+Made in the Centrifuge (LV) from Hydrogen.
+
 Needed for: Tritium.
 """
 
@@ -794,6 +860,8 @@ hide_lines = true
 task = [{ fluid = "gtceu:tritium", amount = 1000 }]
 hide_dependents = true
 text = """
+Made in the Tokamak Fusion from Lithium Dust, Deuterium and Liquid Helium.
+
 Needed for: HV Tokamak.
 """
 
@@ -811,6 +879,8 @@ size = 1.0
 task = [{ item = "gtceu:stable_machine_casing" }]
 hide_lines = true
 text = """
+Crafted from Titanium Plate and Titanium Frame.
+
 Needed for: HV Tokamak.
 """
 
@@ -827,6 +897,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "typeomega:tokamak_magnet_coil" }]
 text = """
+Made in the Assembler (HV) from Magnesium Diboride Double Wire, MV Field Generator and Titanium Frame.
+
 Needed for: HV Tokamak.
 """
 
@@ -844,6 +916,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "typeomega:neutron_shield_casing" }]
 text = """
+Made in the Assembler (MV) from Polyethylene Plate, Lead Plate, Boron Dust and Steel Frame.
+
 Needed for: HV Tokamak.
 """
 
@@ -861,6 +935,8 @@ size = 1.0
 hide_lines = true
 task = [{ fluid = "gtceu:liquid_helium", amount = 1000 }]
 text = """
+Made in the Vacuum Freezer (EV) from Helium.
+
 Needed for: HV Tokamak.
 """
 
@@ -877,6 +953,8 @@ shape = "gear"
 size = 2.5
 task = [{ item = "typeomega:tokamak_hv" }]
 text = """
+Made in the Assembler (HV) from EV Machine Hull, MgB₂ Coil, EV Pump, Workstation (EV), MV Field Generator and Double Titanium Plate.
+
 Needed for: Startup Energy.
 """
 
@@ -894,6 +972,8 @@ size = 1.0
 task = [{ item = "gtceu:ev_vanadium_battery" }]
 hide_lines = true
 text = """
+Made in the Canner (HV) from Ev Battery Hull and Vanadium.
+
 Needed for: Startup Energy.
 """
 
@@ -925,6 +1005,8 @@ shape = "circle"
 size = 1.5
 task = [{ fluid = "gtceu:tritium", amount = 1000 }]
 text = """
+Made in the Tokamak Fusion from Lithium Dust, Deuterium and Liquid Helium.
+
 Needed for: Deuterium–Helium-3, Lithium Breeding Blanket, Output in EU, Type I Ceiling and On to Mars.
 """
 
@@ -1005,6 +1087,8 @@ size = 1.0
 task = [{ item = "ad_astra:desh_tank" }]
 hide_lines = true
 text = """
+Made in the Assembler (HV) from Steel Tank, Double Desh Plate and Titanium Normal Fluid Pipe.
+
 Needed for: Tier 2 Rocket.
 """
 
@@ -1022,6 +1106,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "ad_astra:desh_engine" }]
 text = """
+Made in the Assembler (HV) from Steel Rocket Engine, Fan, EV Motor and Desh Plate.
+
 Needed for: Tier 2 Rocket.
 """
 
@@ -1039,6 +1125,8 @@ size = 2.0
 task = [{ item = "ad_astra:tier_2_rocket" }]
 reward = [{ item = "ad_astra:netherite_space_helmet" }, { item = "ad_astra:netherite_space_suit" }, { item = "ad_astra:netherite_space_pants" }, { item = "ad_astra:netherite_space_boots" }]
 text = """
+Made in the Rocket Assembly (EV) from Nose Cone, Fins, Desh Tank, Desh Engine, Dense Desh Plate and Double Titanium Plate.
+
 Needed for: Mars Probe, The Cold of Mars and On to Mars.
 """
 

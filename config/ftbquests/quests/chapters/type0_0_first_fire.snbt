@@ -674,6 +674,8 @@
 			]
 			description: [
 				"{typeomega.quest.6A957568BB107D83.desc.0}"
+				""
+				"{typeomega.quest.6A957568BB107D83.desc.2}"
 			]
 			icon: "gtceu:bronze_dust"
 			id: "6A957568BB107D83"
@@ -701,6 +703,8 @@
 			]
 			description: [
 				"{typeomega.quest.384381BB85B9D608.desc.0}"
+				""
+				"{typeomega.quest.384381BB85B9D608.desc.2}"
 			]
 			icon: "gtceu:bronze_ingot"
 			id: "384381BB85B9D608"
@@ -729,6 +733,8 @@
 			]
 			description: [
 				"{typeomega.quest.7018586F5F688B0A.desc.0}"
+				""
+				"{typeomega.quest.7018586F5F688B0A.desc.2}"
 			]
 			icon: "gtceu:bronze_plate"
 			id: "7018586F5F688B0A"
@@ -967,6 +973,8 @@
 			]
 			description: [
 				"{typeomega.quest.79750C338B0EE976.desc.0}"
+				""
+				"{typeomega.quest.79750C338B0EE976.desc.2}"
 			]
 			icon: "gtceu:iron_wire_cutter"
 			id: "79750C338B0EE976"

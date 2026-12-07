@@ -83,6 +83,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:hv_electric_motor" }]
 text = """
+Crafted from Silver Double Cable, Electrum Double Wire, Stainless Steel Rod and Magnetic Steel Rod.
+
 Needed for: HV Machines, HV Piston, HV Conveyor, HV Pump, HV Emitter and Sensor, Cleanroom and 1 more.
 """
 
@@ -100,6 +102,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:hv_macerator" }, { item = "gtceu:hv_centrifuge" }, { item = "gtceu:hv_electrolyzer" }]
 text = """
+Crafted from HV Piston, HV Motor, Diamond Grinding Head, Gold Single Cable and HV Machine Hull.
+
 Needed for: Heat the Regolith, Zip-D Fuel and Separate the Platinum Group.
 """
 
@@ -116,6 +120,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_electric_piston" }]
 text = """
+Crafted from Stainless Steel Plate, Gold Single Cable and Stainless Steel Rod.
+
 Needed for: HV Robot Arm.
 """
 
@@ -133,6 +139,8 @@ size = 1.0
 task = [{ item = "gtceu:hv_conveyor_module" }]
 hide_dependents = true
 text = """
+Crafted from Rubber Sheet, HV Motor and Gold Single Cable.
+
 Needed for: HV Assembler, HV Chemical Bath and HV Cutter.
 """
 
@@ -149,6 +157,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_electric_pump" }]
 text = """
+Crafted from Steel Screw, Steel Rotor, Rubber Ring, Stainless Steel Normal Fluid Pipe and HV Motor.
+
 Needed for: Chemistry · Silicone Rubber, HV Chemical Bath, Distillation Tower and Vacuum Freezer.
 """
 
@@ -183,6 +193,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_robot_arm" }]
 text = """
+Crafted from Gold Single Cable, HV Motor and Stainless Steel Rod.
+
 Needed for: Auto Maintenance, HV Assembler and HV Circuit Assembler.
 """
 
@@ -215,6 +227,8 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:hv_assembler" }]
 text = """
+Crafted from HV Robot Arm, Advanced Integrated Circuit (HV), HV Conveyor and HV Machine Hull.
+
 Needed for: SMD Components, HV Voltage Coil, Nichrome Coil and Turbine Rotor.
 """
 
@@ -231,6 +245,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:smd_resistor" }, { item = "gtceu:smd_transistor" }, { item = "gtceu:smd_capacitor" }]
 text = """
+Made in the Assembler (HV) from Carbon Dust, Fine Electrum Wire and Polyethylene.
+
 Needed for: Nano Processor and SMD Inductor.
 """
 
@@ -248,6 +264,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:hv_voltage_coil" }]
 text = """
+Made in the Assembler (HV) from Magnetic Steel Rod and Fine Black Steel Wire.
+
 Needed for: HV Energy Hatch and HV Dynamo Hatch.
 """
 
@@ -298,6 +316,8 @@ shape = "hexagon"
 size = 1.25
 task = [{ item = "gtceu:hv_chemical_bath" }]
 text = """
+Crafted from HV Conveyor, Tempered Glass, Gold Single Cable and HV Pump.
+
 Needed for: Orange Lens.
 """
 
@@ -314,6 +334,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:orange_glass_lens" }]
 text = """
+Made in the Chemical Bath (HV) from Glass Lens and Orange Dye.
+
 Needed for: LPIC Wafer and Grey and Pink Lenses.
 """
 
@@ -330,6 +352,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lpic_wafer" }]
 text = """
+Made in the Laser Engraver (MV) from Silicon Wafer and Orange Lens.
+
 Needed for: LPIC Chip.
 """
 
@@ -346,6 +370,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:red_steel_ingot" }, { item = "gtceu:red_steel_buzz_saw_blade" }]
 text = """
+Made in the Vacuum Freezer (MV) from Hot Red Steel Ingot.
+
 Needed for: HV Cutter.
 """
 
@@ -362,6 +388,8 @@ shape = "hexagon"
 size = 1.25
 task = [{ item = "gtceu:hv_cutter" }]
 text = """
+Crafted from Gold Single Cable, Advanced Integrated Circuit (HV), Tempered Glass, HV Conveyor, HV Machine Hull and Red Steel Buzz Saw Blade.
+
 Needed for: LPIC Chip and Phosphorus Wafer.
 """
 
@@ -378,6 +406,8 @@ shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:lpic_chip" }]
 text = """
+Made in the Cutter (HV) from LPIC Wafer and Lubricant.
+
 Needed for: HV Energy Hatch, HV Dynamo Hatch and HV Transformer.
 """
 
@@ -394,6 +424,8 @@ shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:sodium_potassium", amount = 1000 }]
 text = """
+Made in the Chemical Reactor (LV) from Sodium Dust and Potassium Dust.
+
 Needed for: HV Energy Hatch.
 """
 
@@ -410,6 +442,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:hv_energy_input_hatch" }]
 text = """
+Made in the Assembler (HV) from HV Machine Hull, Gold Single Cable, LPIC Chip, HV Voltage Coil and Sodium Potassium.
+
 Needed for: Massive Machines in HV and National Dispatch Center.
 """
 
@@ -427,6 +461,8 @@ size = 1.0
 task = [{ item = "gtceu:hv_energy_output_hatch" }]
 hide_dependents = true
 text = """
+Made in the Assembler (HV) from HV Machine Hull, Gold Spring, LPIC Chip, HV Voltage Coil and Sodium Potassium.
+
 Needed for: HV Wireless Dynamo.
 """
 
@@ -459,6 +495,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:hv_transformer_1a" }]
 text = """
+Crafted from LPIC Chip, Gold Single Cable, Aluminium Single Cable and HV Machine Hull.
+
 Needed for: National Dispatch Center.
 """
 
@@ -476,6 +514,8 @@ size = 1.0
 task = [{ item = "gtceu:hv_lithium_battery" }, { item = "gtceu:hv_battery_buffer_4x" }]
 hide_lines = true
 text = """
+Made in the Canner (ULV) from Hv Battery Hull and Lithium Dust.
+
 Needed for: National Dispatch Center.
 """
 
@@ -539,6 +579,8 @@ shape = "hexagon"
 size = 1.0
 task = [{ item = "gtna:wireless_energy_hatch_1a_hv" }]
 text = """
+Made in the Assembler (HV) from HV Energy Hatch, Hv Sensor, Ender Pearl Plate, Advanced Integrated Circuit (HV), Grid Transponder and Soldering Alloy.
+
 Needed for: Cosmodrome.
 """
 
@@ -555,6 +597,8 @@ shape = "hexagon"
 size = 1.0
 task = [{ item = "gtna:wireless_dynamo_hatch_1a_hv" }]
 text = """
+Made in the Assembler (HV) from HV Dynamo Hatch, HV Emitter and Sensor, Ender Pearl Plate, Advanced Integrated Circuit (HV), Grid Transponder and Soldering Alloy.
+
 Needed for: Output in EU.
 """
 
@@ -588,6 +632,8 @@ shape = "gear"
 size = 2.0
 task = [{ item = "gtceu:cleanroom" }]
 text = """
+Crafted from Item Filter, Stainless Steel Rotor and HV Machine Hull.
+
 Needed for: LPIC Chip, How the Cleanroom Works, Workstation (EV) and Phosphorus Wafer.
 """
 
@@ -620,6 +666,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:inductor" }]
 text = """
+Made in the Assembler (MV) from Steel Ring, Fine Copper Wire and Polyethylene.
+
 Needed for: Processor Assembly (HV).
 """
 
@@ -636,6 +684,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:micro_processor_assembly" }]
 text = """
+Made in the Circuit Assembler (MV) from Printed Plastic Board, Microprocessor, Inductor, Capacitor, Ram Chip and Fine Red Alloy Wire.
+
 Needed for: Workstation (EV).
 """
 
@@ -653,6 +703,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:blue_alloy_ingot" }, { item = "gtceu:blue_alloy_bolt" }]
 text = """
+Made in the Alloy Smelter (LV) from Silver Dust and Electrotine Dust.
+
 Needed for: Workstation (EV).
 """
 
@@ -669,6 +721,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:micro_processor_computer" }]
 text = """
+Made in the Circuit Assembler (MV) from Printed Plastic Board, Processor Assembly (HV), Diode, Ram Chip, Fine Electrum Wire and Blue Alloy Bolt.
+
 Needed for: National Dispatch Center, HV Circuit Assembler, Distillation Tower, Vacuum Freezer and Mission Control Casing.
 """
 
@@ -686,6 +740,8 @@ size = 1.25
 hide_lines = true
 task = [{ item = "gtceu:hv_circuit_assembler" }]
 text = """
+Crafted from HV Robot Arm, Workstation (EV), HV Emitter and Sensor, HV Conveyor and HV Machine Hull.
+
 Needed for: Mainframe (IV), Nano Processor and Data Orb.
 """
 
@@ -718,6 +774,8 @@ shape = "gear"
 size = 1.5
 task = [{ item = "gtceu:distillation_tower" }]
 text = """
+Crafted from Workstation (EV), Stainless Steel Large Fluid Pipe, HV Pump and HV Machine Hull.
+
 Needed for: Lubricant and Chemistry · Oil Refining.
 """
 
@@ -799,6 +857,8 @@ shape = "gear"
 size = 2.0
 task = [{ item = "gtceu:vacuum_freezer" }]
 text = """
+Crafted from HV Pump, Workstation (EV) and Frost Proof Casing.
+
 Needed for: Chemistry · Liquid Air, Magnesium Diboride, Nichrome, Liquid Oxygen and Liquid Helium.
 """
 
@@ -832,6 +892,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:magnesium_diboride_ingot" }]
 text = """
+Made in the Vacuum Freezer (MV) from Hot Magnesium Diboride Ingot.
+
 Needed for: MV Field Generator and Boric Acid.
 """
 
@@ -864,6 +926,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:nichrome_ingot" }]
 text = """
+Made in the Vacuum Freezer (MV) from Ingot Casting Mold and Molten Nichrome.
+
 Needed for: Nichrome Coil.
 """
 
@@ -880,6 +944,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:nichrome_coil_block" }]
 text = """
+Made in the Assembler (HV) from Nichrome Double Wire, Stainless Steel Foil and Aluminium.
+
 Needed for: Hot Titanium.
 """
 
@@ -896,6 +962,8 @@ shape = "hexagon"
 size = 1.25
 task = [{ item = "gtceu:hv_chemical_reactor" }]
 text = """
+Crafted from Polyethylene Normal Fluid Pipe, Steel Rotor, Gold Single Cable and HV Motor.
+
 Needed for: Chemistry · Tetrafluoroethylene and Chemistry · Methanol.
 """
 
@@ -929,6 +997,8 @@ shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:polytetrafluoroethylene_ingot" }]
 text = """
+Made in the Extruder (LV) from Polytetrafluoroethylene Dust and Ingot Extruder Mold.
+
 Needed for: Inert PTFE Casing and Oxygen Gear.
 """
 
@@ -945,6 +1015,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:inert_machine_casing" }]
 text = """
+Made in the Assembler (LV) from Solid Machine Casing and Polytetrafluoroethylene.
+
 Needed for: Mixing Factory Plus and Large Chemical Reactor.
 """
 
@@ -977,6 +1049,8 @@ shape = "gear"
 size = 1.25
 task = [{ item = "gtceu:large_chemical_reactor" }]
 text = """
+Crafted from Advanced Integrated Circuit (HV), Stainless Steel Rotor, Polytetrafluoroethylene Large Fluid Pipe and HV Motor.
+
 Needed for: Chemistry · Ammonia (Haber).
 """
 
@@ -994,6 +1068,8 @@ size = 1.0
 task = [{ item = "gtceu:hv_rotor_holder" }]
 hide_lines = true
 text = """
+Crafted from Small Stainless Steel Gear, Black Steel Gear and HV Machine Hull.
+
 Needed for: Large Steam Turbine.
 """
 
@@ -1011,6 +1087,8 @@ size = 1.0
 task = [{ item = "gtceu:turbine_rotor" }]
 hide_lines = true
 text = """
+Made in the Assembler (HV) from Aluminium Turbine Blade and Long Magnalium Rod.
+
 Needed for: Large Steam Turbine and Titanium Rotor.
 """
 

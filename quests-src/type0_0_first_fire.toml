@@ -375,6 +375,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:bronze_dust" }]
 text = """
+Crafted from Copper Dust and Tin Dust.
+
 Needed for: Bronze.
 """
 
@@ -391,6 +393,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:bronze_ingot" }]
 text = """
+Made in the Alloy Smelter (LV) from Annealed Copper Dust and Tin Dust.
+
 Needed for: Bronze Plates.
 """
 
@@ -407,6 +411,8 @@ shape = "circle"
 size = 1.5
 task = [{ item = "gtceu:bronze_plate" }]
 text = """
+Made in the Forge Hammer (LV) from Bronze.
+
 Needed for: Kardashev Meter, First Steam Machine and Bronze Firebox Casing.
 """
 
@@ -525,6 +531,8 @@ size = 1.0
 task = [{ item = "gtceu:iron_wire_cutter" }]
 reward = [{ command = "/typeomega subsidiary give wire_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_wire_cutter" }]
 text = """
+Crafted from Iron Plate, Iron Rod and Iron Screw.
+
 Needed for: Copper Wire.
 """
 

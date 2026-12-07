@@ -233,6 +233,8 @@
 			]
 			description: [
 				"{typeomega.quest.0BDA071949A7575A.desc.0}"
+				""
+				"{typeomega.quest.0BDA071949A7575A.desc.2}"
 			]
 			icon: "gtceu:magnetic_iron_rod"
 			id: "0BDA071949A7575A"
@@ -312,6 +314,8 @@
 			]
 			description: [
 				"{typeomega.quest.2CDCA02402FF66EA.desc.0}"
+				""
+				"{typeomega.quest.2CDCA02402FF66EA.desc.2}"
 			]
 			icon: "gtceu:lv_electric_motor"
 			id: "2CDCA02402FF66EA"
@@ -339,6 +343,8 @@
 			]
 			description: [
 				"{typeomega.quest.20425703BC1DAA69.desc.0}"
+				""
+				"{typeomega.quest.20425703BC1DAA69.desc.2}"
 			]
 			icon: "gtceu:lv_electric_piston"
 			id: "20425703BC1DAA69"
@@ -366,6 +372,8 @@
 			]
 			description: [
 				"{typeomega.quest.4CA5AAEBB3B184AF.desc.0}"
+				""
+				"{typeomega.quest.4CA5AAEBB3B184AF.desc.2}"
 			]
 			icon: "gtceu:lv_robot_arm"
 			id: "4CA5AAEBB3B184AF"
@@ -393,6 +401,8 @@
 			]
 			description: [
 				"{typeomega.quest.62FB9842CD36A1A7.desc.0}"
+				""
+				"{typeomega.quest.62FB9842CD36A1A7.desc.2}"
 			]
 			icon: "gtceu:lv_conveyor_module"
 			id: "62FB9842CD36A1A7"
@@ -609,6 +619,8 @@
 			]
 			description: [
 				"{typeomega.quest.7C7C1ADB9251966D.desc.0}"
+				""
+				"{typeomega.quest.7C7C1ADB9251966D.desc.2}"
 			]
 			icon: "gtceu:lv_steam_turbine"
 			id: "7C7C1ADB9251966D"
@@ -718,6 +730,8 @@
 			]
 			description: [
 				"{typeomega.quest.58924E6415175FE6.desc.0}"
+				""
+				"{typeomega.quest.58924E6415175FE6.desc.2}"
 			]
 			icon: "gtceu:sodium_dust"
 			id: "58924E6415175FE6"
@@ -797,6 +811,8 @@
 			]
 			description: [
 				"{typeomega.quest.7F7D51AC08EEF3D0.desc.0}"
+				""
+				"{typeomega.quest.7F7D51AC08EEF3D0.desc.2}"
 			]
 			icon: "gtceu:lv_electric_pump"
 			id: "7F7D51AC08EEF3D0"
@@ -1019,6 +1035,8 @@
 			]
 			description: [
 				"{typeomega.quest.02ED9BD14E615C7A.desc.0}"
+				""
+				"{typeomega.quest.02ED9BD14E615C7A.desc.2}"
 			]
 			icon: "gtceu:lv_sodium_battery"
 			id: "02ED9BD14E615C7A"
@@ -1217,6 +1235,8 @@
 			]
 			description: [
 				"{typeomega.quest.38405D3C982D41BD.desc.0}"
+				""
+				"{typeomega.quest.38405D3C982D41BD.desc.2}"
 			]
 			icon: "gtceu:zinc_dust"
 			id: "38405D3C982D41BD"
@@ -1253,6 +1273,8 @@
 			]
 			description: [
 				"{typeomega.quest.08F7B2DDD147AB0B.desc.0}"
+				""
+				"{typeomega.quest.08F7B2DDD147AB0B.desc.2}"
 			]
 			icon: "gtceu:soldering_alloy_dust"
 			id: "08F7B2DDD147AB0B"
@@ -1289,6 +1311,8 @@
 			]
 			description: [
 				"{typeomega.quest.7425592C2BF036E4.desc.0}"
+				""
+				"{typeomega.quest.7425592C2BF036E4.desc.2}"
 			]
 			icon: "gtceu:brass_ingot"
 			id: "7425592C2BF036E4"
@@ -1345,6 +1369,8 @@
 			]
 			description: [
 				"{typeomega.quest.6B7A606485F61F30.desc.0}"
+				""
+				"{typeomega.quest.6B7A606485F61F30.desc.2}"
 			]
 			icon: "gtceu:quartzite_gem"
 			id: "6B7A606485F61F30"
@@ -1401,6 +1427,8 @@
 			]
 			description: [
 				"{typeomega.quest.16FF5A0B1AC70E89.desc.0}"
+				""
+				"{typeomega.quest.16FF5A0B1AC70E89.desc.2}"
 			]
 			icon: "gtceu:lv_emitter"
 			id: "16FF5A0B1AC70E89"
@@ -1457,6 +1485,8 @@
 			]
 			description: [
 				"{typeomega.quest.0D848D6462F72ED5.desc.0}"
+				""
+				"{typeomega.quest.0D848D6462F72ED5.desc.2}"
 			]
 			icon: "ae2:certus_quartz_crystal"
 			id: "0D848D6462F72ED5"
@@ -1511,6 +1541,8 @@
 			]
 			description: [
 				"{typeomega.quest.189F1268A475D05C.desc.0}"
+				""
+				"{typeomega.quest.189F1268A475D05C.desc.2}"
 			]
 			icon: "ae2:fluix_crystal"
 			id: "189F1268A475D05C"
@@ -1538,6 +1570,8 @@
 			]
 			description: [
 				"{typeomega.quest.0811A48190A8ED2A.desc.0}"
+				""
+				"{typeomega.quest.0811A48190A8ED2A.desc.2}"
 			]
 			icon: "ae2:fluix_glass_cable"
 			id: "0811A48190A8ED2A"
@@ -1633,6 +1667,8 @@
 			]
 			description: [
 				"{typeomega.quest.5F0AFFBED476561A.desc.0}"
+				""
+				"{typeomega.quest.5F0AFFBED476561A.desc.2}"
 			]
 			icon: "ae2:controller"
 			id: "5F0AFFBED476561A"
@@ -1661,6 +1697,8 @@
 			]
 			description: [
 				"{typeomega.quest.7DF694A02603095E.desc.0}"
+				""
+				"{typeomega.quest.7DF694A02603095E.desc.2}"
 			]
 			icon: "ae2:drive"
 			id: "7DF694A02603095E"
@@ -1696,6 +1734,8 @@
 			]
 			description: [
 				"{typeomega.quest.1B227395B85C22B9.desc.0}"
+				""
+				"{typeomega.quest.1B227395B85C22B9.desc.2}"
 			]
 			icon: "ae2:terminal"
 			id: "1B227395B85C22B9"
@@ -1748,6 +1788,8 @@
 			]
 			description: [
 				"{typeomega.quest.4F30152C26E39EC0.desc.0}"
+				""
+				"{typeomega.quest.4F30152C26E39EC0.desc.2}"
 			]
 			icon: "gtna:steam_assembly_block"
 			id: "4F30152C26E39EC0"
@@ -2082,6 +2124,8 @@
 			]
 			description: [
 				"{typeomega.quest.005F6D10F16E5C6C.desc.0}"
+				""
+				"{typeomega.quest.005F6D10F16E5C6C.desc.2}"
 			]
 			icon: "gtceu:lv_voltage_coil"
 			id: "005F6D10F16E5C6C"
@@ -2109,6 +2153,8 @@
 			]
 			description: [
 				"{typeomega.quest.68776A6245A053CE.desc.0}"
+				""
+				"{typeomega.quest.68776A6245A053CE.desc.2}"
 			]
 			icon: "gtceu:lv_energy_input_hatch"
 			id: "68776A6245A053CE"
@@ -2136,6 +2182,8 @@
 			]
 			description: [
 				"{typeomega.quest.7FCACF2EC7F2A4C8.desc.0}"
+				""
+				"{typeomega.quest.7FCACF2EC7F2A4C8.desc.2}"
 			]
 			icon: "gtceu:cupronickel_ingot"
 			id: "7FCACF2EC7F2A4C8"
@@ -2164,6 +2212,8 @@
 			]
 			description: [
 				"{typeomega.quest.769F0A9661BD252F.desc.0}"
+				""
+				"{typeomega.quest.769F0A9661BD252F.desc.2}"
 			]
 			icon: "gtceu:cupronickel_double_wire"
 			id: "769F0A9661BD252F"
@@ -2192,6 +2242,8 @@
 			]
 			description: [
 				"{typeomega.quest.3C3443E4863CD875.desc.0}"
+				""
+				"{typeomega.quest.3C3443E4863CD875.desc.2}"
 			]
 			icon: "gtceu:cupronickel_coil_block"
 			id: "3C3443E4863CD875"
@@ -2219,6 +2271,8 @@
 			]
 			description: [
 				"{typeomega.quest.0139F8AF76B4EBA1.desc.0}"
+				""
+				"{typeomega.quest.0139F8AF76B4EBA1.desc.2}"
 			]
 			icon: "gtceu:invar_plate"
 			id: "0139F8AF76B4EBA1"
@@ -2254,6 +2308,8 @@
 			]
 			description: [
 				"{typeomega.quest.6808D1529CCAD537.desc.0}"
+				""
+				"{typeomega.quest.6808D1529CCAD537.desc.2}"
 			]
 			icon: "gtceu:heatproof_machine_casing"
 			id: "6808D1529CCAD537"
@@ -2281,6 +2337,8 @@
 			]
 			description: [
 				"{typeomega.quest.713D6F3FD19390EE.desc.0}"
+				""
+				"{typeomega.quest.713D6F3FD19390EE.desc.2}"
 			]
 			icon: "gtceu:maintenance_hatch"
 			id: "713D6F3FD19390EE"
@@ -2310,6 +2368,8 @@
 			]
 			description: [
 				"{typeomega.quest.5FC0DC0E6D2844DA.desc.0}"
+				""
+				"{typeomega.quest.5FC0DC0E6D2844DA.desc.2}"
 			]
 			icon: "gtceu:lv_input_bus"
 			id: "5FC0DC0E6D2844DA"
@@ -2362,6 +2422,8 @@
 			]
 			description: [
 				"{typeomega.quest.1776912926A52167.desc.0}"
+				""
+				"{typeomega.quest.1776912926A52167.desc.2}"
 			]
 			icon: "gtceu:lv_muffler_hatch"
 			id: "1776912926A52167"
@@ -2448,6 +2510,8 @@
 			]
 			description: [
 				"{typeomega.quest.7E251C5F853A1E44.desc.0}"
+				""
+				"{typeomega.quest.7E251C5F853A1E44.desc.2}"
 			]
 			icon: "gtceu:steel_ingot"
 			id: "7E251C5F853A1E44"
@@ -2502,6 +2566,8 @@
 			]
 			description: [
 				"{typeomega.quest.0D81E9B646C72911.desc.0}"
+				""
+				"{typeomega.quest.0D81E9B646C72911.desc.2}"
 			]
 			icon: "gtceu:oxygen_bucket"
 			id: "0D81E9B646C72911"
@@ -2614,6 +2680,8 @@
 			]
 			description: [
 				"{typeomega.quest.1E2CAFA58EB1E9C6.desc.0}"
+				""
+				"{typeomega.quest.1E2CAFA58EB1E9C6.desc.2}"
 			]
 			icon: "gtceu:fine_annealed_copper_wire"
 			id: "1E2CAFA58EB1E9C6"
@@ -2701,6 +2769,8 @@
 			]
 			description: [
 				"{typeomega.quest.65D5EBE245B55F7B.desc.0}"
+				""
+				"{typeomega.quest.65D5EBE245B55F7B.desc.2}"
 			]
 			icon: "gtceu:gallium_dust"
 			id: "65D5EBE245B55F7B"
@@ -2738,6 +2808,8 @@
 			]
 			description: [
 				"{typeomega.quest.1595E3077AE54E5B.desc.0}"
+				""
+				"{typeomega.quest.1595E3077AE54E5B.desc.2}"
 			]
 			icon: "gtceu:gallium_arsenide_dust"
 			id: "1595E3077AE54E5B"
@@ -2768,6 +2840,8 @@
 			]
 			description: [
 				"{typeomega.quest.490780B2F2475EE2.desc.0}"
+				""
+				"{typeomega.quest.490780B2F2475EE2.desc.2}"
 			]
 			icon: "gtceu:diode"
 			id: "490780B2F2475EE2"
@@ -2796,6 +2870,8 @@
 			]
 			description: [
 				"{typeomega.quest.5201FE9A79533B3E.desc.0}"
+				""
+				"{typeomega.quest.5201FE9A79533B3E.desc.2}"
 			]
 			icon: "gtceu:glue_bucket"
 			id: "5201FE9A79533B3E"
@@ -2825,6 +2901,8 @@
 			]
 			description: [
 				"{typeomega.quest.3523C21AE9426B33.desc.0}"
+				""
+				"{typeomega.quest.3523C21AE9426B33.desc.2}"
 			]
 			icon: "gtceu:phenolic_circuit_board"
 			id: "3523C21AE9426B33"
@@ -2881,6 +2959,8 @@
 			]
 			description: [
 				"{typeomega.quest.71B7B2B90AA749BC.desc.0}"
+				""
+				"{typeomega.quest.71B7B2B90AA749BC.desc.2}"
 			]
 			icon: "gtceu:silver_foil"
 			id: "71B7B2B90AA749BC"
@@ -2911,6 +2991,8 @@
 			]
 			description: [
 				"{typeomega.quest.0847ADB086DD4D77.desc.0}"
+				""
+				"{typeomega.quest.0847ADB086DD4D77.desc.2}"
 			]
 			icon: "gtceu:phenolic_printed_circuit_board"
 			id: "0847ADB086DD4D77"
@@ -2940,6 +3022,8 @@
 			]
 			description: [
 				"{typeomega.quest.07D0070EDC248EF8.desc.0}"
+				""
+				"{typeomega.quest.07D0070EDC248EF8.desc.2}"
 			]
 			icon: "gtceu:good_electronic_circuit"
 			id: "07D0070EDC248EF8"
@@ -2968,6 +3052,8 @@
 			]
 			description: [
 				"{typeomega.quest.062C3F2F0CCC3A92.desc.0}"
+				""
+				"{typeomega.quest.062C3F2F0CCC3A92.desc.2}"
 			]
 			icon: "gtceu:lv_circuit_assembler"
 			id: "062C3F2F0CCC3A92"
@@ -2996,6 +3082,8 @@
 			]
 			description: [
 				"{typeomega.quest.4DAAE6B91A8CF7CE.desc.0}"
+				""
+				"{typeomega.quest.4DAAE6B91A8CF7CE.desc.2}"
 			]
 			icon: "gtceu:bauxite_dust"
 			id: "4DAAE6B91A8CF7CE"
@@ -3166,6 +3254,8 @@
 			]
 			description: [
 				"{typeomega.quest.3849D12D23C1C141.desc.0}"
+				""
+				"{typeomega.quest.3849D12D23C1C141.desc.2}"
 			]
 			icon: "typeomega:carbon_anode"
 			id: "3849D12D23C1C141"
@@ -3249,6 +3339,8 @@
 			]
 			description: [
 				"{typeomega.quest.02ED72870B3D3007.desc.0}"
+				""
+				"{typeomega.quest.02ED72870B3D3007.desc.2}"
 			]
 			icon: "gtceu:aluminium_ingot"
 			id: "02ED72870B3D3007"
@@ -3278,6 +3370,8 @@
 			]
 			description: [
 				"{typeomega.quest.6EE2176ABAC7AD42.desc.0}"
+				""
+				"{typeomega.quest.6EE2176ABAC7AD42.desc.2}"
 			]
 			icon: "gtceu:cobalt_dust"
 			id: "6EE2176ABAC7AD42"
@@ -3308,6 +3402,8 @@
 			]
 			description: [
 				"{typeomega.quest.40E52C8551C3172C.desc.0}"
+				""
+				"{typeomega.quest.40E52C8551C3172C.desc.2}"
 			]
 			icon: "gtceu:cobalt_brass_buzz_saw_blade"
 			id: "40E52C8551C3172C"

@@ -141,6 +141,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:magnetic_iron_rod" }]
 text = """
+Made in the Polarizer (LV) from Iron Rod.
+
 Needed for: LV Polarizer and LV Electric Motor.
 """
 
@@ -188,6 +190,8 @@ shape = "circle"
 size = 1.5
 task = [{ item = "gtceu:lv_electric_motor" }]
 text = """
+Made in the Hydraulic Manufacturing (LV) from Tin Single Cable, Copper Single Wire, Steel Rod and Magnetic Steel Rod.
+
 Needed for: LV Electric Piston, LV Conveyor, LV Steam Turbine, LV Chemical Reactor, LV Electric Pump, LV Centrifuge and 3 more.
 """
 
@@ -204,6 +208,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_electric_piston" }]
 text = """
+Crafted from Steel Plate, Tin Single Cable and Steel Rod.
+
 Needed for: LV Robot Arm, Electric Versions, Bender, Lathe and Extruder, LV Combustion Generator and LV Sifter.
 """
 
@@ -220,6 +226,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_robot_arm" }]
 text = """
+Crafted from Tin Single Cable, LV Electric Motor and Steel Rod.
+
 Needed for: Conveyor and Arm as Covers and LV Assembler.
 """
 
@@ -237,6 +245,8 @@ size = 1.0
 task = [{ item = "gtceu:lv_conveyor_module" }]
 hide_dependents = true
 text = """
+Crafted from Rubber Sheet, LV Electric Motor and Tin Single Cable.
+
 Needed for: Conveyor and Arm as Covers, LV Assembler and LV Chemical Bath.
 """
 
@@ -319,6 +329,8 @@ shape = "hexagon"
 size = 1.0
 task = [{ item = "gtceu:lv_steam_turbine" }]
 text = """
+Crafted from Bronze Pipes, Basic Electronic Circuit, Tin Rotor and LV Machine Hull.
+
 Needed for: Upgrade: Steel Steam Network and LV Battery Buffer.
 """
 
@@ -385,6 +397,8 @@ size = 1.0
 task = [{ item = "gtceu:sodium_dust" }]
 hide_dependents = true
 text = """
+Made in the Centrifuge (LV) from Impure Glauconite Sand Dust.
+
 Needed for: LV Sodium Battery, MV Batteries and Sodium-Potassium Alloy.
 """
 
@@ -432,6 +446,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_electric_pump" }]
 text = """
+Crafted from Tin Screw, Tin Rotor, Rubber Ring, Bronze Pipes and LV Electric Motor.
+
 Needed for: Electric Versions, LV Fermenter, LV Gas Collector, LV Canner, LV Pump, Liquid Fuel Jetpack and 2 more.
 """
 
@@ -562,6 +578,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_sodium_battery" }]
 text = """
+Made in the Canner (ULV) from Lv Battery Hull and Sodium Dust.
+
 Needed for: LV Drill.
 """
 
@@ -674,6 +692,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:zinc_dust" }, { item = "gtceu:antimony_dust" }]
 text = """
+Made in the Centrifuge (ULV) from Pure Tetrahedrite Dust.
+
 Needed for: Solder and Battery Alloy, Brass, LV Sifter and Gallium and Arsenic.
 """
 
@@ -691,6 +711,8 @@ size = 1.0
 task = [{ item = "gtceu:soldering_alloy_dust" }, { item = "gtceu:battery_alloy_dust" }]
 hide_dependents = true
 text = """
+Made in the Mixer (ULV) from Tin Dust, Lead Dust and Antimony Dust.
+
 Needed for: LV Sodium Battery, Logic Processor and Good Circuit (MV).
 """
 
@@ -707,6 +729,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:brass_ingot" }]
 text = """
+Made in the Alloy Smelter (LV) from Annealed Copper Dust and Zinc and Antimony.
+
 Needed for: LV Sensor, LV Emitter and Cobalt Brass Blade.
 """
 
@@ -739,6 +763,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:quartzite_gem" }]
 text = """
+Made in the Forge Hammer (LV) from Raw Quartzite.
+
 Needed for: LV Sensor, LV Emitter and Certus Quartz.
 """
 
@@ -771,6 +797,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_emitter" }]
 text = """
+Crafted from Tin Single Cable, Brass Rod, Basic Electronic Circuit and Quartzite.
+
 Needed for: LV Laser Engraver and LV Circuit Assembler.
 """
 
@@ -803,6 +831,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ae2:certus_quartz_crystal" }]
 text = """
+Made in the Transform from Charged Certus Quartz Crystal and Certus Quartz Dust.
+
 Needed for: Charger.
 """
 
@@ -835,6 +865,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ae2:fluix_crystal" }]
 text = """
+Made in the Transform from Charged Certus Quartz Crystal and Fluix Dust.
+
 Needed for: Fluix Cable and ME Controller.
 """
 
@@ -852,6 +884,8 @@ size = 1.0
 task = [{ item = "ae2:fluix_glass_cable" }]
 hide_dependents = true
 text = """
+Crafted from Quartz Fiber and Fluix Crystal.
+
 Needed for: ME Drive and 1k Cell.
 """
 
@@ -900,6 +934,8 @@ shape = "hexagon"
 size = 1.25
 task = [{ item = "ae2:controller" }]
 text = """
+Made in the Assembler (LV) from LV Machine Hull, Fluix Crystal, Engineering Processor and Basic Electronic Circuit.
+
 Needed for: ME Drive and 1k Cell and ME Terminal.
 """
 
@@ -916,6 +952,8 @@ shape = "hexagon"
 size = 1.0
 task = [{ item = "ae2:drive" }, { item = "ae2:item_storage_cell_1k" }]
 text = """
+Made in the Assembler (LV) from LV Machine Hull, Engineering Processor, Fluix Cable and Basic Electronic Circuit.
+
 Needed for: 4k Cell.
 """
 
@@ -932,6 +970,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ae2:terminal" }]
 text = """
+Made in the Assembler (LV) from Formation and Annihilation Cores, Annihilation Core, Logic Processor, Quartz Glass and Basic Electronic Circuit.
+
 Needed for: Pattern Terminal.
 """
 
@@ -964,6 +1004,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtna:steam_assembly_block" }]
 text = """
+Crafted from Bronze Pipes, Precision Steam Component, Bronze Plates and Bronze Frame.
+
 Needed for: Large Steam Circuit Assembler, Large Steam Centrifuge, Large Steam Mixer and Large Steam Ore Washer.
 """
 
@@ -1164,6 +1206,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_voltage_coil" }]
 text = """
+Made in the Assembler (LV) from Magnetic Rod and Fine Steel Wire.
+
 Needed for: LV Energy Hatch.
 """
 
@@ -1180,6 +1224,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_energy_input_hatch" }]
 text = """
+Crafted from LV Voltage Coil, Tin Single Cable and LV Machine Hull.
+
 Needed for: Electric Blast Furnace (EBF) and Two Hatches, One Tier Up.
 """
 
@@ -1196,6 +1242,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:cupronickel_ingot" }]
 text = """
+Made in the Alloy Smelter (LV) from Annealed Copper Dust and Nickel Dust.
+
 Needed for: Double Cupronickel Wire.
 """
 
@@ -1212,6 +1260,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:cupronickel_double_wire" }]
 text = """
+Made in the Wiremill (ULV) from Cupronickel.
+
 Needed for: Cupronickel Coil.
 """
 
@@ -1228,6 +1278,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:cupronickel_coil_block" }]
 text = """
+Made in the Assembler (LV) from Double Cupronickel Wire, Bronze Foil and Tin Alloy.
+
 Needed for: Electric Blast Furnace (EBF).
 """
 
@@ -1244,6 +1296,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:invar_plate" }, { item = "gtceu:invar_frame" }]
 text = """
+Made in the Forge Hammer (LV) from Invar Ingot.
+
 Needed for: Heat Proof Casing.
 """
 
@@ -1260,6 +1314,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:heatproof_machine_casing" }]
 text = """
+Crafted from Invar Plates and Frame and Invar Frame.
+
 Needed for: Electric Blast Furnace (EBF).
 """
 
@@ -1277,6 +1333,8 @@ size = 1.0
 task = [{ item = "gtceu:maintenance_hatch" }]
 hide_lines = true
 text = """
+Crafted from LV Machine Hull and Tungsten Steel Buzzsaw.
+
 Needed for: Electric Blast Furnace (EBF).
 """
 
@@ -1294,6 +1352,8 @@ size = 1.0
 task = [{ item = "gtceu:lv_input_bus" }, { item = "gtceu:lv_output_bus" }, { item = "gtceu:lv_input_hatch" }, { item = "gtceu:lv_output_hatch" }]
 hide_lines = true
 text = """
+Made in the Assembler (LV) from LV Machine Hull, Wood Crate and Glue.
+
 Needed for: Electric Blast Furnace (EBF).
 """
 
@@ -1311,6 +1371,8 @@ size = 1.0
 task = [{ item = "gtceu:lv_muffler_hatch" }]
 hide_lines = true
 text = """
+Crafted from LV Machine Hull, LV Electric Motor, Bronze Pipes and Tin Rotor.
+
 Needed for: Electric Blast Furnace (EBF).
 """
 
@@ -1358,6 +1420,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:steel_ingot" }]
 text = """
+Made in the Primitive Blast Furnace from Wrought Iron and Charcoal Dust.
+
 Needed for: Steel Gearbox Casing.
 """
 
@@ -1391,6 +1455,8 @@ size = 1.0
 hide_lines = true
 task = [{ fluid = "gtceu:oxygen", amount = 1000 }]
 text = """
+Made in the Plasma Generator from Oxygen Plasma.
+
 Needed for: Annealed Copper, Polyethylene and Tempered Glass.
 """
 
@@ -1457,6 +1523,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:fine_annealed_copper_wire" }]
 text = """
+Made in the Wiremill (ULV) from Annealed Copper Single Wire.
+
 Needed for: Diode.
 """
 
@@ -1506,6 +1574,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:gallium_dust" }, { item = "gtceu:arsenic_dust" }]
 text = """
+Made in the Centrifuge (ULV) from Pure Sphalerite Dust.
+
 Needed for: Gallium Arsenide.
 """
 
@@ -1522,6 +1592,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:gallium_arsenide_dust" }]
 text = """
+Made in the Mixer (ULV) from Gallium Dust and Arsenic Dust.
+
 Needed for: Diode and Silicon Boule.
 """
 
@@ -1538,6 +1610,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:diode" }]
 text = """
+Made in the Assembler (LV) from Fine Copper Wire, Small Gallium Arsenide Dust and Glass.
+
 Needed for: Good Circuit (MV).
 """
 
@@ -1555,6 +1629,8 @@ size = 1.0
 hide_lines = true
 task = [{ fluid = "gtceu:glue", amount = 1000 }]
 text = """
+Made in the Mixer (ULV) from Polyvinyl Acetate and Acetone.
+
 Needed for: Phenolic Board.
 """
 
@@ -1571,6 +1647,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:phenolic_circuit_board" }]
 text = """
+Made in the Assembler (LV) from Wood Dust and Glue.
+
 Needed for: Printed Phenolic Board.
 """
 
@@ -1606,6 +1684,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:silver_foil" }]
 text = """
+Made in the Bender (LV) from Silver Ingot.
+
 Needed for: Printed Phenolic Board.
 """
 
@@ -1622,6 +1702,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:phenolic_printed_circuit_board" }]
 text = """
+Crafted from Silver Single Wire and Phenolic Board.
+
 Needed for: Good Circuit (MV).
 """
 
@@ -1638,6 +1720,8 @@ shape = "circle"
 size = 1.5
 task = [{ item = "gtceu:good_electronic_circuit" }]
 text = """
+Crafted from Diode, Steel Plate, Basic Electronic Circuit and Printed Phenolic Board.
+
 Needed for: LV Circuit Assembler, MV Machine Hull and MV Emitter.
 """
 
@@ -1654,6 +1738,8 @@ shape = "hexagon"
 size = 1.0
 task = [{ item = "gtceu:lv_circuit_assembler" }]
 text = """
+Crafted from LV Robot Arm, Good Circuit (MV), LV Emitter, LV Conveyor and LV Machine Hull.
+
 Needed for: Basic Integrated Circuit and Calculation Processor.
 """
 
@@ -1671,6 +1757,8 @@ size = 1.0
 task = [{ item = "gtceu:bauxite_dust" }]
 hide_lines = true
 text = """
+Made in the Centrifuge (ULV) from Pure Aluminium Dust.
+
 Needed for: Gallium and Arsenic and Chemistry · Alumina (Bayer).
 """
 
@@ -1774,6 +1862,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "typeomega:carbon_anode" }]
 text = """
+Made in the Mixer (LV) from Coke Dust and Wood Tar.
+
 Needed for: Aluminium (Hall-Héroult).
 """
 
@@ -1823,6 +1913,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:aluminium_ingot" }]
 text = """
+Made in the Electric Blast Furnace (MV) from Crude Aluminium Ingot.
+
 Needed for: Cobalt Brass Blade, MV Machine Hull, MV Super Tank and Super Chest and Frost Proof Casing.
 """
 
@@ -1840,6 +1932,8 @@ size = 1.0
 task = [{ item = "gtceu:cobalt_dust" }]
 hide_lines = true
 text = """
+Made in the Centrifuge (ULV) from Pure Bornite Dust.
+
 Needed for: Cobalt Brass Blade.
 """
 
@@ -1856,6 +1950,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:cobalt_brass_buzz_saw_blade" }]
 text = """
+Crafted from Tungsten Steel Buzzsaw and Cobalt Brass Plate.
+
 Needed for: LV Cutter.
 """
 

@@ -151,6 +151,8 @@
 			]
 			description: [
 				"{typeomega.quest.1420F948340E9A7D.desc.0}"
+				""
+				"{typeomega.quest.1420F948340E9A7D.desc.2}"
 			]
 			icon: "gtceu:magnetic_steel_rod"
 			id: "1420F948340E9A7D"
@@ -178,6 +180,8 @@
 			]
 			description: [
 				"{typeomega.quest.64DBD22A0E2B2663.desc.0}"
+				""
+				"{typeomega.quest.64DBD22A0E2B2663.desc.2}"
 			]
 			icon: "gtceu:mv_electric_motor"
 			id: "64DBD22A0E2B2663"
@@ -233,6 +237,8 @@
 			]
 			description: [
 				"{typeomega.quest.7D9B88F65AAE8102.desc.0}"
+				""
+				"{typeomega.quest.7D9B88F65AAE8102.desc.2}"
 			]
 			icon: "gtceu:mv_electric_piston"
 			id: "7D9B88F65AAE8102"
@@ -260,6 +266,8 @@
 			]
 			description: [
 				"{typeomega.quest.7DEA308487795A64.desc.0}"
+				""
+				"{typeomega.quest.7DEA308487795A64.desc.2}"
 			]
 			icon: "gtceu:mv_conveyor_module"
 			id: "7DEA308487795A64"
@@ -287,6 +295,8 @@
 			]
 			description: [
 				"{typeomega.quest.7D975DF31DC0C447.desc.0}"
+				""
+				"{typeomega.quest.7D975DF31DC0C447.desc.2}"
 			]
 			icon: "gtceu:mv_electric_pump"
 			id: "7D975DF31DC0C447"
@@ -314,6 +324,8 @@
 			]
 			description: [
 				"{typeomega.quest.20FB76E2D87F5328.desc.0}"
+				""
+				"{typeomega.quest.20FB76E2D87F5328.desc.2}"
 			]
 			icon: "gtceu:mv_robot_arm"
 			id: "20FB76E2D87F5328"
@@ -343,6 +355,8 @@
 			]
 			description: [
 				"{typeomega.quest.6A00F56C2B42C8CB.desc.0}"
+				""
+				"{typeomega.quest.6A00F56C2B42C8CB.desc.2}"
 			]
 			icon: "gtceu:mv_assembler"
 			id: "6A00F56C2B42C8CB"
@@ -399,6 +413,8 @@
 			]
 			description: [
 				"{typeomega.quest.127CB69452E4E28A.desc.0}"
+				""
+				"{typeomega.quest.127CB69452E4E28A.desc.2}"
 			]
 			icon: "gtceu:chromium_dust"
 			id: "127CB69452E4E28A"
@@ -483,6 +499,8 @@
 			]
 			description: [
 				"{typeomega.quest.34B9330FFAE12CD3.desc.0}"
+				""
+				"{typeomega.quest.34B9330FFAE12CD3.desc.2}"
 			]
 			icon: "gtceu:vanadium_steel_ingot"
 			id: "34B9330FFAE12CD3"
@@ -510,6 +528,8 @@
 			]
 			description: [
 				"{typeomega.quest.7245CCE887F37092.desc.0}"
+				""
+				"{typeomega.quest.7245CCE887F37092.desc.2}"
 			]
 			icon: "gtceu:vanadium_steel_buzz_saw_blade"
 			id: "7245CCE887F37092"
@@ -566,6 +586,8 @@
 			]
 			description: [
 				"{typeomega.quest.2D26F88E46690ECF.desc.0}"
+				""
+				"{typeomega.quest.2D26F88E46690ECF.desc.2}"
 			]
 			icon: "gtceu:silicon_dust"
 			id: "2D26F88E46690ECF"
@@ -595,6 +617,8 @@
 			]
 			description: [
 				"{typeomega.quest.6FEB24A84042C923.desc.0}"
+				""
+				"{typeomega.quest.6FEB24A84042C923.desc.2}"
 			]
 			icon: "gtceu:silicon_boule"
 			id: "6FEB24A84042C923"
@@ -623,6 +647,8 @@
 			]
 			description: [
 				"{typeomega.quest.5A20826BE9E61C15.desc.0}"
+				""
+				"{typeomega.quest.5A20826BE9E61C15.desc.2}"
 			]
 			icon: "gtceu:silicon_wafer"
 			id: "5A20826BE9E61C15"
@@ -680,6 +706,8 @@
 			]
 			description: [
 				"{typeomega.quest.3CD03DE49E30FB04.desc.0}"
+				""
+				"{typeomega.quest.3CD03DE49E30FB04.desc.2}"
 			]
 			icon: "gtceu:mv_emitter"
 			id: "3CD03DE49E30FB04"
@@ -709,6 +737,8 @@
 			]
 			description: [
 				"{typeomega.quest.3AD17F0597462DA0.desc.0}"
+				""
+				"{typeomega.quest.3AD17F0597462DA0.desc.2}"
 			]
 			icon: "gtceu:mv_laser_engraver"
 			id: "3AD17F0597462DA0"
@@ -738,6 +768,8 @@
 			]
 			description: [
 				"{typeomega.quest.06295F0F5ED68026.desc.0}"
+				""
+				"{typeomega.quest.06295F0F5ED68026.desc.2}"
 			]
 			icon: "gtceu:ruby_lens"
 			id: "06295F0F5ED68026"
@@ -766,6 +798,8 @@
 			]
 			description: [
 				"{typeomega.quest.2DA79EE19B2BEEB0.desc.0}"
+				""
+				"{typeomega.quest.2DA79EE19B2BEEB0.desc.2}"
 			]
 			icon: "gtceu:sapphire_lens"
 			id: "2DA79EE19B2BEEB0"
@@ -795,6 +829,8 @@
 			]
 			description: [
 				"{typeomega.quest.2328F228A7BDDBF3.desc.0}"
+				""
+				"{typeomega.quest.2328F228A7BDDBF3.desc.2}"
 			]
 			icon: "gtceu:ilc_wafer"
 			id: "2328F228A7BDDBF3"
@@ -832,6 +868,8 @@
 			]
 			description: [
 				"{typeomega.quest.5BCE2F7940101209.desc.0}"
+				""
+				"{typeomega.quest.5BCE2F7940101209.desc.2}"
 			]
 			icon: "gtceu:ulpic_wafer"
 			id: "5BCE2F7940101209"
@@ -868,6 +906,8 @@
 			]
 			description: [
 				"{typeomega.quest.12B3065FD6A513E9.desc.0}"
+				""
+				"{typeomega.quest.12B3065FD6A513E9.desc.2}"
 			]
 			icon: "gtceu:basic_integrated_circuit"
 			id: "12B3065FD6A513E9"
@@ -895,6 +935,8 @@
 			]
 			description: [
 				"{typeomega.quest.023E8B6341875EE0.desc.0}"
+				""
+				"{typeomega.quest.023E8B6341875EE0.desc.2}"
 			]
 			icon: "gtceu:good_integrated_circuit"
 			id: "023E8B6341875EE0"
@@ -922,6 +964,8 @@
 			]
 			description: [
 				"{typeomega.quest.3A00FC9C8FF31646.desc.0}"
+				""
+				"{typeomega.quest.3A00FC9C8FF31646.desc.2}"
 			]
 			icon: "gtceu:mv_voltage_coil"
 			id: "3A00FC9C8FF31646"
@@ -950,6 +994,8 @@
 			]
 			description: [
 				"{typeomega.quest.1BC5E406FFE40EE3.desc.0}"
+				""
+				"{typeomega.quest.1BC5E406FFE40EE3.desc.2}"
 			]
 			icon: "gtceu:mv_energy_input_hatch"
 			id: "1BC5E406FFE40EE3"
@@ -1006,6 +1052,8 @@
 			]
 			description: [
 				"{typeomega.quest.7C448A90AD7365F6.desc.0}"
+				""
+				"{typeomega.quest.7C448A90AD7365F6.desc.2}"
 			]
 			icon: "gtceu:kanthal_dust"
 			id: "7C448A90AD7365F6"
@@ -1035,6 +1083,8 @@
 			]
 			description: [
 				"{typeomega.quest.37637AB3EFA15F17.desc.0}"
+				""
+				"{typeomega.quest.37637AB3EFA15F17.desc.2}"
 			]
 			icon: "gtceu:hot_kanthal_ingot"
 			id: "37637AB3EFA15F17"
@@ -1064,6 +1114,8 @@
 			]
 			description: [
 				"{typeomega.quest.2B4BC5E6AEDC1E44.desc.0}"
+				""
+				"{typeomega.quest.2B4BC5E6AEDC1E44.desc.2}"
 			]
 			icon: "gtceu:kanthal_ingot"
 			id: "2B4BC5E6AEDC1E44"
@@ -1124,6 +1176,8 @@
 			]
 			description: [
 				"{typeomega.quest.262094AD2EA75BC3.desc.0}"
+				""
+				"{typeomega.quest.262094AD2EA75BC3.desc.2}"
 			]
 			icon: "gtceu:stainless_steel_dust"
 			id: "262094AD2EA75BC3"
@@ -1153,6 +1207,8 @@
 			]
 			description: [
 				"{typeomega.quest.6325F31622384BBB.desc.0}"
+				""
+				"{typeomega.quest.6325F31622384BBB.desc.2}"
 			]
 			icon: "gtceu:stainless_steel_ingot"
 			id: "6325F31622384BBB"
@@ -1317,6 +1373,8 @@
 			]
 			description: [
 				"{typeomega.quest.67BECA99A2CC9560.desc.0}"
+				""
+				"{typeomega.quest.67BECA99A2CC9560.desc.2}"
 			]
 			icon: "gtceu:polyethylene_bucket"
 			id: "67BECA99A2CC9560"
@@ -1375,6 +1433,8 @@
 			]
 			description: [
 				"{typeomega.quest.34A4A33D59E96717.desc.0}"
+				""
+				"{typeomega.quest.34A4A33D59E96717.desc.2}"
 			]
 			icon: "gtceu:transistor"
 			id: "34A4A33D59E96717"
@@ -1404,6 +1464,8 @@
 			]
 			description: [
 				"{typeomega.quest.708F82B4F42304F7.desc.0}"
+				""
+				"{typeomega.quest.708F82B4F42304F7.desc.2}"
 			]
 			icon: "ae2:formation_core"
 			id: "708F82B4F42304F7"
@@ -1549,6 +1611,8 @@
 			]
 			description: [
 				"{typeomega.quest.21D562672AA2B301.desc.0}"
+				""
+				"{typeomega.quest.21D562672AA2B301.desc.2}"
 			]
 			icon: "ae2:pattern_encoding_terminal"
 			id: "21D562672AA2B301"
@@ -1577,6 +1641,8 @@
 			]
 			description: [
 				"{typeomega.quest.6FE331769B814711.desc.0}"
+				""
+				"{typeomega.quest.6FE331769B814711.desc.2}"
 			]
 			icon: "ae2:crafting_unit"
 			id: "6FE331769B814711"
@@ -1746,6 +1812,8 @@
 			]
 			description: [
 				"{typeomega.quest.019DFA07B43A5E3F.desc.0}"
+				""
+				"{typeomega.quest.019DFA07B43A5E3F.desc.2}"
 			]
 			icon: "gtceu:emerald_lens"
 			id: "019DFA07B43A5E3F"
@@ -1773,6 +1841,8 @@
 			]
 			description: [
 				"{typeomega.quest.188D2D49CFD55185.desc.0}"
+				""
+				"{typeomega.quest.188D2D49CFD55185.desc.2}"
 			]
 			icon: "gtceu:ram_wafer"
 			id: "188D2D49CFD55185"
@@ -1808,6 +1878,8 @@
 			]
 			description: [
 				"{typeomega.quest.5F1ACDF2C3E8965E.desc.0}"
+				""
+				"{typeomega.quest.5F1ACDF2C3E8965E.desc.2}"
 			]
 			icon: "gtceu:diamond_lens"
 			id: "5F1ACDF2C3E8965E"
@@ -1836,6 +1908,8 @@
 			]
 			description: [
 				"{typeomega.quest.3E8B442F79AA2B5E.desc.0}"
+				""
+				"{typeomega.quest.3E8B442F79AA2B5E.desc.2}"
 			]
 			icon: "gtceu:cpu_wafer"
 			id: "3E8B442F79AA2B5E"
@@ -1871,6 +1945,8 @@
 			]
 			description: [
 				"{typeomega.quest.6069D0A2AE8D3F3A.desc.0}"
+				""
+				"{typeomega.quest.6069D0A2AE8D3F3A.desc.2}"
 			]
 			icon: "gtceu:electrum_ingot"
 			id: "6069D0A2AE8D3F3A"
@@ -1908,6 +1984,8 @@
 			]
 			description: [
 				"{typeomega.quest.2DFAB12A2B8C7540.desc.0}"
+				""
+				"{typeomega.quest.2DFAB12A2B8C7540.desc.2}"
 			]
 			icon: "gtceu:advanced_integrated_circuit"
 			id: "2DFAB12A2B8C7540"
@@ -1936,6 +2014,8 @@
 			]
 			description: [
 				"{typeomega.quest.3191E7E3E23BA364.desc.0}"
+				""
+				"{typeomega.quest.3191E7E3E23BA364.desc.2}"
 			]
 			icon: "gtceu:steel_large_boiler"
 			id: "3191E7E3E23BA364"
@@ -1963,6 +2043,8 @@
 			]
 			description: [
 				"{typeomega.quest.1BA1E8D480D813DF.desc.0}"
+				""
+				"{typeomega.quest.1BA1E8D480D813DF.desc.2}"
 			]
 			icon: "gtceu:mv_circuit_assembler"
 			id: "1BA1E8D480D813DF"
@@ -2018,6 +2100,8 @@
 			]
 			description: [
 				"{typeomega.quest.0BDDD74EC668214B.desc.0}"
+				""
+				"{typeomega.quest.0BDDD74EC668214B.desc.2}"
 			]
 			icon: "gtceu:plastic_circuit_board"
 			id: "0BDDD74EC668214B"
@@ -2046,6 +2130,8 @@
 			]
 			description: [
 				"{typeomega.quest.0A8DFD4F36214022.desc.0}"
+				""
+				"{typeomega.quest.0A8DFD4F36214022.desc.2}"
 			]
 			icon: "gtceu:plastic_printed_circuit_board"
 			id: "0A8DFD4F36214022"
@@ -2073,6 +2159,8 @@
 			]
 			description: [
 				"{typeomega.quest.4C77EB5B3CEEB7A1.desc.0}"
+				""
+				"{typeomega.quest.4C77EB5B3CEEB7A1.desc.2}"
 			]
 			icon: "gtceu:capacitor"
 			id: "4C77EB5B3CEEB7A1"
@@ -2104,6 +2192,8 @@
 			]
 			description: [
 				"{typeomega.quest.1A81EC8F95327E79.desc.0}"
+				""
+				"{typeomega.quest.1A81EC8F95327E79.desc.2}"
 			]
 			icon: "gtceu:micro_processor"
 			id: "1A81EC8F95327E79"
@@ -2195,6 +2285,8 @@
 			]
 			description: [
 				"{typeomega.quest.6A1D9541B4E068CD.desc.0}"
+				""
+				"{typeomega.quest.6A1D9541B4E068CD.desc.2}"
 			]
 			icon: "gtceu:clean_machine_casing"
 			id: "6A1D9541B4E068CD"
@@ -2223,6 +2315,8 @@
 			]
 			description: [
 				"{typeomega.quest.7745A64DDB8A8B4C.desc.0}"
+				""
+				"{typeomega.quest.7745A64DDB8A8B4C.desc.2}"
 			]
 			icon: "gtceu:frostproof_machine_casing"
 			id: "7745A64DDB8A8B4C"
@@ -2324,6 +2418,8 @@
 			]
 			description: [
 				"{typeomega.quest.6E817D6EFE182D07.desc.0}"
+				""
+				"{typeomega.quest.6E817D6EFE182D07.desc.2}"
 			]
 			icon: "typeomega:ore_processing_plant"
 			id: "6E817D6EFE182D07"
@@ -2377,6 +2473,8 @@
 			]
 			description: [
 				"{typeomega.quest.57457CB89AC3083D.desc.0}"
+				""
+				"{typeomega.quest.57457CB89AC3083D.desc.2}"
 			]
 			icon: "gtceu:steel_gearbox"
 			id: "57457CB89AC3083D"
@@ -2404,6 +2502,8 @@
 			]
 			description: [
 				"{typeomega.quest.3A43A3636B7C8842.desc.0}"
+				""
+				"{typeomega.quest.3A43A3636B7C8842.desc.2}"
 			]
 			icon: "gtceu:blue_steel_ingot"
 			id: "3A43A3636B7C8842"
@@ -2432,6 +2532,8 @@
 			]
 			description: [
 				"{typeomega.quest.126BFB9F6915F3E3.desc.0}"
+				""
+				"{typeomega.quest.126BFB9F6915F3E3.desc.2}"
 			]
 			icon: "gtceu:steel_turbine_casing"
 			id: "126BFB9F6915F3E3"
@@ -2461,6 +2563,8 @@
 			]
 			description: [
 				"{typeomega.quest.7990204876ABB8C3.desc.0}"
+				""
+				"{typeomega.quest.7990204876ABB8C3.desc.2}"
 			]
 			icon: "typeomega:processing_plus"
 			id: "7990204876ABB8C3"
@@ -2491,6 +2595,8 @@
 			]
 			description: [
 				"{typeomega.quest.582BE751950CFF58.desc.0}"
+				""
+				"{typeomega.quest.582BE751950CFF58.desc.2}"
 			]
 			icon: "typeomega:assembling_plus"
 			id: "582BE751950CFF58"
@@ -2578,6 +2684,8 @@
 			]
 			description: [
 				"{typeomega.quest.3B5C556ECFD8E839.desc.0}"
+				""
+				"{typeomega.quest.3B5C556ECFD8E839.desc.2}"
 			]
 			icon: "gtceu:hv_machine_casing"
 			id: "3B5C556ECFD8E839"
@@ -2606,6 +2714,8 @@
 			]
 			description: [
 				"{typeomega.quest.01403DDCF4EFA63F.desc.0}"
+				""
+				"{typeomega.quest.01403DDCF4EFA63F.desc.2}"
 			]
 			icon: "gtceu:pyrolyse_oven"
 			id: "01403DDCF4EFA63F"
@@ -2669,6 +2779,8 @@
 			]
 			description: [
 				"{typeomega.quest.0B320B1BDA4476E0.desc.0}"
+				""
+				"{typeomega.quest.0B320B1BDA4476E0.desc.2}"
 			]
 			icon: "gtceu:mv_sensor"
 			id: "0B320B1BDA4476E0"
@@ -2697,6 +2809,8 @@
 			]
 			description: [
 				"{typeomega.quest.47F79630B3B3D233.desc.0}"
+				""
+				"{typeomega.quest.47F79630B3B3D233.desc.2}"
 			]
 			icon: "gtceu:manganese_phosphide_ingot"
 			id: "47F79630B3B3D233"
@@ -2752,6 +2866,8 @@
 			]
 			description: [
 				"{typeomega.quest.19883A78006F8A0C.desc.0}"
+				""
+				"{typeomega.quest.19883A78006F8A0C.desc.2}"
 			]
 			icon: "gtna:component_assembly_casing_lv"
 			id: "19883A78006F8A0C"
@@ -2807,6 +2923,8 @@
 			]
 			description: [
 				"{typeomega.quest.7A76B61D73ABA7F5.desc.0}"
+				""
+				"{typeomega.quest.7A76B61D73ABA7F5.desc.2}"
 			]
 			icon: "gtceu:mv_fluid_drilling_rig"
 			id: "7A76B61D73ABA7F5"
@@ -2862,6 +2980,8 @@
 			]
 			description: [
 				"{typeomega.quest.091C0ACF82050389.desc.0}"
+				""
+				"{typeomega.quest.091C0ACF82050389.desc.2}"
 			]
 			icon: "gtceu:mv_combustion"
 			id: "091C0ACF82050389"
@@ -2891,6 +3011,8 @@
 			]
 			description: [
 				"{typeomega.quest.6539AEE36D81A85E.desc.0}"
+				""
+				"{typeomega.quest.6539AEE36D81A85E.desc.2}"
 			]
 			icon: "gtceu:mv_sodium_battery"
 			id: "6539AEE36D81A85E"

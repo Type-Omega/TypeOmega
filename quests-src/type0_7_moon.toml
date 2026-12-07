@@ -47,6 +47,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "typeomega:rocket_assembly_casing" }]
 text = """
+Crafted from Stainless Steel Plate and Stainless Steel Frame.
+
 Needed for: Rocket Assembler.
 """
 
@@ -64,6 +66,8 @@ size = 1.0
 task = [{ item = "ad_astra:launch_pad" }]
 hide_lines = true
 text = """
+Made in the Assembler (MV) from Steel Frame, Steel Plate and Concrete.
+
 Needed for: Rocket Assembler.
 """
 
@@ -80,6 +84,8 @@ shape = "gear"
 size = 2.0
 task = [{ item = "typeomega:rocket_assembler" }]
 text = """
+Crafted from HV Robot Arm, Advanced Integrated Circuit (HV), HV Conveyor and HV Machine Hull.
+
 Needed for: Cosmodrome and Tier 1 Rocket.
 """
 
@@ -97,6 +103,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "typeomega:mission_control_casing" }]
 text = """
+Made in the Assembler (HV) from Aluminium Plate, Workstation (EV) and Stainless Steel Frame.
+
 Needed for: Cosmodrome.
 """
 
@@ -113,6 +121,8 @@ shape = "gear"
 size = 2.5
 task = [{ item = "typeomega:cosmodrome" }]
 text = """
+Made in the Assembler (HV) from HV Machine Hull, Mission Control Casing, Workstation (EV), Hv Sensor, HV Emitter and Sensor and Stainless Steel Plate.
+
 Needed for: Ceiling 0.99, Mission Panel and Lunar Map.
 """
 
@@ -160,6 +170,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:phosphorus_boule" }]
 text = """
+Made in the Electric Blast Furnace (HV) from Silicon Dust, Phosphorus Dust, Small Gallium Arsenide Dust and Nitrogen.
+
 Needed for: Phosphorus Wafer.
 """
 
@@ -176,6 +188,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:phosphorus_wafer" }]
 text = """
+Made in the Cutter (HV) from Phosphorus-Doped Boule and Lubricant.
+
 Needed for: NAND and NOR Memory.
 """
 
@@ -193,6 +207,8 @@ size = 1.25
 task = [{ item = "gtceu:hv_laser_engraver" }]
 hide_lines = true
 text = """
+Crafted from HV Piston, HV Emitter and Sensor, Advanced Integrated Circuit (HV) and HV Machine Hull.
+
 Needed for: NAND and NOR Memory.
 """
 
@@ -210,6 +226,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:gray_glass_lens" }, { item = "gtceu:pink_glass_lens" }]
 text = """
+Made in the Chemical Bath (HV) from Glass Lens and Gray Dye.
+
 Needed for: NAND and NOR Memory.
 """
 
@@ -226,6 +244,8 @@ shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:nand_memory_chip" }, { item = "gtceu:nor_memory_chip" }]
 text = """
+Made in the Cutter (HV) from Nand Memory Wafer and Lubricant.
+
 Needed for: Data Stick.
 """
 
@@ -242,6 +262,8 @@ shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:data_stick" }]
 text = """
+Made in the Circuit Assembler (MV) from Printed Plastic Board, Cpu Chip, NAND and NOR Memory, Ram Chip, Fine Red Alloy Wire and Polyethylene Plate.
+
 Needed for: Chemistry · Epoxy Resin and Lunar Probe.
 """
 
@@ -275,6 +297,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "typeomega:lunar_probe" }]
 text = """
+Made in the Assembler (HV) from Data Stick, Hv Sensor, HV Emitter and Sensor, Nor Memory Chip, Aluminium Plate and Hv Sodium Battery.
+
 Needed for: Lunar Map.
 """
 
@@ -306,6 +330,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "typeomega:lunar_survey_data" }]
 text = """
+Made in the Mission Control (HV) from Lunar Probe and Rocket Fuel.
+
 Needed for: Moon Guide, Planet Screen and Moon Landing.
 """
 
@@ -355,6 +381,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "ad_astra:rocket_fin" }]
 text = """
+Made in the Assembler (MV) from Steel Plate and Stainless Steel Rod.
+
 Needed for: Tier 1 Rocket.
 """
 
@@ -372,6 +400,8 @@ size = 1.0
 hide_lines = true
 task = [{ item = "ad_astra:gas_tank" }]
 text = """
+Made in the Assembler (MV) from Steel Fluid Cell, Stainless Steel Normal Fluid Pipe and Steel Plate.
+
 Needed for: Steel Tank and Oxygen Gear.
 """
 
@@ -388,6 +418,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ad_astra:steel_tank" }]
 text = """
+Made in the Assembler (MV) from Gas Tank, Double Steel Plate and Stainless Steel Normal Fluid Pipe.
+
 Needed for: Tier 1 Rocket.
 """
 
@@ -405,6 +437,8 @@ size = 1.0
 task = [{ item = "ad_astra:steel_engine" }]
 hide_lines = true
 text = """
+Made in the Assembler (MV) from Engine Frame, Fan, MV Electric Pump and Stainless Steel Plate.
+
 Needed for: Tier 1 Rocket.
 """
 
@@ -421,6 +455,8 @@ shape = "circle"
 size = 2.0
 task = [{ item = "ad_astra:tier_1_rocket" }]
 text = """
+Made in the Rocket Assembly (HV) from Nose Cone, Fins, Steel Tank, Steel Rocket Engine, Double Stainless Steel Plate and Advanced Integrated Circuit (HV).
+
 Needed for: Fuel the Rocket.
 """
 
@@ -503,6 +539,8 @@ shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:monochloramine", amount = 1000 }]
 text = """
+Made in the Chemical Reactor (LV) from Hypochlorous Acid and Ammonia.
+
 Needed for: Dimethylhydrazine (UDMH).
 """
 
@@ -519,6 +557,8 @@ shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:dimethylamine", amount = 1000 }]
 text = """
+Made in the Chemical Reactor (MV) from Ammonia and Methanol.
+
 Needed for: Dimethylhydrazine (UDMH).
 """
 
@@ -535,6 +575,8 @@ shape = "circle"
 size = 1.5
 task = [{ fluid = "gtceu:dimethylhydrazine", amount = 1000 }]
 text = """
+Made in the Chemical Reactor (HV) from Dimethylamine and Monochloramine.
+
 Needed for: Rocket Fuel.
 """
 
@@ -552,6 +594,8 @@ size = 1.0
 task = [{ fluid = "gtceu:dinitrogen_tetroxide", amount = 1000 }]
 hide_lines = true
 text = """
+Made in the Chemical Reactor (LV) from Nitrogen Dioxide.
+
 Needed for: Rocket Fuel.
 """
 
@@ -568,6 +612,8 @@ shape = "circle"
 size = 1.5
 task = [{ fluid = "gtceu:rocket_fuel", amount = 1000 }]
 text = """
+Made in the Mixer (LV) from Dinitrogen Tetroxide and Dimethylhydrazine.
+
 Needed for: Lunar Map and Tier 1 Rocket.
 """
 
@@ -682,6 +728,8 @@ shape = "hexagon"
 size = 1.0
 task = [{ item = "gtceu:hv_extractor" }]
 text = """
+Crafted from Tempered Glass, Advanced Integrated Circuit (HV), HV Piston, HV Machine Hull and HV Pump.
+
 Needed for: Helium-3 from Regolith.
 """
 
@@ -698,6 +746,8 @@ shape = "circle"
 size = 1.25
 task = [{ fluid = "gtceu:helium_3", amount = 1000 }]
 text = """
+Made in the Extractor (HV) from Moon Sand.
+
 Needed for: 0.8 · Fusion Fuel and Deuterium–Helium-3.
 """
 
@@ -793,6 +843,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ad_astra:desh_plate" }]
 text = """
+Made in the Forge Hammer (LV) from Desh Ingot.
+
 Needed for: Desh Tank and Desh Engine.
 """
 
