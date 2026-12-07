@@ -5,24 +5,23 @@ the pack's real recipes (manifest/registry/pack/recipes.jsonl.gz).
     processline.py                 render every line in docs/processlines/*.toml into docs/processlines/png/
     processline.py <name> [...]    render only these lines
 
-Each recipe is drawn as its machine's screen: inputs, arrow, outputs (icons from the website's renders), then total
-EU, EU/t with the tier and time. Arrows: green = normal chain, purple = recycling loop, red = has to be primed,
-blue = inputs, orange = outputs. A yellow box lists what the line needs supplied all the time.
+Every recipe is drawn on its recipe type's real GTCEu screen (slot places, slot and overlay textures and the progress
+bar, from the website's recipe_ui.json dump of the game), with the item and fluid icons, then total EU, EU/t with the
+tier and time. Arrows run from the slot that makes an item to the slot that takes it: green = normal chain,
+purple = recycling loop, red = has to be primed, blue = inputs, orange = outputs. Graphviz only places the machines.
 
 A line file:
 
     title = "Aluminium Line"
     about = "One sentence on what the line makes and where it sits."
     products = ["gtceu:aluminium_ingot"]
-    recycled = ["gtceu:sodium_hydroxide_dust"]       # loops back; drawn red ("prime it") where the line eats it first
+    recycled = ["gtceu:sodium_hydroxide_dust"]
     [passives]                                        # optional notes for the supply checklist
     "gtceu:bauxite_dust" = "Bauxite veins; the Ore Processing Plant gives the most."
     [[group]]
     name = "Bayer process"
-    colour = "#e9c46a"                                # optional header colour
+    colour = "#e9c46a"
     recipes = ["typeomega:chemical_reactor/bayer_digestion", "..."]
-
-Needs Graphviz (`dot`, built with cairo for the icons) and Pillow.
 """
 from __future__ import annotations
 
@@ -31,7 +30,6 @@ import gzip
 import json
 import subprocess
 import sys
-import tempfile
 import tomllib
 from pathlib import Path
 
@@ -42,20 +40,25 @@ RECIPES = PACK / "manifest" / "registry" / "pack" / "recipes.jsonl.gz"
 SRC = PACK / "docs" / "processlines"
 OUT = SRC / "png"
 SITE = Path.home() / "MineProjects" / "type-omega.github.io"
+UI = json.loads((SITE / "data" / "wiki" / "recipe_ui.json").read_text(encoding="utf-8"))
 CORE_LANG = PACK.parent / "core" / "src" / "generated" / "resources" / "assets" / "typeomega" / "lang" / "en_us.json"
 FONT = "/usr/share/fonts/liberation/LiberationSans-Regular.ttf"
 FONT_B = "/usr/share/fonts/liberation/LiberationSans-Bold.ttf"
-
+S = 3                                   # GUI pixel scale (16 px icons -> 48 px)
 TIERS = ["ULV", "LV", "MV", "HV", "EV", "IV", "LuV", "ZPM", "UV", "UHV", "UEV", "UIV", "UXV", "OpV", "MAX"]
-GREEN, PURPLE, RED, BLUE, ORANGE = "#8fe08f", "#c792ea", "#f07878", "#9cc8f5", "#f8b45c"
-HEADER = {"electric_blast_furnace": "#a8e6a3", "primitive_blast_furnace": "#a8e6a3", "chemical_reactor": "#e6e6e6",
-          "large_chemical_reactor": "#e6e6e6", "electrolyzer": "#f4b6c2", "distillation_tower": "#b8d8f0",
+GREEN, PURPLE, RED, BLUE, ORANGE = "#7bd67b", "#b77be0", "#e86a6a", "#7fb3e8", "#f0a040"
+HEADER = {"electric_blast_furnace": "#a8e6a3", "primitive_blast_furnace": "#a8e6a3", "chemical_reactor": "#ececec",
+          "large_chemical_reactor": "#ececec", "electrolyzer": "#f4b6c2", "distillation_tower": "#b8d8f0",
           "distillery": "#b8d8f0", "mixer": "#f6e2a0", "centrifuge": "#f9c89b", "coke_oven": "#d9b38c",
           "vacuum_freezer": "#8fb8e8", "arc_furnace": "#f0a868", "fermenter": "#c8e6a0", "extractor": "#d8d0f0"}
-SHORT = {"large_chemical_reactor": "LCR", "chemical_reactor": "Chemical Reactor"}
+SHORT = {"large_chemical_reactor": "LCR"}
+f_small = ImageFont.truetype(FONT_B, 4 * S)
+f_head = ImageFont.truetype(FONT_B, 16)
+f_stat = ImageFont.truetype(FONT, 15)
+f_tag = ImageFont.truetype(FONT, 14)
 
 
-def tier(eu: int) -> str:
+def tier(eu):
     v = 8
     for t in TIERS:
         if eu <= v:
@@ -64,13 +67,10 @@ def tier(eu: int) -> str:
     return "MAX"
 
 
-_lang: dict | None = None
+_lang = json.loads(CORE_LANG.read_text(encoding="utf-8")) if CORE_LANG.exists() else {}
 
 
-def name(ident: str) -> str:
-    global _lang
-    if _lang is None:
-        _lang = json.loads(CORE_LANG.read_text(encoding="utf-8")) if CORE_LANG.exists() else {}
+def name(ident):
     ident = ident.lstrip("#")
     ns, path = ident.split(":", 1)
     for k in (f"item.{ns}.{path}", f"block.{ns}.{path}", f"material.{ns}.{path}"):
@@ -80,28 +80,48 @@ def name(ident: str) -> str:
                     for w in path.split("/")[-1].replace("_bucket", "").split("_"))
 
 
-def icon(ident: str, fluid: bool) -> str | None:
+_img = {}
+
+
+def load(path):
+    if path not in _img:
+        p = SITE / path
+        _img[path] = Image.open(p).convert("RGBA") if p.exists() else None
+    return _img[path]
+
+
+def icon(ident, fluid):
     ident = ident.lstrip("#")
-    if ":" not in ident:
-        return None
     ns, path = ident.split(":", 1)
-    cands = ([SITE / "img" / "fluids" / ns / f"{path}.png", SITE / "img" / "icons" / ns / f"{path}_bucket.png"] if fluid else
-             [SITE / "img" / "icons" / ns / f"{path}.png", SITE / "textures" / ns / "item" / f"{path}.png",
-              SITE / "textures" / ns / "block" / f"{path}.png"])
-    return next((str(c) for c in cands if c.exists()), None)
-
-
-def machine_icon(rtype: str, eu: int) -> str | None:
-    t = rtype.split(":", 1)[1]
-    base = SITE / "img" / "icons"
-    for c in (base / "gtceu" / f"{tier(eu).lower()}_{t}.png", base / "gtceu" / f"{t}.png",
-              base / "typeomega" / f"{t}.png", base / "gtna" / f"{t}.png"):
-        if c.exists():
-            return str(c)
+    cands = ([f"img/fluids/{ns}/{path}.png", f"img/icons/{ns}/{path}_bucket.png"] if fluid else
+             [f"img/icons/{ns}/{path}.png", f"textures/{ns}/item/{path}.png", f"textures/{ns}/block/{path}.png"])
+    for c in cands:
+        im = load(c)
+        if im is not None:
+            return im.crop((0, 0, im.width, im.width)) if im.height > im.width else im
     return None
 
 
-def stacks(side: list) -> list:
+def tex(t, w, h):
+    """A GTCEu GUI texture (ResourceTexture / ResourceBorderTexture / group) at w x h screen pixels."""
+    if not t:
+        return None
+    if t.get("type") == "GuiTextureGroup":
+        out = Image.new("RGBA", (w, h))
+        for sub in t["textures"]:
+            im = tex(sub, w, h)
+            if im:
+                out.alpha_composite(im)
+        return out
+    im = load(t.get("img", ""))
+    if im is None:
+        return None
+    u, v, uw, vh = t.get("u", 0), t.get("v", 0), t.get("uw", 1), t.get("vh", 1)
+    box = (round(u * im.width), round(v * im.height), round((u + uw) * im.width), round((v + vh) * im.height))
+    return im.crop(box).resize((w, h), Image.NEAREST)
+
+
+def stacks(side):
     out = []
     for s in side:
         if s.get("item") or s.get("tag"):
@@ -110,60 +130,129 @@ def stacks(side: list) -> list:
             ident = next((x for x in v if x.startswith(("gtceu:", "typeomega:", "gtna:"))), v[0])
             out.append((ident if s.get("item") else "#" + ident, False, s.get("n", 1), s.get("chance")))
         elif s.get("fluid"):
-            v = s["fluid"]
-            v = v if isinstance(v, list) else [v]
+            v = s["fluid"] if isinstance(s["fluid"], list) else [s["fluid"]]
             out.append((next((x for x in v if x.startswith("gtceu:")), v[0]), True, s.get("mb", 0), None))
     return [x for x in out if "circuit" not in x[0]]
 
 
-def esc(t) -> str:
-    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+def amount(fluid, n):
+    if fluid:
+        return f"{n / 1000:g}B" if n >= 1000 else f"{n}mB"
+    return str(n) if n != 1 else ""
 
 
-def qty(fluid: bool, n) -> str:
+def qty(fluid, n):
     return f"{n:,} mB" if fluid else (f"{n}x" if n != 1 else "")
 
 
-def slot(ident: str, fluid: bool, n, chance=None) -> str:
-    img = icon(ident, fluid)
-    bg = "#5d6b7a" if fluid else "#8b8b8b"
-    inner = (f'<IMG SRC="{img}" SCALE="TRUE"/>' if img else
-             f'<FONT POINT-SIZE="7" COLOR="#ffffff">{esc(name(ident))[:10]}</FONT>')
-    q = qty(fluid, n) + (f" {chance // 100}%" if chance and chance < 10000 else "")
-    return (f'<TD><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0"><TR><TD BGCOLOR="{bg}" WIDTH="34" HEIGHT="34" '
-            f'FIXEDSIZE="TRUE" BORDER="1" COLOR="#373737">{inner}</TD></TR><TR><TD HEIGHT="12"><FONT POINT-SIZE="8">'
-            f'{esc(q) or "&#160;"}</FONT></TD></TR></TABLE></TD>')
+def layout_for(rtype, nin, nout, fin, fout):
+    """Widgets of the real screen; a crafting-style grid when the dump has no screen for the type."""
+    ui = UI.get(rtype)
+    if ui:
+        have = {w["id"] for w in ui["widgets"]}
+        if all(f"item_in_{i}" in have for i in range(nin)) and all(f"item_out_{i}" in have for i in range(nout)) and \
+                all(f"fluid_in_{i}" in have for i in range(fin)) and all(f"fluid_out_{i}" in have for i in range(fout)):
+            return ui
+    slot = {"type": "ResourceBorderTexture", "img": "textures/rui/gtceu/gui/base/slot.png"}
+    fslot = {"type": "ResourceBorderTexture", "img": "textures/rui/gtceu/gui/base/fluid_slot.png"}
+    ws, cols = [], 3
+    rows_in = max(1, -(-(nin + fin) // cols))
+    for i in range(nin + fin):
+        ws.append({"cls": "SlotWidget" if i < nin else "TankWidget", "id": f"item_in_{i}" if i < nin else f"fluid_in_{i - nin}",
+                   "x": 4 + 18 * (i % cols), "y": 4 + 18 * (i // cols), "w": 18, "h": 18,
+                   "backgroundTexture": slot if i < nin else fslot})
+    px = 4 + 18 * cols + 6
+    ws.append({"cls": "ProgressWidget", "id": "progress", "x": px, "y": 4 + 9 * rows_in - 10, "w": 20, "h": 20,
+               "progressTexture": {"emptyBarArea": {"type": "ResourceTexture",
+                                                    "img": "textures/rui/gtceu/gui/progress_bar/progress_bar_arrow.png",
+                                                    "u": 0, "v": 0, "uw": 1, "vh": 0.5}}})
+    for i in range(nout + fout):
+        ws.append({"cls": "SlotWidget" if i < nout else "TankWidget", "id": f"item_out_{i}" if i < nout else f"fluid_out_{i - nout}",
+                   "x": px + 26 + 18 * (i % cols), "y": 4 + 18 * (i // cols), "w": 18, "h": 18,
+                   "backgroundTexture": slot if i < nout else fslot})
+    w = px + 26 + 18 * min(cols, max(1, nout + fout)) + 4
+    h = 8 + 18 * max(rows_in, -(-(nout + fout) // cols))
+    return {"w": w, "h": h, "widgets": ws}
 
 
-def card(r: dict) -> str:
+def card(r):
+    """The machine card and, per (side, item), the slot centre on the card."""
     t = r["type"].split(":", 1)[1]
     eu = max([x.get("eu", 0) for x in r.get("tick_in", [])] or [0])
     dur = r.get("duration", 0)
-    mname = SHORT.get(t, " ".join(w.capitalize() for w in t.split("_")))
     ins, outs = stacks(r["in"]), stacks(r["out"])
-    micon = machine_icon(r["type"], eu)
-    mimg = f'<TD WIDTH="22" HEIGHT="22" FIXEDSIZE="TRUE"><IMG SRC="{micon}" SCALE="TRUE"/></TD>' if micon else ""
-    cells = ("".join(slot(*s) for s in ins) + '<TD><FONT POINT-SIZE="20" COLOR="#555555">&#8594;</FONT></TD>'
-             + "".join(slot(*s) for s in outs))
-    ncol = len(ins) + len(outs) + 1
-    stats = (f"Total: {eu * dur:,} EU<BR/>Usage: {eu:,} EU/t ({tier(eu)})<BR/>Time: {dur / 20:g} secs" if eu else
-             f"Time: {dur / 20:g} secs" if dur else "Crafting")
+    ii, fi = [s for s in ins if not s[1]], [s for s in ins if s[1]]
+    io, fo = [s for s in outs if not s[1]], [s for s in outs if s[1]]
+    ui = layout_for(r["type"], len(ii), len(io), len(fi), len(fo))
+    gw, gh = ui["w"] * S, ui["h"] * S
+    head_h, stat_h = 30, 70
+    W = max(gw + 16, 260)
+    H = head_h + gh + 16 + stat_h
+    im = Image.new("RGBA", (W, H), "#c6c6c6")
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W - 1, H - 1], outline="#1e1e1e", width=3)
+    d.rectangle([3, 3, W - 4, head_h], fill=HEADER.get(t, "#dcdcdc"))
+    mname = SHORT.get(t, " ".join(w.capitalize() for w in t.split("_")))
+    micon = load(f"img/icons/gtceu/{tier(eu).lower()}_{t}.png") or load(f"img/icons/gtceu/{t}.png") or \
+        load(f"img/icons/typeomega/{t}.png") or load(f"img/icons/gtna/{t}.png")
+    tx = (W - d.textlength(mname, font=f_head)) / 2
+    if micon:
+        im.alpha_composite(micon.resize((24, 24), Image.NEAREST), (int(tx) - 30, 5))
+    d.text((tx, 7), mname, fill="#111111", font=f_head)
+    ox, oy = (W - gw) // 2, head_h + 8
+    d.rectangle([ox - 4, oy - 4, ox + gw + 3, oy + gh + 3], fill="#c6c6c6", outline="#555555", width=2)
+    pos, assign = {}, {}
+    for side, group, prefix in (("in", ii, "item_in_"), ("in", fi, "fluid_in_"), ("out", io, "item_out_"),
+                                ("out", fo, "fluid_out_")):
+        for k, s in enumerate(group):
+            assign[prefix + str(k)] = (side, s)
+    for w in ui["widgets"]:
+        x, y, ww, hh = ox + w["x"] * S, oy + w["y"] * S, w["w"] * S, w["h"] * S
+        if w["cls"] == "ProgressWidget":
+            p = tex(w.get("progressTexture", {}).get("emptyBarArea"), ww, hh)
+            if p:
+                im.alpha_composite(p, (x, y))
+            continue
+        if w["cls"] not in ("SlotWidget", "TankWidget"):
+            continue
+        bg = tex(w.get("backgroundTexture"), ww, hh)
+        if bg:
+            im.alpha_composite(bg, (x, y))
+        if w["id"] in assign:
+            side, (ident, fluid, n, chance) = assign[w["id"]]
+            ic = icon(ident, fluid)
+            if ic:
+                im.alpha_composite(ic.resize((16 * S, 16 * S), Image.NEAREST), (x + S, y + S))
+            else:
+                d.text((x + 4, y + 4), name(ident)[:6], fill="#ffffff", font=f_small)
+            label = amount(fluid, n) + (f" {chance // 100}%" if chance and chance < 10000 else "")
+            if label:
+                tw = d.textlength(label, font=f_small)
+                d.text((x + ww - tw - 2, y + hh - 4 * S - 3), label, fill="#ffffff", font=f_small,
+                       stroke_width=2, stroke_fill="#3a3a3a")
+            pos[(side, ident)] = (x + ww // 2, y + hh // 2)
+    stats = ([f"Total: {eu * dur:,} EU", f"Usage: {eu:,} EU/t ({tier(eu)})", f"Time: {dur / 20:g} secs"] if eu else
+             [f"Time: {dur / 20:g} secs"] if dur else ["Crafting table"])
     heat = next((c.get("temperature") for c in r.get("conditions", []) if isinstance(c, dict) and c.get("temperature")), None)
     if heat:
-        stats += f"<BR/>Heat: {heat:,} K"
-    return (f'<<TABLE BORDER="2" COLOR="#2b2b2b" BGCOLOR="#c6c6c6" CELLSPACING="3" CELLPADDING="2">'
-            f'<TR><TD COLSPAN="{ncol}" BGCOLOR="{HEADER.get(t, "#dcdcdc")}"><TABLE BORDER="0" CELLSPACING="2" '
-            f'CELLPADDING="0"><TR>{mimg}<TD><B><FONT POINT-SIZE="11">{esc(mname)}</FONT></B></TD></TR></TABLE></TD></TR>'
-            f'<TR>{cells}</TR><TR><TD COLSPAN="{ncol}" ALIGN="LEFT" BALIGN="LEFT" BGCOLOR="#e8e8e8">'
-            f'<FONT POINT-SIZE="10">{stats}</FONT></TD></TR></TABLE>>')
+        stats.append(f"Heat: {heat:,} K")
+    sy = head_h + gh + 16
+    d.rectangle([6, sy, W - 7, H - 7], fill="#e4e4e4", outline="#8a8a8a")
+    for n, s in enumerate(stats[:4]):
+        d.text((12, sy + 4 + n * 16), s, fill="#111111", font=f_stat)
+    return im, pos
 
 
-def tag(text: str, fill: str) -> str:
-    return (f'shape=box, style="filled", fillcolor="{fill}", color="#333333", penwidth=1, fontsize=10, '
-            f'margin="0.10,0.04", label="{esc(text)}"')
+def tag_img(text, fill):
+    w = int(ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(text, font=f_tag)) + 20
+    im = Image.new("RGBA", (w, 28), fill)
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, w - 1, 27], outline="#2b2b2b", width=2)
+    d.text((10, 6), text, fill="#111111", font=f_tag)
+    return im
 
 
-def build(spec: dict, recipes: dict) -> tuple[str, list]:
+def render(spec, recipes, out):
     groups = []
     for g in spec["group"]:
         ids = []
@@ -174,6 +263,7 @@ def build(spec: dict, recipes: dict) -> tuple[str, list]:
             ids += [i for i in hit if i not in ids]
         groups.append((g["name"], g.get("colour", "#d9d9d9"), ids))
     order = [i for _, _, ids in groups for i in ids]
+    cards = {i: card(recipes[i]) for i in order}
     made_by, eaten_by = {}, {}
     for i in order:
         for item, *_ in stacks(recipes[i]["out"]):
@@ -181,91 +271,95 @@ def build(spec: dict, recipes: dict) -> tuple[str, list]:
         for item, *_ in stacks(recipes[i]["in"]):
             eaten_by.setdefault(item, []).append(i)
     products, recycled = set(spec.get("products", [])), set(spec.get("recycled", []))
-    node = {i: f"r{k}" for k, i in enumerate(order)}
-    L = ['digraph G {', 'graph [bgcolor="transparent", rankdir=LR, nodesep=0.5, ranksep=0.9, pad=0.4, newrank=true, '
-         'fontname="Liberation Sans", splines=ortho, forcelabels=true];', 'node [fontname="Liberation Sans"];',
-         'edge [penwidth=3, arrowsize=0.8, fontname="Liberation Sans", fontsize=9, fontcolor="#f0f0f0"];']
-    for gi, (gname, colour, ids) in enumerate(groups):
-        L.append(f'subgraph cluster_{gi} {{ label=<<TABLE BORDER="0" CELLPADDING="6" BGCOLOR="{colour}"><TR><TD>'
-                 f'<B><FONT POINT-SIZE="16">{esc(gname)}</FONT></B></TD></TR></TABLE>>; labeljust=c; labelloc=t; '
-                 'style=filled; fillcolor="#565656"; color="#9a9a9a"; penwidth=2; margin=24;')
-        for i in ids:
-            L.append(f'  "{node[i]}" [shape=plain, label={card(recipes[i])}];')
-        L.append("}")
-    inputs, k = {}, 0
+    rid = {i: f"r{k}" for k, i in enumerate(order)}
+    by_node = {v: k for k, v in rid.items()}
+    edges, tags, inputs = [], {}, {}
     for i in order:
         for item, fluid, n, _ in stacks(recipes[i]["in"]):
             src = [p for p in made_by.get(item, []) if p != i]
-            if src:
-                for p in src:
-                    loop = item in recycled or order.index(p) >= order.index(i)
-                    L.append(f'"{node[p]}" -> "{node[i]}" [color="{PURPLE if loop else GREEN}", '
-                             f'xlabel="{esc(name(item))}"];')
-                if not any(order.index(p) < order.index(i) for p in src):
-                    k += 1
-                    L.append(f'"p{k}" [{tag("Prime: " + (qty(fluid, n) + " " + name(item)).strip(), RED)}]; '
-                             f'"p{k}" -> "{node[i]}" [color="{RED}"];')
+            for p in src:
+                loop = item in recycled or order.index(p) >= order.index(i)
+                edges.append((rid[p], ("out", item), rid[i], ("in", item), PURPLE if loop else GREEN, name(item)))
+            if src and any(order.index(p) < order.index(i) for p in src):
                 continue
-            k += 1
-            if i in made_by.get(item, []):
-                # EN: a seed the recipe gives back (more than it takes): prime it once, no steady supply.
-                # PT: semente que a receita devolve (mais do que consome): basta iniciar, sem insumo contínuo.
-                # ZH: 配方会返还（多于消耗）的晶种：只需初始投放，无需持续供应。
-                L.append(f'"p{k}" [{tag("Prime: " + (qty(fluid, n) + " " + name(item)).strip(), RED)}]; '
-                         f'"p{k}" -> "{node[i]}" [color="{RED}"];')
-                continue
-            inputs.setdefault(item, set()).add(i)
-            L.append(f'"in{k}" [{tag((qty(fluid, n) + " " + name(item)).strip(), BLUE)}]; '
-                     f'"in{k}" -> "{node[i]}" [color="{BLUE}"];')
+            kind = "prime" if src or i in made_by.get(item, []) else "input"
+            tid = f"t{len(tags)}"
+            tags[tid] = tag_img(("Prime: " if kind == "prime" else "") + (qty(fluid, n) + " " + name(item)).strip(),
+                                RED if kind == "prime" else BLUE)
+            edges.append((tid, None, rid[i], ("in", item), RED if kind == "prime" else BLUE, None))
+            if kind == "input":
+                inputs.setdefault(item, set()).add(i)
         for item, fluid, n, _ in stacks(recipes[i]["out"]):
             if any(c != i for c in eaten_by.get(item, [])):
                 continue
-            k += 1
-            label = (qty(fluid, n) + " " + name(item)).strip() + (" *" if item in products else "")
-            L.append(f'"out{k}" [{tag(label, ORANGE)}]; "{node[i]}" -> "out{k}" [color="{ORANGE}"];')
-    L.append('"start" [shape=rarrow, style=filled, fillcolor="#ffffff", color="#ffffff", fontsize=18, '
-             f'label=<<B>Start Here</B>>, margin="0.25,0.25"]; "start" -> "{node[order[0]]}" [color="#ffffff"];')
-    L.append("}")
-    return "\n".join(L), sorted(inputs.items(), key=lambda kv: -len(kv[1]))
-
-
-def wrap(draw, text, font, width):
-    lines, line = [], ""
-    for w in text.split():
-        t = (line + " " + w).strip()
-        if draw.textlength(t, font=font) > width and line:
-            lines.append(line)
-            line = w
-        else:
-            line = t
-    return lines + ([line] if line else [])
-
-
-def compose(graph_png: Path, spec: dict, inputs: list, out: Path) -> None:
-    g = Image.open(graph_png).convert("RGBA")
-    f_title, f_sub = ImageFont.truetype(FONT_B, 56), ImageFont.truetype(FONT_B, 34)
+            tid = f"t{len(tags)}"
+            tags[tid] = tag_img((qty(fluid, n) + " " + name(item)).strip() + (" *" if item in products else ""), ORANGE)
+            edges.append((rid[i], ("out", item), tid, None, ORANGE, None))
+    # EN: Graphviz only places cards and tags (72 dpi, so 1 pt = 1 px); arrows are drawn below, slot to slot.
+    # PT: o Graphviz só posiciona cartões e etiquetas (72 dpi, 1 pt = 1 px); as setas são desenhadas abaixo, de slot a slot.
+    # ZH: Graphviz 只负责摆放卡片和标签（72 dpi，1 pt = 1 px）；箭头在下面按槽位逐一绘制。
+    dot = ["digraph G {", "graph [rankdir=LR, nodesep=0.6, ranksep=1.4, newrank=true, splines=false];",
+           'node [shape=box, fixedsize=true, label=""];']
+    for gi, (gname, colour, ids) in enumerate(groups):
+        dot.append(f'subgraph cluster_{gi} {{ margin=40; label="{gname}"; fontsize=28;')
+        for i in ids:
+            im = cards[i][0]
+            dot.append(f'"{rid[i]}" [width={im.width / 72:.3f}, height={im.height / 72:.3f}];')
+        dot.append("}")
+    for tid, im in tags.items():
+        dot.append(f'"{tid}" [width={im.width / 72:.3f}, height={im.height / 72:.3f}];')
+    for a, _, b, _, _, _ in edges:
+        dot.append(f'"{a}" -> "{b}";')
+    dot.append(f'"start" [width=2.2, height=1.1]; "start" -> "{rid[order[0]]}";')
+    dot.append("}")
+    lay = json.loads(subprocess.run(["dot", "-Tjson0"], input="\n".join(dot), capture_output=True, text=True,
+                                    check=True).stdout)
+    bb = [float(v) for v in lay["bb"].split(",")]
+    gH = bb[3]
+    place, clusters = {}, []
+    for o in lay["objects"]:
+        if "pos" in o:
+            cx, cy = map(float, o["pos"].split(","))
+            w, h = float(o["width"]) * 72, float(o["height"]) * 72
+            place[o["name"]] = (cx - w / 2, gH - cy - h / 2, w, h)
+        elif o.get("bb") and o["name"].startswith("cluster_"):
+            x0, y0, x1, y1 = map(float, o["bb"].split(","))
+            clusters.append((int(o["name"].split("_")[1]), x0, gH - y1, x1, gH - y0))
+    side, banner, lh = 640, 150, 26
+    probe = ImageDraw.Draw(Image.new("RGB", (1, 1)))
     f_bold, f_text = ImageFont.truetype(FONT_B, 22), ImageFont.truetype(FONT, 19)
-    side, banner, lh = 620, 150, 26
-    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+
+    def wrap(text, font, width):
+        lines, line = [], ""
+        for w in text.split():
+            t2 = (line + " " + w).strip()
+            if probe.textlength(t2, font=font) > width and line:
+                lines.append(line)
+                line = w
+            else:
+                line = t2
+        return lines + ([line] if line else [])
     notes = spec.get("passives", {})
-    about = [("About this line:", True)] + [(a, False) for a in wrap(probe, spec.get("about", ""), f_text, side - 50)]
-    check = [("Passive Supply Checklist:", True)]
-    for item, users in inputs:
-        check.append((f"• {name(item)}:", True))
+    about = [("About this line:", True)] + [(a, False) for a in wrap(spec.get("about", ""), f_text, side - 50)]
+    check = [("Passives Checklist", True)]
+    for item, users in sorted(inputs.items(), key=lambda kv: -len(kv[1])):
+        check.append((f"• {name(item)}", True))
         note = notes.get(item) or f"Used by {len(users)} step{'s' if len(users) > 1 else ''}; keep a steady supply."
-        check += [("    " + ln, False) for ln in wrap(probe, note, f_text, side - 80)]
+        check += [("    " + ln, False) for ln in wrap(note, f_text, side - 80)]
     legend = [("Legend:", True), ("Green: A normal processing chain", False), ("Purple: A recycling loop", False),
-              ("Red: Something that needs to be primed", False), ("Blue: Inputs", False),
-              ("Orange: Outputs (* = main product)", False)]
+              ("Red: Something that needs to be primed.", False), ("Blue: Inputs", False),
+              ("Orange: Outputs (* main product)", False)]
     box_h = lambda rows: len(rows) * lh + 30  # noqa: E731
-    W = max(g.width + side + 70, 1600)
-    H = banner + max(g.height + 40, 40 + sum(box_h(b) + 20 for b in (about, check, legend)))
-    im = Image.new("RGBA", (W, H), "#4a4a4a")
+    gx, gy = side + 70, banner + 40
+    W = int(max(gx + bb[2] + 60, 1800))
+    H = int(banner + max(bb[3] + 100, 60 + sum(box_h(b) + 20 for b in (about, check, legend))))
+    im = Image.new("RGBA", (W, H), "#4b4b4b")
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, W, banner], fill="#fdf2a6")
     d.line([0, banner, W, banner], fill="#2b2b2b", width=3)
-    for text, font, y in ((spec["title"], f_title, 18), ("By: Type Omega", f_sub, 92)):
-        d.text(((W - d.textlength(text, font=font)) / 2, y), text, fill="#111111", font=font)
+    for text, size, y in ((spec["title"], 56, 18), ("By: Type Omega", 34, 92)):
+        f = ImageFont.truetype(FONT_B, size)
+        d.text(((W - d.textlength(text, font=f)) / 2, y), text, fill="#111111", font=f)
     y = banner + 30
     for rows in (about, check, legend):
         h = box_h(rows)
@@ -273,25 +367,80 @@ def compose(graph_png: Path, spec: dict, inputs: list, out: Path) -> None:
         for n, (text, bold) in enumerate(rows):
             d.text((36, y + 14 + n * lh), text, fill="#111111", font=f_bold if bold else f_text)
         y += h + 20
-    im.alpha_composite(g, (side + 50, banner + 20))
+    f_cl = ImageFont.truetype(FONT_B, 24)
+    for gi, x0, y0, x1, y1 in clusters:
+        gname, colour, _ = groups[gi]
+        d.rectangle([gx + x0, gy + y0, gx + x1, gy + y1], fill="#565656", outline="#a0a0a0", width=2)
+        tw = d.textlength(gname, font=f_cl)
+        cx = gx + (x0 + x1) / 2
+        d.rectangle([cx - tw / 2 - 14, gy + y0 + 6, cx + tw / 2 + 14, gy + y0 + 42], fill=colour, outline="#2b2b2b", width=2)
+        d.text((cx - tw / 2, gy + y0 + 11), gname, fill="#111111", font=f_cl)
+
+    def anchor(node, port, end):
+        x, y0_, w, h = place[node]
+        x, y0_ = gx + x, gy + y0_
+        if port and node in by_node:
+            p = cards[by_node[node]][1].get(port)
+            if p:
+                return (x + p[0], y0_ + p[1]), (x, y0_, w, h)
+        return ((x + w, y0_ + h / 2) if end == "src" else (x, y0_ + h / 2)), (x, y0_, w, h)
+    paths, lane = [], {}
+    for a, pa, b, pb, colour, label in edges:
+        (x1, y1), ra = anchor(a, pa, "src")
+        (x2, y2), rb = anchor(b, pb, "dst")
+        k = lane.get(b, 0)
+        lane[b] = k + 1
+        off = 9 * (k % 5)
+        if x2 > ra[0] + ra[2]:
+            xm = rb[0] - 24 - off
+            pts = [(x1, y1), (ra[0] + ra[2] + 6, y1), (xm, y1), (xm, y2), (x2, y2)]
+        else:
+            yb = max(ra[1] + ra[3], rb[1] + rb[3]) + 26 + off
+            pts = [(x1, y1), (ra[0] + ra[2] + 18 + off, y1), (ra[0] + ra[2] + 18 + off, yb), (rb[0] - 18 - off, yb),
+                   (rb[0] - 18 - off, y2), (x2, y2)]
+        paths.append((pts, colour, label))
+    for k in ("start",):
+        pass
+    for pts, colour, _ in paths:                                # lines under the cards: they come out of the slots
+        d.line(pts, fill="#202020", width=8, joint="curve")
+        d.line(pts, fill=colour, width=5, joint="curve")
+    for i in order:
+        x, y0_, _, _ = place[rid[i]]
+        im.alpha_composite(cards[i][0], (int(gx + x), int(gy + y0_)))
+    for tid, timg in tags.items():
+        x, y0_, _, _ = place[tid]
+        im.alpha_composite(timg, (int(gx + x), int(gy + y0_)))
+    for pts, colour, label in paths:                            # then the stub into each slot and the arrowhead on top
+        (ax, ay), (bx, by) = pts[-2], pts[-1]
+        dx = 1 if bx > ax else -1 if bx < ax else 0
+        dy = 1 if by > ay else -1 if by < ay else 0
+        bx, by = bx - dx * 27, by - dy * 27
+        d.line([(ax, ay), (bx, by)], fill=colour, width=5)
+        d.line([pts[0], pts[1]], fill=colour, width=5)
+        dx = 1 if bx > ax else -1 if bx < ax else 0
+        dy = 1 if by > ay else -1 if by < ay else 0
+        tipx, tipy = bx, by
+        d.polygon([(tipx, tipy), (tipx - 14 * dx - 8 * dy, tipy - 14 * dy - 8 * dx),
+                   (tipx - 14 * dx + 8 * dy, tipy - 14 * dy + 8 * dx)], fill=colour, outline="#202020")
+        if label:
+            mx, my = (pts[2][0] + pts[3][0]) / 2, (pts[2][1] + pts[3][1]) / 2
+            tw = d.textlength(label, font=f_tag)
+            d.rectangle([mx - tw / 2 - 6, my - 11, mx + tw / 2 + 6, my + 11], fill="#ffffff", outline="#2b2b2b")
+            d.text((mx - tw / 2, my - 9), label, fill="#111111", font=f_tag)
+    sx, sy, sw, sh = place["start"]
+    sx, sy = gx + sx, gy + sy
+    d.polygon([(sx, sy + sh * .25), (sx + sw * .65, sy + sh * .25), (sx + sw * .65, sy), (sx + sw, sy + sh / 2),
+               (sx + sw * .65, sy + sh), (sx + sw * .65, sy + sh * .75), (sx, sy + sh * .75)], fill="#ffffff")
+    d.text((sx + 14, sy + sh / 2 - 14), "Start Here", fill="#111111", font=ImageFont.truetype(FONT_B, 24))
     im.convert("RGB").save(out, optimize=True)
 
 
-def main(argv: list[str]) -> int:
+def main(argv):
     with gzip.open(RECIPES, "rt", encoding="utf-8") as f:
         recipes = {r["id"]: r for r in map(json.loads, f)}
     OUT.mkdir(parents=True, exist_ok=True)
-    files = [SRC / f"{n}.toml" for n in argv] if argv else sorted(SRC.glob("*.toml"))
-    for f in files:
-        spec = tomllib.loads(f.read_text(encoding="utf-8"))
-        dot, inputs = build(spec, recipes)
-        with tempfile.TemporaryDirectory() as tmp:
-            gpng = Path(tmp) / "graph.png"
-            r = subprocess.run(["dot", "-Tpng:cairo", "-Gdpi=110", "-o", str(gpng)], input=dot, text=True,
-                               capture_output=True)
-            if r.returncode:
-                raise SystemExit(f"{f.stem}: dot failed: {r.stderr[:400]}")
-            compose(gpng, spec, inputs, OUT / f"{f.stem}.png")
+    for f in ([SRC / f"{n}.toml" for n in argv] if argv else sorted(SRC.glob("*.toml"))):
+        render(tomllib.loads(f.read_text(encoding="utf-8")), recipes, OUT / f"{f.stem}.png")
         print(OUT / f"{f.stem}.png")
     return 0
 
