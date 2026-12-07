@@ -19,7 +19,7 @@
 	quests: [
 		{
 			dependencies: [
-				"15564BF91174FB74"
+				"1EE43649788EFF34"
 			]
 			description: [
 				"{typeomega.quest.45F4D3FA62FDF280.desc.0}"
@@ -588,8 +588,8 @@
 		{
 			dependencies: [
 				"2D26F88E46690ECF"
-				"3D778BAC260E1DE9"
-				"6CA0C8722BA7B083"
+				"1595E3077AE54E5B"
+				"453F90BE3F5904CA"
 			]
 			description: [
 				"{typeomega.quest.6FEB24A84042C923.desc.0}"
@@ -674,7 +674,7 @@
 		{
 			dependencies: [
 				"42BC6D69962ABE40"
-				"0E52A4BF27ACBCB3"
+				"07D0070EDC248EF8"
 			]
 			description: [
 				"{typeomega.quest.3CD03DE49E30FB04.desc.0}"
@@ -862,7 +862,7 @@
 		{
 			dependencies: [
 				"2328F228A7BDDBF3"
-				"0A9221404FB9FAAF"
+				"062C3F2F0CCC3A92"
 			]
 			description: [
 				"{typeomega.quest.12B3065FD6A513E9.desc.0}"
@@ -1277,7 +1277,7 @@
 		{
 			dependencies: [
 				"4A6458825C9F79C9"
-				"68E9692F12971271"
+				"0D81E9B646C72911"
 			]
 			description: [
 				"{typeomega.quest.67BECA99A2CC9560.desc.0}"
@@ -1479,7 +1479,7 @@
 		{
 			dependencies: [
 				"1A438497B6FFE072"
-				"0A9221404FB9FAAF"
+				"062C3F2F0CCC3A92"
 				"4A2305ACB7A1B0C3"
 			]
 			description: [

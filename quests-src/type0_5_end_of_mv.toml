@@ -278,7 +278,7 @@ Put the circuit chain into patterns so the network makes the parts and the circu
 key = "armazenamento"
 title = "MV Super Tank and Super Chest"
 role = "side"
-deps = ["ponte_pvc", "type0_3_blast_furnace:aluminio"]
+deps = ["ponte_pvc", "type0_2_electricity:aluminio"]
 subtitle = "Material"
 icon = "gtceu:mv_super_tank"
 x = 5.0
@@ -310,7 +310,7 @@ Needed for: Ore Processing Plant, Processing Factory Plus, Assembling Factory Pl
 key = "casco_frio"
 title = "Frost Proof Casing"
 role = "side"
-deps = ["entry", "type0_3_blast_furnace:aluminio"]
+deps = ["entry", "type0_2_electricity:aluminio"]
 subtitle = "Material"
 icon = "gtceu:frostproof_machine_casing"
 x = 5.0
@@ -326,7 +326,7 @@ Needed for: Ore Processing Plant, Processing Factory Plus, Assembling Factory Pl
 key = "vidro"
 title = "Tempered Glass"
 role = "side"
-deps = ["entry", "type0_3_blast_furnace:ebf", "type0_3_blast_furnace:oxigenio"]
+deps = ["entry", "type0_2_electricity:ebf", "type0_2_electricity:oxigenio"]
 subtitle = "Material"
 icon = "gtceu:tempered_glass"
 x = 5.0
@@ -389,7 +389,7 @@ Parallel runs several copies of a recipe at once, if the multiblock has the EU f
 key = "caixa_engrenagens"
 title = "Steel Gearbox Casing"
 role = "side"
-deps = ["entry", "type0_3_blast_furnace:aco_ebf"]
+deps = ["entry", "type0_2_electricity:aco_ebf"]
 subtitle = "Material"
 icon = "gtceu:steel_gearbox"
 x = 12.5
@@ -584,7 +584,7 @@ Needed for: Component Assembler.
 key = "fosfeto"
 title = "Manganese Phosphide"
 role = "side"
-deps = ["entry", "type0_3_blast_furnace:ebf", "type0_2_electricity:misturador"]
+deps = ["entry", "type0_2_electricity:ebf", "type0_2_electricity:misturador"]
 subtitle = "Material"
 icon = "gtceu:manganese_phosphide_ingot"
 x = 2.5
@@ -664,7 +664,7 @@ Needed for: Chemistry · Diesel.
 key = "ponte_diesel"
 title = "Chemistry · Diesel"
 role = "side"
-deps = ["sonda", "type0_3_blast_furnace:ponte_petroleo"]
+deps = ["sonda", "type0_2_electricity:ponte_petroleo"]
 subtitle = "Bridge"
 icon = "gtceu:diesel_bucket"
 x = 15.0

@@ -54,7 +54,7 @@ Made in the Coke Oven from Coal.
 key = "alcatrao"
 title = "Wood Tar"
 role = "side"
-deps = ["subprodutos_carvao", "type0_3_blast_furnace:destilaria"]
+deps = ["subprodutos_carvao", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:wood_tar_bucket"
 x = 30.0
@@ -70,7 +70,7 @@ Made in the Distillery from Charcoal Byproducts.
 key = "vinagre"
 title = "Wood Vinegar"
 role = "side"
-deps = ["subprodutos_carvao", "type0_3_blast_furnace:destilaria"]
+deps = ["subprodutos_carvao", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:wood_vinegar_bucket"
 x = 30.0
@@ -102,7 +102,7 @@ Made in the Distillery from Charcoal Byproducts.
 key = "metanol"
 title = "Methanol"
 role = "side"
-deps = ["vinagre", "type0_3_blast_furnace:destilaria"]
+deps = ["vinagre", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:methanol_bucket"
 x = 30.0
@@ -118,7 +118,7 @@ Made in the Distillery from Wood Vinegar. Needed for: Dimethylamine and Trimethy
 key = "acido_acetico"
 title = "Acetic Acid"
 role = "side"
-deps = ["vinagre", "type0_3_blast_furnace:destilaria"]
+deps = ["vinagre", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:acetic_acid_bucket"
 x = 32.0
@@ -390,7 +390,7 @@ Made in the Chemical Reactor from Chlorine and Hydrogen. Needed for: Iron III Ch
 key = "agua_destilada"
 title = "Distilled Water"
 role = "side"
-deps = ["type0_3_blast_furnace:destilaria"]
+deps = ["type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:distilled_water_bucket"
 x = 30.0
@@ -406,7 +406,7 @@ Made in the Distillery from Water. Needed for: Heavy Water.
 key = "metano"
 title = "Methane"
 role = "side"
-deps = ["hidrogenio", "type0_3_blast_furnace:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["hidrogenio", "type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
 subtitle = "0.4"
 icon = "gtceu:methane_bucket"
 x = 40.0
@@ -790,7 +790,7 @@ Made in the Mixer from Oxygen and Dimethylhydrazine.
 key = "salitre"
 title = "Saltpeter Dust"
 role = "side"
-deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
+deps = ["type0_1_steam_steel:macerador", "type0_2_electricity:exit"]
 subtitle = "0.3"
 icon = "gtceu:saltpeter_dust"
 x = 30.0
@@ -950,7 +950,7 @@ Made in the Chemical Reactor from Oxygen and Tetrafluoroethylene.
 key = "benzeno"
 title = "Benzene"
 role = "side"
-deps = ["type0_3_blast_furnace:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
 subtitle = "0.4"
 icon = "gtceu:benzene_bucket"
 x = 44.0
@@ -966,7 +966,7 @@ Made in the Distillery from Heavy Fuel. Needed for: Cumene and Styrene.
 key = "propeno"
 title = "Propene"
 role = "side"
-deps = ["type0_3_blast_furnace:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
 subtitle = "0.4"
 icon = "gtceu:propene_bucket"
 x = 44.0
@@ -1030,7 +1030,7 @@ Made in the Chemical Reactor from Hydrochloric Acid, Acetone and Phenol. Needed 
 key = "glicerol"
 title = "Glycerol"
 role = "side"
-deps = ["type0_2_electricity:reator", "type0_3_blast_furnace:exit"]
+deps = ["type0_2_electricity:reator", "type0_2_electricity:exit"]
 subtitle = "0.3"
 icon = "gtceu:glycerol_bucket"
 x = 30.0
@@ -1126,7 +1126,7 @@ Made in the Chemical Reactor from Raw Styrene Butadiene Rubber Dust and Sulfur D
 key = "silicio"
 title = "Silicon Dust"
 role = "side"
-deps = ["type0_1_steam_steel:macerador", "type0_2_electricity:exit"]
+deps = ["type0_1_steam_steel:macerador", "type0_2_electricity:montadora"]
 subtitle = "0.2"
 icon = "gtceu:silicon_dust"
 x = 20.0
@@ -1222,7 +1222,7 @@ Comes from the world: ores, fluid veins or plants.
 key = "combustivel_leve_sulf"
 title = "Sulfuric Light Fuel"
 role = "side"
-deps = ["oleo", "type0_3_blast_furnace:destilaria"]
+deps = ["oleo", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_light_fuel_bucket"
 x = 30.0
@@ -1238,7 +1238,7 @@ Made in the Distillery from Oil. Needed for: Light Fuel.
 key = "combustivel_pesado_sulf"
 title = "Sulfuric Heavy Fuel"
 role = "side"
-deps = ["oleo", "type0_3_blast_furnace:destilaria"]
+deps = ["oleo", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_heavy_fuel_bucket"
 x = 30.0
@@ -1254,7 +1254,7 @@ Made in the Distillery from Light Oil. Needed for: Heavy Fuel.
 key = "nafta_sulf"
 title = "Sulfuric Naphtha"
 role = "side"
-deps = ["oleo", "type0_3_blast_furnace:destilaria"]
+deps = ["oleo", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_naphtha_bucket"
 x = 30.0
@@ -1270,7 +1270,7 @@ Made in the Distillery from Raw Oil. Needed for: Naphtha.
 key = "gas_sulf"
 title = "Sulfuric Gas"
 role = "side"
-deps = ["oleo", "type0_3_blast_furnace:destilaria"]
+deps = ["oleo", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_gas_bucket"
 x = 32.0
@@ -1366,7 +1366,7 @@ Made in the Mixer from Light Fuel and Heavy Fuel.
 key = "octano"
 title = "Octane"
 role = "side"
-deps = ["type0_3_blast_furnace:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
 subtitle = "0.4"
 icon = "gtceu:octane_bucket"
 x = 42.0
@@ -1382,7 +1382,7 @@ Made in the Distillery from Lightly Hydro-Cracked Light Fuel.
 key = "lubrificante"
 title = "Lubricant"
 role = "side"
-deps = ["oleo_pesado", "type0_3_blast_furnace:destilaria"]
+deps = ["oleo_pesado", "type0_2_electricity:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:lubricant_bucket"
 x = 32.0
@@ -1494,7 +1494,7 @@ Made in the Chemical Reactor from Aluminium Hydroxide Dust, Cell Liquor and Hydr
 key = "anodo"
 title = "Carbon Anode"
 role = "side"
-deps = ["type0_1_steam_steel:l_misturador", "type0_2_electricity:exit"]
+deps = ["type0_1_steam_steel:l_misturador", "type0_2_electricity:montadora"]
 subtitle = "0.2"
 icon = "typeomega:carbon_anode"
 x = 22.0
@@ -1510,7 +1510,7 @@ Made in the Mixer from Coke Dust and Wood Tar. Needed for: Aluminium Ingot.
 key = "aluminio"
 title = "Aluminium Ingot"
 role = "side"
-deps = ["alumina", "criolita", "anodo", "type0_3_blast_furnace:entry"]
+deps = ["alumina", "criolita", "anodo", "type0_2_electricity:alto_forno"]
 subtitle = "0.3"
 icon = "gtceu:aluminium_ingot"
 x = 30.0
@@ -1558,7 +1558,7 @@ Made in the Chemical Reactor from Trichlorosilane and Hydrogen.
 key = "galio"
 title = "Gallium Dust"
 role = "side"
-deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
+deps = ["type0_1_steam_steel:macerador", "type0_2_electricity:exit"]
 subtitle = "0.3"
 icon = "gtceu:gallium_dust"
 x = 30.0
@@ -1574,7 +1574,7 @@ Comes from the world: ores, fluid veins or plants. Needed for: Gallium Arsenide 
 key = "arsenio"
 title = "Arsenic Dust"
 role = "side"
-deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
+deps = ["type0_1_steam_steel:macerador", "type0_2_electricity:exit"]
 subtitle = "0.3"
 icon = "gtceu:arsenic_dust"
 x = 30.0
@@ -1606,7 +1606,7 @@ Made in the Mixer from Gallium Dust and Arsenic Dust.
 key = "rutilo"
 title = "Rutile Dust"
 role = "side"
-deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
+deps = ["type0_1_steam_steel:macerador", "type0_2_electricity:exit"]
 subtitle = "0.3"
 icon = "gtceu:rutile_dust"
 x = 30.0
@@ -1798,7 +1798,7 @@ Made in the Centrifuge from Platinum Group Sludge and Aqua Regia.
 key = "borax"
 title = "Borax Dust"
 role = "side"
-deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
+deps = ["type0_1_steam_steel:macerador", "type0_2_electricity:exit"]
 subtitle = "0.3"
 icon = "gtceu:borax_dust"
 x = 30.0
@@ -2006,7 +2006,7 @@ Made in the Centrifuge from Deuterium.
 key = "helio"
 title = "Helium"
 role = "side"
-deps = ["type0_3_blast_furnace:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
 subtitle = "0.4"
 icon = "gtceu:helium_bucket"
 x = 40.0

@@ -720,7 +720,7 @@
 		{
 			dependencies: [
 				"130C5B9AD18D33C1"
-				"032B5DA0B689B7DE"
+				"7E251C5F853A1E44"
 			]
 			description: [
 				"{typeomega.quest.0128ABAEBE252D60.desc.0}"
@@ -1176,7 +1176,7 @@
 		{
 			dependencies: [
 				"4305C606029937A6"
-				"7C61E0CAF3E2A6D2"
+				"70B2E4A7DC6FFB2E"
 			]
 			description: [
 				"{typeomega.quest.60C4FFD5B7F630CD.desc.0}"

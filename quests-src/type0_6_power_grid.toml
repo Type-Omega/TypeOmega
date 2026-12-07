@@ -731,7 +731,7 @@ Make it; later stages use it.
 key = "ponte_refino"
 title = "Chemistry · Oil Refining"
 role = "side"
-deps = ["torre", "type0_3_blast_furnace:ponte_petroleo"]
+deps = ["torre", "type0_2_electricity:ponte_petroleo"]
 subtitle = "Bridge"
 icon = "gtceu:naphtha_bucket"
 x = 18.0

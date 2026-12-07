@@ -6,7 +6,7 @@ icon = "gtceu:mv_machine_casing"
 
 [entry]
 title = "Medium Voltage"
-requires = ["type0_3_blast_furnace:exit"]
+requires = ["type0_2_electricity:exit"]
 subtitle = "Chapter start"
 icon = "gtceu:mv_machine_casing"
 x = 0.0
@@ -329,7 +329,7 @@ Needed for: Silicon Boule and Transistor.
 key = "boule"
 title = "Silicon Boule"
 role = "side"
-deps = ["silicio", "type0_3_blast_furnace:arseneto", "type0_3_blast_furnace:ebf"]
+deps = ["silicio", "type0_2_electricity:arseneto", "type0_2_electricity:ebf"]
 subtitle = "Milestone"
 icon = "gtceu:silicon_boule"
 x = 10.0
@@ -379,7 +379,7 @@ Needed for: MV Emitter and MV Sensor.
 key = "emissor_mv"
 title = "MV Emitter"
 role = "side"
-deps = ["esmeralda", "type0_3_blast_furnace:circuito_mv"]
+deps = ["esmeralda", "type0_2_electricity:circuito_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_emitter"
 x = 12.5
@@ -475,7 +475,7 @@ Needed for: MV Energy Hatch and MV Transformer.
 key = "integrado_basico"
 title = "Basic Integrated Circuit"
 role = "side"
-deps = ["ilc", "type0_3_blast_furnace:montadora_circ"]
+deps = ["ilc", "type0_2_electricity:montadora_circ"]
 subtitle = "Material"
 icon = "gtceu:basic_integrated_circuit"
 x = 20.0
@@ -735,7 +735,7 @@ Needed for: Polyethylene, MV Gas Turbine and Chemistry · PVC.
 key = "polietileno"
 title = "Polyethylene"
 role = "side"
-deps = ["ponte_etileno", "type0_3_blast_furnace:oxigenio"]
+deps = ["ponte_etileno", "type0_2_electricity:oxigenio"]
 subtitle = "Material"
 icon = "gtceu:polyethylene_bucket"
 x = 5.0
@@ -832,7 +832,7 @@ Needed for: First Autocrafting and A Factory in AE2.
 key = "processador_calc"
 title = "Calculation Processor"
 role = "side"
-deps = ["type0_2_electricity:prensas", "type0_3_blast_furnace:montadora_circ", "type0_2_electricity:laser"]
+deps = ["type0_2_electricity:prensas", "type0_2_electricity:montadora_circ", "type0_2_electricity:laser"]
 subtitle = "Material"
 icon = "ae2:calculation_processor"
 x = 15.0

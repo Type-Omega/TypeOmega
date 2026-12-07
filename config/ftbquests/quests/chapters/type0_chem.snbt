@@ -89,7 +89,7 @@
 		{
 			dependencies: [
 				"3DC4038B460ABD39"
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.17CFF2DCCD2375CC.desc.0}"
@@ -118,7 +118,7 @@
 		{
 			dependencies: [
 				"3DC4038B460ABD39"
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.15063CC9A928428B.desc.0}"
@@ -673,7 +673,7 @@
 		}
 		{
 			dependencies: [
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.5F2B8567420471D7.desc.0}"
@@ -1381,7 +1381,7 @@
 		}
 		{
 			dependencies: [
-				"15564BF91174FB74"
+				"1EE43649788EFF34"
 			]
 			description: [
 				"{typeomega.quest.0556FCE964B94A63.desc.0}"
@@ -1802,7 +1802,7 @@
 		}
 		{
 			dependencies: [
-				"15564BF91174FB74"
+				"1EE43649788EFF34"
 			]
 			description: [
 				"{typeomega.quest.5B5C4C464BE3A327.desc.0}"
@@ -1973,7 +1973,7 @@
 		}
 		{
 			dependencies: [
-				"1EE43649788EFF34"
+				"2D806FA555598950"
 			]
 			description: [
 				"{typeomega.quest.37E23EBBBEBA5BEC.desc.0}"
@@ -2141,7 +2141,7 @@
 		{
 			dependencies: [
 				"43C21079FC387651"
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.63EB5791E28B5E77.desc.0}"
@@ -2170,7 +2170,7 @@
 		{
 			dependencies: [
 				"43C21079FC387651"
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.14D97061DB05F5D1.desc.0}"
@@ -2199,7 +2199,7 @@
 		{
 			dependencies: [
 				"43C21079FC387651"
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.42DFFA8C05A61531.desc.0}"
@@ -2228,7 +2228,7 @@
 		{
 			dependencies: [
 				"43C21079FC387651"
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.2E27335211C9B294.desc.0}"
@@ -2432,7 +2432,7 @@
 		{
 			dependencies: [
 				"7FFB6A70713676A3"
-				"09F174EFD13D02AF"
+				"57B9A9D6E888CAAC"
 			]
 			description: [
 				"{typeomega.quest.5B2A2CDB1CCC65C7.desc.0}"
@@ -2627,7 +2627,7 @@
 		}
 		{
 			dependencies: [
-				"1EE43649788EFF34"
+				"2D806FA555598950"
 			]
 			description: [
 				"{typeomega.quest.14BF9EE93EBEC2D9.desc.0}"
@@ -2657,7 +2657,7 @@
 				"177D0ACD3364491B"
 				"0899E7953594F92F"
 				"14BF9EE93EBEC2D9"
-				"7682D6FC240F6F43"
+				"268DDA8763C15613"
 			]
 			description: [
 				"{typeomega.quest.08DFD6B2E5423578.desc.0}"
@@ -2741,7 +2741,7 @@
 		}
 		{
 			dependencies: [
-				"15564BF91174FB74"
+				"1EE43649788EFF34"
 			]
 			description: [
 				"{typeomega.quest.45EDB1B66CB21011.desc.0}"
@@ -2768,7 +2768,7 @@
 		}
 		{
 			dependencies: [
-				"15564BF91174FB74"
+				"1EE43649788EFF34"
 			]
 			description: [
 				"{typeomega.quest.7EB5B45E5206821D.desc.0}"
@@ -2823,7 +2823,7 @@
 		}
 		{
 			dependencies: [
-				"15564BF91174FB74"
+				"1EE43649788EFF34"
 			]
 			description: [
 				"{typeomega.quest.411C47EDE3F5FC7C.desc.0}"
@@ -3166,7 +3166,7 @@
 		}
 		{
 			dependencies: [
-				"15564BF91174FB74"
+				"1EE43649788EFF34"
 			]
 			description: [
 				"{typeomega.quest.3E944A68D7647FD2.desc.0}"
