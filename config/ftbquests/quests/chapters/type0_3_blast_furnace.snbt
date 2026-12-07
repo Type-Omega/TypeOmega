@@ -33,11 +33,8 @@
 			tasks: [
 				{
 					id: "06EFB33970167E62"
-					type: "item"
-					item: "gtceu:electric_blast_furnace"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.7682D6FC240F6F43.task.06EFB33970167E62}"
 				}
 			]
 			title: "{typeomega.quest.7682D6FC240F6F43.title}"
@@ -851,11 +848,8 @@
 			tasks: [
 				{
 					id: "6451057CB23C8222"
-					type: "item"
-					item: "gtceu:iron_iii_chloride_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.42B6BF594E3CB09B.task.6451057CB23C8222}"
 				}
 			]
 			title: "{typeomega.quest.42B6BF594E3CB09B.title}"
@@ -1023,11 +1017,8 @@
 			tasks: [
 				{
 					id: "390743AF0ABA88F7"
-					type: "item"
-					item: "typeomega:alumina_dust"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.27681F504A4B0195.task.390743AF0ABA88F7}"
 				}
 			]
 			title: "{typeomega.quest.27681F504A4B0195.title}"
@@ -1082,11 +1073,8 @@
 			tasks: [
 				{
 					id: "5AB7A62595BD50FE"
-					type: "item"
-					item: "typeomega:cryolite_dust"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.07BD93305A70B7D7.task.5AB7A62595BD50FE}"
 				}
 			]
 			title: "{typeomega.quest.07BD93305A70B7D7.title}"
@@ -1140,11 +1128,8 @@
 			tasks: [
 				{
 					id: "3C624C6F199ED9D0"
-					type: "item"
-					item: "gtceu:wood_tar_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.1BDF049259BC58A5.task.3C624C6F199ED9D0}"
 				}
 			]
 			title: "{typeomega.quest.1BDF049259BC58A5.title}"
@@ -1197,11 +1182,8 @@
 			tasks: [
 				{
 					id: "26D20AA61B1ED4A2"
-					type: "item"
-					item: "gtceu:oil_heavy_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.7C61E0CAF3E2A6D2.task.26D20AA61B1ED4A2}"
 				}
 			]
 			title: "{typeomega.quest.7C61E0CAF3E2A6D2.title}"

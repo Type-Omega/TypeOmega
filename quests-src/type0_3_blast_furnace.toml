@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "gtceu:electric_blast_furnace" }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.3, LV Voltage Coil, Cupronickel, Invar Plates and Frame, Maintenance Hatch, LV Buses and Hatches and 5 more.
 """
@@ -463,7 +463,6 @@ x = 10.0
 y = -12.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:iron_iii_chloride", amount = 1000 }]
 text = """
 Chemistry bridge: [item]Iron Dust[/] + [num]3,000 mB[/] of [item]Hydrochloric Acid[/] from the chlor-alkali line, in the LV Chemical Reactor. It etches the copper off the board. Sodium persulfate does the same job once the Contact acid of 0.4 arrives.
 
@@ -562,7 +561,6 @@ x = 7.5
 y = 7.5
 shape = "octagon"
 size = 1.0
-task = [{ item = "typeomega:alumina_dust" }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -598,7 +596,6 @@ x = 10.0
 y = 7.5
 shape = "octagon"
 size = 1.0
-task = [{ item = "typeomega:cryolite_dust" }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -633,7 +630,6 @@ x = 7.5
 y = 12.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:wood_tar", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -667,7 +663,6 @@ x = 5.0
 y = 15.0
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:oil_heavy", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 

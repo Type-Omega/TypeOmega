@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "minecraft:campfire" }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Map (Xaero), Your Base (FTB Chunks), EMI: Recipes and Uses, Ultimine and Flint Mortar.
 """

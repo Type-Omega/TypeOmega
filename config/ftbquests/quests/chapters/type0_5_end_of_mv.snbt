@@ -33,11 +33,8 @@
 			tasks: [
 				{
 					id: "3D1C6C801AA94434"
-					type: "item"
-					item: "gtceu:kanthal_coil_block"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.130C5B9AD18D33C1.task.3D1C6C801AA94434}"
 				}
 			]
 			title: "{typeomega.quest.130C5B9AD18D33C1.title}"
@@ -358,11 +355,8 @@
 			tasks: [
 				{
 					id: "0274A46A786686A0"
-					type: "item"
-					item: "gtceu:polyvinyl_chloride_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.59D725152BF1E4AD.task.0274A46A786686A0}"
 				}
 			]
 			title: "{typeomega.quest.59D725152BF1E4AD.title}"
@@ -1198,11 +1192,8 @@
 			tasks: [
 				{
 					id: "41DF433E1DECB367"
-					type: "item"
-					item: "gtceu:diesel_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.60C4FFD5B7F630CD.task.41DF433E1DECB367}"
 				}
 			]
 			title: "{typeomega.quest.60C4FFD5B7F630CD.title}"

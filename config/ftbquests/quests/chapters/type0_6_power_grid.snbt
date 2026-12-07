@@ -33,11 +33,8 @@
 			tasks: [
 				{
 					id: "2D4E613A4F9851C4"
-					type: "item"
-					item: "gtceu:hv_machine_hull"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.3A61F8B357B47A39.task.2D4E613A4F9851C4}"
 				}
 			]
 			title: "{typeomega.quest.3A61F8B357B47A39.title}"
@@ -1343,11 +1340,8 @@
 			tasks: [
 				{
 					id: "471C68C8A7EBE66C"
-					type: "item"
-					item: "gtceu:naphtha_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.7B1319AA86A6DC20.task.471C68C8A7EBE66C}"
 				}
 			]
 			title: "{typeomega.quest.7B1319AA86A6DC20.title}"
@@ -1456,11 +1450,8 @@
 			tasks: [
 				{
 					id: "7FFD463E246091B9"
-					type: "item"
-					item: "gtceu:liquid_air_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.2165F42A8E2BAB6F.task.7FFD463E246091B9}"
 				}
 			]
 			title: "{typeomega.quest.2165F42A8E2BAB6F.title}"
@@ -1625,11 +1616,8 @@
 			tasks: [
 				{
 					id: "06467BF9D911E018"
-					type: "item"
-					item: "gtceu:tetrafluoroethylene_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.465CD040F6D37388.task.06467BF9D911E018}"
 				}
 			]
 			title: "{typeomega.quest.465CD040F6D37388.title}"

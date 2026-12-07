@@ -33,11 +33,8 @@
 			tasks: [
 				{
 					id: "0EA2FC6C22D02FEC"
-					type: "item"
-					item: "gtceu:mv_machine_casing"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.45F4D3FA62FDF280.task.0EA2FC6C22D02FEC}"
 				}
 			]
 			title: "{typeomega.quest.45F4D3FA62FDF280.title}"
@@ -1184,11 +1181,8 @@
 			tasks: [
 				{
 					id: "1FD2E6665F1F6FF9"
-					type: "item"
-					item: "typeomega:alumina_dust"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.30098E649D399ED8.task.1FD2E6665F1F6FF9}"
 				}
 			]
 			title: "{typeomega.quest.30098E649D399ED8.title}"
@@ -1214,11 +1208,8 @@
 			tasks: [
 				{
 					id: "7DBC84AA575911C0"
-					type: "item"
-					item: "gtceu:sulfuric_acid_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.78DC450A4F4965D1.task.7DBC84AA575911C0}"
 				}
 			]
 			title: "{typeomega.quest.78DC450A4F4965D1.title}"
@@ -1275,11 +1266,8 @@
 			tasks: [
 				{
 					id: "549A703F59C05B26"
-					type: "item"
-					item: "gtceu:ethylene_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.4A6458825C9F79C9.task.549A703F59C05B26}"
 				}
 			]
 			title: "{typeomega.quest.4A6458825C9F79C9.title}"

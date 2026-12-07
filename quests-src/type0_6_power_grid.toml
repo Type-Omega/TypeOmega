@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "gtceu:hv_machine_hull" }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.6, HV Motor, Eye of Ender, HV Batteries, Filter Casing and HV Rotor Holder.
 """
@@ -738,7 +738,6 @@ x = 18.0
 y = -10.0
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:naphtha", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -804,7 +803,6 @@ x = 15.5
 y = -6.75
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:liquid_air", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -902,7 +900,6 @@ x = 8.0
 y = 7.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:tetrafluoroethylene", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 

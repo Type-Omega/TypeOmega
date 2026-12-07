@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "typeomega:national_dispatch_center" }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.7, Rocket Assembly Casing, Launch Pad, HV Laser Engraver, Nose Cone, Fins and 2 more.
 """
@@ -252,7 +252,6 @@ x = 10.5
 y = -15.0
 shape = "octagon"
 size = 1.0
-task = [{ item = "gtceu:epoxy_plate" }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -444,7 +443,6 @@ x = 0.0
 y = 7.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:ammonia", amount = 1000 }]
 hide_dependents = true
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
@@ -479,7 +477,6 @@ x = 0.0
 y = 10.0
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:methanol", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -645,7 +642,7 @@ reward = [{ item = "trofers:medium_pillar", nbt = "{BlockEntityTag:{Trophy:\"typ
 text = """
 Finishes this chapter and opens 0.8 · Fusion.
 
-Needed for: The Way Back, Lunar Samples, Lunar Ilmenite, Lunar Magnesium, Lunar Ice, Lunar Ores and 3 more.
+Needed for: The Way Back, Lunar Samples, Lunar Ilmenite, Lunar Magnesium, Lunar Ores, Desh and 2 more.
 """
 
 [[quest]]
@@ -755,7 +752,6 @@ x = 20.0
 y = -5.0
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:titanium_tetrachloride", amount = 1000 }]
 text = """
 Continues in chapter 0.8.
 """
@@ -771,25 +767,8 @@ x = 25.0
 y = -2.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:deuterium", amount = 1000 }]
 text = """
 Continues in chapter 0.8.
-"""
-
-[[quest]]
-key = "gelo"
-title = "Lunar Ice"
-role = "side"
-deps = ["exit"]
-subtitle = "Material"
-icon = "ad_astra:ice_shard"
-x = 17.5
-y = 2.5
-shape = "circle"
-size = 1.0
-task = [{ item = "ad_astra:ice_shard" }]
-text = """
-Needed for: Oxygen from Ice.
 """
 
 [[quest]]
@@ -837,7 +816,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ad_astra:desh_plate" }]
 text = """
-Needed for: Oxygen Distributor, Lunar Rover, 0.8 · Tier 2 Rocket, Desh Tank and Desh Engine.
+Needed for: Desh Tank and Desh Engine.
 """
 
 [[quest]]
@@ -854,118 +833,6 @@ size = 1.0
 hide_dependents = true
 text = """
 The team's wireless hatches work in any dimension: a lunar base can draw EU from the network on Earth.
-"""
-
-[[quest]]
-key = "oxigenio_local"
-title = "Oxygen from Ice"
-role = "side"
-deps = ["gelo"]
-subtitle = "Material"
-icon = "gtceu:oxygen_bucket"
-x = 20.0
-y = 2.5
-shape = "circle"
-size = 1.0
-task = [{ fluid = "gtceu:oxygen", amount = 1000 }]
-text = """
-Needed for: Oxygen Distributor.
-"""
-
-[[quest]]
-key = "distribuidor"
-title = "Oxygen Distributor"
-role = "side"
-deps = ["placa_desh", "oxigenio_local"]
-subtitle = "Machine"
-icon = "ad_astra:oxygen_distributor"
-x = 22.5
-y = 2.5
-shape = "hexagon"
-size = 1.0
-task = [{ item = "ad_astra:oxygen_distributor" }]
-text = """
-Needed for: Airlock and Oxygen Sensor.
-"""
-
-[[quest]]
-key = "camara_ar"
-title = "Airlock"
-role = "side"
-deps = ["distribuidor", "type0_5_end_of_mv:vidro"]
-subtitle = "Material"
-icon = "ad_astra:airlock"
-x = 25.0
-y = 0.0
-shape = "circle"
-size = 1.0
-task = [{ item = "ad_astra:airlock" }, { item = "ad_astra:steel_sliding_door" }]
-text = """
-Needed for: Lunar Base.
-"""
-
-[[quest]]
-key = "sensor_o2"
-title = "Oxygen Sensor"
-role = "side"
-deps = ["distribuidor"]
-subtitle = "Material"
-icon = "ad_astra:oxygen_sensor"
-x = 25.0
-y = 5.0
-shape = "circle"
-size = 1.0
-task = [{ item = "ad_astra:oxygen_sensor" }]
-text = """
-Needed for: Lunar Base.
-"""
-
-[[quest]]
-key = "base_lunar"
-title = "Lunar Base"
-role = "side"
-deps = ["camara_ar", "sensor_o2", "rede_lua"]
-subtitle = "Milestone"
-icon = "ad_astra:airlock"
-x = 27.5
-y = 2.5
-shape = "circle"
-size = 1.5
-task = [{ item = "ad_astra:airlock" }]
-text = """
-Needed for: Gravity Normalizer.
-"""
-
-[[quest]]
-key = "gravidade"
-title = "Gravity Normalizer"
-role = "side"
-deps = ["base_lunar", "type0_6_power_grid:campo_mv"]
-subtitle = "Machine"
-icon = "ad_astra:gravity_normalizer"
-x = 30.0
-y = 2.5
-shape = "hexagon"
-size = 1.0
-task = [{ item = "ad_astra:gravity_normalizer" }]
-text = """
-An optional machine of this stage: nothing in the book waits for it.
-"""
-
-[[quest]]
-key = "rover"
-title = "Lunar Rover"
-role = "side"
-deps = ["placa_desh"]
-subtitle = "Machine"
-icon = "ad_astra:tier_1_rover"
-x = 22.5
-y = 5.0
-shape = "hexagon"
-size = 1.0
-task = [{ item = "ad_astra:tier_1_rover" }]
-text = """
-An optional machine of this stage: nothing in the book waits for it.
 """
 
 [[quest]]
@@ -996,23 +863,7 @@ x = 20.0
 y = 7.5
 shape = "octagon"
 size = 1.0
-task = [{ item = "gtceu:ev_electric_motor" }]
 text = """
 Continues in chapter 0.8.
 """
 
-[[quest]]
-key = "ponte_t2"
-title = "0.8 · Tier 2 Rocket"
-role = "side"
-deps = ["placa_desh", "type0_8_fusion:foguete_t2"]
-subtitle = "Bridge"
-icon = "ad_astra:tier_2_rocket"
-x = 22.5
-y = 7.5
-shape = "octagon"
-size = 1.0
-task = [{ item = "ad_astra:tier_2_rocket" }]
-text = """
-Continues in chapter 0.8.
-"""

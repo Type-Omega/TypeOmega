@@ -24,11 +24,8 @@
 			tasks: [
 				{
 					id: "58F9555141FE0D71"
-					type: "item"
-					item: "gtceu:helium_3_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.708E39004F892C66.task.58F9555141FE0D71}"
 				}
 			]
 			title: "{typeomega.quest.708E39004F892C66.title}"
@@ -1967,9 +1964,9 @@
 			subtitle: "{typeomega.quest.5E8891169CEF4E1D.subtitle}"
 			tasks: [
 				{
-					dimension: "ad_astra:mars"
 					id: "1C8D0898F5BC58A2"
-					type: "dimension"
+					type: "checkmark"
+					title: "{typeomega.quest.5E8891169CEF4E1D.task.1C8D0898F5BC58A2}"
 				}
 			]
 			title: "{typeomega.quest.5E8891169CEF4E1D.title}"

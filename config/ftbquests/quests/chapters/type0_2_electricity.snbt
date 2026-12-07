@@ -33,11 +33,8 @@
 			tasks: [
 				{
 					id: "19AA9AFAF3789C22"
-					type: "item"
-					item: "gtceu:lv_steam_turbine"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.6C4C8852EB3DF733.task.19AA9AFAF3789C22}"
 				}
 			]
 			title: "{typeomega.quest.6C4C8852EB3DF733.title}"
@@ -667,11 +664,8 @@
 			tasks: [
 				{
 					id: "7CED6A7113663031"
-					type: "item"
-					item: "gtceu:sodium_hydroxide_dust"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.59557BA3E17B5A83.task.7CED6A7113663031}"
 				}
 			]
 			title: "{typeomega.quest.59557BA3E17B5A83.title}"
@@ -751,11 +745,8 @@
 			tasks: [
 				{
 					id: "5363923CBC00A4F7"
-					type: "item"
-					item: "gtceu:lv_chemical_reactor"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.7BA1B5F4C276C340.task.5363923CBC00A4F7}"
 				}
 			]
 			title: "{typeomega.quest.7BA1B5F4C276C340.title}"
@@ -834,11 +825,8 @@
 			tasks: [
 				{
 					id: "79048C19C33EC5D4"
-					type: "item"
-					item: "gtceu:ethanol_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.7B17CB0E5D619DA8.task.79048C19C33EC5D4}"
 				}
 			]
 			title: "{typeomega.quest.7B17CB0E5D619DA8.title}"

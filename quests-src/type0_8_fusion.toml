@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ fluid = "gtceu:helium_3", amount = 1000 }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.8, Titanium Tetrachloride, HV Polarizer, Boric Acid, Epoxy Plate, Carbon Fibers and 3 more.
 """
@@ -1138,7 +1138,6 @@ x = 36.0
 y = -5.0
 shape = "octagon"
 size = 1.0
-task = [{ dimension = "ad_astra:mars" }]
 text = """
 Type I begins with the landing on Mars.
 """

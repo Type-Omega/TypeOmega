@@ -30,11 +30,8 @@
 			tasks: [
 				{
 					id: "24A2E743581C8690"
-					type: "item"
-					item: "minecraft:campfire"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.58BAAEA01A76B3B1.task.24A2E743581C8690}"
 				}
 			]
 			title: "{typeomega.quest.58BAAEA01A76B3B1.title}"

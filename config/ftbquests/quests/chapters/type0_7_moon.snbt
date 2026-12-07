@@ -33,11 +33,8 @@
 			tasks: [
 				{
 					id: "5DE7AFA19C335065"
-					type: "item"
-					item: "typeomega:national_dispatch_center"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.5338B6CDEA75CE2D.task.5DE7AFA19C335065}"
 				}
 			]
 			title: "{typeomega.quest.5338B6CDEA75CE2D.title}"
@@ -461,11 +458,8 @@
 			tasks: [
 				{
 					id: "1D27580952E90EE2"
-					type: "item"
-					item: "gtceu:epoxy_plate"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.3119FCD7CC24A3FB.task.1D27580952E90EE2}"
 				}
 			]
 			title: "{typeomega.quest.3119FCD7CC24A3FB.title}"
@@ -792,11 +786,8 @@
 			tasks: [
 				{
 					id: "223C8E2911ADA37A"
-					type: "item"
-					item: "gtceu:ammonia_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.701600AD71BD27C8.task.223C8E2911ADA37A}"
 				}
 			]
 			title: "{typeomega.quest.701600AD71BD27C8.title}"
@@ -849,11 +840,8 @@
 			tasks: [
 				{
 					id: "6C96A7C2EEF97F17"
-					type: "item"
-					item: "gtceu:methanol_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.18900879055C34A9.task.6C96A7C2EEF97F17}"
 				}
 			]
 			title: "{typeomega.quest.18900879055C34A9.title}"
@@ -1343,11 +1331,8 @@
 			tasks: [
 				{
 					id: "6D574399CBFD645B"
-					type: "item"
-					item: "gtceu:titanium_tetrachloride_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.3F0CB19689D55D7C.task.6D574399CBFD645B}"
 				}
 			]
 			title: "{typeomega.quest.3F0CB19689D55D7C.title}"
@@ -1370,43 +1355,13 @@
 			tasks: [
 				{
 					id: "35B66638E7C4C1CC"
-					type: "item"
-					item: "gtceu:deuterium_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.65DD81A17537A81B.task.35B66638E7C4C1CC}"
 				}
 			]
 			title: "{typeomega.quest.65DD81A17537A81B.title}"
 			x: 25.0d
 			y: -2.5d
-		}
-		{
-			dependencies: [
-				"4E58E598E246108B"
-			]
-			description: [
-				"{typeomega.quest.3788CBDC26E281FB.desc.0}"
-			]
-			icon: "ad_astra:ice_shard"
-			id: "3788CBDC26E281FB"
-			rewards: [ ]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "{typeomega.quest.3788CBDC26E281FB.subtitle}"
-			tasks: [
-				{
-					id: "5CD087B7370D5032"
-					type: "item"
-					item: "ad_astra:ice_shard"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.3788CBDC26E281FB.title}"
-			x: 17.5d
-			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -1541,207 +1496,6 @@
 		}
 		{
 			dependencies: [
-				"3788CBDC26E281FB"
-			]
-			description: [
-				"{typeomega.quest.0A785151A9F8E1A0.desc.0}"
-			]
-			icon: "gtceu:oxygen_bucket"
-			id: "0A785151A9F8E1A0"
-			rewards: [ ]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "{typeomega.quest.0A785151A9F8E1A0.subtitle}"
-			tasks: [
-				{
-					id: "2B2497E3EA3A6D75"
-					type: "item"
-					item: "gtceu:oxygen_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.0A785151A9F8E1A0.title}"
-			x: 20.0d
-			y: 2.5d
-		}
-		{
-			dependencies: [
-				"16B3216E91914BF7"
-				"0A785151A9F8E1A0"
-			]
-			description: [
-				"{typeomega.quest.594FA94DC7900642.desc.0}"
-			]
-			icon: "ad_astra:oxygen_distributor"
-			id: "594FA94DC7900642"
-			rewards: [ ]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.594FA94DC7900642.subtitle}"
-			tasks: [
-				{
-					id: "2EE804BEFF74621A"
-					type: "item"
-					item: "ad_astra:oxygen_distributor"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.594FA94DC7900642.title}"
-			x: 22.5d
-			y: 2.5d
-		}
-		{
-			dependencies: [
-				"594FA94DC7900642"
-				"75DCDA7326C84559"
-			]
-			description: [
-				"{typeomega.quest.25AF54049D48ABAF.desc.0}"
-			]
-			icon: "ad_astra:airlock"
-			id: "25AF54049D48ABAF"
-			rewards: [ ]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "{typeomega.quest.25AF54049D48ABAF.subtitle}"
-			tasks: [
-				{
-					id: "4420D2A994F9F689"
-					type: "item"
-					item: "ad_astra:airlock"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-				{
-					id: "2F317ED3F34EA85B"
-					type: "item"
-					item: "ad_astra:steel_sliding_door"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.25AF54049D48ABAF.title}"
-			x: 25.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"594FA94DC7900642"
-			]
-			description: [
-				"{typeomega.quest.559125846DC63910.desc.0}"
-			]
-			icon: "ad_astra:oxygen_sensor"
-			id: "559125846DC63910"
-			rewards: [ ]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "{typeomega.quest.559125846DC63910.subtitle}"
-			tasks: [
-				{
-					id: "376604087E054E98"
-					type: "item"
-					item: "ad_astra:oxygen_sensor"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.559125846DC63910.title}"
-			x: 25.0d
-			y: 5.0d
-		}
-		{
-			dependencies: [
-				"25AF54049D48ABAF"
-				"559125846DC63910"
-				"70BB919FB68C46F8"
-			]
-			description: [
-				"{typeomega.quest.15B2651921596619.desc.0}"
-			]
-			icon: "ad_astra:airlock"
-			id: "15B2651921596619"
-			rewards: [ ]
-			shape: "circle"
-			size: 1.5d
-			subtitle: "{typeomega.quest.15B2651921596619.subtitle}"
-			tasks: [
-				{
-					id: "0FA9F16D491C928D"
-					type: "item"
-					item: "ad_astra:airlock"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.15B2651921596619.title}"
-			x: 27.5d
-			y: 2.5d
-		}
-		{
-			dependencies: [
-				"15B2651921596619"
-			]
-			description: [
-				"{typeomega.quest.74D47CE3C313CB41.desc.0}"
-			]
-			icon: "ad_astra:gravity_normalizer"
-			id: "74D47CE3C313CB41"
-			rewards: [ ]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.74D47CE3C313CB41.subtitle}"
-			tasks: [
-				{
-					id: "294BC99878F6D3EC"
-					type: "item"
-					item: "ad_astra:gravity_normalizer"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.74D47CE3C313CB41.title}"
-			x: 30.0d
-			y: 2.5d
-		}
-		{
-			dependencies: [
-				"16B3216E91914BF7"
-			]
-			description: [
-				"{typeomega.quest.0A62AF526A7B2E81.desc.0}"
-			]
-			icon: "ad_astra:tier_1_rover"
-			id: "0A62AF526A7B2E81"
-			rewards: [ ]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.0A62AF526A7B2E81.subtitle}"
-			tasks: [
-				{
-					id: "2DA436EC6C279F8A"
-					type: "item"
-					item: "ad_astra:tier_1_rover"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.0A62AF526A7B2E81.title}"
-			x: 22.5d
-			y: 5.0d
-		}
-		{
-			dependencies: [
 				"4E58E598E246108B"
 			]
 			description: [
@@ -1800,42 +1554,12 @@
 			tasks: [
 				{
 					id: "342A305B1FA5D0B1"
-					type: "item"
-					item: "gtceu:ev_electric_motor"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "checkmark"
+					title: "{typeomega.quest.664C06B0C3936938.task.342A305B1FA5D0B1}"
 				}
 			]
 			title: "{typeomega.quest.664C06B0C3936938.title}"
 			x: 20.0d
-			y: 7.5d
-		}
-		{
-			dependencies: [
-				"662D2472E615B12A"
-			]
-			description: [
-				"{typeomega.quest.6B2B7AFEFBBAF74B.desc.0}"
-			]
-			icon: "ad_astra:tier_2_rocket"
-			id: "6B2B7AFEFBBAF74B"
-			rewards: [ ]
-			shape: "octagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.6B2B7AFEFBBAF74B.subtitle}"
-			tasks: [
-				{
-					id: "35DEE56938589200"
-					type: "item"
-					item: "ad_astra:tier_2_rocket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.6B2B7AFEFBBAF74B.title}"
-			x: 22.5d
 			y: 7.5d
 		}
 		{
@@ -1886,13 +1610,13 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 91.75d
+			height: 86.75d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/hv.png"
 			order: -100
 			rotation: 0.0d
-			width: 91.75d
-			x: 14.625d
+			width: 86.75d
+			x: 12.125d
 			y: -2.5d
 		}
 	]

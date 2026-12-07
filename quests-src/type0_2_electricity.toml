@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "gtceu:lv_steam_turbine" }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.2, How Electricity Works, Magnetic Rod and LV Electrolyzer.
 """
@@ -363,7 +363,6 @@ x = 2.5
 y = -5.0
 shape = "octagon"
 size = 1.0
-task = [{ item = "gtceu:sodium_hydroxide_dust" }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -414,7 +413,6 @@ x = 5.0
 y = 5.0
 shape = "octagon"
 size = 1.0
-task = [{ item = "gtceu:lv_chemical_reactor" }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 """
@@ -462,7 +460,6 @@ x = 10.0
 y = -12.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:ethanol", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 

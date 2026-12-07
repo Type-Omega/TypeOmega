@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "gtceu:mv_machine_casing" }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.4, MV Versions, Magnetic Steel Rod and MV Electrolyzer.
 """
@@ -676,7 +676,6 @@ x = 7.5
 y = 5.0
 shape = "octagon"
 size = 1.0
-task = [{ item = "typeomega:alumina_dust" }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 """
@@ -692,7 +691,6 @@ x = 7.5
 y = 7.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:sulfuric_acid", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -727,7 +725,6 @@ x = 2.5
 y = 7.5
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:ethylene", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 

@@ -13,7 +13,7 @@ x = 0.0
 y = 0.0
 shape = "circle"
 size = 2.5
-task = [{ item = "gtceu:kanthal_coil_block" }]
+task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.5, Pyrolyse Oven and Phosphorus-Doped Boule.
 """
@@ -189,7 +189,6 @@ x = 2.5
 y = -5.0
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:polyvinyl_chloride", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
@@ -336,7 +335,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:tempered_glass" }]
 text = """
-Needed for: Ore Processing Plant and Airlock.
+Needed for: Ore Processing Plant.
 """
 
 [[quest]]
@@ -672,7 +671,6 @@ x = 15.0
 y = 10.0
 shape = "octagon"
 size = 1.0
-task = [{ fluid = "gtceu:diesel", amount = 1000 }]
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 
