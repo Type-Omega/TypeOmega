@@ -90,8 +90,53 @@ def load(path):
     return _img[path]
 
 
+FLUIDS = json.loads((Path.home() / "MineProjects/GTIA-arquivo/site-export/site/fluids.json").read_text(encoding="utf-8"))
+_jars = None
+
+
+def jar_tex(ident):
+    """assets/<ns>/textures/<path>.png from the cached mod jars (and Minecraft's own from the site)."""
+    global _jars
+    import zipfile
+    if _jars is None:
+        _jars = {}
+        for jar in (Path.home() / "MineProjects/GTIA-arquivo/mod-cache").glob("*.jar"):
+            try:
+                z = zipfile.ZipFile(jar)
+                for ns in {n.split("/")[1] for n in z.namelist() if n.startswith("assets/") and n.count("/") > 2}:
+                    _jars.setdefault(ns, []).append(z)
+            except zipfile.BadZipFile:
+                pass
+    ns, path = ident.split(":", 1)
+    import io
+    for z in _jars.get(ns, []):
+        n = f"assets/{ns}/textures/{path}.png"
+        if n in z.namelist():
+            return Image.open(io.BytesIO(z.read(n))).convert("RGBA")
+    return load(f"textures/{ns}/{path.split('/', 1)[-1]}.png") or load(f"textures/{ns}/{path}.png")
+
+
+def fluid_still(ident):
+    """The fluid itself as the game draws it in a tank: first frame of its still texture, tinted."""
+    f = FLUIDS.get(ident)
+    if not f:
+        return None
+    im = jar_tex(f["texture"])
+    if im is None:
+        return None
+    im = im.crop((0, 0, im.width, im.width))
+    argb = int(f["tint"], 16)
+    r, g, b = (argb >> 16) & 255, (argb >> 8) & 255, argb & 255
+    im.putdata([(pr * r // 255, pg * g // 255, pb * b // 255, pa) for pr, pg, pb, pa in im.getdata()])
+    return im
+
+
 def icon(ident, fluid):
     ident = ident.lstrip("#")
+    if fluid:
+        f = fluid_still(ident)
+        if f is not None:
+            return f
     ns, path = ident.split(":", 1)
     cands = ([f"img/fluids/{ns}/{path}.png", f"img/icons/{ns}/{path}_bucket.png"] if fluid else
              [f"img/icons/{ns}/{path}.png", f"textures/{ns}/item/{path}.png", f"textures/{ns}/block/{path}.png"])
@@ -298,7 +343,7 @@ def render(spec, recipes, out):
     # EN: Graphviz only places cards and tags (72 dpi, so 1 pt = 1 px); arrows are drawn below, slot to slot.
     # PT: o Graphviz só posiciona cartões e etiquetas (72 dpi, 1 pt = 1 px); as setas são desenhadas abaixo, de slot a slot.
     # ZH: Graphviz 只负责摆放卡片和标签（72 dpi，1 pt = 1 px）；箭头在下面按槽位逐一绘制。
-    dot = ["digraph G {", "graph [rankdir=LR, nodesep=0.6, ranksep=1.4, newrank=true, splines=false];",
+    dot = ["digraph G {", "graph [rankdir=LR, nodesep=0.9, ranksep=2.6, newrank=true, splines=false];",
            'node [shape=box, fixedsize=true, label=""];']
     for gi, (gname, colour, ids) in enumerate(groups):
         dot.append(f'subgraph cluster_{gi} {{ margin=40; label="{gname}"; fontsize=28;')
@@ -384,23 +429,40 @@ def render(spec, recipes, out):
             if p:
                 return (x + p[0], y0_ + p[1]), (x, y0_, w, h)
         return ((x + w, y0_ + h / 2) if end == "src" else (x, y0_ + h / 2)), (x, y0_, w, h)
-    paths, lane = [], {}
+    # EN: every arrow gets its own lane: a vertical run no other arrow uses over the same height, and loops back
+    #     run under the cards on their own row, so lines never lie on top of each other.
+    # PT: cada seta tem o seu corredor: um trecho vertical que nenhuma outra usa na mesma altura, e as voltas passam
+    #     por baixo dos cartões em faixa própria, então nenhuma linha fica por cima de outra.
+    # ZH: 每条箭头有自己的通道：同一高度范围内不与其他箭头共用竖直段；回流线在卡片下方走独立的横向通道，线不会重叠。
+    vert, horiz, paths = [], [], []
+
+    def free_x(x0, ya, yb, step):
+        x = x0
+        lo, hi = min(ya, yb) - 8, max(ya, yb) + 8
+        while any(abs(x - vx) < 12 and not (hi < va or lo > vb) for vx, va, vb in vert):
+            x += step
+        vert.append((x, lo, hi))
+        return x
+
+    def free_y(y0, xa, xb):
+        y = y0
+        lo, hi = min(xa, xb) - 8, max(xa, xb) + 8
+        while any(abs(y - hy) < 12 and not (hi < ha or lo > hb) for hy, ha, hb in horiz):
+            y += 14
+        horiz.append((y, lo, hi))
+        return y
     for a, pa, b, pb, colour, label in edges:
         (x1, y1), ra = anchor(a, pa, "src")
         (x2, y2), rb = anchor(b, pb, "dst")
-        k = lane.get(b, 0)
-        lane[b] = k + 1
-        off = 9 * (k % 5)
-        if x2 > ra[0] + ra[2]:
-            xm = rb[0] - 24 - off
+        if x2 > ra[0] + ra[2] + 40:
+            xm = free_x(rb[0] - 28, y1, y2, -14)
             pts = [(x1, y1), (ra[0] + ra[2] + 6, y1), (xm, y1), (xm, y2), (x2, y2)]
         else:
-            yb = max(ra[1] + ra[3], rb[1] + rb[3]) + 26 + off
-            pts = [(x1, y1), (ra[0] + ra[2] + 18 + off, y1), (ra[0] + ra[2] + 18 + off, yb), (rb[0] - 18 - off, yb),
-                   (rb[0] - 18 - off, y2), (x2, y2)]
+            xo = free_x(ra[0] + ra[2] + 22, y1, max(ra[1] + ra[3], rb[1] + rb[3]) + 30, 14)
+            yb = free_y(max(ra[1] + ra[3], rb[1] + rb[3]) + 30, xo, rb[0] - 22)
+            xi = free_x(rb[0] - 22, yb, y2, -14)
+            pts = [(x1, y1), (ra[0] + ra[2] + 6, y1), (xo, y1), (xo, yb), (xi, yb), (xi, y2), (x2, y2)]
         paths.append((pts, colour, label))
-    for k in ("start",):
-        pass
     for pts, colour, _ in paths:                                # lines under the cards: they come out of the slots
         d.line(pts, fill="#202020", width=8, joint="curve")
         d.line(pts, fill=colour, width=5, joint="curve")
@@ -423,7 +485,7 @@ def render(spec, recipes, out):
         d.polygon([(tipx, tipy), (tipx - 14 * dx - 8 * dy, tipy - 14 * dy - 8 * dx),
                    (tipx - 14 * dx + 8 * dy, tipy - 14 * dy + 8 * dx)], fill=colour, outline="#202020")
         if label:
-            mx, my = (pts[2][0] + pts[3][0]) / 2, (pts[2][1] + pts[3][1]) / 2
+            mx, my = pts[1][0] + 8 + d.textlength(label, font=f_tag) / 2, pts[1][1]
             tw = d.textlength(label, font=f_tag)
             d.rectangle([mx - tw / 2 - 6, my - 11, mx + tw / 2 + 6, my + 11], fill="#ffffff", outline="#2b2b2b")
             d.text((mx - tw / 2, my - 9), label, fill="#111111", font=f_tag)
