@@ -32,8 +32,8 @@ CHAPTERS = [
     # EN: D-504 merged 0.3 into the LV chapter (type0_2_electricity), edited by hand since; do not regenerate 0.2/0.3.
     # PT: a D-504 juntou o 0.3 ao capítulo LV (type0_2_electricity), editado à mão desde então; não regerar 0.2/0.3.
     # ZH: D-504 已将 0.3 并入 LV 章节（type0_2_electricity），此后手工编辑；不要重新生成 0.2/0.3。
-    ("t04", "tipo0_03_04/t04_mv.py", "type0_4_medium_voltage", "0.4 · Medium Voltage", "0.4 · 中压"),
-    ("t05", "tipo0_05_08/t05_hv.py", "type0_5_end_of_mv", "0.5 · End of MV", "0.5 · 中压末期"),
+
+    # D-505: 0.5 merged into the MV chapter (type0_4_medium_voltage); 0.4/0.5 are no longer regenerated.
     ("t06", "tipo0_05_08/t06_rede.py", "type0_6_power_grid", "0.6 · Power Grid", "0.6 · 电网"),
     ("t07", "tipo0_05_08/t07_lua.py", "type0_7_moon", "0.7 · Moon", "0.7 · 月球"),
     ("t08", "tipo0_05_08/t08_fusao.py", "type0_8_fusion", "0.8 · Fusion", "0.8 · 聚变"),

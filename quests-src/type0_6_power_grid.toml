@@ -6,7 +6,7 @@ icon = "gtceu:hv_machine_hull"
 
 [entry]
 title = "High Voltage"
-requires = ["type0_5_end_of_mv:exit"]
+requires = ["type0_4_medium_voltage:exit"]
 subtitle = "Chapter start"
 icon = "gtceu:hv_machine_hull"
 x = 0.0
@@ -429,7 +429,7 @@ Needed for: HV Wireless Dynamo.
 key = "plus_hv"
 title = "Massive Machines in HV"
 role = "hint"
-deps = ["energy_hatch_hv", "type0_5_end_of_mv:processing_plus"]
+deps = ["energy_hatch_hv", "type0_4_medium_voltage:processing_plus"]
 subtitle = "Tip"
 icon = "typeomega:processing_plus"
 x = 20.5
@@ -460,7 +460,7 @@ Needed for: National Dispatch Center.
 key = "baterias_hv"
 title = "HV Batteries"
 role = "side"
-deps = ["entry", "type0_5_end_of_mv:baterias"]
+deps = ["entry", "type0_4_medium_voltage:baterias"]
 subtitle = "Material"
 icon = "gtceu:hv_lithium_battery"
 x = 18.0
@@ -619,7 +619,7 @@ Needed for: Processor Assembly (HV).
 key = "processor_assembly"
 title = "Processor Assembly (HV)"
 role = "side"
-deps = ["indutor", "type0_5_end_of_mv:microprocessador"]
+deps = ["indutor", "type0_4_medium_voltage:microprocessador"]
 subtitle = "Milestone"
 icon = "gtceu:micro_processor_assembly"
 x = 8.0
@@ -699,7 +699,7 @@ Make it; later stages use it.
 key = "torre"
 title = "Distillation Tower"
 role = "side"
-deps = ["workstation", "bomba_hv", "type0_5_end_of_mv:casco_limpo", "turbina_vapor_hv"]
+deps = ["workstation", "bomba_hv", "type0_4_medium_voltage:casco_limpo", "turbina_vapor_hv"]
 subtitle = "Multiblock"
 icon = "gtceu:distillation_tower"
 x = 15.5
@@ -780,7 +780,7 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "freezer"
 title = "Vacuum Freezer"
 role = "side"
-deps = ["workstation", "bomba_hv", "type0_5_end_of_mv:casco_frio", "turbina_vapor_hv"]
+deps = ["workstation", "bomba_hv", "type0_4_medium_voltage:casco_frio", "turbina_vapor_hv"]
 subtitle = "Multiblock"
 icon = "gtceu:vacuum_freezer"
 x = 15.5
@@ -942,7 +942,7 @@ Needed for: Mixing Factory Plus and Large Chemical Reactor.
 key = "mixing_plus"
 title = "Mixing Factory Plus"
 role = "side"
-deps = ["casco_inerte", "type0_5_end_of_mv:casco_limpo", "type0_5_end_of_mv:casco_frio"]
+deps = ["casco_inerte", "type0_4_medium_voltage:casco_limpo", "type0_4_medium_voltage:casco_frio"]
 subtitle = "Multiblock"
 icon = "typeomega:mixing_plus"
 x = 15.5
@@ -1008,7 +1008,7 @@ Needed for: Large Steam Turbine and Titanium Rotor.
 key = "lst"
 title = "Large Steam Turbine"
 role = "side"
-deps = ["suporte_rotor", "rotor_turbina", "type0_5_end_of_mv:caldeira_aco"]
+deps = ["suporte_rotor", "rotor_turbina", "type0_4_medium_voltage:caldeira_aco"]
 subtitle = "Multiblock"
 icon = "gtceu:steam_large_turbine"
 x = 13.0

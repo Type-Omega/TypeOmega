@@ -134,7 +134,7 @@ Made in the Distillery from Wood Vinegar.
 key = "acetona"
 title = "Acetone"
 role = "side"
-deps = ["vinagre", "type0_4_medium_voltage:exit"]
+deps = ["vinagre", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:acetone_bucket"
 x = 40.0
@@ -406,7 +406,7 @@ Made in the Distillery from Water. Needed for: Heavy Water.
 key = "metano"
 title = "Methane"
 role = "side"
-deps = ["hidrogenio", "type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["hidrogenio", "type0_2_electricity:destilaria", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:methane_bucket"
 x = 40.0
@@ -950,7 +950,7 @@ Made in the Chemical Reactor from Oxygen and Tetrafluoroethylene.
 key = "benzeno"
 title = "Benzene"
 role = "side"
-deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:benzene_bucket"
 x = 44.0
@@ -966,7 +966,7 @@ Made in the Distillery from Heavy Fuel. Needed for: Cumene and Styrene.
 key = "propeno"
 title = "Propene"
 role = "side"
-deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:propene_bucket"
 x = 44.0
@@ -1286,7 +1286,7 @@ Made in the Distillery from Light Oil. Needed for: Refinery Gas.
 key = "combustivel_leve"
 title = "Light Fuel"
 role = "side"
-deps = ["combustivel_leve_sulf", "hidrogenio", "type0_4_medium_voltage:exit"]
+deps = ["combustivel_leve_sulf", "hidrogenio", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:light_fuel_bucket"
 x = 40.0
@@ -1302,7 +1302,7 @@ Made in the Desulfurizer from Sulfuric Light Fuel. Needed for: Diesel.
 key = "combustivel_pesado"
 title = "Heavy Fuel"
 role = "side"
-deps = ["combustivel_pesado_sulf", "hidrogenio", "type0_4_medium_voltage:exit"]
+deps = ["combustivel_pesado_sulf", "hidrogenio", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:heavy_fuel_bucket"
 x = 40.0
@@ -1318,7 +1318,7 @@ Made in the Desulfurizer from Sulfuric Heavy Fuel. Needed for: Diesel.
 key = "nafta"
 title = "Naphtha"
 role = "side"
-deps = ["nafta_sulf", "hidrogenio", "type0_4_medium_voltage:exit"]
+deps = ["nafta_sulf", "hidrogenio", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:naphtha_bucket"
 x = 40.0
@@ -1334,7 +1334,7 @@ Made in the Desulfurizer from Sulfuric Naphtha.
 key = "gas_refinaria"
 title = "Refinery Gas"
 role = "side"
-deps = ["gas_sulf", "hidrogenio", "type0_4_medium_voltage:exit"]
+deps = ["gas_sulf", "hidrogenio", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:refinery_gas_bucket"
 x = 42.0
@@ -1366,7 +1366,7 @@ Made in the Mixer from Light Fuel and Heavy Fuel.
 key = "octano"
 title = "Octane"
 role = "side"
-deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:octane_bucket"
 x = 42.0
@@ -1734,7 +1734,7 @@ Made in the Chemical Reactor from Nitric Acid. Needed for: Raw Platinum Powder, 
 key = "platina_bruta"
 title = "Raw Platinum Powder"
 role = "side"
-deps = ["lama_pgm", "agua_regia", "type0_5_end_of_mv:separating_plus"]
+deps = ["lama_pgm", "agua_regia", "type0_4_medium_voltage:separating_plus"]
 subtitle = "0.5"
 icon = "gtceu:platinum_raw_dust"
 x = 50.0
@@ -1750,7 +1750,7 @@ Made in the Centrifuge from Platinum Group Sludge and Aqua Regia. Needed for: Pl
 key = "paladio_bruto"
 title = "Raw Palladium Powder"
 role = "side"
-deps = ["lama_pgm", "agua_regia", "type0_5_end_of_mv:separating_plus"]
+deps = ["lama_pgm", "agua_regia", "type0_4_medium_voltage:separating_plus"]
 subtitle = "0.5"
 icon = "gtceu:palladium_raw_dust"
 x = 50.0
@@ -1782,7 +1782,7 @@ Made in the Electrolyzer from Raw Platinum Powder.
 key = "metais_inertes"
 title = "Inert Metal Mixture"
 role = "side"
-deps = ["lama_pgm", "agua_regia", "type0_5_end_of_mv:separating_plus"]
+deps = ["lama_pgm", "agua_regia", "type0_4_medium_voltage:separating_plus"]
 subtitle = "0.5"
 icon = "gtceu:inert_metal_mixture_dust"
 x = 52.0
@@ -1990,7 +1990,7 @@ Comes from the world: ores, fluid veins or plants.
 key = "tritio"
 title = "Tritium"
 role = "side"
-deps = ["deuterio", "type0_5_end_of_mv:maquinas_minerio"]
+deps = ["deuterio", "type0_4_medium_voltage:maquinas_minerio"]
 subtitle = "0.6"
 icon = "gtceu:tritium_bucket"
 x = 60.0
@@ -2006,7 +2006,7 @@ Made in the Centrifuge from Deuterium.
 key = "helio"
 title = "Helium"
 role = "side"
-deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:exit"]
+deps = ["type0_2_electricity:destilaria", "type0_4_medium_voltage:bobina_kanthal"]
 subtitle = "0.4"
 icon = "gtceu:helium_bucket"
 x = 40.0

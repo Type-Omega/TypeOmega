@@ -3,17 +3,17 @@
 	default_quest_shape: "circle"
 	filename: "type0_4_medium_voltage"
 	group: "390D444A6AEBE3D2"
-	icon: "gtceu:mv_machine_casing"
+	icon: "gtceu:mv_machine_hull"
 	id: "379593972890903B"
 	order_index: 6
 	quest_links: [
 		{
-			id: "7908E712A4427DDC"
-			linked_quest: "130C5B9AD18D33C1"
+			id: "306010C48D1516D7"
+			linked_quest: "3A61F8B357B47A39"
 			shape: "gear"
 			size: 1.5d
-			x: 29.5d
-			y: -5.0d
+			x: 2.0d
+			y: 11.5d
 		}
 	]
 	quests: [
@@ -24,11 +24,11 @@
 			description: [
 				"{typeomega.quest.45F4D3FA62FDF280.desc.0}"
 			]
-			icon: "gtceu:mv_machine_casing"
+			icon: "gtceu:mv_machine_hull"
 			id: "45F4D3FA62FDF280"
 			rewards: [ ]
 			shape: "circle"
-			size: 2.5d
+			size: 2.0d
 			subtitle: "{typeomega.quest.45F4D3FA62FDF280.subtitle}"
 			tasks: [
 				{
@@ -39,7 +39,7 @@
 			]
 			title: "{typeomega.quest.45F4D3FA62FDF280.title}"
 			x: 0.0d
-			y: 0.0d
+			y: -13.5d
 		}
 		{
 			dependencies: [
@@ -66,7 +66,7 @@
 			]
 			title: "{typeomega.quest.3ABE61227DE2448E.title}"
 			x: 7.5d
-			y: 10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -90,8 +90,8 @@
 				}
 			]
 			title: "{typeomega.quest.7228C9E72EA25D5D.title}"
-			x: 0.0d
-			y: -2.75d
+			x: -1.5d
+			y: -13.5d
 		}
 		{
 			dependencies: [
@@ -104,7 +104,7 @@
 			id: "3B5D3B035FA1630C"
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.3B5D3B035FA1630C.subtitle}"
 			tasks: [
 				{
@@ -141,8 +141,8 @@
 				}
 			]
 			title: "{typeomega.quest.3B5D3B035FA1630C.title}"
-			x: 2.5d
-			y: 2.5d
+			x: 1.5d
+			y: -13.5d
 		}
 		{
 			dependencies: [
@@ -169,8 +169,8 @@
 				}
 			]
 			title: "{typeomega.quest.1420F948340E9A7D.title}"
-			x: 2.5d
-			y: -2.5d
+			x: 0.0d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -183,7 +183,7 @@
 			id: "64DBD22A0E2B2663"
 			rewards: [ ]
 			shape: "circle"
-			size: 2.0d
+			size: 1.5d
 			subtitle: "{typeomega.quest.64DBD22A0E2B2663.subtitle}"
 			tasks: [
 				{
@@ -196,8 +196,8 @@
 				}
 			]
 			title: "{typeomega.quest.64DBD22A0E2B2663.title}"
-			x: 5.0d
-			y: 0.0d
+			x: 0.0d
+			y: -9.5d
 		}
 		{
 			dependencies: [
@@ -208,6 +208,7 @@
 			]
 			icon: "gtceu:mv_steam_turbine"
 			id: "39C2C18884075494"
+			hide_dependent_lines: true
 			rewards: [ ]
 			shape: "hexagon"
 			size: 1.0d
@@ -223,8 +224,8 @@
 				}
 			]
 			title: "{typeomega.quest.39C2C18884075494.title}"
-			x: 5.0d
-			y: 2.5d
+			x: 1.5d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -250,8 +251,8 @@
 				}
 			]
 			title: "{typeomega.quest.7D9B88F65AAE8102.title}"
-			x: 7.5d
-			y: -2.5d
+			x: -1.5d
+			y: -9.5d
 		}
 		{
 			dependencies: [
@@ -277,8 +278,8 @@
 				}
 			]
 			title: "{typeomega.quest.7DEA308487795A64.title}"
-			x: 7.5d
-			y: 0.0d
+			x: -1.5d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -304,8 +305,8 @@
 				}
 			]
 			title: "{typeomega.quest.7D975DF31DC0C447.title}"
-			x: 7.5d
-			y: 2.5d
+			x: 1.5d
+			y: -9.5d
 		}
 		{
 			dependencies: [
@@ -331,8 +332,8 @@
 				}
 			]
 			title: "{typeomega.quest.20FB76E2D87F5328.title}"
-			x: 10.0d
-			y: -2.5d
+			x: -3.0d
+			y: -9.5d
 		}
 		{
 			dependencies: [
@@ -345,9 +346,10 @@
 			]
 			icon: "gtceu:mv_assembler"
 			id: "6A00F56C2B42C8CB"
+			hide_dependent_lines: true
 			rewards: [ ]
 			shape: "circle"
-			size: 2.0d
+			size: 1.5d
 			subtitle: "{typeomega.quest.6A00F56C2B42C8CB.subtitle}"
 			tasks: [
 				{
@@ -360,8 +362,8 @@
 				}
 			]
 			title: "{typeomega.quest.6A00F56C2B42C8CB.title}"
-			x: 12.5d
-			y: 0.0d
+			x: -4.5d
+			y: -9.5d
 		}
 		{
 			dependencies: [
@@ -375,7 +377,7 @@
 			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.469BC29D567529A4.subtitle}"
 			tasks: [
 				{
@@ -388,8 +390,8 @@
 				}
 			]
 			title: "{typeomega.quest.469BC29D567529A4.title}"
-			x: 2.5d
-			y: -5.0d
+			x: -3.0d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -415,7 +417,7 @@
 				}
 			]
 			title: "{typeomega.quest.127CB69452E4E28A.title}"
-			x: 5.0d
+			x: -3.0d
 			y: -5.0d
 		}
 		{
@@ -430,7 +432,7 @@
 			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.3F959B7ECA7E2421.subtitle}"
 			tasks: [
 				{
@@ -443,8 +445,8 @@
 				}
 			]
 			title: "{typeomega.quest.3F959B7ECA7E2421.title}"
-			x: 5.0d
-			y: -7.5d
+			x: -1.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -470,8 +472,8 @@
 				}
 			]
 			title: "{typeomega.quest.2E5D9BFC4DC29ADA.title}"
-			x: 5.0d
-			y: -10.0d
+			x: 0.0d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -499,8 +501,8 @@
 				}
 			]
 			title: "{typeomega.quest.34B9330FFAE12CD3.title}"
-			x: 7.5d
-			y: -7.5d
+			x: -1.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -526,8 +528,8 @@
 				}
 			]
 			title: "{typeomega.quest.7245CCE887F37092.title}"
-			x: 10.0d
-			y: -7.5d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -541,7 +543,7 @@
 			id: "169684FF01E2A239"
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.169684FF01E2A239.subtitle}"
 			tasks: [
 				{
@@ -554,8 +556,8 @@
 				}
 			]
 			title: "{typeomega.quest.169684FF01E2A239.title}"
-			x: 12.5d
-			y: -7.5d
+			x: 1.5d
+			y: -5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -582,8 +584,8 @@
 				}
 			]
 			title: "{typeomega.quest.2D26F88E46690ECF.title}"
-			x: 7.5d
-			y: -5.0d
+			x: 3.0d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -598,7 +600,7 @@
 			id: "6FEB24A84042C923"
 			rewards: [ ]
 			shape: "circle"
-			size: 2.0d
+			size: 1.25d
 			subtitle: "{typeomega.quest.6FEB24A84042C923.subtitle}"
 			tasks: [
 				{
@@ -611,8 +613,8 @@
 				}
 			]
 			title: "{typeomega.quest.6FEB24A84042C923.title}"
-			x: 10.0d
-			y: -5.0d
+			x: 4.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -626,7 +628,7 @@
 			id: "5A20826BE9E61C15"
 			rewards: [ ]
 			shape: "circle"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.5A20826BE9E61C15.subtitle}"
 			tasks: [
 				{
@@ -639,7 +641,7 @@
 				}
 			]
 			title: "{typeomega.quest.5A20826BE9E61C15.title}"
-			x: 15.0d
+			x: 3.0d
 			y: -5.0d
 		}
 		{
@@ -668,8 +670,8 @@
 				}
 			]
 			title: "{typeomega.quest.42BC6D69962ABE40.title}"
-			x: 10.0d
-			y: -10.0d
+			x: 6.0d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -696,8 +698,8 @@
 				}
 			]
 			title: "{typeomega.quest.3CD03DE49E30FB04.title}"
-			x: 12.5d
-			y: -10.0d
+			x: 7.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -712,7 +714,7 @@
 			id: "3AD17F0597462DA0"
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.3AD17F0597462DA0.subtitle}"
 			tasks: [
 				{
@@ -725,8 +727,8 @@
 				}
 			]
 			title: "{typeomega.quest.3AD17F0597462DA0.title}"
-			x: 15.0d
-			y: -10.0d
+			x: 6.0d
+			y: -5.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -754,8 +756,8 @@
 				}
 			]
 			title: "{typeomega.quest.06295F0F5ED68026.title}"
-			x: 17.5d
-			y: -12.5d
+			x: 7.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -782,8 +784,8 @@
 				}
 			]
 			title: "{typeomega.quest.2DA79EE19B2BEEB0.title}"
-			x: 17.5d
-			y: -7.5d
+			x: 7.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -819,8 +821,8 @@
 				}
 			]
 			title: "{typeomega.quest.2328F228A7BDDBF3.title}"
-			x: 17.5d
-			y: -10.0d
+			x: 4.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -856,8 +858,8 @@
 				}
 			]
 			title: "{typeomega.quest.5BCE2F7940101209.title}"
-			x: 17.5d
-			y: -5.0d
+			x: 6.0d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -884,8 +886,8 @@
 				}
 			]
 			title: "{typeomega.quest.12B3065FD6A513E9.title}"
-			x: 20.0d
-			y: -10.0d
+			x: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -898,7 +900,7 @@
 			id: "023E8B6341875EE0"
 			rewards: [ ]
 			shape: "circle"
-			size: 2.0d
+			size: 1.25d
 			subtitle: "{typeomega.quest.023E8B6341875EE0.subtitle}"
 			tasks: [
 				{
@@ -911,8 +913,8 @@
 				}
 			]
 			title: "{typeomega.quest.023E8B6341875EE0.title}"
-			x: 22.5d
-			y: -7.5d
+			x: 1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -938,8 +940,8 @@
 				}
 			]
 			title: "{typeomega.quest.3A00FC9C8FF31646.title}"
-			x: 17.5d
-			y: 0.0d
+			x: -4.5d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -953,7 +955,7 @@
 			id: "1BC5E406FFE40EE3"
 			rewards: [ ]
 			shape: "circle"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.1BC5E406FFE40EE3.subtitle}"
 			tasks: [
 				{
@@ -966,8 +968,9 @@
 				}
 			]
 			title: "{typeomega.quest.1BC5E406FFE40EE3.title}"
-			x: 20.0d
-			y: -2.5d
+			x: 6.0d
+			y: -2.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -980,7 +983,7 @@
 			id: "4607640F82F07C94"
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.4607640F82F07C94.subtitle}"
 			tasks: [
 				{
@@ -993,8 +996,8 @@
 				}
 			]
 			title: "{typeomega.quest.4607640F82F07C94.title}"
-			x: 20.0d
-			y: -5.0d
+			x: 7.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -1022,8 +1025,8 @@
 				}
 			]
 			title: "{typeomega.quest.7C448A90AD7365F6.title}"
-			x: 22.5d
-			y: 0.0d
+			x: -1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -1050,8 +1053,9 @@
 				}
 			]
 			title: "{typeomega.quest.37637AB3EFA15F17.title}"
-			x: 22.5d
-			y: -2.5d
+			x: -1.5d
+			y: -2.0d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1078,8 +1082,40 @@
 				}
 			]
 			title: "{typeomega.quest.2B4BC5E6AEDC1E44.title}"
-			x: 25.0d
-			y: -2.5d
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2B4BC5E6AEDC1E44"
+				"023E8B6341875EE0"
+				"3ABE61227DE2448E"
+			]
+			description: [
+				"{typeomega.quest.5A73DE2D59087980.desc.0}"
+				""
+				"{typeomega.quest.5A73DE2D59087980.desc.2}"
+			]
+			icon: "gtceu:kanthal_coil_block"
+			id: "5A73DE2D59087980"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{typeomega.quest.5A73DE2D59087980.subtitle}"
+			tasks: [
+				{
+					id: "0F615918139DD15F"
+					type: "item"
+					item: "gtceu:kanthal_coil_block"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5A73DE2D59087980.title}"
+			x: 0.0d
+			y: -0.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1107,8 +1143,8 @@
 				}
 			]
 			title: "{typeomega.quest.262094AD2EA75BC3.title}"
-			x: 20.0d
-			y: 2.5d
+			x: -4.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -1122,7 +1158,7 @@
 			id: "6325F31622384BBB"
 			rewards: [ ]
 			shape: "circle"
-			size: 2.0d
+			size: 1.25d
 			subtitle: "{typeomega.quest.6325F31622384BBB.subtitle}"
 			tasks: [
 				{
@@ -1135,8 +1171,8 @@
 				}
 			]
 			title: "{typeomega.quest.6325F31622384BBB.title}"
-			x: 22.5d
-			y: 2.5d
+			x: -4.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -1149,7 +1185,7 @@
 			id: "78A463FA8CC55202"
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.78A463FA8CC55202.subtitle}"
 			tasks: [
 				{
@@ -1162,8 +1198,8 @@
 				}
 			]
 			title: "{typeomega.quest.78A463FA8CC55202.title}"
-			x: 5.0d
-			y: 5.0d
+			x: 1.5d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -1186,8 +1222,8 @@
 				}
 			]
 			title: "{typeomega.quest.30098E649D399ED8.title}"
-			x: 7.5d
-			y: 5.0d
+			x: 3.0d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -1213,8 +1249,8 @@
 				}
 			]
 			title: "{typeomega.quest.78DC450A4F4965D1.title}"
-			x: 7.5d
-			y: 7.5d
+			x: 4.5d
+			y: -8.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -1231,7 +1267,7 @@
 			hide_dependent_lines: true
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.44BF512674D26C3B.subtitle}"
 			tasks: [
 				{
@@ -1244,8 +1280,8 @@
 				}
 			]
 			title: "{typeomega.quest.44BF512674D26C3B.title}"
-			x: 10.0d
-			y: 5.0d
+			x: 3.0d
+			y: -9.5d
 		}
 		{
 			dependencies: [
@@ -1271,8 +1307,8 @@
 				}
 			]
 			title: "{typeomega.quest.4A6458825C9F79C9.title}"
-			x: 2.5d
-			y: 7.5d
+			x: 4.5d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -1300,8 +1336,8 @@
 				}
 			]
 			title: "{typeomega.quest.67BECA99A2CC9560.title}"
-			x: 5.0d
-			y: 7.5d
+			x: 6.0d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -1315,7 +1351,7 @@
 			id: "47117E6DD52EBE9B"
 			rewards: [ ]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.0d
 			subtitle: "{typeomega.quest.47117E6DD52EBE9B.subtitle}"
 			tasks: [
 				{
@@ -1328,9 +1364,8 @@
 				}
 			]
 			title: "{typeomega.quest.47117E6DD52EBE9B.title}"
-			x: 5.0d
-			y: 10.0d
-			hide_dependency_lines: true
+			x: 4.5d
+			y: -13.0d
 		}
 		{
 			dependencies: [
@@ -1358,8 +1393,8 @@
 				}
 			]
 			title: "{typeomega.quest.34A4A33D59E96717.title}"
-			x: 15.0d
-			y: 2.5d
+			x: 3.0d
+			y: -2.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -1372,6 +1407,7 @@
 			]
 			icon: "ae2:formation_core"
 			id: "708F82B4F42304F7"
+			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1395,8 +1431,8 @@
 				}
 			]
 			title: "{typeomega.quest.708F82B4F42304F7.title}"
-			x: 15.0d
-			y: 5.0d
+			x: 10.5d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -1438,8 +1474,8 @@
 				}
 			]
 			title: "{typeomega.quest.4CBE6DED66412220.title}"
-			x: 17.5d
-			y: 2.5d
+			x: 12.0d
+			y: -11.5d
 		}
 		{
 			dependencies: [
@@ -1473,8 +1509,8 @@
 				}
 			]
 			title: "{typeomega.quest.2A0FB973FCCBD771.title}"
-			x: 17.5d
-			y: 5.0d
+			x: 10.5d
+			y: -10.0d
 		}
 		{
 			dependencies: [
@@ -1502,8 +1538,8 @@
 				}
 			]
 			title: "{typeomega.quest.30B447E7844C3AE7.title}"
-			x: 15.0d
-			y: 7.5d
+			x: 10.5d
+			y: -8.5d
 		}
 		{
 			dependencies: [
@@ -1531,8 +1567,8 @@
 				}
 			]
 			title: "{typeomega.quest.21D562672AA2B301.title}"
-			x: 17.5d
-			y: 7.5d
+			x: 12.0d
+			y: -8.5d
 		}
 		{
 			dependencies: [
@@ -1567,9 +1603,8 @@
 				}
 			]
 			title: "{typeomega.quest.6FE331769B814711.title}"
-			x: 17.5d
-			y: 10.0d
-			hide_dependency_lines: true
+			x: 12.0d
+			y: -10.0d
 		}
 		{
 			dependencies: [
@@ -1597,8 +1632,8 @@
 				}
 			]
 			title: "{typeomega.quest.1D2C9335115ACD99.title}"
-			x: 15.0d
-			y: 10.0d
+			x: 10.5d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -1624,39 +1659,1308 @@
 				}
 			]
 			title: "{typeomega.quest.45745D95FE878AC3.title}"
-			x: 20.0d
+			x: 13.5d
+			y: -10.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"5A73DE2D59087980"
+			]
+			description: [
+				"{typeomega.quest.1DCDA2D3DE0706C6.desc.0}"
+			]
+			icon: "gtceu:kanthal_coil_block"
+			id: "1DCDA2D3DE0706C6"
+			rewards: [ ]
+			shape: "circle"
+			size: 2.0d
+			subtitle: "{typeomega.quest.1DCDA2D3DE0706C6.subtitle}"
+			tasks: [
+				{
+					id: "316D6CE408897A72"
+					type: "checkmark"
+					title: "{typeomega.quest.1DCDA2D3DE0706C6.task.316D6CE408897A72}"
+				}
+			]
+			title: "{typeomega.quest.1DCDA2D3DE0706C6.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.0567D2726B8A1BC3.desc.0}"
+			]
+			icon: "gtceu:lv_canner"
+			id: "0567D2726B8A1BC3"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0567D2726B8A1BC3.subtitle}"
+			tasks: [
+				{
+					id: "7CB68D20E64EBDD1"
+					type: "item"
+					item: "gtceu:lv_canner"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0567D2726B8A1BC3.title}"
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.1323EE0A85E8B995.desc.0}"
+			]
+			icon: "typeomega:kardashev_meter"
+			id: "1323EE0A85E8B995"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1323EE0A85E8B995.subtitle}"
+			tasks: [
+				{
+					id: "2D5394BFD34C9A4F"
+					type: "checkmark"
+					title: "{typeomega.quest.1323EE0A85E8B995.task.2D5394BFD34C9A4F}"
+				}
+			]
+			title: "{typeomega.quest.1323EE0A85E8B995.title}"
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.019DFA07B43A5E3F.desc.0}"
+			]
+			icon: "gtceu:emerald_lens"
+			id: "019DFA07B43A5E3F"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.019DFA07B43A5E3F.subtitle}"
+			tasks: [
+				{
+					id: "30F797491B7CDE19"
+					type: "item"
+					item: "gtceu:emerald_lens"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.019DFA07B43A5E3F.title}"
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"019DFA07B43A5E3F"
+			]
+			description: [
+				"{typeomega.quest.188D2D49CFD55185.desc.0}"
+			]
+			icon: "gtceu:ram_wafer"
+			id: "188D2D49CFD55185"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.188D2D49CFD55185.subtitle}"
+			tasks: [
+				{
+					id: "63AE7DF6790DF2AE"
+					type: "item"
+					item: "gtceu:ram_wafer"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "458B5F560BBF4177"
+					type: "item"
+					item: "gtceu:ram_chip"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.188D2D49CFD55185.title}"
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.5F1ACDF2C3E8965E.desc.0}"
+			]
+			icon: "gtceu:diamond_lens"
+			id: "5F1ACDF2C3E8965E"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5F1ACDF2C3E8965E.subtitle}"
+			tasks: [
+				{
+					id: "3CD013C123531642"
+					type: "item"
+					item: "gtceu:diamond_lens"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5F1ACDF2C3E8965E.title}"
+			x: -3.0d
+			y: 5.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"5F1ACDF2C3E8965E"
+			]
+			description: [
+				"{typeomega.quest.3E8B442F79AA2B5E.desc.0}"
+			]
+			icon: "gtceu:cpu_wafer"
+			id: "3E8B442F79AA2B5E"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3E8B442F79AA2B5E.subtitle}"
+			tasks: [
+				{
+					id: "49CEF53D52ABCE23"
+					type: "item"
+					item: "gtceu:cpu_wafer"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "689C9A9EA695EE23"
+					type: "item"
+					item: "gtceu:cpu_chip"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3E8B442F79AA2B5E.title}"
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.6069D0A2AE8D3F3A.desc.0}"
+			]
+			icon: "gtceu:electrum_ingot"
+			id: "6069D0A2AE8D3F3A"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6069D0A2AE8D3F3A.subtitle}"
+			tasks: [
+				{
+					id: "02FC38157082FAB3"
+					type: "item"
+					item: "gtceu:electrum_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "5944AB34CCF8777F"
+					type: "item"
+					item: "gtceu:fine_electrum_wire"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6069D0A2AE8D3F3A.title}"
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"188D2D49CFD55185"
+				"6069D0A2AE8D3F3A"
+				"34A4A33D59E96717"
+			]
+			description: [
+				"{typeomega.quest.2DFAB12A2B8C7540.desc.0}"
+			]
+			icon: "gtceu:advanced_integrated_circuit"
+			id: "2DFAB12A2B8C7540"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.5d
+			subtitle: "{typeomega.quest.2DFAB12A2B8C7540.subtitle}"
+			tasks: [
+				{
+					id: "6C70291E3C8A1D0C"
+					type: "item"
+					item: "gtceu:advanced_integrated_circuit"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2DFAB12A2B8C7540.title}"
+			x: -1.5d
+			y: 6.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"2DFAB12A2B8C7540"
+			]
+			description: [
+				"{typeomega.quest.3191E7E3E23BA364.desc.0}"
+			]
+			icon: "gtceu:steel_large_boiler"
+			id: "3191E7E3E23BA364"
+			rewards: [ ]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "{typeomega.quest.3191E7E3E23BA364.subtitle}"
+			tasks: [
+				{
+					id: "2E7ED7178F9C45C8"
+					type: "item"
+					item: "gtceu:steel_large_boiler"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3191E7E3E23BA364.title}"
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"2DFAB12A2B8C7540"
+			]
+			description: [
+				"{typeomega.quest.1BA1E8D480D813DF.desc.0}"
+			]
+			icon: "gtceu:mv_circuit_assembler"
+			id: "1BA1E8D480D813DF"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1BA1E8D480D813DF.subtitle}"
+			tasks: [
+				{
+					id: "0404C1F2AC773F59"
+					type: "item"
+					item: "gtceu:mv_circuit_assembler"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1BA1E8D480D813DF.title}"
+			x: -4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.0B7A155389036768.desc.0}"
+				""
+				"{typeomega.quest.0B7A155389036768.desc.2}"
+			]
+			icon: "gtceu:polyvinyl_chloride_bucket"
+			id: "0B7A155389036768"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "octagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0B7A155389036768.subtitle}"
+			tasks: [
+				{
+					id: "2C92FE3C99BB9E77"
+					type: "checkmark"
+					title: "{typeomega.quest.0B7A155389036768.task.2C92FE3C99BB9E77}"
+				}
+			]
+			title: "{typeomega.quest.0B7A155389036768.title}"
+			x: -7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"0B7A155389036768"
+				"78DC450A4F4965D1"
+			]
+			description: [
+				"{typeomega.quest.0BDDD74EC668214B.desc.0}"
+			]
+			icon: "gtceu:plastic_circuit_board"
+			id: "0BDDD74EC668214B"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0BDDD74EC668214B.subtitle}"
+			tasks: [
+				{
+					id: "071298D6E1DF7F8B"
+					type: "item"
+					item: "gtceu:plastic_circuit_board"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0BDDD74EC668214B.title}"
+			x: -7.5d
+			y: 5.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"0BDDD74EC668214B"
+			]
+			description: [
+				"{typeomega.quest.0A8DFD4F36214022.desc.0}"
+			]
+			icon: "gtceu:plastic_printed_circuit_board"
+			id: "0A8DFD4F36214022"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0A8DFD4F36214022.subtitle}"
+			tasks: [
+				{
+					id: "1185B7E98F94D05B"
+					type: "item"
+					item: "gtceu:plastic_printed_circuit_board"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0A8DFD4F36214022.title}"
+			x: -7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.4C77EB5B3CEEB7A1.desc.0}"
+			]
+			icon: "gtceu:capacitor"
+			id: "4C77EB5B3CEEB7A1"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4C77EB5B3CEEB7A1.subtitle}"
+			tasks: [
+				{
+					id: "419F78E72E97ABAA"
+					type: "item"
+					item: "gtceu:capacitor"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4C77EB5B3CEEB7A1.title}"
+			x: -9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"3E8B442F79AA2B5E"
+				"0A8DFD4F36214022"
+				"4C77EB5B3CEEB7A1"
+				"1BA1E8D480D813DF"
+			]
+			description: [
+				"{typeomega.quest.1A81EC8F95327E79.desc.0}"
+			]
+			icon: "gtceu:micro_processor"
+			id: "1A81EC8F95327E79"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.25d
+			subtitle: "{typeomega.quest.1A81EC8F95327E79.subtitle}"
+			tasks: [
+				{
+					id: "1B24304BF0026F9B"
+					type: "item"
+					item: "gtceu:micro_processor"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1A81EC8F95327E79.title}"
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1A81EC8F95327E79"
+				"45745D95FE878AC3"
+			]
+			description: [
+				"{typeomega.quest.000E997C93D45FA9.desc.0}"
+			]
+			icon: "ae2:pattern_provider"
+			id: "000E997C93D45FA9"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.000E997C93D45FA9.subtitle}"
+			tasks: [
+				{
+					id: "2D1FE27E972710FA"
+					type: "checkmark"
+					title: "{typeomega.quest.000E997C93D45FA9.task.2D1FE27E972710FA}"
+				}
+			]
+			title: "{typeomega.quest.000E997C93D45FA9.title}"
+			x: -7.5d
+			y: 8.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"0B7A155389036768"
+			]
+			description: [
+				"{typeomega.quest.4598864F2BCE4295.desc.0}"
+			]
+			icon: "gtceu:mv_super_tank"
+			id: "4598864F2BCE4295"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4598864F2BCE4295.subtitle}"
+			tasks: [
+				{
+					id: "61DF0E8A1923AB6E"
+					type: "item"
+					item: "gtceu:mv_super_tank"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "3B7F6E436ECDEF1B"
+					type: "item"
+					item: "gtceu:mv_super_chest"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4598864F2BCE4295.title}"
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+				"6325F31622384BBB"
+			]
+			description: [
+				"{typeomega.quest.6A1D9541B4E068CD.desc.0}"
+			]
+			icon: "gtceu:clean_machine_casing"
+			id: "6A1D9541B4E068CD"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6A1D9541B4E068CD.subtitle}"
+			tasks: [
+				{
+					id: "188FF2BB048BDBEA"
+					type: "item"
+					item: "gtceu:clean_machine_casing"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6A1D9541B4E068CD.title}"
+			x: 1.5d
+			y: 3.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.7745A64DDB8A8B4C.desc.0}"
+			]
+			icon: "gtceu:frostproof_machine_casing"
+			id: "7745A64DDB8A8B4C"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7745A64DDB8A8B4C.subtitle}"
+			tasks: [
+				{
+					id: "52792938FB8E4467"
+					type: "item"
+					item: "gtceu:frostproof_machine_casing"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7745A64DDB8A8B4C.title}"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.4582E98D9D961E68.desc.0}"
+			]
+			icon: "gtceu:tempered_glass"
+			id: "4582E98D9D961E68"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4582E98D9D961E68.subtitle}"
+			tasks: [
+				{
+					id: "0C74041F2B485112"
+					type: "item"
+					item: "gtceu:tempered_glass"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4582E98D9D961E68.title}"
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.1C483CEDA5DD310A.desc.0}"
+			]
+			icon: "gtceu:mv_macerator"
+			id: "1C483CEDA5DD310A"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1C483CEDA5DD310A.subtitle}"
+			tasks: [
+				{
+					id: "5528C8E76C0408CE"
+					type: "item"
+					item: "gtceu:mv_macerator"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "58A28BB3E904CC3E"
+					type: "item"
+					item: "gtceu:mv_ore_washer"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "38DC8C991E8542ED"
+					type: "item"
+					item: "gtceu:mv_centrifuge"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1C483CEDA5DD310A.title}"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"6A1D9541B4E068CD"
+				"7745A64DDB8A8B4C"
+				"4582E98D9D961E68"
+				"1C483CEDA5DD310A"
+			]
+			description: [
+				"{typeomega.quest.6E817D6EFE182D07.desc.0}"
+			]
+			icon: "typeomega:ore_processing_plant"
+			id: "6E817D6EFE182D07"
+			rewards: [ ]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "{typeomega.quest.6E817D6EFE182D07.subtitle}"
+			tasks: [
+				{
+					id: "2159D454849D6DA5"
+					type: "item"
+					item: "typeomega:ore_processing_plant"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6E817D6EFE182D07.title}"
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6E817D6EFE182D07"
+			]
+			description: [
+				"{typeomega.quest.784040F9A69695A3.desc.0}"
+			]
+			icon: "typeomega:ore_processing_plant"
+			id: "784040F9A69695A3"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.784040F9A69695A3.subtitle}"
+			tasks: [
+				{
+					id: "44A9839BEF05158E"
+					type: "checkmark"
+					title: "{typeomega.quest.784040F9A69695A3.task.44A9839BEF05158E}"
+				}
+			]
+			title: "{typeomega.quest.784040F9A69695A3.title}"
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+				"7E251C5F853A1E44"
+			]
+			description: [
+				"{typeomega.quest.57457CB89AC3083D.desc.0}"
+			]
+			icon: "gtceu:steel_gearbox"
+			id: "57457CB89AC3083D"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.57457CB89AC3083D.subtitle}"
+			tasks: [
+				{
+					id: "0E8CBE85A82B6126"
+					type: "item"
+					item: "gtceu:steel_gearbox"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.57457CB89AC3083D.title}"
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.3A43A3636B7C8842.desc.0}"
+			]
+			icon: "gtceu:blue_steel_ingot"
+			id: "3A43A3636B7C8842"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3A43A3636B7C8842.subtitle}"
+			tasks: [
+				{
+					id: "3919EE55E7E19EBC"
+					type: "item"
+					item: "gtceu:blue_steel_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3A43A3636B7C8842.title}"
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3A43A3636B7C8842"
+			]
+			description: [
+				"{typeomega.quest.126BFB9F6915F3E3.desc.0}"
+			]
+			icon: "gtceu:steel_turbine_casing"
+			id: "126BFB9F6915F3E3"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.126BFB9F6915F3E3.subtitle}"
+			tasks: [
+				{
+					id: "4CB4A85B451F1995"
+					type: "item"
+					item: "gtceu:steel_turbine_casing"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.126BFB9F6915F3E3.title}"
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"57457CB89AC3083D"
+				"6A1D9541B4E068CD"
+				"7745A64DDB8A8B4C"
+			]
+			description: [
+				"{typeomega.quest.7990204876ABB8C3.desc.0}"
+			]
+			icon: "typeomega:processing_plus"
+			id: "7990204876ABB8C3"
+			hide_dependent_lines: true
+			rewards: [ ]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "{typeomega.quest.7990204876ABB8C3.subtitle}"
+			tasks: [
+				{
+					id: "0A895E520A4E17D7"
+					type: "item"
+					item: "typeomega:processing_plus"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7990204876ABB8C3.title}"
+			x: 1.5d
+			y: 6.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6A1D9541B4E068CD"
+				"7745A64DDB8A8B4C"
+			]
+			description: [
+				"{typeomega.quest.582BE751950CFF58.desc.0}"
+			]
+			icon: "typeomega:assembling_plus"
+			id: "582BE751950CFF58"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "{typeomega.quest.582BE751950CFF58.subtitle}"
+			tasks: [
+				{
+					id: "024B7C4E7380A899"
+					type: "item"
+					item: "typeomega:assembling_plus"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.582BE751950CFF58.title}"
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"126BFB9F6915F3E3"
+				"6A1D9541B4E068CD"
+				"7745A64DDB8A8B4C"
+			]
+			description: [
+				"{typeomega.quest.750746977D1E6F09.desc.0}"
+			]
+			icon: "typeomega:separating_plus"
+			id: "750746977D1E6F09"
+			rewards: [ ]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "{typeomega.quest.750746977D1E6F09.subtitle}"
+			tasks: [
+				{
+					id: "224A93376E6D0B41"
+					type: "item"
+					item: "typeomega:separating_plus"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.750746977D1E6F09.title}"
+			x: 4.5d
+			y: 8.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"582BE751950CFF58"
+				"7990204876ABB8C3"
+				"2A0FB973FCCBD771"
+			]
+			description: [
+				"{typeomega.quest.6CD154623E6E4E70.desc.0}"
+			]
+			icon: "ae2:pattern_provider"
+			id: "6CD154623E6E4E70"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6CD154623E6E4E70.subtitle}"
+			tasks: [
+				{
+					id: "69769AFB2F0C35F0"
+					type: "checkmark"
+					title: "{typeomega.quest.6CD154623E6E4E70.task.69769AFB2F0C35F0}"
+				}
+			]
+			title: "{typeomega.quest.6CD154623E6E4E70.title}"
+			x: 3.0d
+			y: 9.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+				"6325F31622384BBB"
+			]
+			description: [
+				"{typeomega.quest.3B5C556ECFD8E839.desc.0}"
+			]
+			icon: "gtceu:hv_machine_casing"
+			id: "3B5C556ECFD8E839"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3B5C556ECFD8E839.subtitle}"
+			tasks: [
+				{
+					id: "5FCF5F00BAE0F405"
+					type: "item"
+					item: "gtceu:hv_machine_casing"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3B5C556ECFD8E839.title}"
+			x: -1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.01403DDCF4EFA63F.desc.0}"
+			]
+			icon: "gtceu:pyrolyse_oven"
+			id: "01403DDCF4EFA63F"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "{typeomega.quest.01403DDCF4EFA63F.subtitle}"
+			tasks: [
+				{
+					id: "154CC4F7521FAF8B"
+					type: "item"
+					item: "gtceu:pyrolyse_oven"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.01403DDCF4EFA63F.title}"
+			x: 9.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"01403DDCF4EFA63F"
+			]
+			description: [
+				"{typeomega.quest.2C84473079B36B01.desc.0}"
+			]
+			icon: "gtceu:wood_gas_bucket"
+			id: "2C84473079B36B01"
+			rewards: [ ]
+			shape: "octagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2C84473079B36B01.subtitle}"
+			tasks: [
+				{
+					id: "45337FFEE7DC0169"
+					type: "item"
+					item: "gtceu:wood_gas_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "7DA5926A0B8FDD8F"
+					type: "item"
+					item: "gtceu:biomass_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2C84473079B36B01.title}"
+			x: 10.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6069D0A2AE8D3F3A"
+			]
+			description: [
+				"{typeomega.quest.0B320B1BDA4476E0.desc.0}"
+			]
+			icon: "gtceu:mv_sensor"
+			id: "0B320B1BDA4476E0"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0B320B1BDA4476E0.subtitle}"
+			tasks: [
+				{
+					id: "4E72C82948BBA9CA"
+					type: "item"
+					item: "gtceu:mv_sensor"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0B320B1BDA4476E0.title}"
+			x: 10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.47F79630B3B3D233.desc.0}"
+			]
+			icon: "gtceu:manganese_phosphide_ingot"
+			id: "47F79630B3B3D233"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.47F79630B3B3D233.subtitle}"
+			tasks: [
+				{
+					id: "489A74AF55198F06"
+					type: "item"
+					item: "gtceu:manganese_phosphide_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.47F79630B3B3D233.title}"
+			x: 9.0d
 			y: 7.5d
 		}
 		{
 			dependencies: [
-				"2B4BC5E6AEDC1E44"
-				"023E8B6341875EE0"
-				"3ABE61227DE2448E"
+				"47F79630B3B3D233"
+			]
+			description: [
+				"{typeomega.quest.23815EAD67387982.desc.0}"
+			]
+			icon: "gtceu:lv_field_generator"
+			id: "23815EAD67387982"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.23815EAD67387982.subtitle}"
+			tasks: [
+				{
+					id: "50FF0D6CE651B643"
+					type: "item"
+					item: "gtceu:lv_field_generator"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.23815EAD67387982.title}"
+			x: 10.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"23815EAD67387982"
+			]
+			description: [
+				"{typeomega.quest.19883A78006F8A0C.desc.0}"
+			]
+			icon: "gtna:component_assembly_casing_lv"
+			id: "19883A78006F8A0C"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.19883A78006F8A0C.subtitle}"
+			tasks: [
+				{
+					id: "511AE801A589FADC"
+					type: "item"
+					item: "gtna:component_assembly_casing_lv"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.19883A78006F8A0C.title}"
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"19883A78006F8A0C"
+				"0B320B1BDA4476E0"
+			]
+			description: [
+				"{typeomega.quest.6BA348FF897161BE.desc.0}"
+			]
+			icon: "gtna:component_assembler"
+			id: "6BA348FF897161BE"
+			rewards: [ ]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "{typeomega.quest.6BA348FF897161BE.subtitle}"
+			tasks: [
+				{
+					id: "126F3E3FE4698CE3"
+					type: "item"
+					item: "gtna:component_assembler"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6BA348FF897161BE.title}"
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"1DCDA2D3DE0706C6"
+			]
+			description: [
+				"{typeomega.quest.7A76B61D73ABA7F5.desc.0}"
+			]
+			icon: "gtceu:mv_fluid_drilling_rig"
+			id: "7A76B61D73ABA7F5"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "{typeomega.quest.7A76B61D73ABA7F5.subtitle}"
+			tasks: [
+				{
+					id: "067CDC900DF59A21"
+					type: "item"
+					item: "gtceu:mv_fluid_drilling_rig"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7A76B61D73ABA7F5.title}"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"7A76B61D73ABA7F5"
+				"70B2E4A7DC6FFB2E"
+			]
+			description: [
+				"{typeomega.quest.5E6BD4BABC627275.desc.0}"
+				""
+				"{typeomega.quest.5E6BD4BABC627275.desc.2}"
+			]
+			icon: "gtceu:diesel_bucket"
+			id: "5E6BD4BABC627275"
+			rewards: [ ]
+			shape: "octagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5E6BD4BABC627275.subtitle}"
+			tasks: [
+				{
+					id: "7B8F6A490285E6FB"
+					type: "checkmark"
+					title: "{typeomega.quest.5E6BD4BABC627275.task.7B8F6A490285E6FB}"
+				}
+			]
+			title: "{typeomega.quest.5E6BD4BABC627275.title}"
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"5E6BD4BABC627275"
+			]
+			description: [
+				"{typeomega.quest.091C0ACF82050389.desc.0}"
+			]
+			icon: "gtceu:mv_combustion"
+			id: "091C0ACF82050389"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.091C0ACF82050389.subtitle}"
+			tasks: [
+				{
+					id: "121D49190491BBC8"
+					type: "item"
+					item: "gtceu:mv_combustion"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.091C0ACF82050389.title}"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"091C0ACF82050389"
+				"58924E6415175FE6"
+				"0567D2726B8A1BC3"
+			]
+			description: [
+				"{typeomega.quest.6539AEE36D81A85E.desc.0}"
+			]
+			icon: "gtceu:mv_sodium_battery"
+			id: "6539AEE36D81A85E"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6539AEE36D81A85E.subtitle}"
+			tasks: [
+				{
+					id: "5C652DA91B5B428E"
+					type: "item"
+					item: "gtceu:mv_sodium_battery"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "6DF8DE32680150B1"
+					type: "item"
+					item: "gtceu:mv_battery_buffer_4x"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6539AEE36D81A85E.title}"
+			x: 12.0d
+			y: 5.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"3B5C556ECFD8E839"
+				"2DFAB12A2B8C7540"
+				"0567D2726B8A1BC3"
 			]
 			description: [
 				"{typeomega.quest.091B7729E163FF24.desc.0}"
 				""
 				"{typeomega.quest.091B7729E163FF24.desc.2}"
 			]
-			icon: "gtceu:kanthal_coil_block"
+			icon: "gtceu:hv_machine_hull"
 			id: "091B7729E163FF24"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "352BB74C7BB3FBFC"
+					item: {
+						Count: 1b
+						id: "trofers:medium_plate"
+						tag: {BlockEntityTag:{Trophy:"typeomega:medium_voltage"}}
+					}
+					type: "item"
+				}
+			]
 			shape: "hexagon"
-			size: 3.0d
+			size: 2.0d
 			subtitle: "{typeomega.quest.091B7729E163FF24.subtitle}"
 			tasks: [
 				{
 					id: "3A9968B28875CD6A"
 					type: "item"
-					item: "gtceu:kanthal_coil_block"
+					item: "gtceu:hv_machine_hull"
 					count: 1L
 					consume_items: false
 					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.091B7729E163FF24.title}"
-			x: 27.5d
-			y: -5.0d
+			x: 0.0d
+			y: 11.5d
 			hide_dependency_lines: true
 		}
 	]
@@ -1668,14 +2972,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 90.25d
+			height: 87.0d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/mv.png"
 			order: -100
 			rotation: 0.0d
-			width: 90.25d
-			x: 13.875d
-			y: -1.1875d
+			width: 87.0d
+			x: 2.25d
+			y: -1.0d
 		}
 	]
 }

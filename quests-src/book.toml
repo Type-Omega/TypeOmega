@@ -79,17 +79,6 @@ kind = "generated"
 beta = true      # reachability and layout findings are notes (D-421)
 group = "type0"
 order = 6
-next = "type0_5_end_of_mv"
-
-[[chapter]]
-file = "type0_5_end_of_mv"
-layout = "fixed"
-background = "#1F4C8C"
-texture = "mv"
-kind = "generated"
-beta = true      # reachability and layout findings are notes (D-421)
-group = "type0"
-order = 7
 next = "type0_6_power_grid"
 
 [[chapter]]

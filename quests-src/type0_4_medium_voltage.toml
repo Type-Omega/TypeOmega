@@ -2,7 +2,7 @@
 
 [chapter]
 title = "0.4 · Medium Voltage"
-icon = "gtceu:mv_machine_casing"
+icon = "gtceu:mv_machine_hull"
 
 [entry]
 title = "Medium Voltage"
@@ -10,9 +10,9 @@ requires = ["type0_2_electricity:exit"]
 subtitle = "Chapter start"
 icon = "gtceu:mv_machine_casing"
 x = 0.0
-y = 0.0
+y = -13.5
 shape = "circle"
-size = 2.5
+size = 2.0
 task = [{ checkmark = "Read and continue" }]
 text = """
 Needed for: Reading 0.4, MV Versions, Magnetic Steel Rod and MV Electrolyzer.
@@ -26,7 +26,7 @@ deps = ["polietileno"]
 subtitle = "Machine"
 icon = "gtceu:lv_fluid_solidifier"
 x = 7.5
-y = 10.0
+y = -11.5
 shape = "hexagon"
 size = 1.0
 task = [{ item = "gtceu:lv_fluid_solidifier" }]
@@ -42,8 +42,8 @@ role = "hint"
 deps = ["entry"]
 subtitle = "Tip"
 icon = "typeomega:kardashev_meter"
-x = 0.0
-y = -2.75
+x = -1.5
+y = -13.5
 shape = "diamond"
 size = 1.0
 text = """
@@ -54,13 +54,13 @@ Check the Kardashev Meter: Medium Voltage moves your reading up.
 key = "versoes_mv"
 title = "MV Versions"
 role = "side"
-deps = ["entry", "turbina_vapor_mv"]
+deps = ["turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_bender"
-x = 2.5
-y = 2.5
+x = 1.5
+y = -13.5
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_bender" }, { item = "gtceu:mv_wiremill" }, { item = "gtceu:mv_extruder" }, { item = "gtceu:mv_lathe" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -73,8 +73,8 @@ role = "side"
 deps = ["entry", "type0_2_electricity:polarizador"]
 subtitle = "Material"
 icon = "gtceu:magnetic_steel_rod"
-x = 2.5
-y = -2.5
+x = 0.0
+y = -11.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:magnetic_steel_rod" }]
@@ -89,10 +89,10 @@ role = "side"
 deps = ["ima_aco"]
 subtitle = "Milestone"
 icon = "gtceu:mv_electric_motor"
-x = 5.0
-y = 0.0
+x = 0.0
+y = -9.5
 shape = "circle"
-size = 2.0
+size = 1.5
 task = [{ item = "gtceu:mv_electric_motor" }]
 text = """
 Needed for: MV Electric Piston, MV Conveyor, MV Electric Pump, MV Mixer, MV Chemical Reactor and MV Gas Turbine.
@@ -105,10 +105,11 @@ role = "side"
 deps = ["motor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_steam_turbine"
-x = 5.0
-y = 2.5
+x = 1.5
+y = -11.5
 shape = "hexagon"
 size = 1.0
+hide_dependents = true
 task = [{ item = "gtceu:mv_steam_turbine" }]
 text = """
 The first [item]MV power[/]. Feed it the steam of your boilers until the MV Transformer and the gas turbine arrive.
@@ -122,8 +123,8 @@ role = "side"
 deps = ["motor_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_electric_piston"
-x = 7.5
-y = -2.5
+x = -1.5
+y = -9.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_electric_piston" }]
@@ -138,8 +139,8 @@ role = "side"
 deps = ["motor_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_conveyor_module"
-x = 7.5
-y = 0.0
+x = -1.5
+y = -8.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_conveyor_module" }]
@@ -154,8 +155,8 @@ role = "side"
 deps = ["motor_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_electric_pump"
-x = 7.5
-y = 2.5
+x = 1.5
+y = -9.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_electric_pump" }]
@@ -170,8 +171,8 @@ role = "side"
 deps = ["pistao_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_robot_arm"
-x = 10.0
-y = -2.5
+x = -3.0
+y = -9.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_robot_arm" }]
@@ -186,10 +187,11 @@ role = "side"
 deps = ["braco_mv", "esteira_mv", "turbina_vapor_mv"]
 subtitle = "Milestone"
 icon = "gtceu:mv_assembler"
-x = 12.5
-y = 0.0
+x = -4.5
+y = -9.5
 shape = "circle"
-size = 2.0
+size = 1.5
+hide_dependents = true
 task = [{ item = "gtceu:mv_assembler" }]
 text = """
 Needed for: MV Voltage Coil, Transistor, Formation and Annihilation Cores, Capacitor and Inductor.
@@ -199,13 +201,13 @@ Needed for: MV Voltage Coil, Transistor, Formation and Annihilation Cores, Capac
 key = "eletrolisador_mv"
 title = "MV Electrolyzer"
 role = "side"
-deps = ["entry", "turbina_vapor_mv"]
+deps = ["turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_electrolyzer"
-x = 2.5
-y = -5.0
+x = -3.0
+y = -6.5
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_electrolyzer" }]
 hide_lines = true
 text = """
@@ -219,7 +221,7 @@ role = "side"
 deps = ["eletrolisador_mv"]
 subtitle = "Material"
 icon = "gtceu:chromium_dust"
-x = 5.0
+x = -3.0
 y = -5.0
 shape = "circle"
 size = 1.0
@@ -232,13 +234,13 @@ Needed for: Vanadium Steel, Kanthal Dust and Stainless Steel Dust.
 key = "misturador_mv"
 title = "MV Mixer"
 role = "side"
-deps = ["motor_mv", "turbina_vapor_mv"]
+deps = ["turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_mixer"
-x = 5.0
-y = -7.5
+x = -1.5
+y = -6.5
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_mixer" }]
 hide_lines = true
 text = """
@@ -252,8 +254,8 @@ role = "side"
 deps = ["type0_2_electricity:termica"]
 subtitle = "Material"
 icon = "gtceu:vanadium_dust"
-x = 5.0
-y = -10.0
+x = 0.0
+y = -6.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:vanadium_dust" }]
@@ -268,8 +270,8 @@ role = "side"
 deps = ["misturador_mv", "cromo", "vanadio"]
 subtitle = "Material"
 icon = "gtceu:vanadium_steel_ingot"
-x = 7.5
-y = -7.5
+x = -1.5
+y = -5.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:vanadium_steel_ingot" }]
@@ -284,8 +286,8 @@ role = "side"
 deps = ["aco_vanadio"]
 subtitle = "Material"
 icon = "gtceu:vanadium_steel_buzz_saw_blade"
-x = 10.0
-y = -7.5
+x = 0.0
+y = -5.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:vanadium_steel_buzz_saw_blade" }]
@@ -297,13 +299,13 @@ Needed for: MV Cutter.
 key = "cortadora_mv"
 title = "MV Cutter"
 role = "side"
-deps = ["lamina_v", "esteira_mv", "turbina_vapor_mv"]
+deps = ["lamina_v", "esteira_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_cutter"
-x = 12.5
-y = -7.5
+x = 1.5
+y = -5.0
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_cutter" }]
 text = """
 Needed for: Silicon Wafer.
@@ -316,8 +318,8 @@ role = "side"
 deps = ["type0_2_electricity:eletrolisador"]
 subtitle = "Material"
 icon = "gtceu:silicon_dust"
-x = 7.5
-y = -5.0
+x = 3.0
+y = -6.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:silicon_dust" }]
@@ -332,10 +334,10 @@ role = "side"
 deps = ["silicio", "type0_2_electricity:arseneto", "type0_2_electricity:ebf"]
 subtitle = "Milestone"
 icon = "gtceu:silicon_boule"
-x = 10.0
-y = -5.0
+x = 4.5
+y = -6.5
 shape = "circle"
-size = 2.0
+size = 1.25
 task = [{ item = "gtceu:silicon_boule" }]
 text = """
 Needed for: Silicon Wafer.
@@ -348,10 +350,10 @@ role = "side"
 deps = ["boule", "cortadora_mv"]
 subtitle = "Material"
 icon = "gtceu:silicon_wafer"
-x = 15.0
+x = 3.0
 y = -5.0
 shape = "circle"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:silicon_wafer" }]
 text = """
 Needed for: ILC Chip, ULPIC Chip, RAM Chip and CPU Chip.
@@ -364,8 +366,8 @@ role = "side"
 deps = ["type0_2_electricity:versoes"]
 subtitle = "Material"
 icon = "gtceu:flawless_emerald_gem"
-x = 10.0
-y = -10.0
+x = 6.0
+y = -6.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:flawless_emerald_gem" }]
@@ -382,8 +384,8 @@ role = "side"
 deps = ["esmeralda", "type0_2_electricity:circuito_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_emitter"
-x = 12.5
-y = -10.0
+x = 7.5
+y = -6.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_emitter" }]
@@ -398,10 +400,10 @@ role = "side"
 deps = ["emissor_mv", "pistao_mv", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_laser_engraver"
-x = 15.0
-y = -10.0
+x = 6.0
+y = -5.0
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_laser_engraver" }]
 text = """
 Needed for: ILC Chip, ULPIC Chip, RAM Chip and CPU Chip.
@@ -414,8 +416,8 @@ role = "side"
 deps = ["type0_2_electricity:formas", "type0_2_electricity:peneira"]
 subtitle = "Material"
 icon = "gtceu:ruby_lens"
-x = 17.5
-y = -12.5
+x = 7.5
+y = -5.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:ruby_lens" }]
@@ -430,8 +432,8 @@ role = "side"
 deps = ["type0_2_electricity:formas", "type0_2_electricity:peneira"]
 subtitle = "Material"
 icon = "gtceu:sapphire_lens"
-x = 17.5
-y = -7.5
+x = 7.5
+y = -3.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:sapphire_lens" }]
@@ -443,11 +445,11 @@ Needed for: ULPIC Chip.
 key = "ilc"
 title = "ILC Chip"
 role = "side"
-deps = ["laser_mv", "wafer", "lente_rubi", "cortadora_mv"]
+deps = ["laser_mv", "wafer", "lente_rubi"]
 subtitle = "Material"
 icon = "gtceu:ilc_wafer"
-x = 17.5
-y = -10.0
+x = 4.5
+y = -3.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:ilc_wafer" }, { item = "gtceu:ilc_chip" }]
@@ -459,11 +461,11 @@ Needed for: Basic Integrated Circuit.
 key = "ulpic"
 title = "ULPIC Chip"
 role = "side"
-deps = ["wafer", "lente_safira", "laser_mv", "cortadora_mv"]
+deps = ["wafer", "lente_safira", "laser_mv"]
 subtitle = "Material"
 icon = "gtceu:ulpic_wafer"
-x = 17.5
-y = -5.0
+x = 6.0
+y = -3.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:ulpic_wafer" }, { item = "gtceu:ulpic_chip" }]
@@ -478,8 +480,8 @@ role = "side"
 deps = ["ilc", "type0_2_electricity:montadora_circ"]
 subtitle = "Material"
 icon = "gtceu:basic_integrated_circuit"
-x = 20.0
-y = -10.0
+x = 3.0
+y = -3.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:basic_integrated_circuit" }]
@@ -494,10 +496,10 @@ role = "side"
 deps = ["integrado_basico"]
 subtitle = "Milestone"
 icon = "gtceu:good_integrated_circuit"
-x = 22.5
-y = -7.5
+x = 1.5
+y = -3.5
 shape = "circle"
-size = 2.0
+size = 1.25
 task = [{ item = "gtceu:good_integrated_circuit" }]
 text = """
 Needed for: Kanthal Coil and Advanced Integrated Circuit (HV).
@@ -510,8 +512,8 @@ role = "side"
 deps = ["montadora_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_voltage_coil"
-x = 17.5
-y = 0.0
+x = -4.5
+y = -11.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_voltage_coil" }]
@@ -526,10 +528,10 @@ role = "side"
 deps = ["ulpic", "bobina_tensao_mv"]
 subtitle = "Material"
 icon = "gtceu:mv_energy_input_hatch"
-x = 20.0
-y = -2.5
+x = 6.0
+y = -2.0
 shape = "circle"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_energy_input_hatch" }]
 text = """
 Needed for: Hot Kanthal, Stainless Steel, Blue Steel and Red Steel.
@@ -542,10 +544,10 @@ role = "side"
 deps = ["ulpic"]
 subtitle = "Machine"
 icon = "gtceu:mv_transformer_1a"
-x = 20.0
-y = -5.0
+x = 7.5
+y = -2.0
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_transformer_1a" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -558,8 +560,8 @@ role = "side"
 deps = ["misturador_mv", "cromo"]
 subtitle = "Material"
 icon = "gtceu:kanthal_dust"
-x = 22.5
-y = 0.0
+x = -1.5
+y = -3.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:kanthal_dust" }]
@@ -575,8 +577,8 @@ role = "side"
 deps = ["hatch_mv", "kanthal_po"]
 subtitle = "Material"
 icon = "gtceu:hot_kanthal_ingot"
-x = 22.5
-y = -2.5
+x = -1.5
+y = -2.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hot_kanthal_ingot" }]
@@ -591,8 +593,8 @@ role = "side"
 deps = ["kanthal_quente", "banho_mv"]
 subtitle = "Material"
 icon = "gtceu:kanthal_ingot"
-x = 25.0
-y = -2.5
+x = 0.0
+y = -2.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:kanthal_ingot" }]
@@ -600,15 +602,17 @@ text = """
 Needed for: Kanthal Coil.
 """
 
-[exit]
+[[quest]]
+key = "bobina_kanthal"
 title = "Kanthal Coil"
+role = "side"
 deps = ["kanthal", "integrado_bom", "solidificador"]
-subtitle = "Chapter exit"
+subtitle = "Milestone"
 icon = "gtceu:kanthal_coil_block"
-x = 27.5
-y = -5.0
+x = 0.0
+y = -0.5
 shape = "hexagon"
-size = 3.0
+size = 1.5
 task = [{ item = "gtceu:kanthal_coil_block" }]
 text = """
 Finishes this chapter and opens 0.5 · End of MV.
@@ -623,8 +627,8 @@ role = "side"
 deps = ["misturador_mv", "cromo"]
 subtitle = "Material"
 icon = "gtceu:stainless_steel_dust"
-x = 20.0
-y = 2.5
+x = -4.5
+y = -5.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:stainless_steel_dust" }]
@@ -640,10 +644,10 @@ role = "side"
 deps = ["po_inox", "hatch_mv"]
 subtitle = "Milestone"
 icon = "gtceu:stainless_steel_ingot"
-x = 22.5
-y = 2.5
+x = -4.5
+y = -3.5
 shape = "circle"
-size = 2.0
+size = 1.25
 task = [{ item = "gtceu:stainless_steel_ingot" }]
 text = """
 Needed for: Clean Stainless Steel Casing and HV Stainless Steel Casing.
@@ -653,13 +657,13 @@ Needed for: Clean Stainless Steel Casing and HV Stainless Steel Casing.
 key = "reator_mv"
 title = "MV Chemical Reactor"
 role = "side"
-deps = ["motor_mv", "turbina_vapor_mv"]
+deps = ["turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_chemical_reactor"
-x = 5.0
-y = 5.0
+x = 1.5
+y = -8.0
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_chemical_reactor" }]
 text = """
 Needed for: Chemistry · Bayer at 120 EU/t and Chemistry · Sulfuric Acid (Contact).
@@ -672,8 +676,8 @@ role = "side"
 deps = ["reator_mv"]
 subtitle = "Bridge"
 icon = "typeomega:alumina_dust"
-x = 7.5
-y = 5.0
+x = 3.0
+y = -8.0
 shape = "octagon"
 size = 1.0
 text = """
@@ -687,8 +691,8 @@ role = "side"
 deps = ["reator_mv", "vanadio"]
 subtitle = "Bridge"
 icon = "gtceu:sulfuric_acid_bucket"
-x = 7.5
-y = 7.5
+x = 4.5
+y = -8.0
 shape = "octagon"
 size = 1.0
 text = """
@@ -704,10 +708,10 @@ role = "side"
 deps = ["bomba_mv", "esteira_mv", "turbina_vapor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_chemical_bath"
-x = 10.0
-y = 5.0
+x = 3.0
+y = -9.5
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_chemical_bath" }]
 hide_dependents = true
 text = """
@@ -721,8 +725,8 @@ role = "side"
 deps = ["type0_2_electricity:ponte_etanol", "type0_2_electricity:reator"]
 subtitle = "Bridge"
 icon = "gtceu:ethylene_bucket"
-x = 2.5
-y = 7.5
+x = 4.5
+y = -11.5
 shape = "octagon"
 size = 1.0
 text = """
@@ -738,8 +742,8 @@ role = "side"
 deps = ["ponte_etileno", "type0_2_electricity:oxigenio"]
 subtitle = "Material"
 icon = "gtceu:polyethylene_bucket"
-x = 5.0
-y = 7.5
+x = 6.0
+y = -11.5
 shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:polyethylene", amount = 1000 }]
@@ -755,10 +759,10 @@ role = "side"
 deps = ["ponte_etileno", "motor_mv"]
 subtitle = "Machine"
 icon = "gtceu:mv_gas_turbine"
-x = 5.0
-y = 10.0
+x = 4.5
+y = -13.0
 shape = "hexagon"
-size = 1.25
+size = 1.0
 task = [{ item = "gtceu:mv_gas_turbine" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -771,8 +775,8 @@ role = "side"
 deps = ["montadora_mv", "polietileno", "silicio"]
 subtitle = "Material"
 icon = "gtceu:transistor"
-x = 15.0
-y = 2.5
+x = 3.0
+y = -2.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:transistor" }]
@@ -787,10 +791,11 @@ role = "side"
 deps = ["montadora_mv", "type0_2_electricity:processador"]
 subtitle = "Material"
 icon = "ae2:formation_core"
-x = 15.0
-y = 5.0
+x = 10.5
+y = -11.5
 shape = "circle"
 size = 1.0
+hide_lines = true
 task = [{ item = "ae2:formation_core" }, { item = "ae2:annihilation_core" }]
 text = """
 Needed for: ME Interface and Buses and Pattern Provider and Molecular Assembler.
@@ -800,11 +805,11 @@ Needed for: ME Interface and Buses and Pattern Provider and Molecular Assembler.
 key = "interface"
 title = "ME Interface and Buses"
 role = "side"
-deps = ["nucleos", "montadora_mv"]
+deps = ["nucleos"]
 subtitle = "Material"
 icon = "ae2:interface"
-x = 17.5
-y = 2.5
+x = 12.0
+y = -11.5
 shape = "circle"
 size = 1.0
 task = [{ item = "ae2:interface" }, { item = "ae2:import_bus" }, { item = "ae2:export_bus" }]
@@ -816,11 +821,11 @@ Make it; later stages use it.
 key = "provedor"
 title = "Pattern Provider and Molecular Assembler"
 role = "side"
-deps = ["nucleos", "montadora_mv"]
+deps = ["nucleos"]
 subtitle = "Material"
 icon = "ae2:pattern_provider"
-x = 17.5
-y = 5.0
+x = 10.5
+y = -10.0
 shape = "circle"
 size = 1.0
 task = [{ item = "ae2:pattern_provider" }, { item = "ae2:molecular_assembler" }]
@@ -835,8 +840,8 @@ role = "side"
 deps = ["type0_2_electricity:prensas", "type0_2_electricity:montadora_circ", "type0_2_electricity:laser"]
 subtitle = "Material"
 icon = "ae2:calculation_processor"
-x = 15.0
-y = 7.5
+x = 10.5
+y = -8.5
 shape = "circle"
 size = 1.0
 task = [{ item = "ae2:calculation_processor" }]
@@ -851,8 +856,8 @@ role = "side"
 deps = ["processador_calc", "type0_2_electricity:terminal", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:pattern_encoding_terminal"
-x = 17.5
-y = 7.5
+x = 12.0
+y = -8.5
 shape = "circle"
 size = 1.0
 task = [{ item = "ae2:pattern_encoding_terminal" }]
@@ -867,8 +872,8 @@ role = "side"
 deps = ["processador_calc", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:crafting_unit"
-x = 17.5
-y = 10.0
+x = 12.0
+y = -10.0
 shape = "circle"
 size = 1.0
 task = [{ item = "ae2:crafting_unit" }, { item = "ae2:1k_crafting_storage" }]
@@ -883,8 +888,8 @@ role = "side"
 deps = ["processador_calc", "type0_2_electricity:drive", "montadora_mv"]
 subtitle = "Material"
 icon = "ae2:item_storage_cell_4k"
-x = 15.0
-y = 10.0
+x = 10.5
+y = -7.0
 shape = "circle"
 size = 1.0
 task = [{ item = "ae2:item_storage_cell_4k" }]
@@ -899,10 +904,726 @@ role = "hint"
 deps = ["provedor", "terminal_padroes", "cpu_crafting"]
 subtitle = "Tip"
 icon = "ae2:blank_pattern"
-x = 20.0
-y = 7.5
+x = 13.5
+y = -10.0
 shape = "diamond"
 size = 1.0
 text = """
 Encode a pattern, put it in the Pattern Provider and request the item from the terminal: the network crafts it.
+"""
+[[quest]]
+key = "kanthal_ebf"
+title = "Kanthal in the Blast Furnace"
+role = "side"
+deps = ["bobina_kanthal"]
+subtitle = "Milestone"
+icon = "gtceu:kanthal_coil_block"
+x = 0.0
+y = 2.0
+shape = "circle"
+size = 2.0
+task = [{ checkmark = "Read and continue" }]
+text = """
+Needed for: Reading 0.5, Pyrolyse Oven and Phosphorus-Doped Boule.
+"""
+
+[[quest]]
+key = "envasadora"
+title = "LV Canner"
+role = "side"
+deps = ["kanthal_ebf"]
+subtitle = "Machine"
+icon = "gtceu:lv_canner"
+x = 9.0
+y = 2.0
+shape = "hexagon"
+size = 1.0
+hide_lines = true
+task = [{ item = "gtceu:lv_canner" }]
+text = """
+Fills battery hulls and cells. Every battery from MV on comes out of a canner.
+Needed for: MV and HV Batteries.
+"""
+
+[[quest]]
+key = "leitura_k_b"
+title = "Reading 0.5"
+role = "hint"
+deps = ["kanthal_ebf"]
+subtitle = "Tip"
+icon = "typeomega:kardashev_meter"
+x = 1.5
+y = 2.0
+shape = "diamond"
+size = 1.0
+text = """
+Check the Kardashev Meter: the end of Medium Voltage moves your reading up.
+"""
+
+[[quest]]
+key = "lente_esmeralda"
+title = "Emerald Lens"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:formas", "type0_2_electricity:peneira"]
+subtitle = "Material"
+icon = "gtceu:emerald_lens"
+x = -3.0
+y = 3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:emerald_lens" }]
+text = """
+Needed for: RAM Chip.
+"""
+
+[[quest]]
+key = "ram"
+title = "RAM Chip"
+role = "side"
+deps = ["lente_esmeralda"]
+subtitle = "Material"
+icon = "gtceu:ram_wafer"
+x = -4.5
+y = 3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:ram_wafer" }, { item = "gtceu:ram_chip" }]
+text = """
+Needed for: Advanced Integrated Circuit (HV).
+"""
+
+[[quest]]
+key = "lente_diamante"
+title = "Diamond Lens"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:formas", "type0_2_electricity:peneira"]
+subtitle = "Material"
+icon = "gtceu:diamond_lens"
+x = -3.0
+y = 5.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:diamond_lens" }]
+text = """
+Needed for: CPU Chip.
+"""
+
+[[quest]]
+key = "cpu"
+title = "CPU Chip"
+role = "side"
+deps = ["lente_diamante"]
+subtitle = "Material"
+icon = "gtceu:cpu_wafer"
+x = -4.5
+y = 5.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:cpu_wafer" }, { item = "gtceu:cpu_chip" }]
+text = """
+Needed for: Microprocessor.
+"""
+
+[[quest]]
+key = "electrum"
+title = "Electrum"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:trefila"]
+subtitle = "Material"
+icon = "gtceu:electrum_ingot"
+x = -1.5
+y = 3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:electrum_ingot" }, { item = "gtceu:fine_electrum_wire" }]
+text = """
+Needed for: Advanced Integrated Circuit (HV) and MV Sensor.
+"""
+
+[[quest]]
+key = "integrado_avancado"
+title = "Advanced Integrated Circuit (HV)"
+role = "side"
+deps = ["ram", "electrum", "transistor"]
+subtitle = "Milestone"
+icon = "gtceu:advanced_integrated_circuit"
+x = -1.5
+y = 6.5
+shape = "circle"
+size = 1.5
+task = [{ item = "gtceu:advanced_integrated_circuit" }]
+text = """
+Needed for: Large Steel Boiler, MV Circuit Assembler and HV Machine Hull.
+"""
+
+[[quest]]
+key = "caldeira_aco"
+title = "Large Steel Boiler"
+role = "side"
+deps = ["integrado_avancado"]
+subtitle = "Multiblock"
+icon = "gtceu:steel_large_boiler"
+x = -3.0
+y = 8.0
+shape = "gear"
+size = 1.25
+task = [{ item = "gtceu:steel_large_boiler" }]
+text = """
+Needed for: Large Steam Turbine.
+"""
+
+[[quest]]
+key = "montadora_circ_mv"
+title = "MV Circuit Assembler"
+role = "side"
+deps = ["integrado_avancado"]
+subtitle = "Machine"
+icon = "gtceu:mv_circuit_assembler"
+x = -4.5
+y = 6.5
+shape = "hexagon"
+size = 1.0
+task = [{ item = "gtceu:mv_circuit_assembler" }]
+text = """
+Needed for: Microprocessor.
+"""
+
+[[quest]]
+key = "ponte_pvc"
+title = "Chemistry · PVC"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:ponte_cloro"]
+subtitle = "Bridge"
+icon = "gtceu:polyvinyl_chloride_bucket"
+x = -7.5
+y = 3.5
+shape = "octagon"
+size = 1.0
+hide_lines = true
+text = """
+Chemistry bridge: make the product now; its full line gets a chapter of its own later.
+
+Needed for: Plastic Board and MV Super Tank and Super Chest.
+"""
+
+[[quest]]
+key = "placa_plastico"
+title = "Plastic Board"
+role = "side"
+deps = ["ponte_pvc", "ponte_contato"]
+subtitle = "Material"
+icon = "gtceu:plastic_circuit_board"
+x = -7.5
+y = 5.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:plastic_circuit_board" }]
+text = """
+Needed for: Printed Plastic Board.
+"""
+
+[[quest]]
+key = "placa_impressa"
+title = "Printed Plastic Board"
+role = "side"
+deps = ["placa_plastico"]
+subtitle = "Material"
+icon = "gtceu:plastic_printed_circuit_board"
+x = -7.5
+y = 6.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:plastic_printed_circuit_board" }]
+text = """
+Needed for: Microprocessor.
+"""
+
+[[quest]]
+key = "capacitor"
+title = "Capacitor"
+role = "side"
+deps = ["kanthal_ebf"]
+subtitle = "Material"
+icon = "gtceu:capacitor"
+x = -9.0
+y = 6.5
+shape = "circle"
+size = 1.0
+hide_lines = true
+task = [{ item = "gtceu:capacitor" }]
+text = """
+Needed for: Microprocessor.
+"""
+
+[[quest]]
+key = "microprocessador"
+title = "Microprocessor"
+role = "side"
+deps = ["cpu", "placa_impressa", "capacitor", "montadora_circ_mv"]
+subtitle = "Milestone"
+icon = "gtceu:micro_processor"
+x = -6.0
+y = 8.0
+shape = "circle"
+size = 1.25
+task = [{ item = "gtceu:micro_processor" }]
+text = """
+Needed for: Circuits in Autocrafting and Processor Assembly (HV).
+"""
+
+[[quest]]
+key = "auto_circuitos"
+title = "Circuits in Autocrafting"
+role = "hint"
+deps = ["microprocessador", "autocrafting"]
+subtitle = "Tip"
+icon = "ae2:pattern_provider"
+x = -7.5
+y = 8.0
+shape = "diamond"
+size = 1.0
+text = """
+Put the circuit chain into patterns so the network makes the parts and the circuits for you.
+"""
+
+[[quest]]
+key = "armazenamento"
+title = "MV Super Tank and Super Chest"
+role = "side"
+deps = ["ponte_pvc", "type0_2_electricity:aluminio"]
+subtitle = "Material"
+icon = "gtceu:mv_super_tank"
+x = 6.0
+y = 8.0
+shape = "circle"
+size = 1.0
+hide_lines = true
+task = [{ item = "gtceu:mv_super_tank" }, { item = "gtceu:mv_super_chest" }]
+text = """
+Make it; later stages use it.
+"""
+
+[[quest]]
+key = "casco_limpo"
+title = "Clean Stainless Steel Casing"
+role = "side"
+deps = ["kanthal_ebf", "inox"]
+subtitle = "Material"
+icon = "gtceu:clean_machine_casing"
+x = 1.5
+y = 3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:clean_machine_casing" }]
+text = """
+Needed for: Ore Processing Plant, Processing Factory Plus, Assembling Factory Plus, Separating Factory Plus, Distillation Tower and Mixing Factory Plus.
+"""
+
+[[quest]]
+key = "casco_frio"
+title = "Frost Proof Casing"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:aluminio"]
+subtitle = "Material"
+icon = "gtceu:frostproof_machine_casing"
+x = 3.0
+y = 3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:frostproof_machine_casing" }]
+text = """
+Needed for: Ore Processing Plant, Processing Factory Plus, Assembling Factory Plus, Separating Factory Plus, Vacuum Freezer and Mixing Factory Plus.
+"""
+
+[[quest]]
+key = "vidro"
+title = "Tempered Glass"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:ebf", "type0_2_electricity:oxigenio"]
+subtitle = "Material"
+icon = "gtceu:tempered_glass"
+x = 4.5
+y = 3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:tempered_glass" }]
+text = """
+Needed for: Ore Processing Plant.
+"""
+
+[[quest]]
+key = "maquinas_minerio"
+title = "MV Macerator, Ore Washer and Centrifuge"
+role = "side"
+deps = ["kanthal_ebf"]
+subtitle = "Machine"
+icon = "gtceu:mv_macerator"
+x = 6.0
+y = 3.5
+shape = "hexagon"
+size = 1.0
+hide_lines = true
+task = [{ item = "gtceu:mv_macerator" }, { item = "gtceu:mv_ore_washer" }, { item = "gtceu:mv_centrifuge" }]
+text = """
+Needed for: Ore Processing Plant and Platinum Group Sludge.
+"""
+
+[[quest]]
+key = "ore_plant"
+title = "Ore Processing Plant"
+role = "side"
+deps = ["casco_limpo", "casco_frio", "vidro", "maquinas_minerio"]
+subtitle = "Multiblock"
+icon = "typeomega:ore_processing_plant"
+x = 4.5
+y = 5.5
+shape = "gear"
+size = 1.5
+task = [{ item = "typeomega:ore_processing_plant" }]
+text = """
+Needed for: Parallel and Glowstone Without the Nether.
+"""
+
+[[quest]]
+key = "paralelo"
+title = "Parallel"
+role = "hint"
+deps = ["ore_plant"]
+subtitle = "Tip"
+icon = "typeomega:ore_processing_plant"
+x = 6.0
+y = 5.5
+shape = "diamond"
+size = 1.0
+text = """
+Parallel runs several copies of a recipe at once, if the multiblock has the EU for all of them.
+"""
+
+[[quest]]
+key = "caixa_engrenagens"
+title = "Steel Gearbox Casing"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:aco_ebf"]
+subtitle = "Material"
+icon = "gtceu:steel_gearbox"
+x = 1.5
+y = 5.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:steel_gearbox" }]
+text = """
+Needed for: Processing Factory Plus.
+"""
+
+[[quest]]
+key = "aco_azul"
+title = "Blue Steel"
+role = "side"
+deps = ["kanthal_ebf"]
+subtitle = "Material"
+icon = "gtceu:blue_steel_ingot"
+x = 1.5
+y = 8.0
+shape = "circle"
+size = 1.0
+hide_lines = true
+task = [{ item = "gtceu:blue_steel_ingot" }]
+text = """
+Needed for: Steel Turbine Casing.
+"""
+
+[[quest]]
+key = "turbina_aco"
+title = "Steel Turbine Casing"
+role = "side"
+deps = ["aco_azul"]
+subtitle = "Material"
+icon = "gtceu:steel_turbine_casing"
+x = 3.0
+y = 8.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:steel_turbine_casing" }]
+text = """
+Needed for: Separating Factory Plus.
+"""
+
+[[quest]]
+key = "processing_plus"
+title = "Processing Factory Plus"
+role = "side"
+deps = ["caixa_engrenagens", "casco_limpo", "casco_frio"]
+subtitle = "Multiblock"
+icon = "typeomega:processing_plus"
+x = 1.5
+y = 6.5
+shape = "gear"
+size = 1.25
+task = [{ item = "typeomega:processing_plus" }]
+hide_dependents = true
+text = """
+Needed for: A Factory in AE2 and Massive Machines in HV.
+"""
+
+[[quest]]
+key = "assembling_plus"
+title = "Assembling Factory Plus"
+role = "side"
+deps = ["casco_limpo", "casco_frio"]
+subtitle = "Multiblock"
+icon = "typeomega:assembling_plus"
+x = 3.0
+y = 6.5
+shape = "gear"
+size = 1.25
+task = [{ item = "typeomega:assembling_plus" }]
+hide_lines = true
+text = """
+Needed for: A Factory in AE2.
+"""
+
+[[quest]]
+key = "separating_plus"
+title = "Separating Factory Plus"
+role = "side"
+deps = ["turbina_aco", "casco_limpo", "casco_frio"]
+subtitle = "Multiblock"
+icon = "typeomega:separating_plus"
+x = 4.5
+y = 8.0
+shape = "gear"
+size = 1.25
+task = [{ item = "typeomega:separating_plus" }]
+text = """
+An optional machine of this stage: nothing in the book waits for it.
+"""
+
+[[quest]]
+key = "fabrica_ae2"
+title = "A Factory in AE2"
+role = "hint"
+deps = ["assembling_plus", "processing_plus", "provedor"]
+subtitle = "Tip"
+icon = "ae2:pattern_provider"
+x = 3.0
+y = 9.5
+shape = "diamond"
+size = 1.0
+text = """
+Connect the Factory Plus machines to the ME network through Pattern Providers and let them work on request.
+"""
+
+[[quest]]
+key = "casco_hv"
+title = "HV Stainless Steel Casing"
+role = "side"
+deps = ["kanthal_ebf", "inox"]
+subtitle = "Material"
+icon = "gtceu:hv_machine_casing"
+x = -1.5
+y = 9.5
+shape = "circle"
+size = 1.0
+hide_lines = true
+task = [{ item = "gtceu:hv_machine_casing" }]
+text = """
+Needed for: HV Machine Hull.
+"""
+
+[exit]
+title = "HV Machine Hull"
+deps = ["casco_hv", "integrado_avancado", "envasadora"]
+subtitle = "Chapter exit"
+icon = "gtceu:hv_machine_hull"
+x = 0.0
+y = 11.5
+shape = "hexagon"
+size = 2.0
+task = [{ item = "gtceu:hv_machine_hull" }]
+reward = [{ item = "trofers:medium_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:medium_voltage\"}}" }]
+text = """
+Finishes this chapter and opens 0.6 · Power Grid.
+
+Needed for: High Voltage.
+"""
+
+[[quest]]
+key = "forno_pirolise"
+title = "Pyrolyse Oven"
+role = "side"
+deps = ["kanthal_ebf"]
+subtitle = "Multiblock"
+icon = "gtceu:pyrolyse_oven"
+x = 9.0
+y = 5.5
+shape = "gear"
+size = 1.25
+hide_lines = true
+task = [{ item = "gtceu:pyrolyse_oven" }]
+text = """
+Needed for: Chemistry · Wood Gas and Biomass.
+"""
+
+[[quest]]
+key = "ponte_pirolise"
+title = "Chemistry · Wood Gas and Biomass"
+role = "side"
+deps = ["forno_pirolise"]
+subtitle = "Bridge"
+icon = "gtceu:wood_gas_bucket"
+x = 10.5
+y = 5.5
+shape = "octagon"
+size = 1.0
+task = [{ fluid = "gtceu:wood_gas", amount = 1000 }, { fluid = "gtceu:biomass", amount = 1000 }]
+text = """
+Chemistry bridge: make the product now; its full line gets a chapter of its own later.
+"""
+
+[[quest]]
+key = "sensor_mv"
+title = "MV Sensor"
+role = "side"
+deps = ["electrum"]
+subtitle = "Material"
+icon = "gtceu:mv_sensor"
+x = 10.5
+y = 9.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:mv_sensor" }]
+hide_lines = true
+text = """
+Needed for: Component Assembler.
+"""
+
+[[quest]]
+key = "fosfeto"
+title = "Manganese Phosphide"
+role = "side"
+deps = ["kanthal_ebf", "type0_2_electricity:ebf", "type0_2_electricity:misturador"]
+subtitle = "Material"
+icon = "gtceu:manganese_phosphide_ingot"
+x = 9.0
+y = 7.5
+shape = "circle"
+size = 1.0
+hide_lines = true
+task = [{ item = "gtceu:manganese_phosphide_ingot" }]
+text = """
+Needed for: LV Field Generator and Phosphorus-Doped Boule.
+"""
+
+[[quest]]
+key = "campo_lv"
+title = "LV Field Generator"
+role = "side"
+deps = ["fosfeto"]
+subtitle = "Material"
+icon = "gtceu:lv_field_generator"
+x = 10.5
+y = 7.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:lv_field_generator" }]
+text = """
+Needed for: Component Assembly Casing.
+"""
+
+[[quest]]
+key = "casco_comp"
+title = "Component Assembly Casing"
+role = "side"
+deps = ["campo_lv"]
+subtitle = "Material"
+icon = "gtna:component_assembly_casing_lv"
+x = 12.0
+y = 7.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtna:component_assembly_casing_lv" }]
+text = """
+Needed for: Component Assembler.
+"""
+
+[[quest]]
+key = "montadora_comp"
+title = "Component Assembler"
+role = "side"
+deps = ["casco_comp", "sensor_mv"]
+subtitle = "Multiblock"
+icon = "gtna:component_assembler"
+x = 12.0
+y = 9.0
+shape = "gear"
+size = 1.5
+task = [{ item = "gtna:component_assembler" }]
+text = """
+An optional machine of this stage: nothing in the book waits for it.
+"""
+
+[[quest]]
+key = "sonda"
+title = "MV Fluid Drilling Rig"
+role = "side"
+deps = ["kanthal_ebf"]
+subtitle = "Multiblock"
+icon = "gtceu:mv_fluid_drilling_rig"
+x = 9.0
+y = 3.5
+shape = "gear"
+size = 1.25
+hide_lines = true
+task = [{ item = "gtceu:mv_fluid_drilling_rig" }]
+text = """
+Needed for: Chemistry · Diesel.
+"""
+
+[[quest]]
+key = "ponte_diesel"
+title = "Chemistry · Diesel"
+role = "side"
+deps = ["sonda", "type0_2_electricity:ponte_petroleo"]
+subtitle = "Bridge"
+icon = "gtceu:diesel_bucket"
+x = 10.5
+y = 3.5
+shape = "octagon"
+size = 1.0
+text = """
+Chemistry bridge: make the product now; its full line gets a chapter of its own later.
+
+Needed for: MV Combustion Generator.
+"""
+
+[[quest]]
+key = "combustao"
+title = "MV Combustion Generator"
+role = "side"
+deps = ["ponte_diesel"]
+subtitle = "Machine"
+icon = "gtceu:mv_combustion"
+x = 12.0
+y = 3.5
+shape = "hexagon"
+size = 1.0
+task = [{ item = "gtceu:mv_combustion" }]
+text = """
+Needed for: MV Batteries.
+"""
+
+[[quest]]
+key = "baterias"
+title = "MV Batteries"
+role = "side"
+deps = ["combustao", "type0_2_electricity:sodio", "envasadora"]
+subtitle = "Material"
+icon = "gtceu:mv_sodium_battery"
+x = 12.0
+y = 5.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:mv_sodium_battery" }, { item = "gtceu:mv_battery_buffer_4x" }]
+text = """
+Needed for: HV Batteries.
 """
