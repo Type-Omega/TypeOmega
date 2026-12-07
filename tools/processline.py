@@ -496,6 +496,14 @@ def render(spec, recipes, out):
     d.polygon([(sx, sy + sh * .25), (sx + sw * .65, sy + sh * .25), (sx + sw * .65, sy), (sx + sw, sy + sh / 2),
                (sx + sw * .65, sy + sh), (sx + sw * .65, sy + sh * .75), (sx, sy + sh * .75)], fill="#ffffff")
     d.text((sx + 14, sy + sh / 2 - 14), "Start Here", fill="#111111", font=ImageFont.truetype(FONT_B, 24))
+    dio = out.with_suffix(".drawio")
+    if hand_edited(dio):
+        # EN: the author finished this chart in draw.io: keep it and export the PNG from it.
+        # PT: o autor terminou este gráfico no draw.io: mantê-lo e exportar o PNG dele.
+        # ZH: 作者已在 draw.io 中完成此图：保留它并从中导出 PNG。
+        subprocess.run([str(DRAWIO), "-x", "-f", "png", "-s", "1", "-o", str(out), str(dio), "--no-sandbox", "--disable-gpu"],
+                       capture_output=True)
+        return
     im.convert("RGB").save(out, optimize=True)
     write_drawio(out.with_suffix(".drawio"), spec, W, H, banner, side, gx, gy, groups, clusters, order, rid, cards,
                  place, tags, links, about, check, legend)
@@ -512,6 +520,15 @@ DIO_DEFAULT = "strokeColor=default;fillColor=#707070;fontColor=#F7F7F7;"
 DIO_ARROW = {GREEN: ("#82b366", "#c1ffbd"), PURPLE: ("#9673a6", "#e9bdff"), RED: ("#b85450", "#ff9e99"),
              BLUE: ("#3f79ca", "#d6e7ff"), ORANGE: ("#d79b00", "#ffc98f")}
 DIO_LABEL = {BLUE: ("#6c8ebf", "#dae8fc"), RED: ("#b85450", "#f8cecc"), ORANGE: ("#d79b00", "#ffe6cc")}
+
+
+import shutil  # noqa: E402
+DRAWIO = shutil.which("drawio") or shutil.which("draw.io") or "drawio"
+
+
+def hand_edited(path):
+    """A .drawio this script did not write last (draw.io drops our agent mark when it saves)."""
+    return path.exists() and 'agent="typeomega-processline"' not in path.read_text(encoding="utf-8")[:400]
 
 
 def write_drawio(path, spec, W, H, banner, side, gx, gy, groups, clusters, order, rid, cards, place, tags, links,
@@ -592,7 +609,7 @@ def write_drawio(path, spec, W, H, banner, side, gx, gy, groups, clusters, order
     x, y0_, w, h = place["start"]
     vertex("Start Here", "shape=singleArrow;whiteSpace=wrap;html=1;fontSize=40;fontStyle=1;arrowWidth=0.42;arrowSize=0.32;"
            "fillColor=#ffffff;strokeColor=#000000;", gx + x - 60, gy + y0_ - 20, w + 60, h + 40)
-    xml = ('<mxfile host="Electron"><diagram name="Page-1" id="typeomega"><mxGraphModel dx="1600" dy="900" grid="1" '
+    xml = ('<mxfile host="Electron" agent="typeomega-processline"><diagram name="Page-1" id="typeomega"><mxGraphModel dx="1600" dy="900" grid="1" '
            f'gridSize="10" page="0" pageWidth="{W}" pageHeight="{H}" background="#4B4B4B"><root><mxCell id="0"/>'
            '<mxCell id="1" parent="0"/>' + "".join(cells) + "</root></mxGraphModel></diagram></mxfile>")
     path.write_text(xml, encoding="utf-8")
