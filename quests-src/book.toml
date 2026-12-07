@@ -72,6 +72,18 @@ kind = "generated"
 beta = true      # reachability and layout findings are notes (D-421)
 group = "type0"
 order = 4
+next = "type0_3_blast_furnace"
+
+
+[[chapter]]
+file = "type0_3_blast_furnace"
+layout = "fixed"
+background = "#4C5259"
+texture = "lv"
+kind = "generated"
+beta = true      # reachability and layout findings are notes (D-421)
+group = "type0"
+order = 4.5
 next = "type0_4_medium_voltage"
 
 [[chapter]]
@@ -83,6 +95,18 @@ kind = "generated"
 beta = true      # reachability and layout findings are notes (D-421)
 group = "type0"
 order = 6
+next = "type0_5_end_of_mv"
+
+
+[[chapter]]
+file = "type0_5_end_of_mv"
+layout = "fixed"
+background = "#1F4C8C"
+texture = "mv"
+kind = "generated"
+beta = true      # reachability and layout findings are notes (D-421)
+group = "type0"
+order = 6.5
 next = "type0_6_power_grid"
 
 [[chapter]]

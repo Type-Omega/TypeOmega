@@ -808,7 +808,7 @@
 		{
 			dependencies: [
 				"708E39004F892C66"
-				"6E817D6EFE182D07"
+				"24136ECEAC1270D2"
 			]
 			description: [
 				"{typeomega.quest.2EF8755A0EF141C0.desc.0}"
@@ -1163,7 +1163,7 @@
 			dependencies: [
 				"40B4CC410C4481F3"
 				"286596D13176F389"
-				"1C483CEDA5DD310A"
+				"52CDA7E7F26CED23"
 			]
 			description: [
 				"{typeomega.quest.78F9DFC2D5DF80DB.desc.0}"
@@ -1414,7 +1414,7 @@
 		{
 			dependencies: [
 				"575946E122651A8B"
-				"1C483CEDA5DD310A"
+				"52CDA7E7F26CED23"
 			]
 			description: [
 				"{typeomega.quest.27938C3E79F8D5CB.desc.0}"

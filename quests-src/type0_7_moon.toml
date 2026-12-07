@@ -160,7 +160,7 @@ The mission panel of the Cosmodrome shows the rocket, its fuel and its destinati
 key = "boule_fosforo"
 title = "Phosphorus-Doped Boule"
 role = "side"
-deps = ["entry", "type0_4_medium_voltage:kanthal_ebf", "type0_4_medium_voltage:fosfeto"]
+deps = ["entry", "type0_5_end_of_mv:entry", "type0_5_end_of_mv:fosfeto"]
 subtitle = "Material"
 icon = "gtceu:phosphorus_boule"
 x = -6.0
