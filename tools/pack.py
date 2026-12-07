@@ -32,7 +32,7 @@ from pathlib import Path
 PACK = Path(__file__).resolve().parents[1]
 MANIFEST = PACK / "manifest"
 ROOT = PACK.parent
-AUDIT = MANIFEST / "source-audit-2026-09-29.tsv"
+AUDIT = MANIFEST / "source-audit-2026-12-07.tsv"
 PROFILES = {
     "full": {"seeds": None, "exclude": MANIFEST / "full.exclude", "lock": MANIFEST / "full.lock.json",
              "instance": "GTIA (full pack)"},

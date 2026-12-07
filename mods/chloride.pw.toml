@@ -1,13 +1,13 @@
-name = "Chloride"
-filename = "chloride-FORGE-mc1.20.1-v1.8.1.jar"
+name = "(Sodium) Chloride"
+filename = "chloride-FORGE-mc1.20.1-v2.0.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b42ae912055a962aeae80b97f08ee3517542026a"
+hash = "6dd48762706b0c2770827dc18b54570f69e057c0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8462759
+file-id = 10043384
 project-id = 931925

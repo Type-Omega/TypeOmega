@@ -1,13 +1,13 @@
 name = "Certain Questing Additions"
-filename = "certain_questing_additions-forge-1.2.0.3+mc1.20.1.jar"
+filename = "certain_questing_additions-forge-1.2.1.0-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "db314944c27a99439d2f0e593f3c1cc9805a8fde"
+hash = "a5d9ab41aa0d8d559b75147701bf2c337030ac7b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8385712
+file-id = 10052913
 project-id = 1372051

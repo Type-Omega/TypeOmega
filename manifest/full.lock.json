@@ -174,11 +174,11 @@
     },
     {
       "mod_id": "ad_astra_giselle_addon",
-      "filename": "Ad-Astra-Giselle-Addon-forge-1.20.1-6.24.jar",
-      "sha256": "d807de9d9f512e91c6236ca235e3ac97453fa090cb79d53e3114f0881d4dbf1e",
+      "filename": "Ad-Astra-Giselle-Addon-forge-1.20.1-6.27.jar",
+      "sha256": "c9e901944b7b3b4436efcec3700980cd7aad501a8a956395a1d007977bde6403",
       "source": "curseforge",
       "project_id": 714958,
-      "file_id": 8843399,
+      "file_id": 9106214,
       "requires": [
         "ad_astra",
         "botarium",
@@ -212,11 +212,11 @@
     },
     {
       "mod_id": "ae2",
-      "filename": "appliedenergistics2-forge-15.4.10.jar",
-      "sha256": "fbfee05c6674cb6b00fe425e945ca4818d41eb34069b60dcb4a36221a0390fcc",
+      "filename": "appliedenergistics2-forge-15.4.12.jar",
+      "sha256": "b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d",
       "source": "curseforge",
       "project_id": 223794,
-      "file_id": 7148487,
+      "file_id": 9357405,
       "requires": [
         "guideme"
       ]
@@ -246,11 +246,11 @@
     },
     {
       "mod_id": "alltheleaks",
-      "filename": "alltheleaks-1.1.3+1.20.1-forge.jar",
-      "sha256": "4bb5a05d7f9caa9e689e43c4b4b65540b67afe53bb7c9e810465f63da4744685",
+      "filename": "alltheleaks-1.1.6-1.20.1-forge.jar",
+      "sha256": "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0",
       "source": "curseforge",
       "project_id": 1091339,
-      "file_id": 8779054,
+      "file_id": 9640602,
       "requires": []
     },
     {
@@ -290,20 +290,20 @@
     },
     {
       "mod_id": "asyncparticles",
-      "filename": "AsyncParticles-20.1.4.0-beta.2+1.20.1.jar",
-      "sha256": "eb9425f4da916c5850a852e2b040fed432a8bbac3c08ca5ca65251b177ece64e",
+      "filename": "AsyncParticles-20.1.4.8-1.20.1.jar",
+      "sha256": "e53677e65b9f94439ada2b6e43eb963a0a33520251686c30d5d6d93709bc327a",
       "source": "curseforge",
       "project_id": 1215753,
-      "file_id": 8879586,
+      "file_id": 9771446,
       "requires": []
     },
     {
       "mod_id": "badoptimizations",
-      "filename": "BadOptimizations-2.4.1-1.20.1.jar",
-      "sha256": "3da53cdf856757d9ec7df0be86bc23b2c7d67a019b490f8f64317d4d9b77cac8",
+      "filename": "BadOptimizations-3.0.1-1.20.1.jar",
+      "sha256": "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df",
       "source": "curseforge",
       "project_id": 949555,
-      "file_id": 7338200,
+      "file_id": 9858836,
       "requires": []
     },
     {
@@ -358,11 +358,11 @@
     },
     {
       "mod_id": "certain_questing_additions",
-      "filename": "certain_questing_additions-forge-1.2.0.3+mc1.20.1.jar",
-      "sha256": "4697ebdb4153447e5b98b7adbc4d1c5cdd7c5ff2030196b3b02b06c281f4dae8",
+      "filename": "certain_questing_additions-forge-1.2.1.0-mc1.20.1.jar",
+      "sha256": "e68d933e1080e1053f31e51035f37b26f952b89de8a43ad34bacc896fb80505c",
       "source": "curseforge",
       "project_id": 1372051,
-      "file_id": 8385712,
+      "file_id": 10052913,
       "requires": [
         "architectury",
         "ftbquests"
@@ -382,11 +382,11 @@
     },
     {
       "mod_id": "chloride",
-      "filename": "chloride-FORGE-mc1.20.1-v1.8.1.jar",
-      "sha256": "6ebabdcaf4d466ff229f50f0b5715ebc3e9229e72dae2064c4fe8f1fb62d860b",
+      "filename": "chloride-FORGE-mc1.20.1-v2.0.1.jar",
+      "sha256": "e4df82f23ceade2a26be162396b75bfa08c4dccfc568c9af9dd8a046f629886a",
       "source": "curseforge",
       "project_id": 931925,
-      "file_id": 8462759,
+      "file_id": 10043384,
       "requires": [
         "embeddium"
       ]
@@ -470,11 +470,11 @@
     },
     {
       "mod_id": "creativecore",
-      "filename": "CreativeCore_FORGE_v2.12.40_mc1.20.1.jar",
-      "sha256": "936de62489c0d6fbe74202486cbe2b191b8629b02bab1d480acfdb03690f33f4",
+      "filename": "CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+      "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
       "source": "curseforge",
       "project_id": 257814,
-      "file_id": 8947229,
+      "file_id": 9542632,
       "requires": []
     },
     {
@@ -546,11 +546,11 @@
     },
     {
       "mod_id": "elevatorid",
-      "filename": "elevatorid-1.20.1-1.9.1-forge.jar",
-      "sha256": "7487c091bc8e6ae7b83c61471c97258b380fab2a0f421ed84df78f92ba630f75",
+      "filename": "elevatorid-1.20.1-1.9.2-forge.jar",
+      "sha256": "d523913b83a3a40f8708fca6c556de033a9027b0adfc0569659c6ade6dd99020",
       "source": "curseforge",
       "project_id": 250832,
-      "file_id": 6602224,
+      "file_id": 9635495,
       "requires": []
     },
     {
@@ -575,11 +575,11 @@
     },
     {
       "mod_id": "emi",
-      "filename": "emi-1.1.20+1.20.1+forge.jar",
-      "sha256": "2a86fd87dae8545e9706c0d9d29d37be9faac8cfe07be58edb497fbdddb4e8db",
+      "filename": "emi-1.1.24+1.20.1+forge.jar",
+      "sha256": "92784dcf5222d72983a420c90f2e9240468ee0fece96f757c82d7884b6cbdb72",
       "source": "curseforge",
       "project_id": 580555,
-      "file_id": 6205514,
+      "file_id": 8081375,
       "requires": []
     },
     {
@@ -595,20 +595,20 @@
     },
     {
       "mod_id": "euphoria_patcher",
-      "filename": "EuphoriaPatcher-1.10.5-r5.9.3-forge.jar",
-      "sha256": "65f7437bbfc2474f5c3208e5280cd898f0623c451af541d8a5777cfb21d44c78",
+      "filename": "EuphoriaPatcher-1.11.5-r5.10.1-forge.jar",
+      "sha256": "2f9ce3497e61d3be37d238a516c0ae8f4528e9018be54381a9c6813aec6a792f",
       "source": "curseforge",
       "project_id": 915902,
-      "file_id": 8884681,
+      "file_id": 10098627,
       "requires": []
     },
     {
       "mod_id": "expatternprovider",
-      "filename": "ExtendedAE-1.20-1.4.21-forge.jar",
-      "sha256": "30fc8abe66d4b96919f0fd7b33badd0bb2013b31e2ee57f6aeaa63ffae37df4b",
+      "filename": "ExtendedAE-1.20-1.4.22-forge.jar",
+      "sha256": "3689f700b9a438cc6c690ba1addc61bc00f60000b30947d0cd7a18de439a7137",
       "source": "curseforge",
       "project_id": 892005,
-      "file_id": 8918777,
+      "file_id": 9304849,
       "requires": [
         "ae2",
         "glodium",
@@ -655,11 +655,11 @@
     },
     {
       "mod_id": "fancymenu",
-      "filename": "fancymenu_forge_3.9.12_MC_1.20.1.jar",
-      "sha256": "60aa6a94e0c021c989bbea978ea6a233ac2e23e364f15825a8beb7b5ab0b94cf",
+      "filename": "fancymenu_forge_3.11.1_MC_1.20.1.jar",
+      "sha256": "4e1f0b6b3bbacdcd754327ea516223cdb715c426d349e7fc03b392cc2402652c",
       "source": "curseforge",
       "project_id": 367706,
-      "file_id": 8752289,
+      "file_id": 10089125,
       "requires": [
         "konkrete",
         "melody"
@@ -892,11 +892,11 @@
     },
     {
       "mod_id": "fusion",
-      "filename": "fusion-1.3.15b-forge-mc1.20.1.jar",
-      "sha256": "10aa5a2e07f3e04f68925d1452765e0992029a20f2c0953fc62a70fc5bf6b50e",
+      "filename": "fusion-1.3.17-forge-mc1.20.1.jar",
+      "sha256": "0f04f179c2e436a4f670861c91d523e89fb18392ef4ae1983e8e036c366cfdfc",
       "source": "curseforge",
       "project_id": 854949,
-      "file_id": 8942772,
+      "file_id": 10039996,
       "requires": []
     },
     {
@@ -919,11 +919,11 @@
     },
     {
       "mod_id": "gnetum",
-      "filename": "gnetum-2.5.0+1.20.1-forge.jar",
-      "sha256": "1648db58fb7594938d64b439d47ec8ca0de0f4137c0cd39cbd3e44bb3c58353c",
+      "filename": "gnetum-2.5.2-1.20.1-forge.jar",
+      "sha256": "bee35b3a7cae8a0a1859e6cee8ba108a7a230969bf4c6478616faf7f4d7857d9",
       "source": "curseforge",
       "project_id": 1220460,
-      "file_id": 8519281,
+      "file_id": 9643834,
       "requires": []
     },
     {
@@ -1022,11 +1022,11 @@
     },
     {
       "mod_id": "kotlinforforge",
-      "filename": "kotlinforforge-4.12.0-all.jar",
-      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "filename": "kotlinforforge-4.13.0-all.jar",
+      "sha256": "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e",
       "source": "curseforge",
       "project_id": 351264,
-      "file_id": 7291067,
+      "file_id": 9695363,
       "requires": []
     },
     {
@@ -1049,11 +1049,11 @@
     },
     {
       "mod_id": "leanobject",
-      "filename": "leanobject-1.20-26.9.2-forge.jar",
-      "sha256": "2dca130bb7ce42dedee7cfb4ca6e24be8dbf3a33cef7e1cee07c75b240e91265",
+      "filename": "leanobject-1.20-26.11.1-forge.jar",
+      "sha256": "64507970cf09504d77d1b8e989c040fee6a45399b82105f0e2393fb0b156d3a9",
       "source": "curseforge",
       "project_id": 1703183,
-      "file_id": 8929333,
+      "file_id": 9457253,
       "requires": []
     },
     {
@@ -1131,11 +1131,11 @@
     },
     {
       "mod_id": "modernfix",
-      "filename": "modernfix-forge-5.27.83+mc1.20.1.jar",
-      "sha256": "954ff22f601be8de3978a0d7636a138dc93801c6ac55cfd71ef1cd2895de8e5f",
+      "filename": "modernfix-forge-5.28.9-mc1.20.1.jar",
+      "sha256": "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a",
       "source": "curseforge",
       "project_id": 790626,
-      "file_id": 8774721,
+      "file_id": 9861334,
       "requires": []
     },
     {
@@ -1306,11 +1306,11 @@
     },
     {
       "mod_id": "radium",
-      "filename": "radium-re-reforged-mc1.20.1-0.14.3+git.e141a47.jar",
-      "sha256": "162a0d1ece705375addd1dba149248446658e006f714669ce7eebd98861e62c4",
+      "filename": "radium-re-reforged-mc1.20.1-0.15.0-git.626588c.jar",
+      "sha256": "8e9388101a7323efe3d4e43f985c9da2609edc28590193b20a2c416e9191e5b8",
       "source": "curseforge",
       "project_id": 1649038,
-      "file_id": 8923124,
+      "file_id": 9434151,
       "requires": []
     },
     {
@@ -1360,31 +1360,31 @@
     },
     {
       "mod_id": "sophisticatedbackpacks",
-      "filename": "sophisticatedbackpacks-1.20.1-3.26.3.2167.jar",
-      "sha256": "93a96f85c7a626dc1ba28180707801f0e769805841ca49a86beebfeb9f9f6e5d",
+      "filename": "sophisticatedbackpacks-1.20.1-3.26.24.2275.jar",
+      "sha256": "eb120a204908424d986901223b4f3235483818a0d9ea7452be0cdab96408cc0b",
       "source": "curseforge",
       "project_id": 422301,
-      "file_id": 8985926,
+      "file_id": 10109971,
       "requires": [
         "sophisticatedcore"
       ]
     },
     {
       "mod_id": "sophisticatedcore",
-      "filename": "sophisticatedcore-1.20.1-1.5.2.2346.jar",
-      "sha256": "82e8cfaf8deb3e9e85097003e7ff59a21eb67bc3d06e0906f3f1e94c79e58d14",
+      "filename": "sophisticatedcore-1.20.1-1.5.44.2519.jar",
+      "sha256": "91adc102f8c1182ad4ecee674665c1283233731d18379723fcc20fccaa217075",
       "source": "curseforge",
       "project_id": 618298,
-      "file_id": 8985880,
+      "file_id": 10109429,
       "requires": []
     },
     {
       "mod_id": "sophisticatedstorage",
-      "filename": "sophisticatedstorage-1.20.1-1.5.0.2137.jar",
-      "sha256": "ec173f9b9510ff2b9b0d3fcccde810cb4ea5baaeb8ac5557c0b6fa879d7f4c55",
+      "filename": "sophisticatedstorage-1.20.1-1.5.28.2262.jar",
+      "sha256": "465f6bab942670c9665e342c301a08d3fe67f50dfb3e929f3a6831e6fe48340d",
       "source": "curseforge",
       "project_id": 619320,
-      "file_id": 8985948,
+      "file_id": 10094536,
       "requires": [
         "sophisticatedcore"
       ]
@@ -1400,11 +1400,11 @@
     },
     {
       "mod_id": "structure_layout_optimizer",
-      "filename": "structure_layout_optimizer-forge-1.0.11.jar",
-      "sha256": "14bfc4b1e82ea24118402fccd90dffde45fa6d9e2238bfaa19a43b3fb88ee49c",
+      "filename": "structure_layout_optimizer-forge-1.0.12.jar",
+      "sha256": "2f061105b3e9ad57a812c2f6b73ee9754060fcbe40d6aab9808ef84307447efa",
       "source": "curseforge",
       "project_id": 1087831,
-      "file_id": 7139029,
+      "file_id": 9619239,
       "requires": [
         "resourcefulconfig"
       ]
@@ -1420,11 +1420,11 @@
     },
     {
       "mod_id": "supermartijn642corelib",
-      "filename": "supermartijn642corelib-1.1.24b-forge-mc1.20.1.jar",
-      "sha256": "9052aa6767cc81da58f8d3ac8bb0bb8b789996353b37ceef2f0a926c5f7bfbfb",
+      "filename": "supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+      "sha256": "530442a5ec6564c0b998e245acdb2ec9030fa61221c104206db4d168656db6f8",
       "source": "curseforge",
       "project_id": 454372,
-      "file_id": 8943195,
+      "file_id": 10099173,
       "requires": []
     },
     {
@@ -1438,11 +1438,11 @@
     },
     {
       "mod_id": "titanium",
-      "filename": "titanium-1.20.1-3.8.35.jar",
-      "sha256": "c7851205ace26b28afe332b9257f0f13d9ac52a89e4ae79a76156a8c91e7a282",
+      "filename": "titanium-1.20.1-3.8.37.jar",
+      "sha256": "e71e6400cb2e6b137d7c319ef58912c8e3bf652e74c1b8221160a85649b8ec5f",
       "source": "curseforge",
       "project_id": 287342,
-      "file_id": 8426836,
+      "file_id": 9441193,
       "requires": []
     },
     {
@@ -1465,11 +1465,11 @@
     },
     {
       "mod_id": "trashcans",
-      "filename": "trashcans-1.1.1-forge-mc1.20.4.jar",
-      "sha256": "8f01423f3847ed27f30f467f583aa5d77b6660fdb913775f85a3daa2b70a2f37",
+      "filename": "trashcans-1.1.2-forge-mc1.20.4.jar",
+      "sha256": "91696e302db1105f91bd16c3fc308b58fea13b02d33d955df7db4e6ec6b857cc",
       "source": "curseforge",
       "project_id": 394535,
-      "file_id": 8972123,
+      "file_id": 9289018,
       "requires": [
         "supermartijn642configlib",
         "supermartijn642corelib"
@@ -1535,22 +1535,22 @@
     },
     {
       "mod_id": "xaerominimap",
-      "filename": "xaerominimap-forge-1.20.1-26.5.0.jar",
-      "sha256": "b21e1b4a13de533d0cf57d55969d5c83b3da78e8be44b93e76cddea9f6503d19",
+      "filename": "xaerominimap-forge-1.20.1-26.6.0.jar",
+      "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
       "source": "curseforge",
       "project_id": 263420,
-      "file_id": 8849836,
+      "file_id": 9067172,
       "requires": [
         "xaerolib"
       ]
     },
     {
       "mod_id": "xaeroworldmap",
-      "filename": "xaeroworldmap-forge-1.20.1-1.46.0.jar",
-      "sha256": "e00bd87a949cfa8c31d571f4d9646db038e3b98f8cdbb7bd217f3fb9c3780c9e",
+      "filename": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
       "source": "curseforge",
       "project_id": 317780,
-      "file_id": 8849965,
+      "file_id": 9067273,
       "requires": [
         "xaerolib"
       ]

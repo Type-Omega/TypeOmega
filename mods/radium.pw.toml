@@ -1,13 +1,13 @@
 name = "Radium Re-Reforged"
-filename = "radium-re-reforged-mc1.20.1-0.14.3+git.e141a47.jar"
+filename = "radium-re-reforged-mc1.20.1-0.15.0-git.626588c.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6277deee19b1cb2e4a988541d88b52c89bf3504e"
+hash = "2e14047daf9c0ca338d664d6a4c3496c80b56f05"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8923124
+file-id = 9434151
 project-id = 1649038
