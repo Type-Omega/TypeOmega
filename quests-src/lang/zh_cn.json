@@ -3472,5 +3472,10 @@
  "Fill the suit with oxygen like a bucket: right-click it on a tank of oxygen or take it from the ME network.": "像桶一样给宇航服充氧：拿着它右键氧气储罐，或从 ME 网络中取出。",
  "Needed for: Vacuum and Cold and Moon Landing.": "用于：真空与寒冷、登陆月球。",
  "Mars is colder than the Moon: the netherite space suit from the Tier 2 Rocket quest keeps you alive there.": "火星比月球更冷：2 级火箭任务奖励的下界合金宇航服能让你在那里存活。",
- "Needed for: Mars Probe, The Cold of Mars and On to Mars.": "用于：火星探测器、火星的寒冷、前往火星。"
+ "Needed for: Mars Probe, The Cold of Mars and On to Mars.": "用于：火星探测器、火星的寒冷、前往火星。",
+ "Chemistry · Steam and LV": "蒸汽与低压化学",
+ "Every chemical of this tier band that the pack's chemistry machines make, one quest each, from the simple to the complex. Do them in any order: each says where and from what it is made.": "本层级化学机器能制造的每种化学品各一个任务，由简到繁。顺序随意：每个任务都写明在哪里、用什么制造。",
+ "Chemistry · MV": "中压化学",
+ "Chemistry · HV": "高压化学",
+ "Chemistry · EV and beyond": "超高压及以上化学"
 }

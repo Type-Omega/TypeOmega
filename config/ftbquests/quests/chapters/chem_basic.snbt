@@ -1,0 +1,2468 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "chem_basic"
+	group: "64DEEAE00F8CCCAE"
+	icon: "gtceu:lv_chemical_reactor"
+	id: "2D47AE45F08C068F"
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6C4C8852EB3DF733"
+			]
+			description: [
+				"{typeomega.quest.6C8AE8AD046B8132.desc.0}"
+			]
+			icon: "gtceu:lv_chemical_reactor"
+			id: "6C8AE8AD046B8132"
+			rewards: [ ]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{typeomega.quest.6C8AE8AD046B8132.subtitle}"
+			tasks: [
+				{
+					id: "109C1668E14737C8"
+					type: "checkmark"
+					title: "{typeomega.quest.6C8AE8AD046B8132.task.109C1668E14737C8}"
+				}
+			]
+			title: "{typeomega.quest.6C8AE8AD046B8132.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"651D804CC234546D"
+			]
+			description: [
+				"{typeomega.quest.0F402DACFFD45C11.desc.0}"
+			]
+			icon: "gtceu:acetic_anhydride_bucket"
+			id: "0F402DACFFD45C11"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0F402DACFFD45C11.subtitle}"
+			tasks: [
+				{
+					id: "420ED47A76782C01"
+					type: "item"
+					item: "gtceu:acetic_anhydride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0F402DACFFD45C11.title}"
+			x: -3.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.4471275B52179A9E.desc.0}"
+			]
+			icon: "gtceu:allyl_chloride_bucket"
+			id: "4471275B52179A9E"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4471275B52179A9E.subtitle}"
+			tasks: [
+				{
+					id: "3EE9218F95CFCE60"
+					type: "item"
+					item: "gtceu:allyl_chloride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4471275B52179A9E.title}"
+			x: -9.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.201E610EBDDE4053.desc.0}"
+			]
+			icon: "gtceu:aminophenol_bucket"
+			id: "201E610EBDDE4053"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.201E610EBDDE4053.subtitle}"
+			tasks: [
+				{
+					id: "022BD30A7E9DA767"
+					type: "item"
+					item: "gtceu:aminophenol_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.201E610EBDDE4053.title}"
+			x: -8.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2359BAF42729D166"
+			]
+			description: [
+				"{typeomega.quest.4F28E8C0F2E8710A.desc.0}"
+			]
+			icon: "gtceu:antimony_trifluoride_dust"
+			id: "4F28E8C0F2E8710A"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4F28E8C0F2E8710A.subtitle}"
+			tasks: [
+				{
+					id: "2662C77048B8BB2B"
+					type: "item"
+					item: "gtceu:antimony_trifluoride_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4F28E8C0F2E8710A.title}"
+			x: -1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.2359BAF42729D166.desc.0}"
+			]
+			icon: "gtceu:antimony_trioxide_dust"
+			id: "2359BAF42729D166"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2359BAF42729D166.subtitle}"
+			tasks: [
+				{
+					id: "36364E96C320925D"
+					type: "item"
+					item: "gtceu:antimony_trioxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2359BAF42729D166.title}"
+			x: -6.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6D28E76741FEBED2.desc.0}"
+			]
+			icon: "gtceu:bio_diesel_bucket"
+			id: "6D28E76741FEBED2"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6D28E76741FEBED2.subtitle}"
+			tasks: [
+				{
+					id: "79B7A266F5E64B65"
+					type: "item"
+					item: "gtceu:bio_diesel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6D28E76741FEBED2.title}"
+			x: -5.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4A51287F6886E8AF"
+			]
+			description: [
+				"{typeomega.quest.1F4F1CA45CE9868D.desc.0}"
+			]
+			icon: "gtceu:butane_bucket"
+			id: "1F4F1CA45CE9868D"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1F4F1CA45CE9868D.subtitle}"
+			tasks: [
+				{
+					id: "1CD7D40AB0B4EA9B"
+					type: "item"
+					item: "gtceu:butane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1F4F1CA45CE9868D.title}"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: [
+				"3131C3B52DB0C53F"
+			]
+			description: [
+				"{typeomega.quest.3F5E4537793646EA.desc.0}"
+			]
+			icon: "gtceu:butene_bucket"
+			id: "3F5E4537793646EA"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3F5E4537793646EA.subtitle}"
+			tasks: [
+				{
+					id: "05DBA47ECABC1220"
+					type: "item"
+					item: "gtceu:butene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3F5E4537793646EA.title}"
+			x: 1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"15E8A4A204089C3C"
+			]
+			description: [
+				"{typeomega.quest.4A5CCA53ECC6F2BF.desc.0}"
+			]
+			icon: "gtceu:calcite_dust"
+			id: "4A5CCA53ECC6F2BF"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4A5CCA53ECC6F2BF.subtitle}"
+			tasks: [
+				{
+					id: "6ECB3AE380D3ED96"
+					type: "item"
+					item: "gtceu:calcite_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4A5CCA53ECC6F2BF.title}"
+			x: -4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.5356E78E0B1F20F9.desc.0}"
+			]
+			icon: "gtceu:calcium_phosphide_dust"
+			id: "5356E78E0B1F20F9"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5356E78E0B1F20F9.subtitle}"
+			tasks: [
+				{
+					id: "54858D1E925D5741"
+					type: "item"
+					item: "gtceu:calcium_phosphide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5356E78E0B1F20F9.title}"
+			x: -3.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.4D25EC4A8CF84492.desc.0}"
+			]
+			icon: "gtceu:carbon_monoxide_bucket"
+			id: "4D25EC4A8CF84492"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4D25EC4A8CF84492.subtitle}"
+			tasks: [
+				{
+					id: "3D9C04CF5954CC8D"
+					type: "item"
+					item: "gtceu:carbon_monoxide_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4D25EC4A8CF84492.title}"
+			x: -2.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.30310FBF23B02E17.desc.0}"
+			]
+			icon: "gtceu:chlorobenzene_bucket"
+			id: "30310FBF23B02E17"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.30310FBF23B02E17.subtitle}"
+			tasks: [
+				{
+					id: "57A5BE556ACA9F9E"
+					type: "item"
+					item: "gtceu:chlorobenzene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.30310FBF23B02E17.title}"
+			x: -0.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.73BB6BD63FABAFE7.desc.0}"
+			]
+			icon: "gtceu:cinnabar_dust"
+			id: "73BB6BD63FABAFE7"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.73BB6BD63FABAFE7.subtitle}"
+			tasks: [
+				{
+					id: "12AF3A5C6AB7F791"
+					type: "item"
+					item: "gtceu:cinnabar_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.73BB6BD63FABAFE7.title}"
+			x: 0.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.0AB2EA2A4A3717C1.desc.0}"
+			]
+			icon: "gtceu:coal_tar_bucket"
+			id: "0AB2EA2A4A3717C1"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0AB2EA2A4A3717C1.subtitle}"
+			tasks: [
+				{
+					id: "15E7FF37AC5D8624"
+					type: "item"
+					item: "gtceu:coal_tar_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0AB2EA2A4A3717C1.title}"
+			x: 2.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.3C1EC06BAA5D3BD1.desc.0}"
+			]
+			icon: "gtceu:cobalt_oxide_dust"
+			id: "3C1EC06BAA5D3BD1"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3C1EC06BAA5D3BD1.subtitle}"
+			tasks: [
+				{
+					id: "3D4D9273394800E7"
+					type: "item"
+					item: "gtceu:cobalt_oxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3C1EC06BAA5D3BD1.title}"
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.34F0950FC417A476.desc.0}"
+			]
+			icon: "gtceu:cobaltite_dust"
+			id: "34F0950FC417A476"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.34F0950FC417A476.subtitle}"
+			tasks: [
+				{
+					id: "6C3CDF28C6A0333A"
+					type: "item"
+					item: "gtceu:cobaltite_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.34F0950FC417A476.title}"
+			x: 5.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.54DC6CB296117EFC.desc.0}"
+			]
+			icon: "gtceu:coke_dust"
+			id: "54DC6CB296117EFC"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.54DC6CB296117EFC.subtitle}"
+			tasks: [
+				{
+					id: "09EC46EE72785F4A"
+					type: "item"
+					item: "gtceu:coke_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.54DC6CB296117EFC.title}"
+			x: 6.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.60347F8BC801DAC0.desc.0}"
+			]
+			icon: "gtceu:dichlorobenzene_bucket"
+			id: "60347F8BC801DAC0"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.60347F8BC801DAC0.subtitle}"
+			tasks: [
+				{
+					id: "2DCB20EC2859BD4A"
+					type: "item"
+					item: "gtceu:dichlorobenzene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.60347F8BC801DAC0.title}"
+			x: 8.25d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.26CC86B65A405A3A.desc.0}"
+			]
+			icon: "gtceu:diluted_hydrochloric_acid_bucket"
+			id: "26CC86B65A405A3A"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.26CC86B65A405A3A.subtitle}"
+			tasks: [
+				{
+					id: "18D1668E978E62EA"
+					type: "item"
+					item: "gtceu:diluted_hydrochloric_acid_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.26CC86B65A405A3A.title}"
+			x: 9.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.3E80300069CFFE3F.desc.0}"
+			]
+			icon: "gtceu:diluted_sulfuric_acid_bucket"
+			id: "3E80300069CFFE3F"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3E80300069CFFE3F.subtitle}"
+			tasks: [
+				{
+					id: "74F4A5AD2085C21D"
+					type: "item"
+					item: "gtceu:diluted_sulfuric_acid_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3E80300069CFFE3F.title}"
+			x: -9.75d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"75566772A0A4A0E0"
+			]
+			description: [
+				"{typeomega.quest.22F1042BD57ABEE9.desc.0}"
+			]
+			icon: "gtceu:ethane_bucket"
+			id: "22F1042BD57ABEE9"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.22F1042BD57ABEE9.subtitle}"
+			tasks: [
+				{
+					id: "2440B4474877A9A5"
+					type: "item"
+					item: "gtceu:ethane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.22F1042BD57ABEE9.title}"
+			x: -0.75d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.651D804CC234546D.desc.0}"
+			]
+			icon: "gtceu:ethenone_bucket"
+			id: "651D804CC234546D"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.651D804CC234546D.subtitle}"
+			tasks: [
+				{
+					id: "7E8AA7A1FE757B24"
+					type: "item"
+					item: "gtceu:ethenone_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.651D804CC234546D.title}"
+			x: -8.25d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.025A35BE6BF82FE6.desc.0}"
+			]
+			icon: "gtceu:ethylbenzene_bucket"
+			id: "025A35BE6BF82FE6"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.025A35BE6BF82FE6.subtitle}"
+			tasks: [
+				{
+					id: "12776A2131924E83"
+					type: "item"
+					item: "gtceu:ethylbenzene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.025A35BE6BF82FE6.title}"
+			x: -6.75d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6A18F1FE917EBBFA.desc.0}"
+			]
+			icon: "gtceu:fermented_biomass_bucket"
+			id: "6A18F1FE917EBBFA"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6A18F1FE917EBBFA.subtitle}"
+			tasks: [
+				{
+					id: "460892FE9359C970"
+					type: "item"
+					item: "gtceu:fermented_biomass_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6A18F1FE917EBBFA.title}"
+			x: -5.25d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.08764F7CC04C6458.desc.0}"
+			]
+			icon: "gtceu:formamide_bucket"
+			id: "08764F7CC04C6458"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.08764F7CC04C6458.subtitle}"
+			tasks: [
+				{
+					id: "7A5F828C99195B76"
+					type: "item"
+					item: "gtceu:formamide_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.08764F7CC04C6458.title}"
+			x: -3.75d
+			y: 4.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.023D12FB861143E5.desc.0}"
+			]
+			icon: "gtceu:formic_acid_bucket"
+			id: "023D12FB861143E5"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.023D12FB861143E5.subtitle}"
+			tasks: [
+				{
+					id: "62BF53B1DBEA64F9"
+					type: "item"
+					item: "gtceu:formic_acid_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.023D12FB861143E5.title}"
+			x: -2.25d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.1DCCF16DCF9A9C46.desc.0}"
+			]
+			icon: "gtceu:glyceryl_trinitrate_bucket"
+			id: "1DCCF16DCF9A9C46"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1DCCF16DCF9A9C46.subtitle}"
+			tasks: [
+				{
+					id: "58C2410BE3BEB9B5"
+					type: "item"
+					item: "gtceu:glyceryl_trinitrate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1DCCF16DCF9A9C46.title}"
+			x: -0.75d
+			y: 4.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.292607A7BC35E80D.desc.0}"
+			]
+			icon: "gtceu:gypsum_dust"
+			id: "292607A7BC35E80D"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.292607A7BC35E80D.subtitle}"
+			tasks: [
+				{
+					id: "6440510406113520"
+					type: "item"
+					item: "gtceu:gypsum_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.292607A7BC35E80D.title}"
+			x: 0.75d
+			y: 4.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.3131C3B52DB0C53F.desc.0}"
+			]
+			icon: "gtceu:hydro_cracked_butadiene_bucket"
+			id: "3131C3B52DB0C53F"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3131C3B52DB0C53F.subtitle}"
+			tasks: [
+				{
+					id: "27F314725E4BF3A3"
+					type: "item"
+					item: "gtceu:hydro_cracked_butadiene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3131C3B52DB0C53F.title}"
+			x: 2.25d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1F4F1CA45CE9868D"
+			]
+			description: [
+				"{typeomega.quest.75566772A0A4A0E0.desc.0}"
+			]
+			icon: "gtceu:hydro_cracked_butane_bucket"
+			id: "75566772A0A4A0E0"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.75566772A0A4A0E0.subtitle}"
+			tasks: [
+				{
+					id: "22FACBDDD482BE9C"
+					type: "item"
+					item: "gtceu:hydro_cracked_butane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.75566772A0A4A0E0.title}"
+			x: -0.75d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"3F5E4537793646EA"
+			]
+			description: [
+				"{typeomega.quest.4A51287F6886E8AF.desc.0}"
+			]
+			icon: "gtceu:hydro_cracked_butene_bucket"
+			id: "4A51287F6886E8AF"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4A51287F6886E8AF.subtitle}"
+			tasks: [
+				{
+					id: "4BB47FF7CA368C16"
+					type: "item"
+					item: "gtceu:hydro_cracked_butene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4A51287F6886E8AF.title}"
+			x: -0.75d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"22F1042BD57ABEE9"
+			]
+			description: [
+				"{typeomega.quest.186DE70785B4677E.desc.0}"
+			]
+			icon: "gtceu:hydro_cracked_ethane_bucket"
+			id: "186DE70785B4677E"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.186DE70785B4677E.subtitle}"
+			tasks: [
+				{
+					id: "369AD6E04EA3A97D"
+					type: "item"
+					item: "gtceu:hydro_cracked_ethane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.186DE70785B4677E.title}"
+			x: -2.25d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6EDC8DE8DDAFC2F3.desc.0}"
+			]
+			icon: "gtceu:hydro_cracked_ethylene_bucket"
+			id: "6EDC8DE8DDAFC2F3"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6EDC8DE8DDAFC2F3.subtitle}"
+			tasks: [
+				{
+					id: "2A9AF628678D7207"
+					type: "item"
+					item: "gtceu:hydro_cracked_ethylene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6EDC8DE8DDAFC2F3.title}"
+			x: 3.75d
+			y: 4.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"5A1FA520D01A2C31"
+			]
+			description: [
+				"{typeomega.quest.5B5820D46600E618.desc.0}"
+			]
+			icon: "gtceu:hydro_cracked_propane_bucket"
+			id: "5B5820D46600E618"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5B5820D46600E618.subtitle}"
+			tasks: [
+				{
+					id: "5BF6AD496BBB2BC2"
+					type: "item"
+					item: "gtceu:hydro_cracked_propane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5B5820D46600E618.title}"
+			x: 0.75d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.712CD222C6770255.desc.0}"
+			]
+			icon: "gtceu:hydro_cracked_propene_bucket"
+			id: "712CD222C6770255"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.712CD222C6770255.subtitle}"
+			tasks: [
+				{
+					id: "60ABAE6B837742A8"
+					type: "item"
+					item: "gtceu:hydro_cracked_propene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.712CD222C6770255.title}"
+			x: 5.25d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.366A74CA3E45388C.desc.0}"
+			]
+			icon: "gtceu:ilmenite_slag_dust"
+			id: "366A74CA3E45388C"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.366A74CA3E45388C.subtitle}"
+			tasks: [
+				{
+					id: "05BB6B2B0EC09510"
+					type: "item"
+					item: "gtceu:ilmenite_slag_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.366A74CA3E45388C.title}"
+			x: 6.75d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.5E1ED02A8DE6BB71.desc.0}"
+			]
+			icon: "gtceu:isoprene_bucket"
+			id: "5E1ED02A8DE6BB71"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5E1ED02A8DE6BB71.subtitle}"
+			tasks: [
+				{
+					id: "06E82A3FD248111F"
+					type: "item"
+					item: "gtceu:isoprene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5E1ED02A8DE6BB71.title}"
+			x: 8.25d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.348624702D229CCA.desc.0}"
+			]
+			icon: "gtceu:lightly_hydro_cracked_gas_bucket"
+			id: "348624702D229CCA"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.348624702D229CCA.subtitle}"
+			tasks: [
+				{
+					id: "7CCCBF19FB76E0FB"
+					type: "item"
+					item: "gtceu:lightly_hydro_cracked_gas_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.348624702D229CCA.title}"
+			x: 9.75d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.05CEBE40FDFF4147.desc.0}"
+			]
+			icon: "gtceu:lightly_hydro_cracked_heavy_fuel_bucket"
+			id: "05CEBE40FDFF4147"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.05CEBE40FDFF4147.subtitle}"
+			tasks: [
+				{
+					id: "04E6F0BC287B0E39"
+					type: "item"
+					item: "gtceu:lightly_hydro_cracked_heavy_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.05CEBE40FDFF4147.title}"
+			x: -9.75d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.16BC3FE5CE990130.desc.0}"
+			]
+			icon: "gtceu:lightly_hydro_cracked_light_fuel_bucket"
+			id: "16BC3FE5CE990130"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.16BC3FE5CE990130.subtitle}"
+			tasks: [
+				{
+					id: "4B26BD844FE384D8"
+					type: "item"
+					item: "gtceu:lightly_hydro_cracked_light_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.16BC3FE5CE990130.title}"
+			x: -8.25d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.7804425EDE3EA49D.desc.0}"
+			]
+			icon: "gtceu:lightly_hydro_cracked_naphtha_bucket"
+			id: "7804425EDE3EA49D"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7804425EDE3EA49D.subtitle}"
+			tasks: [
+				{
+					id: "2CCC92C184B0EA0F"
+					type: "item"
+					item: "gtceu:lightly_hydro_cracked_naphtha_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7804425EDE3EA49D.title}"
+			x: -6.75d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.52F896483F0BD6B0.desc.0}"
+			]
+			icon: "gtceu:lightly_steam_cracked_gas_bucket"
+			id: "52F896483F0BD6B0"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.52F896483F0BD6B0.subtitle}"
+			tasks: [
+				{
+					id: "74E346D87C4D21CE"
+					type: "item"
+					item: "gtceu:lightly_steam_cracked_gas_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.52F896483F0BD6B0.title}"
+			x: -5.25d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.19E40F079DC9B208.desc.0}"
+			]
+			icon: "gtceu:lightly_steam_cracked_heavy_fuel_bucket"
+			id: "19E40F079DC9B208"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.19E40F079DC9B208.subtitle}"
+			tasks: [
+				{
+					id: "61CB70B288E683B9"
+					type: "item"
+					item: "gtceu:lightly_steam_cracked_heavy_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.19E40F079DC9B208.title}"
+			x: -3.75d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.0B60150554FFA062.desc.0}"
+			]
+			icon: "gtceu:lightly_steam_cracked_light_fuel_bucket"
+			id: "0B60150554FFA062"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0B60150554FFA062.subtitle}"
+			tasks: [
+				{
+					id: "28C0D1C685BB1BD5"
+					type: "item"
+					item: "gtceu:lightly_steam_cracked_light_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0B60150554FFA062.title}"
+			x: -2.25d
+			y: 5.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6C82A7CBE484A3A1.desc.0}"
+			]
+			icon: "gtceu:lightly_steam_cracked_naphtha_bucket"
+			id: "6C82A7CBE484A3A1"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6C82A7CBE484A3A1.subtitle}"
+			tasks: [
+				{
+					id: "1B653C9092B6C0AC"
+					type: "item"
+					item: "gtceu:lightly_steam_cracked_naphtha_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6C82A7CBE484A3A1.title}"
+			x: -0.75d
+			y: 5.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"2F9D1BB0AFD9F85B"
+			]
+			description: [
+				"{typeomega.quest.1B755DC3B3D2AE79.desc.0}"
+			]
+			icon: "gtceu:magnesia_dust"
+			id: "1B755DC3B3D2AE79"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1B755DC3B3D2AE79.subtitle}"
+			tasks: [
+				{
+					id: "5700AD0B31122865"
+					type: "item"
+					item: "gtceu:magnesia_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1B755DC3B3D2AE79.title}"
+			x: 0.0d
+			y: 11.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.2F9D1BB0AFD9F85B.desc.0}"
+			]
+			icon: "gtceu:magnesite_dust"
+			id: "2F9D1BB0AFD9F85B"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2F9D1BB0AFD9F85B.subtitle}"
+			tasks: [
+				{
+					id: "06B2570D5E6EFDD6"
+					type: "item"
+					item: "gtceu:magnesite_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2F9D1BB0AFD9F85B.title}"
+			x: 0.75d
+			y: 5.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.179D2AE69A008618.desc.0}"
+			]
+			icon: "gtceu:methyl_acetate_bucket"
+			id: "179D2AE69A008618"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.179D2AE69A008618.subtitle}"
+			tasks: [
+				{
+					id: "0F798C0DE0D1DC9B"
+					type: "item"
+					item: "gtceu:methyl_acetate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.179D2AE69A008618.title}"
+			x: 2.25d
+			y: 5.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"0AB2EA2A4A3717C1"
+			]
+			description: [
+				"{typeomega.quest.227ECEF1696C7A30.desc.0}"
+			]
+			icon: "gtceu:naphthalene_bucket"
+			id: "227ECEF1696C7A30"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.227ECEF1696C7A30.subtitle}"
+			tasks: [
+				{
+					id: "6B77EBAA0D163AC3"
+					type: "item"
+					item: "gtceu:naphthalene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.227ECEF1696C7A30.title}"
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6559F488D9EC880F.desc.0}"
+			]
+			icon: "gtceu:nitrosyl_chloride_bucket"
+			id: "6559F488D9EC880F"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6559F488D9EC880F.subtitle}"
+			tasks: [
+				{
+					id: "570819A31AA805CF"
+					type: "item"
+					item: "gtceu:nitrosyl_chloride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6559F488D9EC880F.title}"
+			x: 3.75d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.31BE5E6C924BF287.desc.0}"
+			]
+			icon: "gtceu:nitrous_oxide_bucket"
+			id: "31BE5E6C924BF287"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.31BE5E6C924BF287.subtitle}"
+			tasks: [
+				{
+					id: "1974222022139EB6"
+					type: "item"
+					item: "gtceu:nitrous_oxide_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.31BE5E6C924BF287.title}"
+			x: 5.25d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.1B68B2899AD30F1A.desc.0}"
+			]
+			icon: "gtceu:osmium_tetroxide_dust"
+			id: "1B68B2899AD30F1A"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1B68B2899AD30F1A.subtitle}"
+			tasks: [
+				{
+					id: "674CE6A91E06A7AC"
+					type: "item"
+					item: "gtceu:osmium_tetroxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1B68B2899AD30F1A.title}"
+			x: 6.75d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"0F402DACFFD45C11"
+				"201E610EBDDE4053"
+			]
+			description: [
+				"{typeomega.quest.74AF96746635B251.desc.0}"
+			]
+			icon: "gtceu:paracetamol_dust"
+			id: "74AF96746635B251"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.74AF96746635B251.subtitle}"
+			tasks: [
+				{
+					id: "0E7AC62DF2AB25C0"
+					type: "item"
+					item: "gtceu:paracetamol_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.74AF96746635B251.title}"
+			x: -2.25d
+			y: 13.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.19A8CB6F214D925C.desc.0}"
+			]
+			icon: "gtceu:phosphorus_pentoxide_dust"
+			id: "19A8CB6F214D925C"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.19A8CB6F214D925C.subtitle}"
+			tasks: [
+				{
+					id: "31155A06428A41B5"
+					type: "item"
+					item: "gtceu:phosphorus_pentoxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.19A8CB6F214D925C.title}"
+			x: 8.25d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"227ECEF1696C7A30"
+			]
+			description: [
+				"{typeomega.quest.11ABFF339FCA95FF.desc.0}"
+			]
+			icon: "gtceu:phthalic_acid_bucket"
+			id: "11ABFF339FCA95FF"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.11ABFF339FCA95FF.subtitle}"
+			tasks: [
+				{
+					id: "50AFCB444B145FD8"
+					type: "item"
+					item: "gtceu:phthalic_acid_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.11ABFF339FCA95FF.title}"
+			x: 2.25d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"519771FC917B0B0B"
+			]
+			description: [
+				"{typeomega.quest.74A9F4972E52AF76.desc.0}"
+			]
+			icon: "gtceu:polyvinyl_acetate_bucket"
+			id: "74A9F4972E52AF76"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.74A9F4972E52AF76.subtitle}"
+			tasks: [
+				{
+					id: "55B8E4694E710102"
+					type: "item"
+					item: "gtceu:polyvinyl_acetate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.74A9F4972E52AF76.title}"
+			x: 4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"75566772A0A4A0E0"
+			]
+			description: [
+				"{typeomega.quest.5A1FA520D01A2C31.desc.0}"
+			]
+			icon: "gtceu:propane_bucket"
+			id: "5A1FA520D01A2C31"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5A1FA520D01A2C31.subtitle}"
+			tasks: [
+				{
+					id: "36317A48C1B2799B"
+					type: "item"
+					item: "gtceu:propane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5A1FA520D01A2C31.title}"
+			x: 0.75d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.15E8A4A204089C3C.desc.0}"
+			]
+			icon: "gtceu:quicklime_dust"
+			id: "15E8A4A204089C3C"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.15E8A4A204089C3C.subtitle}"
+			tasks: [
+				{
+					id: "14D5E95793ED33F0"
+					type: "item"
+					item: "gtceu:quicklime_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.15E8A4A204089C3C.title}"
+			x: -9.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6BF2D8B45922620C.desc.0}"
+			]
+			icon: "gtceu:salt_dust"
+			id: "6BF2D8B45922620C"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6BF2D8B45922620C.subtitle}"
+			tasks: [
+				{
+					id: "74BAEEB24E4D28BD"
+					type: "item"
+					item: "gtceu:salt_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6BF2D8B45922620C.title}"
+			x: -6.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6154AB93CC4AE5BF.desc.0}"
+			]
+			icon: "gtceu:severely_hydro_cracked_gas_bucket"
+			id: "6154AB93CC4AE5BF"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6154AB93CC4AE5BF.subtitle}"
+			tasks: [
+				{
+					id: "096072241FB14F93"
+					type: "item"
+					item: "gtceu:severely_hydro_cracked_gas_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6154AB93CC4AE5BF.title}"
+			x: -5.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.094806B3FF243043.desc.0}"
+			]
+			icon: "gtceu:severely_hydro_cracked_heavy_fuel_bucket"
+			id: "094806B3FF243043"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.094806B3FF243043.subtitle}"
+			tasks: [
+				{
+					id: "4EF1FDFD82896CFE"
+					type: "item"
+					item: "gtceu:severely_hydro_cracked_heavy_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.094806B3FF243043.title}"
+			x: -3.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.12E06B88D42CE5C4.desc.0}"
+			]
+			icon: "gtceu:severely_hydro_cracked_light_fuel_bucket"
+			id: "12E06B88D42CE5C4"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.12E06B88D42CE5C4.subtitle}"
+			tasks: [
+				{
+					id: "74B4D5C923617E9A"
+					type: "item"
+					item: "gtceu:severely_hydro_cracked_light_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.12E06B88D42CE5C4.title}"
+			x: -2.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.305911B50197897A.desc.0}"
+			]
+			icon: "gtceu:severely_hydro_cracked_naphtha_bucket"
+			id: "305911B50197897A"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.305911B50197897A.subtitle}"
+			tasks: [
+				{
+					id: "63085C10A25FCC71"
+					type: "item"
+					item: "gtceu:severely_hydro_cracked_naphtha_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.305911B50197897A.title}"
+			x: -0.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.2AC76AC9437E8554.desc.0}"
+			]
+			icon: "gtceu:severely_steam_cracked_gas_bucket"
+			id: "2AC76AC9437E8554"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2AC76AC9437E8554.subtitle}"
+			tasks: [
+				{
+					id: "13BB34563336FFEF"
+					type: "item"
+					item: "gtceu:severely_steam_cracked_gas_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2AC76AC9437E8554.title}"
+			x: 0.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.3B94AFBBEF54BCDC.desc.0}"
+			]
+			icon: "gtceu:severely_steam_cracked_heavy_fuel_bucket"
+			id: "3B94AFBBEF54BCDC"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3B94AFBBEF54BCDC.subtitle}"
+			tasks: [
+				{
+					id: "35FBE9AD80980160"
+					type: "item"
+					item: "gtceu:severely_steam_cracked_heavy_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3B94AFBBEF54BCDC.title}"
+			x: 2.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.4AC7CB8088E55716.desc.0}"
+			]
+			icon: "gtceu:severely_steam_cracked_light_fuel_bucket"
+			id: "4AC7CB8088E55716"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4AC7CB8088E55716.subtitle}"
+			tasks: [
+				{
+					id: "15CFED3C71613D78"
+					type: "item"
+					item: "gtceu:severely_steam_cracked_light_fuel_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4AC7CB8088E55716.title}"
+			x: 3.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.27C24E8000B29FD1.desc.0}"
+			]
+			icon: "gtceu:severely_steam_cracked_naphtha_bucket"
+			id: "27C24E8000B29FD1"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.27C24E8000B29FD1.subtitle}"
+			tasks: [
+				{
+					id: "3946307E27A3AB79"
+					type: "item"
+					item: "gtceu:severely_steam_cracked_naphtha_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.27C24E8000B29FD1.title}"
+			x: 5.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.6D6F1BE8220DC691.desc.0}"
+			]
+			icon: "gtceu:silicon_dioxide_dust"
+			id: "6D6F1BE8220DC691"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6D6F1BE8220DC691.subtitle}"
+			tasks: [
+				{
+					id: "0E98E0837761E47D"
+					type: "item"
+					item: "gtceu:silicon_dioxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6D6F1BE8220DC691.title}"
+			x: 6.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.076CCE4072409AFF.desc.0}"
+			]
+			icon: "gtceu:sodium_bisulfate_dust"
+			id: "076CCE4072409AFF"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.076CCE4072409AFF.subtitle}"
+			tasks: [
+				{
+					id: "5DA6B484F37EDE63"
+					type: "item"
+					item: "gtceu:sodium_bisulfate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.076CCE4072409AFF.title}"
+			x: 8.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.29E6D85BD1CF2D4A.desc.0}"
+			]
+			icon: "gtceu:sodium_potassium_bucket"
+			id: "29E6D85BD1CF2D4A"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.29E6D85BD1CF2D4A.subtitle}"
+			tasks: [
+				{
+					id: "2F58A9441E181428"
+					type: "item"
+					item: "gtceu:sodium_potassium_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.29E6D85BD1CF2D4A.title}"
+			x: 9.75d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.0A9209785504700F.desc.0}"
+			]
+			icon: "gtceu:sodium_sulfide_dust"
+			id: "0A9209785504700F"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0A9209785504700F.subtitle}"
+			tasks: [
+				{
+					id: "558B8AA4F4EDBF2F"
+					type: "item"
+					item: "gtceu:sodium_sulfide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0A9209785504700F.title}"
+			x: -7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.7901A08B89E0FFCD.desc.0}"
+			]
+			icon: "gtceu:steam_cracked_butadiene_bucket"
+			id: "7901A08B89E0FFCD"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7901A08B89E0FFCD.subtitle}"
+			tasks: [
+				{
+					id: "5AC5F4F449A13A65"
+					type: "item"
+					item: "gtceu:steam_cracked_butadiene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7901A08B89E0FFCD.title}"
+			x: -6.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"1F4F1CA45CE9868D"
+			]
+			description: [
+				"{typeomega.quest.7D4E76519991618B.desc.0}"
+			]
+			icon: "gtceu:steam_cracked_butane_bucket"
+			id: "7D4E76519991618B"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7D4E76519991618B.subtitle}"
+			tasks: [
+				{
+					id: "6121E9EA3563825C"
+					type: "item"
+					item: "gtceu:steam_cracked_butane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7D4E76519991618B.title}"
+			x: 0.75d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"3F5E4537793646EA"
+			]
+			description: [
+				"{typeomega.quest.45979EE7BE4A39EF.desc.0}"
+			]
+			icon: "gtceu:steam_cracked_butene_bucket"
+			id: "45979EE7BE4A39EF"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.45979EE7BE4A39EF.subtitle}"
+			tasks: [
+				{
+					id: "5C19B989C9EE3CD9"
+					type: "item"
+					item: "gtceu:steam_cracked_butene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.45979EE7BE4A39EF.title}"
+			x: 0.75d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"22F1042BD57ABEE9"
+			]
+			description: [
+				"{typeomega.quest.59CF0C8537A658AA.desc.0}"
+			]
+			icon: "gtceu:steam_cracked_ethane_bucket"
+			id: "59CF0C8537A658AA"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.59CF0C8537A658AA.subtitle}"
+			tasks: [
+				{
+					id: "2AD1340A00607175"
+					type: "item"
+					item: "gtceu:steam_cracked_ethane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.59CF0C8537A658AA.title}"
+			x: -0.75d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.2B41898B00935922.desc.0}"
+			]
+			icon: "gtceu:steam_cracked_ethylene_bucket"
+			id: "2B41898B00935922"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2B41898B00935922.subtitle}"
+			tasks: [
+				{
+					id: "509023EE3132F8C9"
+					type: "item"
+					item: "gtceu:steam_cracked_ethylene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2B41898B00935922.title}"
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"5A1FA520D01A2C31"
+			]
+			description: [
+				"{typeomega.quest.0368AF25293E8222.desc.0}"
+			]
+			icon: "gtceu:steam_cracked_propane_bucket"
+			id: "0368AF25293E8222"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0368AF25293E8222.subtitle}"
+			tasks: [
+				{
+					id: "11F48C1A14300298"
+					type: "item"
+					item: "gtceu:steam_cracked_propane_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0368AF25293E8222.title}"
+			x: 2.25d
+			y: 23.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.3EF211EAF95F8BA2.desc.0}"
+			]
+			icon: "gtceu:steam_cracked_propene_bucket"
+			id: "3EF211EAF95F8BA2"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3EF211EAF95F8BA2.subtitle}"
+			tasks: [
+				{
+					id: "31DAFFBAAD9D01A1"
+					type: "item"
+					item: "gtceu:steam_cracked_propene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3EF211EAF95F8BA2.title}"
+			x: -3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.3EA86B31E3FF4B03.desc.0}"
+			]
+			icon: "gtceu:sulfuric_copper_solution_bucket"
+			id: "3EA86B31E3FF4B03"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3EA86B31E3FF4B03.subtitle}"
+			tasks: [
+				{
+					id: "2B9F1462A9A29FAC"
+					type: "item"
+					item: "gtceu:sulfuric_copper_solution_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3EA86B31E3FF4B03.title}"
+			x: -1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.76B5D27549C34100.desc.0}"
+			]
+			icon: "gtceu:sulfuric_nickel_solution_bucket"
+			id: "76B5D27549C34100"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.76B5D27549C34100.subtitle}"
+			tasks: [
+				{
+					id: "558206FF60288FFE"
+					type: "item"
+					item: "gtceu:sulfuric_nickel_solution_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.76B5D27549C34100.title}"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.0F52404CA886612B.desc.0}"
+			]
+			icon: "gtceu:toluene_bucket"
+			id: "0F52404CA886612B"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0F52404CA886612B.subtitle}"
+			tasks: [
+				{
+					id: "2097EE3AA5BFE94A"
+					type: "item"
+					item: "gtceu:toluene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0F52404CA886612B.title}"
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.554507CC47D34AB1.desc.0}"
+			]
+			icon: "gtceu:uranium_hexafluoride_bucket"
+			id: "554507CC47D34AB1"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.554507CC47D34AB1.subtitle}"
+			tasks: [
+				{
+					id: "7A5862C05A039DAB"
+					type: "item"
+					item: "gtceu:uranium_hexafluoride_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.554507CC47D34AB1.title}"
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.519771FC917B0B0B.desc.0}"
+			]
+			icon: "gtceu:vinyl_acetate_bucket"
+			id: "519771FC917B0B0B"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.519771FC917B0B0B.subtitle}"
+			tasks: [
+				{
+					id: "6764F82399065420"
+					type: "item"
+					item: "gtceu:vinyl_acetate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.519771FC917B0B0B.title}"
+			x: 6.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.601AD17AF11E5918.desc.0}"
+			]
+			icon: "gtceu:zincite_dust"
+			id: "601AD17AF11E5918"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.601AD17AF11E5918.subtitle}"
+			tasks: [
+				{
+					id: "11CB8AD6EE3C9755"
+					type: "item"
+					item: "gtceu:zincite_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.601AD17AF11E5918.title}"
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.76E45B81647DBBD0.desc.0}"
+			]
+			icon: "gtna:polystyrene_bucket"
+			id: "76E45B81647DBBD0"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.76E45B81647DBBD0.subtitle}"
+			tasks: [
+				{
+					id: "43B3F9BB674FF4FD"
+					type: "item"
+					item: "gtna:polystyrene_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.76E45B81647DBBD0.title}"
+			x: 9.75d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.71A3A753A29B27A9.desc.0}"
+			]
+			icon: "gtna:red_mud_bucket"
+			id: "71A3A753A29B27A9"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.71A3A753A29B27A9.subtitle}"
+			tasks: [
+				{
+					id: "2E64E5F1B4D87F0E"
+					type: "item"
+					item: "gtna:red_mud_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.71A3A753A29B27A9.title}"
+			x: -8.25d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6C8AE8AD046B8132"
+			]
+			description: [
+				"{typeomega.quest.7C1FC0EE9E618B2A.desc.0}"
+			]
+			icon: "typeomega:vanadium_pentoxide_dust"
+			id: "7C1FC0EE9E618B2A"
+			hide_dependency_lines: true
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7C1FC0EE9E618B2A.subtitle}"
+			tasks: [
+				{
+					id: "46D1E13B04D42F61"
+					type: "item"
+					item: "typeomega:vanadium_pentoxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7C1FC0EE9E618B2A.title}"
+			x: 4.5d
+			y: 8.5d
+		}
+	]
+	title: "{typeomega.quest.chapter.2D47AE45F08C068F}"
+	images: [
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 85.0d
+			hover: [ ]
+			image: "typeomega_quests:textures/quests/backgrounds/lv.png"
+			order: -100
+			rotation: 0.0d
+			width: 85.0d
+			x: 0.0d
+			y: 11.5d
+		}
+	]
+}

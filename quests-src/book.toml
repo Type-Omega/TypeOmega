@@ -9,6 +9,10 @@ key = "type0"
 title = "Type 0"
 
 [[group]]
+key = "chemistry"
+title = "Chemistry"
+
+[[group]]
 key = "systems"
 title = "Systems"
 
@@ -121,9 +125,49 @@ background = "#2F5D50"
 texture = "lv"
 kind = "generated"
 beta = true
-group = "type0"
-order = 10.5
+group = "chemistry"
+order = 20
 
+
+[[chapter]]
+file = "chem_basic"
+layout = "fixed"
+background = "#2F5D50"
+texture = "lv"
+kind = "generated"
+beta = true
+group = "chemistry"
+order = 21
+
+[[chapter]]
+file = "chem_mv"
+layout = "fixed"
+background = "#2F4F5D"
+texture = "lv"
+kind = "generated"
+beta = true
+group = "chemistry"
+order = 22
+
+[[chapter]]
+file = "chem_hv"
+layout = "fixed"
+background = "#3A3F5D"
+texture = "lv"
+kind = "generated"
+beta = true
+group = "chemistry"
+order = 23
+
+[[chapter]]
+file = "chem_ev"
+layout = "fixed"
+background = "#4A3550"
+texture = "lv"
+kind = "generated"
+beta = true
+group = "chemistry"
+order = 24
 [[chapter]]
 file = "wireless"
 layout = "fixed"

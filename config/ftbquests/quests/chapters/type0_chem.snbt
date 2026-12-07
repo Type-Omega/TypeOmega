@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "circle"
 	filename: "type0_chem"
-	group: "390D444A6AEBE3D2"
+	group: "64DEEAE00F8CCCAE"
 	icon: "gtceu:sulfuric_acid_bucket"
 	id: "0A7E84B5B6AF8784"
-	order_index: 10.5
+	order_index: 20
 	quest_links: [ ]
 	quests: [
 		{
