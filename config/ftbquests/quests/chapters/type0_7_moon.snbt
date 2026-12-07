@@ -992,38 +992,12 @@
 		{
 			dependencies: [
 				"47C520085794B07E"
-			]
-			description: [
-				"{typeomega.quest.3E1B728771C2DC97.desc.0}"
-			]
-			icon: "ad_astra:oxygen_gear"
-			id: "3E1B728771C2DC97"
-			hide_dependency_lines: true
-			rewards: [ ]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "{typeomega.quest.3E1B728771C2DC97.subtitle}"
-			tasks: [
-				{
-					id: "4ADD0E9EBB51531B"
-					type: "item"
-					item: "ad_astra:oxygen_gear"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.3E1B728771C2DC97.title}"
-			x: 11.0d
-			y: 7.5d
-		}
-		{
-			dependencies: [
-				"3E1B728771C2DC97"
 				"74DF073946E800DD"
 			]
 			description: [
 				"{typeomega.quest.765A32A74435676D.desc.0}"
+				""
+				"{typeomega.quest.765A32A74435676D.desc.2}"
 			]
 			icon: "ad_astra:space_helmet"
 			id: "765A32A74435676D"
@@ -1068,33 +1042,6 @@
 			title: "{typeomega.quest.765A32A74435676D.title}"
 			x: 11.0d
 			y: 5.0d
-		}
-		{
-			dependencies: [
-				"765A32A74435676D"
-			]
-			description: [
-				"{typeomega.quest.4B096227F33A0DDA.desc.0}"
-			]
-			icon: "ad_astra:oxygen_loader"
-			id: "4B096227F33A0DDA"
-			rewards: [ ]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.4B096227F33A0DDA.subtitle}"
-			tasks: [
-				{
-					id: "6E6E2EB9B81F073B"
-					type: "item"
-					item: "ad_astra:oxygen_loader"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.4B096227F33A0DDA.title}"
-			x: 13.5d
-			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -1566,7 +1513,7 @@
 			dependencies: [
 				"0C09B9342F8E9FBE"
 				"34FEAE83F6629032"
-				"4B096227F33A0DDA"
+				"765A32A74435676D"
 			]
 			description: [
 				"{typeomega.quest.4E58E598E246108B.desc.0}"
@@ -1599,7 +1546,6 @@
 			title: "{typeomega.quest.4E58E598E246108B.title}"
 			x: 14.5d
 			y: 0.0d
-			hide_dependency_lines: true
 		}
 	]
 	title: "{typeomega.quest.chapter.21A163F0C149F17B}"

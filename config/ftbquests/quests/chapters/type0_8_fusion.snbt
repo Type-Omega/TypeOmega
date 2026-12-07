@@ -1773,7 +1773,28 @@
 			]
 			icon: "ad_astra:tier_2_rocket"
 			id: "662D2472E615B12A"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7B1A8D1B67A6AFE9"
+					item: "ad_astra:netherite_space_helmet"
+					type: "item"
+				}
+				{
+					id: "74DE88E49D3637DC"
+					item: "ad_astra:netherite_space_suit"
+					type: "item"
+				}
+				{
+					id: "44902E6F2202438D"
+					item: "ad_astra:netherite_space_pants"
+					type: "item"
+				}
+				{
+					id: "780A08F9C66D0496"
+					item: "ad_astra:netherite_space_boots"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 2.0d
 			subtitle: "{typeomega.quest.662D2472E615B12A.subtitle}"
@@ -1846,87 +1867,7 @@
 		}
 		{
 			dependencies: [
-				"54359513D40E600A"
-			]
-			description: [
-				"{typeomega.quest.3F78490A0A5D0418.desc.0}"
-			]
-			icon: "typeomega:silica_aerogel_dust"
-			id: "3F78490A0A5D0418"
-			hide_dependency_lines: true
-			rewards: [ ]
-			shape: "circle"
-			size: 1.0d
-			subtitle: "{typeomega.quest.3F78490A0A5D0418.subtitle}"
-			tasks: [
-				{
-					id: "180C128686CE700A"
-					type: "item"
-					item: "typeomega:silica_aerogel_dust"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.3F78490A0A5D0418.title}"
-			x: 25.5d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"3F78490A0A5D0418"
-				"511227EBD602283C"
-			]
-			description: [
-				"{typeomega.quest.3BD527060D3E7C21.desc.0}"
-			]
-			icon: "ad_astra:netherite_space_helmet"
-			id: "3BD527060D3E7C21"
-			rewards: [ ]
-			shape: "circle"
-			size: 1.5d
-			subtitle: "{typeomega.quest.3BD527060D3E7C21.subtitle}"
-			tasks: [
-				{
-					id: "06DFE19B9CEBF003"
-					type: "item"
-					item: "ad_astra:netherite_space_helmet"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-				{
-					id: "19C5DA81438C1CB0"
-					type: "item"
-					item: "ad_astra:netherite_space_suit"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-				{
-					id: "3D5C0EFDB38BAB0F"
-					type: "item"
-					item: "ad_astra:netherite_space_pants"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-				{
-					id: "09A064FE3CB68045"
-					type: "item"
-					item: "ad_astra:netherite_space_boots"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.3BD527060D3E7C21.title}"
-			x: 28.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"3BD527060D3E7C21"
+				"662D2472E615B12A"
 			]
 			description: [
 				"{typeomega.quest.20F57677B976E8E4.desc.0}"
@@ -1976,7 +1917,6 @@
 		{
 			dependencies: [
 				"58E0290D491D328D"
-				"3BD527060D3E7C21"
 				"351D0FD4BB6F02BB"
 			]
 			description: [

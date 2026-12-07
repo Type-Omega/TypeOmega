@@ -1026,8 +1026,9 @@ y = -5.0
 shape = "circle"
 size = 2.0
 task = [{ item = "ad_astra:tier_2_rocket" }]
+reward = [{ item = "ad_astra:netherite_space_helmet" }, { item = "ad_astra:netherite_space_suit" }, { item = "ad_astra:netherite_space_pants" }, { item = "ad_astra:netherite_space_boots" }]
 text = """
-Needed for: Mars Probe.
+Needed for: Mars Probe, The Cold of Mars and On to Mars.
 """
 
 [[quest]]
@@ -1065,43 +1066,10 @@ Beta: this item is not in the pack yet, so the quest is a checkmark for now.
 """
 
 [[quest]]
-key = "aerogel"
-title = "Silica Aerogel"
-role = "side"
-deps = ["residuo"]
-subtitle = "Material"
-icon = "typeomega:silica_aerogel_dust"
-x = 25.5
-y = 0.0
-shape = "circle"
-size = 1.0
-task = [{ item = "typeomega:silica_aerogel_dust" }]
-hide_lines = true
-text = """
-Needed for: Thermal Suit.
-"""
-
-[[quest]]
-key = "traje_termico"
-title = "Thermal Suit"
-role = "side"
-deps = ["aerogel", "titanio"]
-subtitle = "Milestone"
-icon = "ad_astra:netherite_space_helmet"
-x = 28.0
-y = 0.0
-shape = "circle"
-size = 1.5
-task = [{ item = "ad_astra:netherite_space_helmet" }, { item = "ad_astra:netherite_space_suit" }, { item = "ad_astra:netherite_space_pants" }, { item = "ad_astra:netherite_space_boots" }]
-text = """
-Needed for: The Cold of Mars and On to Mars.
-"""
-
-[[quest]]
 key = "dica_marte"
 title = "The Cold of Mars"
 role = "hint"
-deps = ["traje_termico"]
+deps = ["foguete_t2"]
 subtitle = "Tip"
 icon = "ad_astra:mars_globe"
 x = 28.0
@@ -1109,12 +1077,12 @@ y = 2.5
 shape = "diamond"
 size = 1.0
 text = """
-Mars is colder than the Moon: the thermal suit keeps you alive there.
+Mars is colder than the Moon: the netherite space suit from the Tier 2 Rocket quest keeps you alive there.
 """
 
 [exit]
 title = "On to Mars"
-deps = ["mapa_marte", "traje_termico", "ignicao"]
+deps = ["mapa_marte", "foguete_t2", "ignicao"]
 subtitle = "Chapter exit"
 icon = "ad_astra:mars_globe"
 x = 33.0

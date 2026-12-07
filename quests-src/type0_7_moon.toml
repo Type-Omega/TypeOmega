@@ -565,27 +565,10 @@ Needed for: Lunar Map and Tier 1 Rocket.
 """
 
 [[quest]]
-key = "engrenagem_o2"
-title = "Oxygen Gear"
-role = "side"
-deps = ["tanque_gas", "type0_6_power_grid:ptfe"]
-subtitle = "Material"
-icon = "ad_astra:oxygen_gear"
-x = 11.0
-y = 7.5
-shape = "circle"
-size = 1.0
-task = [{ item = "ad_astra:oxygen_gear" }]
-hide_lines = true
-text = """
-Needed for: Tier 1 Space Suit.
-"""
-
-[[quest]]
 key = "traje"
 title = "Tier 1 Space Suit"
 role = "side"
-deps = ["engrenagem_o2", "type0_6_power_grid:ponte_silicone"]
+deps = ["tanque_gas", "type0_6_power_grid:ponte_silicone"]
 subtitle = "Milestone"
 icon = "ad_astra:space_helmet"
 x = 11.0
@@ -594,23 +577,9 @@ shape = "circle"
 size = 2.0
 task = [{ item = "ad_astra:space_helmet" }, { item = "ad_astra:space_suit" }, { item = "ad_astra:space_pants" }, { item = "ad_astra:space_boots" }]
 text = """
-Needed for: Oxygen Loader and Vacuum and Cold.
-"""
+Fill the suit with oxygen like a bucket: right-click it on a tank of oxygen or take it from the ME network.
 
-[[quest]]
-key = "carregador_o2"
-title = "Oxygen Loader"
-role = "side"
-deps = ["traje"]
-subtitle = "Machine"
-icon = "ad_astra:oxygen_loader"
-x = 13.5
-y = 7.5
-shape = "hexagon"
-size = 1.0
-task = [{ item = "ad_astra:oxygen_loader" }]
-text = """
-Needed for: Moon Landing.
+Needed for: Vacuum and Cold and Moon Landing.
 """
 
 [[quest]]
@@ -630,7 +599,7 @@ Without the suit and oxygen, the vacuum and the cold of the Moon hurt you every 
 
 [exit]
 title = "Moon Landing"
-deps = ["mapa_lunar", "abastecimento", "carregador_o2"]
+deps = ["mapa_lunar", "abastecimento", "traje"]
 subtitle = "Chapter exit"
 icon = "ad_astra:moon_globe"
 x = 14.5
