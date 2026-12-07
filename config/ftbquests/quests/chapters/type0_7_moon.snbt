@@ -12,8 +12,8 @@
 			linked_quest: "708E39004F892C66"
 			shape: "gear"
 			size: 1.5d
-			x: 16.5d
-			y: 0.0d
+			x: 8.0d
+			y: 21.0d
 		}
 	]
 	quests: [
@@ -50,6 +50,7 @@
 			]
 			icon: "typeomega:kardashev_meter"
 			id: "1C9505FB1D25F52C"
+			hide_dependency_lines: true
 			optional: true
 			rewards: [ ]
 			shape: "diamond"
@@ -63,8 +64,8 @@
 				}
 			]
 			title: "{typeomega.quest.1C9505FB1D25F52C.title}"
-			x: 0.0d
-			y: -2.75d
+			x: -9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -91,7 +92,7 @@
 			]
 			title: "{typeomega.quest.5EF51793D718B3B5.title}"
 			x: 3.0d
-			y: -5.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -118,8 +119,8 @@
 				}
 			]
 			title: "{typeomega.quest.669CAC2BBA747465.title}"
-			x: 3.0d
-			y: -7.5d
+			x: 4.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -146,8 +147,8 @@
 				}
 			]
 			title: "{typeomega.quest.4BED0AD235FE870E.title}"
-			x: 5.5d
-			y: -5.0d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -158,6 +159,7 @@
 			]
 			icon: "typeomega:mission_control_casing"
 			id: "4F68E3131F7F073C"
+			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -173,8 +175,8 @@
 				}
 			]
 			title: "{typeomega.quest.4F68E3131F7F073C.title}"
-			x: 9.0d
-			y: -5.0d
+			x: -4.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -202,8 +204,8 @@
 				}
 			]
 			title: "{typeomega.quest.5BACF8FD062F8804.title}"
-			x: 9.0d
-			y: -7.5d
+			x: -3.0d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -227,8 +229,8 @@
 				}
 			]
 			title: "{typeomega.quest.4442AC66B983EA6F.title}"
-			x: 9.0d
-			y: -10.5d
+			x: -1.5d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -252,8 +254,8 @@
 				}
 			]
 			title: "{typeomega.quest.52B63917E2A2F28F.title}"
-			x: 10.75d
-			y: -9.75d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -265,6 +267,7 @@
 			]
 			icon: "gtceu:phosphorus_boule"
 			id: "6F328ADE33BBF0F9"
+			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -280,8 +283,8 @@
 				}
 			]
 			title: "{typeomega.quest.6F328ADE33BBF0F9.title}"
-			x: 3.0d
-			y: -12.5d
+			x: -6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -307,8 +310,8 @@
 				}
 			]
 			title: "{typeomega.quest.3B00BF68C7ECAF16.title}"
-			x: 5.5d
-			y: -12.5d
+			x: -7.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -336,8 +339,8 @@
 				}
 			]
 			title: "{typeomega.quest.79988A0480906738.title}"
-			x: 5.5d
-			y: -10.0d
+			x: -6.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -348,6 +351,7 @@
 			]
 			icon: "gtceu:gray_glass_lens"
 			id: "492971F68B4C807D"
+			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -371,9 +375,8 @@
 				}
 			]
 			title: "{typeomega.quest.492971F68B4C807D.title}"
-			x: 8.0d
-			y: -15.0d
-			hide_dependency_lines: true
+			x: -9.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -409,8 +412,8 @@
 				}
 			]
 			title: "{typeomega.quest.7A9D8C5F700415DC.title}"
-			x: 8.0d
-			y: -12.5d
+			x: -7.5d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -436,8 +439,8 @@
 				}
 			]
 			title: "{typeomega.quest.44887C6D4339C168.title}"
-			x: 10.5d
-			y: -12.5d
+			x: -6.0d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -463,8 +466,8 @@
 				}
 			]
 			title: "{typeomega.quest.3119FCD7CC24A3FB.title}"
-			x: 10.5d
-			y: -15.0d
+			x: -4.5d
+			y: 13.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -491,8 +494,8 @@
 				}
 			]
 			title: "{typeomega.quest.0AB8BFAF6C72A8F9.title}"
-			x: 12.5d
-			y: -10.0d
+			x: -6.0d
+			y: 15.0d
 		}
 		{
 			dependencies: [
@@ -516,8 +519,8 @@
 				}
 			]
 			title: "{typeomega.quest.7B9854075AA4604C.title}"
-			x: 14.5d
-			y: -7.5d
+			x: -1.5d
+			y: 21.0d
 		}
 		{
 			dependencies: [
@@ -545,8 +548,9 @@
 				}
 			]
 			title: "{typeomega.quest.0C09B9342F8E9FBE.title}"
-			x: 12.5d
-			y: -5.0d
+			x: 0.0d
+			y: 16.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -570,8 +574,8 @@
 				}
 			]
 			title: "{typeomega.quest.578B1801F5F2D83B.title}"
-			x: 14.5d
-			y: -5.0d
+			x: 1.5d
+			y: 21.0d
 		}
 		{
 			dependencies: [
@@ -582,6 +586,7 @@
 			]
 			icon: "ad_astra:rocket_nose_cone"
 			id: "737EE1FB23091B45"
+			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -597,8 +602,8 @@
 				}
 			]
 			title: "{typeomega.quest.737EE1FB23091B45.title}"
-			x: 3.0d
-			y: -2.5d
+			x: 10.5d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -609,6 +614,7 @@
 			]
 			icon: "ad_astra:rocket_fin"
 			id: "5986833D6FB4D370"
+			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -624,8 +630,8 @@
 				}
 			]
 			title: "{typeomega.quest.5986833D6FB4D370.title}"
-			x: 3.0d
-			y: 0.0d
+			x: 4.5d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -636,6 +642,7 @@
 			]
 			icon: "ad_astra:gas_tank"
 			id: "47C520085794B07E"
+			hide_dependency_lines: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -651,8 +658,8 @@
 				}
 			]
 			title: "{typeomega.quest.47C520085794B07E.title}"
-			x: 3.0d
-			y: 2.5d
+			x: 9.0d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -678,8 +685,8 @@
 				}
 			]
 			title: "{typeomega.quest.395AD746955A5072.title}"
-			x: 5.5d
-			y: 2.5d
+			x: 7.5d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -706,8 +713,8 @@
 				}
 			]
 			title: "{typeomega.quest.09CA4321E5557835.title}"
-			x: 5.5d
-			y: -2.5d
+			x: 6.0d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -738,8 +745,9 @@
 				}
 			]
 			title: "{typeomega.quest.295C0C94A9E1F1E5.title}"
-			x: 8.0d
-			y: 0.0d
+			x: 6.0d
+			y: 13.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -763,8 +771,8 @@
 				}
 			]
 			title: "{typeomega.quest.34FEAE83F6629032.title}"
-			x: 11.0d
-			y: 2.5d
+			x: 6.0d
+			y: 16.5d
 		}
 		{
 			dependencies: [
@@ -791,9 +799,8 @@
 				}
 			]
 			title: "{typeomega.quest.701600AD71BD27C8.title}"
-			x: 0.0d
-			y: 7.5d
-			hide_dependency_lines: true
+			x: -1.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -819,8 +826,8 @@
 				}
 			]
 			title: "{typeomega.quest.6D9F862A26A00138.title}"
-			x: 0.0d
-			y: 5.0d
+			x: -3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -845,9 +852,8 @@
 				}
 			]
 			title: "{typeomega.quest.18900879055C34A9.title}"
-			x: 0.0d
-			y: 10.0d
-			hide_dependency_lines: true
+			x: 1.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -874,8 +880,8 @@
 				}
 			]
 			title: "{typeomega.quest.7869A7F39DC05C05.title}"
-			x: 3.0d
-			y: 5.0d
+			x: -1.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -902,8 +908,8 @@
 				}
 			]
 			title: "{typeomega.quest.2AEDE667DC0FCF01.title}"
-			x: 3.0d
-			y: 10.0d
+			x: 1.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -930,7 +936,7 @@
 				}
 			]
 			title: "{typeomega.quest.6B79AEB627282FA2.title}"
-			x: 5.5d
+			x: 1.5d
 			y: 7.5d
 		}
 		{
@@ -958,7 +964,7 @@
 				}
 			]
 			title: "{typeomega.quest.2AB78491D198BB81.title}"
-			x: 8.0d
+			x: 0.0d
 			y: 7.5d
 		}
 		{
@@ -986,8 +992,8 @@
 				}
 			]
 			title: "{typeomega.quest.41C28E8DB9484332.title}"
-			x: 8.0d
-			y: 5.0d
+			x: 1.5d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -1040,8 +1046,8 @@
 				}
 			]
 			title: "{typeomega.quest.765A32A74435676D.title}"
-			x: 11.0d
-			y: 5.0d
+			x: 10.5d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -1065,8 +1071,8 @@
 				}
 			]
 			title: "{typeomega.quest.3AF513479B01D4B9.title}"
-			x: 13.5d
-			y: 5.0d
+			x: 9.0d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -1077,6 +1083,7 @@
 			]
 			icon: "ad_astra:tier_1_rocket"
 			id: "78B317DC1A2D7010"
+			hide_dependency_lines: true
 			optional: true
 			rewards: [ ]
 			shape: "diamond"
@@ -1090,8 +1097,8 @@
 				}
 			]
 			title: "{typeomega.quest.78B317DC1A2D7010.title}"
-			x: 14.5d
-			y: 3.5d
+			x: 0.0d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -1125,8 +1132,8 @@
 				}
 			]
 			title: "{typeomega.quest.34DDE54AA6DA7EC2.title}"
-			x: 17.5d
-			y: -2.5d
+			x: 1.5d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -1160,8 +1167,8 @@
 				}
 			]
 			title: "{typeomega.quest.048A6CDD89832727.title}"
-			x: 17.5d
-			y: -5.0d
+			x: 6.0d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -1187,8 +1194,8 @@
 				}
 			]
 			title: "{typeomega.quest.3EB1C87DD2D5C8FA.title}"
-			x: 20.0d
-			y: -2.5d
+			x: 1.5d
+			y: 25.5d
 		}
 		{
 			dependencies: [
@@ -1214,8 +1221,8 @@
 				}
 			]
 			title: "{typeomega.quest.2E85D7E2D285CDD3.title}"
-			x: 22.5d
-			y: -2.5d
+			x: 1.5d
+			y: 27.0d
 		}
 		{
 			dependencies: [
@@ -1258,8 +1265,8 @@
 				}
 			]
 			title: "{typeomega.quest.3500AA58C6622A28.title}"
-			x: 17.5d
-			y: -7.5d
+			x: 4.5d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -1283,8 +1290,8 @@
 				}
 			]
 			title: "{typeomega.quest.3F0CB19689D55D7C.title}"
-			x: 20.0d
-			y: -5.0d
+			x: 4.5d
+			y: 25.5d
 		}
 		{
 			dependencies: [
@@ -1307,8 +1314,8 @@
 				}
 			]
 			title: "{typeomega.quest.65DD81A17537A81B.title}"
-			x: 25.0d
-			y: -2.5d
+			x: 1.5d
+			y: 30.0d
 		}
 		{
 			dependencies: [
@@ -1350,8 +1357,8 @@
 				}
 			]
 			title: "{typeomega.quest.286596D13176F389.title}"
-			x: 17.5d
-			y: 0.0d
+			x: 7.5d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -1385,8 +1392,8 @@
 				}
 			]
 			title: "{typeomega.quest.3DF91945898B499E.title}"
-			x: 17.5d
-			y: 5.0d
+			x: 9.0d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -1412,8 +1419,8 @@
 				}
 			]
 			title: "{typeomega.quest.16B3216E91914BF7.title}"
-			x: 20.0d
-			y: 5.0d
+			x: 9.0d
+			y: 25.5d
 		}
 		{
 			dependencies: [
@@ -1438,8 +1445,8 @@
 				}
 			]
 			title: "{typeomega.quest.70BB919FB68C46F8.title}"
-			x: 20.0d
-			y: 0.0d
+			x: 7.5d
+			y: 25.5d
 		}
 		{
 			dependencies: [
@@ -1482,8 +1489,8 @@
 				}
 			]
 			title: "{typeomega.quest.61F656C6F75044AF.title}"
-			x: 17.5d
-			y: 7.5d
+			x: 10.5d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -1506,8 +1513,8 @@
 				}
 			]
 			title: "{typeomega.quest.664C06B0C3936938.title}"
-			x: 20.0d
-			y: 7.5d
+			x: 10.5d
+			y: 25.5d
 		}
 		{
 			dependencies: [
@@ -1544,8 +1551,8 @@
 				}
 			]
 			title: "{typeomega.quest.4E58E598E246108B.title}"
-			x: 14.5d
-			y: 0.0d
+			x: 6.0d
+			y: 21.0d
 		}
 	]
 	title: "{typeomega.quest.chapter.21A163F0C149F17B}"
@@ -1556,14 +1563,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 86.75d
+			height: 91.75d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/hv.png"
 			order: -100
 			rotation: 0.0d
-			width: 86.75d
-			x: 12.125d
-			y: -2.5d
+			width: 91.75d
+			x: 1.0d
+			y: 14.625d
 		}
 	]
 }

@@ -22,13 +22,14 @@ Needed for: Reading 0.6, HV Motor, Eye of Ender, HV Batteries, Filter Casing and
 key = "versoes_hv2"
 title = "More HV Machines"
 role = "side"
-deps = ["versoes_hv", "turbina_vapor_hv"]
+deps = ["versoes_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_mixer"
-x = 3.0
-y = 5.0
+x = -9.0
+y = 16.5
 shape = "hexagon"
 size = 1.0
+hide_lines = true
 task = [{ item = "gtceu:hv_mixer" }, { item = "gtceu:hv_autoclave" }, { item = "gtceu:hv_extractor" }, { item = "gtceu:hv_canner" }]
 text = """
 Four more machines at HV for the Moon and Fusion chapters.
@@ -43,9 +44,10 @@ deps = ["motor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_steam_turbine"
 x = 3.0
-y = -2.5
+y = 6.0
 shape = "hexagon"
 size = 1.0
+hide_dependents = true
 task = [{ item = "gtceu:hv_steam_turbine" }]
 text = """
 The first [item]HV power[/], from the steam of your Large Steel Boiler, until the HV Transformer and the Large Steam Turbine arrive.
@@ -59,10 +61,11 @@ role = "hint"
 deps = ["entry"]
 subtitle = "Tip"
 icon = "typeomega:kardashev_meter"
-x = 0.0
-y = -2.75
+x = 6.0
+y = 3.0
 shape = "diamond"
 size = 1.0
+hide_lines = true
 text = """
 Check the Kardashev Meter: High Voltage moves your reading up.
 """
@@ -74,8 +77,8 @@ role = "side"
 deps = ["entry"]
 subtitle = "Milestone"
 icon = "gtceu:hv_electric_motor"
-x = 3.0
-y = 0.0
+x = 1.5
+y = 3.0
 shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:hv_electric_motor" }]
@@ -87,13 +90,14 @@ Needed for: HV Machines, HV Piston, HV Conveyor, HV Pump, HV Emitter and Sensor,
 key = "versoes_hv"
 title = "HV Machines"
 role = "side"
-deps = ["motor_hv", "turbina_vapor_hv"]
+deps = ["turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_macerator"
-x = 3.0
-y = 2.5
+x = -6.0
+y = 10.5
 shape = "hexagon"
 size = 1.0
+hide_lines = true
 task = [{ item = "gtceu:hv_macerator" }, { item = "gtceu:hv_centrifuge" }, { item = "gtceu:hv_electrolyzer" }]
 text = """
 Needed for: Heat the Regolith, Zip-D Fuel and Separate the Platinum Group.
@@ -106,8 +110,8 @@ role = "side"
 deps = ["motor_hv"]
 subtitle = "Material"
 icon = "gtceu:hv_electric_piston"
-x = 5.5
-y = -2.5
+x = 1.5
+y = 6.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_electric_piston" }]
@@ -122,8 +126,8 @@ role = "side"
 deps = ["motor_hv"]
 subtitle = "Material"
 icon = "gtceu:hv_conveyor_module"
-x = 5.5
-y = 0.0
+x = 6.0
+y = 6.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_conveyor_module" }]
@@ -139,8 +143,8 @@ role = "side"
 deps = ["motor_hv"]
 subtitle = "Material"
 icon = "gtceu:hv_electric_pump"
-x = 5.5
-y = 2.5
+x = -3.0
+y = 6.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_electric_pump" }]
@@ -155,8 +159,8 @@ role = "side"
 deps = ["bomba_hv", "type0_4_medium_voltage:reator_mv"]
 subtitle = "Bridge"
 icon = "gtceu:silicone_rubber_ingot"
-x = 5.5
-y = 5.0
+x = -4.5
+y = 7.5
 shape = "octagon"
 size = 1.0
 task = [{ item = "gtceu:silicone_rubber_ingot" }]
@@ -173,8 +177,8 @@ role = "side"
 deps = ["pistao_hv"]
 subtitle = "Material"
 icon = "gtceu:hv_robot_arm"
-x = 8.0
-y = -2.5
+x = 0.0
+y = 7.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_robot_arm" }]
@@ -189,8 +193,8 @@ role = "side"
 deps = ["braco_hv"]
 subtitle = "Machine"
 icon = "gtceu:auto_maintenance_hatch"
-x = 8.0
-y = -5.0
+x = 0.0
+y = 10.5
 shape = "hexagon"
 size = 1.0
 task = [{ item = "gtceu:auto_maintenance_hatch" }]
@@ -205,8 +209,8 @@ role = "side"
 deps = ["braco_hv", "esteira_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_assembler"
-x = 10.5
-y = -2.5
+x = 3.0
+y = 10.5
 shape = "hexagon"
 size = 1.5
 task = [{ item = "gtceu:hv_assembler" }]
@@ -221,8 +225,8 @@ role = "side"
 deps = ["montadora_hv"]
 subtitle = "Material"
 icon = "gtceu:smd_resistor"
-x = 13.0
-y = -5.0
+x = 1.5
+y = 13.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:smd_resistor" }, { item = "gtceu:smd_transistor" }, { item = "gtceu:smd_capacitor" }]
@@ -237,10 +241,11 @@ role = "side"
 deps = ["montadora_hv"]
 subtitle = "Material"
 icon = "gtceu:hv_voltage_coil"
-x = 13.0
-y = -2.5
+x = 7.5
+y = 16.5
 shape = "circle"
 size = 1.0
+hide_lines = true
 task = [{ item = "gtceu:hv_voltage_coil" }]
 text = """
 Needed for: HV Energy Hatch and HV Dynamo Hatch.
@@ -250,11 +255,11 @@ Needed for: HV Energy Hatch and HV Dynamo Hatch.
 key = "olho_ender"
 title = "Eye of Ender"
 role = "side"
-deps = ["entry", "montadora_hv"]
+deps = ["montadora_hv"]
 subtitle = "Material"
 icon = "minecraft:ender_eye"
-x = 8.0
-y = 0.0
+x = 4.5
+y = 16.5
 shape = "circle"
 size = 1.0
 task = [{ item = "minecraft:ender_eye" }]
@@ -267,11 +272,11 @@ Needed for: HV Emitter and Sensor and MV Field Generator.
 key = "emissor_sensor"
 title = "HV Emitter and Sensor"
 role = "side"
-deps = ["olho_ender", "motor_hv"]
+deps = ["olho_ender"]
 subtitle = "Material"
 icon = "gtceu:hv_emitter"
-x = 10.5
-y = 0.0
+x = 3.0
+y = 18.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_emitter" }, { item = "gtceu:hv_sensor" }]
@@ -287,8 +292,8 @@ role = "side"
 deps = ["bomba_hv", "esteira_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_chemical_bath"
-x = 8.0
-y = 2.5
+x = 6.0
+y = 7.5
 shape = "hexagon"
 size = 1.25
 task = [{ item = "gtceu:hv_chemical_bath" }]
@@ -303,8 +308,8 @@ role = "side"
 deps = ["banho_hv", "type0_4_medium_voltage:versoes_mv", "type0_4_medium_voltage:ponte_contato"]
 subtitle = "Material"
 icon = "gtceu:orange_glass_lens"
-x = 10.5
-y = 2.5
+x = 7.5
+y = 10.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:orange_glass_lens" }]
@@ -319,8 +324,8 @@ role = "side"
 deps = ["lente_laranja"]
 subtitle = "Material"
 icon = "gtceu:lpic_wafer"
-x = 13.0
-y = 2.5
+x = 9.0
+y = 13.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lpic_wafer" }]
@@ -335,8 +340,8 @@ role = "side"
 deps = ["entry", "type0_4_medium_voltage:hatch_mv"]
 subtitle = "Material"
 icon = "gtceu:red_steel_ingot"
-x = 10.5
-y = 5.0
+x = 4.5
+y = 3.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:red_steel_ingot" }, { item = "gtceu:red_steel_buzz_saw_blade" }]
@@ -351,8 +356,8 @@ role = "side"
 deps = ["aco_vermelho", "esteira_hv", "turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_cutter"
-x = 13.0
-y = 5.0
+x = 10.5
+y = 7.5
 shape = "hexagon"
 size = 1.25
 task = [{ item = "gtceu:hv_cutter" }]
@@ -367,8 +372,8 @@ role = "side"
 deps = ["wafer_lpic", "cortadora_hv", "cleanroom"]
 subtitle = "Material"
 icon = "gtceu:lpic_chip"
-x = 15.5
-y = 2.5
+x = 10.5
+y = 16.5
 shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:lpic_chip" }]
@@ -383,8 +388,8 @@ role = "side"
 deps = ["type0_2_electricity:sodio", "lcr"]
 subtitle = "Material"
 icon = "gtceu:sodium_potassium_bucket"
-x = 15.5
-y = 0.0
+x = 6.0
+y = 21.0
 shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:sodium_potassium", amount = 1000 }]
@@ -399,8 +404,8 @@ role = "side"
 deps = ["chip_lpic", "bobina_tensao_hv", "nak"]
 subtitle = "Milestone"
 icon = "gtceu:hv_energy_input_hatch"
-x = 18.0
-y = 0.0
+x = 7.5
+y = 24.0
 shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:hv_energy_input_hatch" }]
@@ -415,8 +420,8 @@ role = "side"
 deps = ["bobina_tensao_hv", "chip_lpic"]
 subtitle = "Machine"
 icon = "gtceu:hv_energy_output_hatch"
-x = 18.0
-y = -2.5
+x = 9.0
+y = 18.0
 shape = "hexagon"
 size = 1.0
 task = [{ item = "gtceu:hv_energy_output_hatch" }]
@@ -432,8 +437,8 @@ role = "hint"
 deps = ["energy_hatch_hv", "type0_4_medium_voltage:processing_plus"]
 subtitle = "Tip"
 icon = "typeomega:processing_plus"
-x = 20.5
-y = -2.5
+x = 7.5
+y = 27.0
 shape = "diamond"
 size = 1.0
 text = """
@@ -447,10 +452,11 @@ role = "side"
 deps = ["chip_lpic"]
 subtitle = "Machine"
 icon = "gtceu:hv_transformer_1a"
-x = 18.0
-y = 2.5
+x = 12.0
+y = 24.0
 shape = "hexagon"
 size = 1.0
+hide_lines = true
 task = [{ item = "gtceu:hv_transformer_1a" }]
 text = """
 Needed for: National Dispatch Center.
@@ -463,8 +469,8 @@ role = "side"
 deps = ["entry", "type0_4_medium_voltage:baterias"]
 subtitle = "Material"
 icon = "gtceu:hv_lithium_battery"
-x = 18.0
-y = 5.0
+x = -12.0
+y = 21.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_lithium_battery" }, { item = "gtceu:hv_battery_buffer_4x" }]
@@ -475,11 +481,11 @@ Needed for: National Dispatch Center.
 
 [exit]
 title = "National Dispatch Center"
-deps = ["energy_hatch_hv", "transformador_hv", "baterias_hv", "workstation", "versoes_hv2", "campo_mv"]
+deps = ["energy_hatch_hv", "transformador_hv", "baterias_hv", "versoes_hv2", "campo_mv"]
 subtitle = "Chapter exit"
 icon = "typeomega:national_dispatch_center"
-x = 23.0
-y = 0.0
+x = 0.0
+y = 27.0
 shape = "hexagon"
 size = 3.0
 task = [{ item = "typeomega:national_dispatch_center" }]
@@ -497,8 +503,8 @@ role = "hint"
 deps = ["exit"]
 subtitle = "Tip"
 icon = "typeomega:kardashev_meter"
-x = 23.0
-y = -3.0
+x = 0.0
+y = 30.0
 shape = "diamond"
 size = 1.0
 text = """
@@ -512,8 +518,8 @@ role = "hint"
 deps = ["exit"]
 subtitle = "Tip"
 icon = "gtna:wireless_energy_hatch_1a_hv"
-x = 26.0
-y = 2.5
+x = -1.5
+y = 30.0
 shape = "diamond"
 size = 1.0
 text = """
@@ -527,8 +533,8 @@ role = "side"
 deps = ["exit", "emissor_sensor"]
 subtitle = "Machine"
 icon = "gtna:wireless_energy_hatch_1a_hv"
-x = 26.0
-y = -2.5
+x = 1.5
+y = 30.0
 shape = "hexagon"
 size = 1.0
 task = [{ item = "gtna:wireless_energy_hatch_1a_hv" }]
@@ -543,8 +549,8 @@ role = "side"
 deps = ["exit", "dynamo_hv", "emissor_sensor"]
 subtitle = "Machine"
 icon = "gtna:wireless_dynamo_hatch_1a_hv"
-x = 26.0
-y = 0.0
+x = 4.5
+y = 30.0
 shape = "hexagon"
 size = 1.0
 task = [{ item = "gtna:wireless_dynamo_hatch_1a_hv" }]
@@ -559,10 +565,11 @@ role = "side"
 deps = ["entry"]
 subtitle = "Material"
 icon = "gtceu:filter_casing"
-x = 3.0
-y = -7.5
+x = 9.0
+y = 6.0
 shape = "circle"
 size = 1.0
+hide_lines = true
 task = [{ item = "gtceu:filter_casing" }]
 text = """
 Needed for: Cleanroom.
@@ -572,11 +579,11 @@ Needed for: Cleanroom.
 key = "cleanroom"
 title = "Cleanroom"
 role = "side"
-deps = ["casco_filtro", "motor_hv", "turbina_vapor_hv"]
+deps = ["casco_filtro", "turbina_vapor_hv"]
 subtitle = "Multiblock"
 icon = "gtceu:cleanroom"
-x = 5.5
-y = -7.5
+x = 9.0
+y = 10.5
 shape = "gear"
 size = 2.0
 task = [{ item = "gtceu:cleanroom" }]
@@ -591,8 +598,8 @@ role = "hint"
 deps = ["cleanroom"]
 subtitle = "Tip"
 icon = "gtceu:filter_casing"
-x = 5.5
-y = -5.0
+x = 9.0
+y = 12.0
 shape = "diamond"
 size = 1.0
 text = """
@@ -606,10 +613,11 @@ role = "side"
 deps = ["entry", "type0_4_medium_voltage:montadora_mv", "type0_4_medium_voltage:polietileno"]
 subtitle = "Material"
 icon = "gtceu:inductor"
-x = 5.5
-y = -15.0
+x = -7.5
+y = 3.0
 shape = "circle"
 size = 1.0
+hide_lines = true
 task = [{ item = "gtceu:inductor" }]
 text = """
 Needed for: Processor Assembly (HV).
@@ -622,8 +630,8 @@ role = "side"
 deps = ["indutor", "type0_4_medium_voltage:microprocessador"]
 subtitle = "Milestone"
 icon = "gtceu:micro_processor_assembly"
-x = 8.0
-y = -15.0
+x = -9.0
+y = 7.5
 shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:micro_processor_assembly" }]
@@ -638,10 +646,11 @@ role = "side"
 deps = ["entry", "type0_4_medium_voltage:misturador_mv"]
 subtitle = "Material"
 icon = "gtceu:blue_alloy_ingot"
-x = 10.5
-y = -15.0
+x = -6.0
+y = 6.0
 shape = "circle"
 size = 1.0
+hide_lines = true
 task = [{ item = "gtceu:blue_alloy_ingot" }, { item = "gtceu:blue_alloy_bolt" }]
 text = """
 Needed for: Workstation (EV).
@@ -654,8 +663,8 @@ role = "side"
 deps = ["processor_assembly", "liga_azul", "cleanroom"]
 subtitle = "Milestone"
 icon = "gtceu:micro_processor_computer"
-x = 13.0
-y = -12.5
+x = -4.5
+y = 10.5
 shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:micro_processor_computer" }]
@@ -667,13 +676,14 @@ Needed for: National Dispatch Center, HV Circuit Assembler, Distillation Tower, 
 key = "montadora_circ_hv"
 title = "HV Circuit Assembler"
 role = "side"
-deps = ["workstation", "emissor_sensor", "braco_hv", "turbina_vapor_hv"]
+deps = ["workstation", "emissor_sensor"]
 subtitle = "Machine"
 icon = "gtceu:hv_circuit_assembler"
-x = 15.5
-y = -15.0
+x = -3.0
+y = 21.0
 shape = "hexagon"
 size = 1.25
+hide_lines = true
 task = [{ item = "gtceu:hv_circuit_assembler" }]
 text = """
 Needed for: Mainframe (IV), Nano Processor and Data Orb.
@@ -686,8 +696,8 @@ role = "side"
 deps = ["montadora_circ_hv"]
 subtitle = "Material"
 icon = "gtceu:micro_processor_mainframe"
-x = 18.0
-y = -15.0
+x = -3.0
+y = 24.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:micro_processor_mainframe" }]
@@ -699,11 +709,11 @@ Make it; later stages use it.
 key = "torre"
 title = "Distillation Tower"
 role = "side"
-deps = ["workstation", "bomba_hv", "type0_4_medium_voltage:casco_limpo", "turbina_vapor_hv"]
+deps = ["workstation", "bomba_hv", "type0_4_medium_voltage:casco_limpo"]
 subtitle = "Multiblock"
 icon = "gtceu:distillation_tower"
-x = 15.5
-y = -12.5
+x = -7.5
+y = 13.5
 shape = "gear"
 size = 1.5
 task = [{ item = "gtceu:distillation_tower" }]
@@ -718,8 +728,8 @@ role = "side"
 deps = ["torre"]
 subtitle = "Material"
 icon = "gtceu:lubricant_bucket"
-x = 18.0
-y = -12.5
+x = -6.0
+y = 16.5
 shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:lubricant", amount = 1000 }]
@@ -734,8 +744,8 @@ role = "side"
 deps = ["torre", "type0_2_electricity:ponte_petroleo"]
 subtitle = "Bridge"
 icon = "gtceu:naphtha_bucket"
-x = 18.0
-y = -10.0
+x = -7.5
+y = 16.5
 shape = "octagon"
 size = 1.0
 text = """
@@ -751,8 +761,8 @@ role = "side"
 deps = ["ponte_refino"]
 subtitle = "Multiblock"
 icon = "gtceu:cracker"
-x = 20.5
-y = -12.5
+x = -7.5
+y = 18.0
 shape = "gear"
 size = 1.25
 task = [{ item = "gtceu:cracker" }]
@@ -767,8 +777,8 @@ role = "side"
 deps = ["ponte_refino"]
 subtitle = "Machine"
 icon = "gtceu:hv_gas_turbine"
-x = 20.5
-y = -10.0
+x = -6.0
+y = 18.0
 shape = "hexagon"
 size = 1.0
 task = [{ item = "gtceu:hv_gas_turbine" }]
@@ -780,11 +790,11 @@ An optional machine of this stage: nothing in the book waits for it.
 key = "freezer"
 title = "Vacuum Freezer"
 role = "side"
-deps = ["workstation", "bomba_hv", "type0_4_medium_voltage:casco_frio", "turbina_vapor_hv"]
+deps = ["workstation", "bomba_hv", "type0_4_medium_voltage:casco_frio"]
 subtitle = "Multiblock"
 icon = "gtceu:vacuum_freezer"
-x = 15.5
-y = -9.5
+x = -3.0
+y = 13.5
 shape = "gear"
 size = 2.0
 task = [{ item = "gtceu:vacuum_freezer" }]
@@ -799,8 +809,8 @@ role = "side"
 deps = ["freezer"]
 subtitle = "Bridge"
 icon = "gtceu:liquid_air_bucket"
-x = 15.5
-y = -6.75
+x = -3.0
+y = 16.5
 shape = "octagon"
 size = 1.0
 text = """
@@ -816,8 +826,8 @@ role = "side"
 deps = ["freezer"]
 subtitle = "Material"
 icon = "gtceu:magnesium_diboride_ingot"
-x = 18.0
-y = -7.5
+x = 0.0
+y = 16.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:magnesium_diboride_ingot" }]
@@ -832,8 +842,8 @@ role = "side"
 deps = ["mgb2", "olho_ender"]
 subtitle = "Material"
 icon = "gtceu:mv_field_generator"
-x = 20.5
-y = -7.5
+x = 0.0
+y = 18.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_field_generator" }]
@@ -848,8 +858,8 @@ role = "side"
 deps = ["freezer"]
 subtitle = "Material"
 icon = "gtceu:nichrome_ingot"
-x = 18.0
-y = -5.0
+x = -1.5
+y = 16.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:nichrome_ingot" }]
@@ -864,8 +874,8 @@ role = "side"
 deps = ["nicromo", "montadora_hv", "versoes_hv2"]
 subtitle = "Material"
 icon = "gtceu:nichrome_coil_block"
-x = 20.5
-y = -5.0
+x = -1.5
+y = 18.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:nichrome_coil_block" }]
@@ -877,10 +887,10 @@ Needed for: Hot Titanium.
 key = "reator_hv"
 title = "HV Chemical Reactor"
 role = "side"
-deps = ["motor_hv", "turbina_vapor_hv"]
+deps = ["turbina_vapor_hv"]
 subtitle = "Machine"
 icon = "gtceu:hv_chemical_reactor"
-x = 5.5
+x = 3.0
 y = 7.5
 shape = "hexagon"
 size = 1.25
@@ -896,8 +906,8 @@ role = "side"
 deps = ["reator_hv", "type0_2_electricity:ponte_cloro"]
 subtitle = "Bridge"
 icon = "gtceu:tetrafluoroethylene_bucket"
-x = 8.0
-y = 7.5
+x = 4.5
+y = 10.5
 shape = "octagon"
 size = 1.0
 text = """
@@ -913,8 +923,8 @@ role = "side"
 deps = ["ponte_tfe"]
 subtitle = "Material"
 icon = "gtceu:polytetrafluoroethylene_ingot"
-x = 10.5
-y = 7.5
+x = 7.5
+y = 13.5
 shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:polytetrafluoroethylene_ingot" }]
@@ -929,8 +939,8 @@ role = "side"
 deps = ["ptfe"]
 subtitle = "Material"
 icon = "gtceu:inert_machine_casing"
-x = 13.0
-y = 7.5
+x = 6.0
+y = 16.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:inert_machine_casing" }]
@@ -945,8 +955,8 @@ role = "side"
 deps = ["casco_inerte", "type0_4_medium_voltage:casco_limpo", "type0_4_medium_voltage:casco_frio"]
 subtitle = "Multiblock"
 icon = "typeomega:mixing_plus"
-x = 15.5
-y = 7.5
+x = 4.5
+y = 18.0
 shape = "gear"
 size = 1.5
 task = [{ item = "typeomega:mixing_plus" }]
@@ -961,8 +971,8 @@ role = "side"
 deps = ["casco_inerte"]
 subtitle = "Multiblock"
 icon = "gtceu:large_chemical_reactor"
-x = 13.0
-y = 10.0
+x = 6.0
+y = 18.0
 shape = "gear"
 size = 1.25
 task = [{ item = "gtceu:large_chemical_reactor" }]
@@ -977,8 +987,8 @@ role = "side"
 deps = ["entry"]
 subtitle = "Material"
 icon = "gtceu:hv_rotor_holder"
-x = 10.5
-y = 10.0
+x = -1.5
+y = 3.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_rotor_holder" }]
@@ -994,8 +1004,8 @@ role = "side"
 deps = ["montadora_hv"]
 subtitle = "Material"
 icon = "gtceu:turbine_rotor"
-x = 10.5
-y = 12.5
+x = 0.0
+y = 13.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:turbine_rotor" }]
@@ -1011,8 +1021,8 @@ role = "side"
 deps = ["suporte_rotor", "rotor_turbina", "type0_4_medium_voltage:caldeira_aco"]
 subtitle = "Multiblock"
 icon = "gtceu:steam_large_turbine"
-x = 13.0
-y = 12.5
+x = 1.5
+y = 16.5
 shape = "gear"
 size = 1.5
 task = [{ item = "gtceu:steam_large_turbine" }]
