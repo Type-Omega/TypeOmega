@@ -1,0 +1,10 @@
+title = "Nitrogen-Line"
+about = "Air to nitric acid: Haber-Bosch ammonia on a magnetite catalyst, then the Ostwald process oxidises it over cobalt oxide and absorbs the dioxide in water. MV."
+products = ["gtceu:nitric_acid", "gtceu:ammonia"]
+recycled = ["gtceu:magnetite_dust", "typeomega:cobalt_oxide_dust", "gtceu:nitric_oxide"]
+[[group]]
+name = "Haber-Bosch"
+recipes = ["typeomega:chemical_reactor/haber_bosch_ammonia"]
+[[group]]
+name = "Ostwald process"
+recipes = ["typeomega:chemical_reactor/ostwald_ammonia_oxidation", "typeomega:chemical_reactor/ostwald_nitric_oxide_oxidation", "typeomega:chemical_reactor/ostwald_absorption"]

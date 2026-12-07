@@ -1,0 +1,13 @@
+title = "Fusion-Fuel-Line"
+about = "Fuel for the HV Tokamak: heavy water by the Girdler sulfide exchange, deuterium by electrolysis, helium-3 heated out of lunar regolith."
+products = ["gtceu:helium"]
+recycled = ["gtceu:hydrogen_sulfide", "gtceu:tritium"]
+[[group]]
+name = "Deuterium"
+recipes = ["typeomega:chemical_reactor/heavy_water", "typeomega:electrolyzer/heavy_water_electrolysis"]
+[[group]]
+name = "Helium-3"
+recipes = ["typeomega:extractor/helium_3_from_regolith"]
+[[group]]
+name = "Tokamak"
+recipes = ["typeomega:vacuum_freezer/superfluid_helium", "typeomega:tokamak_fusion/deuterium_helium_3", "typeomega:tokamak_fusion/deuterium_tritium"]

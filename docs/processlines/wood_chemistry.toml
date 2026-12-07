@@ -1,0 +1,12 @@
+title = "Wood-Line"
+about = "The wood retort of the Steam Age: logs give charcoal and pyroligneous byproducts, distilled into wood tar, creosote, wood vinegar, acetic acid and methanol."
+products = ["minecraft:charcoal", "gtceu:creosote", "gtceu:acetic_acid", "gtceu:methanol"]
+[[group]]
+name = "Retort"
+recipes = ["typeomega:coke_oven/wood_retort_logs"]
+[[group]]
+name = "Tar"
+recipes = ["typeomega:distillery/charcoal_byproducts_tar", "typeomega:distillery/wood_tar_creosote"]
+[[group]]
+name = "Vinegar"
+recipes = ["typeomega:distillery/charcoal_byproducts_vinegar", "typeomega:distillery/wood_vinegar_acetic_acid", "typeomega:distillery/wood_vinegar_methanol"]

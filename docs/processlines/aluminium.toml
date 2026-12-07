@@ -1,0 +1,16 @@
+title = "Aluminium-Line"
+about = "Bauxite to aluminium the real way: the Bayer process makes alumina, the Hall-Héroult cell reduces it with carbon anodes in a cryolite bath. Gate of LV to MV."
+products = ["gtceu:aluminium_ingot"]
+recycled = ["gtceu:sodium_hydroxide_dust", "minecraft:water", "typeomega:aluminium_hydroxide_dust"]
+
+[[group]]
+name = "Bayer process"
+recipes = ["typeomega:chemical_reactor/bayer_digestion", "typeomega:chemical_reactor/bayer_precipitation", "typeomega:coke_oven/alumina"]
+
+[[group]]
+name = "Cryolite and anodes"
+recipes = ["typeomega:chemical_reactor/cryolite", "typeomega:mixer/carbon_anode"]
+
+[[group]]
+name = "Hall-Héroult cell"
+recipes = ["typeomega:electric_blast_furnace/hall_heroult_aluminium"]

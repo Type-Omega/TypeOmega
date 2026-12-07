@@ -1,0 +1,10 @@
+title = "Silicon-Line"
+about = "Metallurgical silicon to the first boule: the Siemens process purifies it through trichlorosilane into polysilicon, and the Czochralski pull grows the boule. MV."
+products = ["gtceu:silicon_boule"]
+recycled = ["gtceu:hydrochloric_acid", "gtceu:hydrogen"]
+[[group]]
+name = "Siemens process"
+recipes = ["typeomega:chemical_reactor/siemens_hydrochlorination", "typeomega:chemical_reactor/siemens_deposition"]
+[[group]]
+name = "Czochralski"
+recipes = ["typeomega:electric_blast_furnace/czochralski/silicon_boule"]

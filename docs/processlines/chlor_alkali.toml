@@ -1,0 +1,13 @@
+title = "Chlor-Alkali-Line"
+about = "Salt water through an asbestos diaphragm cell: chlorine, hydrogen and cell liquor (NaOH). The Solvay process turns ammonia and CO2 into soda ash. LV."
+products = ["gtceu:chlorine", "typeomega:cell_liquor", "gtceu:soda_ash_dust", "gtceu:sodium_dust"]
+recycled = ["gtceu:ammonium_chloride_dust"]
+[[group]]
+name = "Diaphragm cell"
+recipes = ["typeomega:shaped/asbestos_diaphragm", "typeomega:electrolyzer/chlor_alkali"]
+[[group]]
+name = "Sodium"
+recipes = ["typeomega:electrolyzer/sodium_hydroxide_electrolysis"]
+[[group]]
+name = "Solvay process"
+recipes = ["typeomega:chemical_reactor/solvay_sodium_bicarbonate", "typeomega:coke_oven/soda_ash"]

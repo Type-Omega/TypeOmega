@@ -1,0 +1,12 @@
+title = "Steel-Line"
+about = "Iron ore to steel without the old shortcuts: pig iron in the blast furnace with a limestone flux, wrought iron worked from hot iron, and fluxed steel. Steam Age to LV."
+products = ["gtceu:steel_ingot"]
+[[group]]
+name = "Pig iron"
+recipes = ["typeomega:primitive_blast_furnace/pig_iron_hematite_coke", "typeomega:primitive_blast_furnace/pig_iron_magnetite_charcoal", "typeomega:electric_blast_furnace/pig_iron_hematite"]
+[[group]]
+name = "Wrought iron"
+recipes = ["typeomega:smelting/hot_iron_ingot", "typeomega:shaped/wrought_iron_from_hot_iron"]
+[[group]]
+name = "Steel"
+recipes = ["typeomega:coke_oven/quicklime", "typeomega:primitive_blast_furnace/steel_fluxed_charcoal", "typeomega:arc_furnace/steel_from_pig_iron"]

@@ -1,0 +1,10 @@
+title = "Sulfur-Line"
+about = "Sour gas to sulfuric acid: the Claus process pulls sulfur out of hydrogen sulfide on an alumina catalyst, then the contact process burns it over vanadium pentoxide. MV."
+products = ["gtceu:sulfuric_acid"]
+recycled = ["gtceu:alumina_dust", "typeomega:vanadium_pentoxide_dust"]
+[[group]]
+name = "Claus process"
+recipes = ["typeomega:chemical_reactor/claus_sulfur_recovery", "typeomega:chemical_reactor/claus_sulfur_dioxide"]
+[[group]]
+name = "Contact process"
+recipes = ["typeomega:chemical_reactor/vanadium_pentoxide", "typeomega:chemical_reactor/contact_sulfuric_acid"]
