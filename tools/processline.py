@@ -294,6 +294,7 @@ def tag_img(text, fill):
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, w - 1, 27], outline="#2b2b2b", width=2)
     d.text((10, 6), text, fill="#111111", font=f_tag)
+    im.info["text"] = text
     return im
 
 
@@ -434,12 +435,12 @@ def render(spec, recipes, out):
     # PT: cada seta tem o seu corredor: um trecho vertical que nenhuma outra usa na mesma altura, e as voltas passam
     #     por baixo dos cartões em faixa própria, então nenhuma linha fica por cima de outra.
     # ZH: 每条箭头有自己的通道：同一高度范围内不与其他箭头共用竖直段；回流线在卡片下方走独立的横向通道，线不会重叠。
-    vert, horiz, paths = [], [], []
+    vert, horiz, paths, links = [], [], [], []
 
     def free_x(x0, ya, yb, step):
         x = x0
         lo, hi = min(ya, yb) - 8, max(ya, yb) + 8
-        while any(abs(x - vx) < 12 and not (hi < va or lo > vb) for vx, va, vb in vert):
+        while any(abs(x - vx) < 26 and not (hi < va or lo > vb) for vx, va, vb in vert):
             x += step
         vert.append((x, lo, hi))
         return x
@@ -447,22 +448,23 @@ def render(spec, recipes, out):
     def free_y(y0, xa, xb):
         y = y0
         lo, hi = min(xa, xb) - 8, max(xa, xb) + 8
-        while any(abs(y - hy) < 12 and not (hi < ha or lo > hb) for hy, ha, hb in horiz):
-            y += 14
+        while any(abs(y - hy) < 26 and not (hi < ha or lo > hb) for hy, ha, hb in horiz):
+            y += 28
         horiz.append((y, lo, hi))
         return y
     for a, pa, b, pb, colour, label in edges:
         (x1, y1), ra = anchor(a, pa, "src")
         (x2, y2), rb = anchor(b, pb, "dst")
         if x2 > ra[0] + ra[2] + 40:
-            xm = free_x(rb[0] - 28, y1, y2, -14)
+            xm = free_x(rb[0] - 34, y1, y2, -28)
             pts = [(x1, y1), (ra[0] + ra[2] + 6, y1), (xm, y1), (xm, y2), (x2, y2)]
         else:
-            xo = free_x(ra[0] + ra[2] + 22, y1, max(ra[1] + ra[3], rb[1] + rb[3]) + 30, 14)
-            yb = free_y(max(ra[1] + ra[3], rb[1] + rb[3]) + 30, xo, rb[0] - 22)
-            xi = free_x(rb[0] - 22, yb, y2, -14)
+            xo = free_x(ra[0] + ra[2] + 30, y1, max(ra[1] + ra[3], rb[1] + rb[3]) + 40, 28)
+            yb = free_y(max(ra[1] + ra[3], rb[1] + rb[3]) + 40, xo, rb[0] - 30)
+            xi = free_x(rb[0] - 30, yb, y2, -28)
             pts = [(x1, y1), (ra[0] + ra[2] + 6, y1), (xo, y1), (xo, yb), (xi, yb), (xi, y2), (x2, y2)]
         paths.append((pts, colour, label))
+        links.append((a, pa, b, pb, colour, label, pts))
     for pts, colour, _ in paths:                                # lines under the cards: they come out of the slots
         d.line(pts, fill="#202020", width=8, joint="curve")
         d.line(pts, fill=colour, width=5, joint="curve")
@@ -495,6 +497,105 @@ def render(spec, recipes, out):
                (sx + sw * .65, sy + sh), (sx + sw * .65, sy + sh * .75), (sx, sy + sh * .75)], fill="#ffffff")
     d.text((sx + 14, sy + sh / 2 - 14), "Start Here", fill="#111111", font=ImageFont.truetype(FONT_B, 24))
     im.convert("RGB").save(out, optimize=True)
+    write_drawio(out.with_suffix(".drawio"), spec, W, H, banner, side, gx, gy, groups, clusters, order, rid, cards,
+                 place, tags, links, about, check, legend)
+
+
+# C0bra5's draw.io template styles (GTNH_Flowchart_Templates): machine headers, labels, arrows, slot frames.
+DIO_MACHINE = {
+    "electric_blast_furnace": "strokeColor=#82b366;fillColor=#d5e8d4;", "primitive_blast_furnace": "strokeColor=#82b366;fillColor=#d5e8d4;",
+    "sifter": "strokeColor=#B09500;fillColor=#e3c800;", "mixer": "strokeColor=#666666;fillColor=#f5f5f5;",
+    "electrolyzer": "strokeColor=#b85450;fillColor=#f8cecc;", "distillation_tower": "strokeColor=#6c8ebf;fillColor=#dae8fc;",
+    "distillery": "strokeColor=#6c8ebf;fillColor=#dae8fc;", "cracker": "strokeColor=#10739e;fillColor=#b1ddf0;",
+    "centrifuge": "strokeColor=#d79b00;fillColor=#ffe6cc;"}
+DIO_DEFAULT = "strokeColor=default;fillColor=#707070;fontColor=#F7F7F7;"
+DIO_ARROW = {GREEN: ("#82b366", "#c1ffbd"), PURPLE: ("#9673a6", "#e9bdff"), RED: ("#b85450", "#ff9e99"),
+             BLUE: ("#3f79ca", "#d6e7ff"), ORANGE: ("#d79b00", "#ffc98f")}
+DIO_LABEL = {BLUE: ("#6c8ebf", "#dae8fc"), RED: ("#b85450", "#f8cecc"), ORANGE: ("#d79b00", "#ffe6cc")}
+
+
+def write_drawio(path, spec, W, H, banner, side, gx, gy, groups, clusters, order, rid, cards, place, tags, links,
+                 about, check, legend):
+    """The same chart as a draw.io file built from C0bra5's templates, to finish by hand: machines are swimlanes
+    with the screen as an image, every slot has a frame the arrows are tied to, so arrows follow when a machine moves."""
+    import base64
+    import io
+    from xml.sax.saxutils import escape, quoteattr
+    cells, n = [], [1]
+
+    def nid():
+        n[0] += 1
+        return f"c{n[0]}"
+
+    def vertex(value, style, x, y, w, h, parent="1"):
+        i = nid()
+        cells.append(f'<mxCell id="{i}" value={quoteattr(value)} style="{style}" vertex="1" parent="{parent}">'
+                     f'<mxGeometry x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{h:.0f}" as="geometry"/></mxCell>')
+        return i
+    vertex(f"<b>{escape(spec['title'])}<br>By: Type Omega</b>", "rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2A6;"
+           "strokeColor=#000000;fontSize=60;fontColor=#000000;", 0, 0, W, banner)
+    vertex("", "rounded=0;whiteSpace=wrap;html=1;fillColor=#4B4B4B;strokeColor=none;", 0, banner, W, H - banner)
+    y = banner + 30
+    for rows in (about, check, legend):
+        text = "<br>".join(f"<b>{escape(t)}</b>" if b else escape(t) for t, b in rows)
+        h = len(rows) * 26 + 30
+        vertex(text, "text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=12;fillColor=#FFF2A6;"
+               "strokeColor=#000000;fontSize=18;fontColor=#000000;", 20, y, side, h)
+        y += h + 20
+    for gi, x0, y0, x1, y1 in clusters:
+        gname, colour, _ = groups[gi]
+        vertex(f'<span style="font-size: 36px;">{escape(gname)}</span>', "swimlane;whiteSpace=wrap;html=1;strokeWidth=5;"
+               f"fontSize=16;startSize=60;fillStyle=solid;fillColor={colour};swimlaneFillColor=#565656;fontColor=#000000;",
+               gx + x0, gy + y0, x1 - x0, y1 - y0)
+    slot_cell, node_cell = {}, {}
+    for i in order:
+        x, y0_, w, h = place[rid[i]]
+        img, pos = cards[i]
+        crop = img.crop((0, 33, img.width, img.height))
+        buf = io.BytesIO()
+        crop.save(buf, "PNG")
+        t = order and i and i.split(":")[1].split("/")[0]
+        rt = next((k for k in DIO_MACHINE if f":{k}/" in i or i.split(":")[1].startswith(k + "/")), None)
+        style = ("swimlane;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=16;fontStyle=1;startSize=23;fontColor=#000000;"
+                 + DIO_MACHINE.get(rt, DIO_DEFAULT))
+        title = " ".join(w_.capitalize() for w_ in i.split(":")[1].split("/")[0].split("_"))
+        sl = vertex(title, style, gx + x, gy + y0_, w, h - 33 + 23)
+        node_cell[rid[i]] = sl
+        vertex("", "shape=image;aspect=fixed;imageAspect=0;image=data:image/png," + base64.b64encode(buf.getvalue()).decode()
+               + ";", 0, 23, w, h - 33, sl)
+        for (sd, item), (px, py) in pos.items():
+            frame = "#99FFFF" if sd == "in" else "#FF8000"
+            slot_cell[(rid[i], sd, item)] = vertex("", f"whiteSpace=wrap;html=1;strokeColor={frame};strokeWidth=4;fillColor=none;",
+                                                   px - 27, py - 33 + 23 - 27, 54, 54, sl)
+    for tid, timg in tags.items():
+        x, y0_, w, h = place[tid]
+        colour = next((c for a, _, b, _, c, _, _ in links if tid in (a, b)), BLUE)
+        st, fi = DIO_LABEL.get(colour, DIO_LABEL[BLUE])
+        node_cell[tid] = vertex(timg.info.get("text", ""), f"whiteSpace=wrap;html=1;strokeColor={st};strokeWidth=4;fillColor={fi};fontSize=16;"
+                                    "fontColor=#000000;", gx + x, gy + y0_, w, h)
+    for a, pa, b, pb, colour, label, pts in links:
+        # EN: tied to slot frames only; the label boxes keep a free end, so draw.io does not turn the arrow around.
+        # PT: presa só às molduras dos slots; nas etiquetas a ponta fica livre, para o draw.io não inverter a seta.
+        # ZH: 只连接到槽位框；标签端保持自由，避免 draw.io 反转箭头方向。
+        src = slot_cell.get((a, *pa)) if pa else None
+        tgt = slot_cell.get((b, *pb)) if pb else None
+        st, fi = DIO_ARROW[colour]
+        val = f"&nbsp;{escape(label)}&nbsp;" if label else ""
+        way = "".join(f'<mxPoint x="{x:.0f}" y="{y:.0f}"/>' for x, y in pts[1:-1])
+        cells.append(f'<mxCell id="{nid()}" value={quoteattr(val)} style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;'
+                     f'html=1;rounded=1;shadow=0;strokeColor={st};strokeWidth=2;fillColor={fi};shape=flexArrow;'
+                     'labelBorderColor=#000000;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;fillStyle=solid;" '
+                     f'edge="1" parent="1"' + (f' source="{src}"' if src else "") + (f' target="{tgt}"' if tgt else "") +
+                     f'><mxGeometry relative="1" as="geometry"><mxPoint x="{pts[0][0]:.0f}" y="{pts[0][1]:.0f}" '
+                     f'as="sourcePoint"/><mxPoint x="{pts[-1][0]:.0f}" y="{pts[-1][1]:.0f}" as="targetPoint"/>'
+                     f'<Array as="points">{way}</Array></mxGeometry></mxCell>')
+    x, y0_, w, h = place["start"]
+    vertex("Start Here", "shape=singleArrow;whiteSpace=wrap;html=1;fontSize=40;fontStyle=1;arrowWidth=0.42;arrowSize=0.32;"
+           "fillColor=#ffffff;strokeColor=#000000;", gx + x - 60, gy + y0_ - 20, w + 60, h + 40)
+    xml = ('<mxfile host="Electron"><diagram name="Page-1" id="typeomega"><mxGraphModel dx="1600" dy="900" grid="1" '
+           f'gridSize="10" page="0" pageWidth="{W}" pageHeight="{H}" background="#4B4B4B"><root><mxCell id="0"/>'
+           '<mxCell id="1" parent="0"/>' + "".join(cells) + "</root></mxGraphModel></diagram></mxfile>")
+    path.write_text(xml, encoding="utf-8")
 
 
 def main(argv):

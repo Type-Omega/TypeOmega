@@ -144,7 +144,7 @@ python3 tools/pack.py sync --instance NAME         # copy config/ over an existi
 python3 tools/server_smoke.py                      # boot a dedicated server with the locked mods
 python3 tools/release.py curseforge|server OUT     # build the release zips (what CI and Nix run)
 python3 tools/flowchart.py                         # render processing-line flowcharts (Graphviz)
-python3 tools/processline.py                       # charts of our processing lines from the real recipes, C0bra5 style (docs/processlines/png)
+python3 tools/processline.py                       # charts of our processing lines (PNG + .drawio to finish by hand), C0bra5 style
 python3 tools/reach.py                             # recipe reachability / shortcut queries
 ```
 
