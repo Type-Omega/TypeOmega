@@ -5,3 +5,4 @@ gtmthings       # GTMThings: questionnaire answer 8.5, extras come from GTNA/Typ
 particlerain    # Pretty Rain: crashed the client on 2026-09-27 and 2026-09-29 (F-013)
 fabricate       # Fabricate: replaced by Crafting Chain, crafting chains from EMI/JEI (D-257)
 packmenu  # replaced by FancyMenu for the custom main menu (D-282)
+extendedae_plus # ExtendedAE Plus: the core's pattern auto-upload in the wireless terminal replaces it (D-442)

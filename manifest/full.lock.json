@@ -19,6 +19,7 @@
     "avaritia",
     "badoptimizations",
     "balm",
+    "better_quest_popup",
     "betterp2p",
     "botarium",
     "buildinggadgets2",
@@ -50,6 +51,7 @@
     "expatternprovider",
     "experiencebugfix",
     "explorerscompass",
+    "extendedae_plus",
     "extremesoundmuffler",
     "fabricate",
     "factory_blocks",
@@ -153,6 +155,7 @@
   ],
   "excluded": [
     "avaritia",
+    "extendedae_plus",
     "fabricate",
     "gtmthings",
     "packmenu",
@@ -321,9 +324,7 @@
       "sha256": "6e65d4818073b8b8a4de985dabd5a5e0982b6b7d20c70b564578ab86561eb9e0",
       "source": "local-build",
       "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/BetterQuestPopup-1.20.1-forge-1.1.0.jar",
-      "requires": [
-        "architectury"
-      ]
+      "requires": []
     },
     {
       "mod_id": "betterp2p",
@@ -1540,9 +1541,7 @@
       "source": "curseforge",
       "project_id": 263420,
       "file_id": 9067172,
-      "requires": [
-        "xaerolib"
-      ]
+      "requires": []
     },
     {
       "mod_id": "xaeroworldmap",

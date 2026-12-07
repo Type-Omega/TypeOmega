@@ -737,7 +737,7 @@ metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "ade3b812d95faf58feb0b0f1d684a31708a60767f7056cfa48685dc8b72908aa"
+hash = "b453ff6f449814ec5cd1a4afa613c6f5568b12e9022803eb21d0e38ff0cad427"
 metafile = true
 
 [[files]]
@@ -801,7 +801,7 @@ metafile = true
 
 [[files]]
 file = "mods/chloride.pw.toml"
-hash = "7a3b9c55e58fe2d23bd065ddfb804f32c452b751950a3bc14a7492691fa8ca49"
+hash = "9a021fafc3cb71ddf3ea170f3ec4857920fc7c34490aa3800a90cf8631792953"
 metafile = true
 
 [[files]]
@@ -885,7 +885,7 @@ metafile = true
 
 [[files]]
 file = "mods/elevatorid.pw.toml"
-hash = "7d4491bd7db75052dacc7484b8848901662251490941ca52430f8803a7166aa9"
+hash = "57f87bd70d7eacdde7ab26e7c538f372e2363923f2b4e0c06b4b96969f96ee0c"
 metafile = true
 
 [[files]]
@@ -910,7 +910,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria_patcher.pw.toml"
-hash = "6bd154b7c64cd2c6eff30771775f6815fe62c648fdb753eeb35922756cfdaf4d"
+hash = "d7777fc047e34190757b7529ed946fd2a7a6ff1724799422cda1e037fec8201a"
 metafile = true
 
 [[files]]
@@ -1050,7 +1050,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion.pw.toml"
-hash = "afdd446c9508667572f3bd77c1610c3a36dec4440c994eed2d169f6675699d6c"
+hash = "56b8b8655500fb585a910ab1c72ec0fd87a44b139baa1dc26f8194fa3a0207fc"
 metafile = true
 
 [[files]]
@@ -1119,7 +1119,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlinforforge.pw.toml"
-hash = "9f9711d67d906fd15153085849669ea6f4ccac382eaece652a8a5f12cbcb1c6c"
+hash = "2c9d4b14a7cb0dd1dc4bfe4c9ea3b6c4f4cfcbe8ae3fb587a77438416727ada8"
 metafile = true
 
 [[files]]
