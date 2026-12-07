@@ -1,4 +1,4 @@
-title = "Fusion-Fuel-Line"
+title = "Fusion-Fuel Line"
 about = "Fuel for the HV Tokamak: heavy water by the Girdler sulfide exchange, deuterium by electrolysis, helium-3 heated out of lunar regolith."
 products = ["gtceu:helium"]
 recycled = ["gtceu:hydrogen_sulfide", "gtceu:tritium"]

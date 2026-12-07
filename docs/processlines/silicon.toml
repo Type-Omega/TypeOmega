@@ -1,4 +1,4 @@
-title = "Silicon-Line"
+title = "Silicon Line"
 about = "Metallurgical silicon to the first boule: the Siemens process purifies it through trichlorosilane into polysilicon, and the Czochralski pull grows the boule. MV."
 products = ["gtceu:silicon_boule"]
 recycled = ["gtceu:hydrochloric_acid", "gtceu:hydrogen"]

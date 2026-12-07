@@ -1,4 +1,4 @@
-title = "Titanium-Line"
+title = "Titanium Line"
 about = "The Kroll process: rutile or lunar ilmenite chlorinated with carbon into titanium tetrachloride, reduced by magnesium under argon; sodium takes the magnesium back. HV."
 products = ["gtceu:titanium_dust"]
 recycled = ["gtceu:magnesium_dust", "gtceu:magnesium_chloride_dust"]

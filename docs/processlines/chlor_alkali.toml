@@ -1,4 +1,4 @@
-title = "Chlor-Alkali-Line"
+title = "Chlor-Alkali Line"
 about = "Salt water through an asbestos diaphragm cell: chlorine, hydrogen and cell liquor (NaOH). The Solvay process turns ammonia and CO2 into soda ash. LV."
 products = ["gtceu:chlorine", "typeomega:cell_liquor", "gtceu:soda_ash_dust", "gtceu:sodium_dust"]
 recycled = ["gtceu:ammonium_chloride_dust"]

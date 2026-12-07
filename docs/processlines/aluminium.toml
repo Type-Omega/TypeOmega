@@ -1,4 +1,4 @@
-title = "Aluminium-Line"
+title = "Aluminium Line"
 about = "Bauxite to aluminium the real way: the Bayer process makes alumina, the Hall-Héroult cell reduces it with carbon anodes in a cryolite bath. Gate of LV to MV."
 products = ["gtceu:aluminium_ingot"]
 recycled = ["gtceu:sodium_hydroxide_dust", "minecraft:water", "typeomega:aluminium_hydroxide_dust"]

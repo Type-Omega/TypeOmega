@@ -1,4 +1,4 @@
-title = "Sulfur-Line"
+title = "Sulfur Line"
 about = "Sour gas to sulfuric acid: the Claus process pulls sulfur out of hydrogen sulfide on an alumina catalyst, then the contact process burns it over vanadium pentoxide. MV."
 products = ["gtceu:sulfuric_acid"]
 recycled = ["gtceu:alumina_dust", "typeomega:vanadium_pentoxide_dust"]

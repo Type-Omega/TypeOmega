@@ -1,51 +1,58 @@
 #!/usr/bin/env python3
-"""Processing-line flowcharts in the style of the GregTech community charts (Voyager "Plat-Line"), built from the
-recipes the pack really has (manifest/registry/pack/recipes.jsonl.gz).
+"""Processing-line charts in the style of C0bra5's GTNH charts, for the lines Type Omega creates or changes, built from
+the pack's real recipes (manifest/registry/pack/recipes.jsonl.gz).
 
     processline.py                 render every line in docs/processlines/*.toml into docs/processlines/png/
     processline.py <name> [...]    render only these lines
 
-A line file names its recipes by id (or by a shell pattern on the id) and groups them into boxed sub-lines:
+Each recipe is drawn as its machine's screen: inputs, arrow, outputs (icons from the website's renders), then total
+EU, EU/t with the tier and time. Arrows: green = normal chain, purple = recycling loop, red = has to be primed,
+blue = inputs, orange = outputs. A yellow box lists what the line needs supplied all the time.
 
-    title = "Aluminium-Line"
-    about = "Bauxite to aluminium: the Bayer process and the Hall-Héroult cell."
-    products = ["gtceu:aluminium_ingot"]          # drawn green; anything else left over is a byproduct
-    recycled = ["gtceu:sodium_hydroxide_dust"]    # drawn yellow even when the line also takes it from outside
+A line file:
+
+    title = "Aluminium Line"
+    about = "One sentence on what the line makes and where it sits."
+    products = ["gtceu:aluminium_ingot"]
+    recycled = ["gtceu:sodium_hydroxide_dust"]       # loops back; drawn red ("prime it") where the line eats it first
+    [passives]                                        # optional notes for the supply checklist
+    "gtceu:bauxite_dust" = "Bauxite veins; the Ore Processing Plant gives the most."
     [[group]]
-    name = "Bayer"
-    recipes = ["typeomega:*bayer*"]
+    name = "Bayer process"
+    colour = "#e9c46a"                                # optional header colour
+    recipes = ["typeomega:chemical_reactor/bayer_digestion", "..."]
 
-Colours follow the Voyager legend: red input, yellow recycled, purple byproduct, green output, teal intermediate,
-navy machine (tier from the recipe's EU/t). Needs Graphviz (`dot`) and rsvg-convert.
+Needs Graphviz (`dot`, built with cairo for the icons) and Pillow.
 """
 from __future__ import annotations
 
 import fnmatch
 import gzip
 import json
-import re
 import subprocess
 import sys
+import tempfile
 import tomllib
 from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
 
 PACK = Path(__file__).resolve().parents[1]
 RECIPES = PACK / "manifest" / "registry" / "pack" / "recipes.jsonl.gz"
 SRC = PACK / "docs" / "processlines"
 OUT = SRC / "png"
+SITE = Path.home() / "MineProjects" / "type-omega.github.io"
 CORE_LANG = PACK.parent / "core" / "src" / "generated" / "resources" / "assets" / "typeomega" / "lang" / "en_us.json"
+FONT = "/usr/share/fonts/liberation/LiberationSans-Regular.ttf"
+FONT_B = "/usr/share/fonts/liberation/LiberationSans-Bold.ttf"
 
 TIERS = ["ULV", "LV", "MV", "HV", "EV", "IV", "LuV", "ZPM", "UV", "UHV", "UEV", "UIV", "UXV", "OpV", "MAX"]
-STYLE = {  # fill, border, text
-    "input": ("#4a2426", "#a0545a", "#f2e6e6"),
-    "recycled": ("#5c4a08", "#9c8420", "#fff6d8"),
-    "byproduct": ("#3a3142", "#7d6a8e", "#ece4f2"),
-    "output": ("#1f3320", "#4f7a4f", "#e8f5e8"),
-    "intermediate": ("#173f4c", "#3f8aa0", "#e6f6fa"),
-    "machine": ("#1c2436", "#4e6290", "#e8ecf8"),
-}
-SHORT = {"large_chemical_reactor": "LCR", "chemical_reactor": "Chemical Reactor", "electric_blast_furnace": "EBF",
-         "distillation_tower": "Distillation Tower", "thermal_centrifuge": "Thermal Centrifuge"}
+GREEN, PURPLE, RED, BLUE, ORANGE = "#8fe08f", "#c792ea", "#f07878", "#9cc8f5", "#f8b45c"
+HEADER = {"electric_blast_furnace": "#a8e6a3", "primitive_blast_furnace": "#a8e6a3", "chemical_reactor": "#e6e6e6",
+          "large_chemical_reactor": "#e6e6e6", "electrolyzer": "#f4b6c2", "distillation_tower": "#b8d8f0",
+          "distillery": "#b8d8f0", "mixer": "#f6e2a0", "centrifuge": "#f9c89b", "coke_oven": "#d9b38c",
+          "vacuum_freezer": "#8fb8e8", "arc_furnace": "#f0a868", "fermenter": "#c8e6a0", "extractor": "#d8d0f0"}
+SHORT = {"large_chemical_reactor": "LCR", "chemical_reactor": "Chemical Reactor"}
 
 
 def tier(eu: int) -> str:
@@ -58,6 +65,8 @@ def tier(eu: int) -> str:
 
 
 _lang: dict | None = None
+
+
 def name(ident: str) -> str:
     global _lang
     if _lang is None:
@@ -67,38 +76,94 @@ def name(ident: str) -> str:
     for k in (f"item.{ns}.{path}", f"block.{ns}.{path}", f"material.{ns}.{path}"):
         if k in _lang:
             return _lang[k]
-    path = path.replace("_bucket", "")
-    return " ".join(w.upper() if w in ("lv", "mv", "hv", "ev", "iv") else w.capitalize() for w in path.split("_"))
+    return " ".join(w.upper() if w in ("lv", "mv", "hv", "ev", "iv") else w.capitalize()
+                    for w in path.split("/")[-1].replace("_bucket", "").split("_"))
 
 
-def machine(r: dict) -> str:
-    t = r["type"].split(":", 1)[1]
-    label = SHORT.get(t, " ".join(w.capitalize() for w in t.split("_")))
-    eu = max([x.get("eu", 0) for x in r.get("tick_in", [])] or [0])
-    return f"{label} ({tier(eu)})" if eu else label
+def icon(ident: str, fluid: bool) -> str | None:
+    ident = ident.lstrip("#")
+    if ":" not in ident:
+        return None
+    ns, path = ident.split(":", 1)
+    cands = ([SITE / "img" / "fluids" / ns / f"{path}.png", SITE / "img" / "icons" / ns / f"{path}_bucket.png"] if fluid else
+             [SITE / "img" / "icons" / ns / f"{path}.png", SITE / "textures" / ns / "item" / f"{path}.png",
+              SITE / "textures" / ns / "block" / f"{path}.png"])
+    return next((str(c) for c in cands if c.exists()), None)
 
 
-def load_recipes() -> dict:
-    with gzip.open(RECIPES, "rt", encoding="utf-8") as f:
-        return {r["id"]: r for r in map(json.loads, f)}
+def machine_icon(rtype: str, eu: int) -> str | None:
+    t = rtype.split(":", 1)[1]
+    base = SITE / "img" / "icons"
+    for c in (base / "gtceu" / f"{tier(eu).lower()}_{t}.png", base / "gtceu" / f"{t}.png",
+              base / "typeomega" / f"{t}.png", base / "gtna" / f"{t}.png"):
+        if c.exists():
+            return str(c)
+    return None
 
 
 def stacks(side: list) -> list:
     out = []
     for s in side:
         if s.get("item") or s.get("tag"):
-            ident = s["item"][0] if s.get("item") else "#" + (s["tag"][0] if isinstance(s["tag"], list) else s["tag"])
-            out.append((ident, f'{s.get("n", 1)}x' if s.get("n", 1) != 1 else ""))
-        elif "fluid" in s:
-            out.append((s["fluid"][0], f'{s.get("mb", 0)} mB'))
-    return out
+            v = s.get("item") or s["tag"]
+            v = v if isinstance(v, list) else [v]
+            ident = next((x for x in v if x.startswith(("gtceu:", "typeomega:", "gtna:"))), v[0])
+            out.append((ident if s.get("item") else "#" + ident, False, s.get("n", 1), s.get("chance")))
+        elif s.get("fluid"):
+            v = s["fluid"]
+            v = v if isinstance(v, list) else [v]
+            out.append((next((x for x in v if x.startswith("gtceu:")), v[0]), True, s.get("mb", 0), None))
+    return [x for x in out if "circuit" not in x[0]]
 
 
-def esc(t: str) -> str:
-    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+def esc(t) -> str:
+    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
-def build(spec: dict, recipes: dict) -> str:
+def qty(fluid: bool, n) -> str:
+    return f"{n:,} mB" if fluid else (f"{n}x" if n != 1 else "")
+
+
+def slot(ident: str, fluid: bool, n, chance=None) -> str:
+    img = icon(ident, fluid)
+    bg = "#5d6b7a" if fluid else "#8b8b8b"
+    inner = (f'<IMG SRC="{img}" SCALE="TRUE"/>' if img else
+             f'<FONT POINT-SIZE="7" COLOR="#ffffff">{esc(name(ident))[:10]}</FONT>')
+    q = qty(fluid, n) + (f" {chance // 100}%" if chance and chance < 10000 else "")
+    return (f'<TD><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0"><TR><TD BGCOLOR="{bg}" WIDTH="34" HEIGHT="34" '
+            f'FIXEDSIZE="TRUE" BORDER="1" COLOR="#373737">{inner}</TD></TR><TR><TD HEIGHT="12"><FONT POINT-SIZE="8">'
+            f'{esc(q) or "&#160;"}</FONT></TD></TR></TABLE></TD>')
+
+
+def card(r: dict) -> str:
+    t = r["type"].split(":", 1)[1]
+    eu = max([x.get("eu", 0) for x in r.get("tick_in", [])] or [0])
+    dur = r.get("duration", 0)
+    mname = SHORT.get(t, " ".join(w.capitalize() for w in t.split("_")))
+    ins, outs = stacks(r["in"]), stacks(r["out"])
+    micon = machine_icon(r["type"], eu)
+    mimg = f'<TD WIDTH="22" HEIGHT="22" FIXEDSIZE="TRUE"><IMG SRC="{micon}" SCALE="TRUE"/></TD>' if micon else ""
+    cells = ("".join(slot(*s) for s in ins) + '<TD><FONT POINT-SIZE="20" COLOR="#555555">&#8594;</FONT></TD>'
+             + "".join(slot(*s) for s in outs))
+    ncol = len(ins) + len(outs) + 1
+    stats = (f"Total: {eu * dur:,} EU<BR/>Usage: {eu:,} EU/t ({tier(eu)})<BR/>Time: {dur / 20:g} secs" if eu else
+             f"Time: {dur / 20:g} secs" if dur else "Crafting")
+    heat = next((c.get("temperature") for c in r.get("conditions", []) if isinstance(c, dict) and c.get("temperature")), None)
+    if heat:
+        stats += f"<BR/>Heat: {heat:,} K"
+    return (f'<<TABLE BORDER="2" COLOR="#2b2b2b" BGCOLOR="#c6c6c6" CELLSPACING="3" CELLPADDING="2">'
+            f'<TR><TD COLSPAN="{ncol}" BGCOLOR="{HEADER.get(t, "#dcdcdc")}"><TABLE BORDER="0" CELLSPACING="2" '
+            f'CELLPADDING="0"><TR>{mimg}<TD><B><FONT POINT-SIZE="11">{esc(mname)}</FONT></B></TD></TR></TABLE></TD></TR>'
+            f'<TR>{cells}</TR><TR><TD COLSPAN="{ncol}" ALIGN="LEFT" BALIGN="LEFT" BGCOLOR="#e8e8e8">'
+            f'<FONT POINT-SIZE="10">{stats}</FONT></TD></TR></TABLE>>')
+
+
+def tag(text: str, fill: str) -> str:
+    return (f'shape=box, style="filled", fillcolor="{fill}", color="#333333", penwidth=1, fontsize=10, '
+            f'margin="0.10,0.04", label="{esc(text)}"')
+
+
+def build(spec: dict, recipes: dict) -> tuple[str, list]:
     groups = []
     for g in spec["group"]:
         ids = []
@@ -107,111 +172,126 @@ def build(spec: dict, recipes: dict) -> str:
             if not hit:
                 raise SystemExit(f"{spec['title']}: no recipe matches {pat}")
             ids += [i for i in hit if i not in ids]
-        groups.append((g["name"], ids))
-    used = [recipes[i] for _, ids in groups for i in ids]
-    made = {s for r in used for s, _ in stacks(r["out"])}
-    eaten = {s for r in used for s, _ in stacks(r["in"])}
-    products = set(spec.get("products", []))
-    recycled = set(spec.get("recycled", []))
-
-    def kind(item: str) -> str:
-        if item in products: return "output"
-        if item in recycled: return "recycled"
-        if item in made and item in eaten: return "intermediate"
-        if item in made: return "byproduct"
-        return "input"
-
-    def node(nid: str, k: str, label: str) -> str:
-        fill, border, text = STYLE[k]
-        if k == "machine":
-            return (f'"{nid}" [shape=plain, label=<<TABLE BORDER="1" COLOR="{border}" CELLBORDER="0" CELLSPACING="0" '
-                    f'CELLPADDING="8" BGCOLOR="{fill}"><TR><TD BGCOLOR="{border}" WIDTH="4"></TD>'
-                    f'<TD><FONT COLOR="{text}" POINT-SIZE="13">{esc(label)}</FONT></TD>'
-                    f'<TD BGCOLOR="{border}" WIDTH="4"></TD></TR></TABLE>>];')
-        return (f'"{nid}" [shape=box, style="rounded,filled", fillcolor="{fill}", color="{border}", penwidth=1.6, '
-                f'fontcolor="{text}", fontsize=12, margin="0.18,0.10", label=<{esc(label)}>];')
-
-    L = ['digraph G {', 'graph [bgcolor="transparent", rankdir=LR, nodesep=0.28, ranksep=0.55, pad=0.5, '
-         'fontname="Helvetica", compound=true, newrank=true];',
-         'node [fontname="Helvetica"]; edge [color="#d8d8d8", arrowsize=0.6, penwidth=1.2, fontcolor="#d0d0d0", '
-         'fontsize=10, fontname="Helvetica"];']
-    shared = set()
-    for gi, (gname, ids) in enumerate(groups):
-        L.append(f'subgraph cluster_{gi} {{ label=<<B>{esc(gname)}</B>>; labeljust=l; labelloc=t; fontsize=18; '
-                 'fontcolor="#ffffff"; style=filled; fillcolor="#121212"; color="#9a9a9a"; penwidth=1.2; margin=18;')
-        edges = []
-        for ri, rid in enumerate(ids):
-            r = recipes[rid]
-            m = f"m_{gi}_{ri}"
-            L.append("  " + node(m, "machine", machine(r)))
-            for item, q in stacks(r["in"]):
-                k = kind(item)
-                if k in ("input", "recycled"):
-                    nid = f"{item}@{m}"
-                    L.append("  " + node(nid, k, f"{q} {name(item)}".strip()))
-                    edges.append(f'"{nid}" -> "{m}";')
-                else:
-                    edges.append(f'"{item}" -> "{m}"' + (f' [label="{q}"]' if q else "") + ";")
-            for item, q in stacks(r["out"]):
-                k = kind(item)
-                if k == "recycled":
-                    nid = f"{item}<{m}"
-                    L.append("  " + node(nid, k, f"{q} {name(item)}".strip()))
-                    edges.append(f'"{m}" -> "{nid}";')
-                    continue
-                if item not in shared:
-                    shared.add(item)
-                    L.append("  " + node(item, k, name(item)))
-                edges.append(f'"{m}" -> "{item}"' + (f' [label="{q}"]' if q else "") + ";")
+        groups.append((g["name"], g.get("colour", "#d9d9d9"), ids))
+    order = [i for _, _, ids in groups for i in ids]
+    made_by, eaten_by = {}, {}
+    for i in order:
+        for item, *_ in stacks(recipes[i]["out"]):
+            made_by.setdefault(item, []).append(i)
+        for item, *_ in stacks(recipes[i]["in"]):
+            eaten_by.setdefault(item, []).append(i)
+    products, recycled = set(spec.get("products", [])), set(spec.get("recycled", []))
+    node = {i: f"r{k}" for k, i in enumerate(order)}
+    L = ['digraph G {', 'graph [bgcolor="transparent", rankdir=LR, nodesep=0.5, ranksep=0.9, pad=0.4, newrank=true, '
+         'fontname="Liberation Sans", splines=ortho, forcelabels=true];', 'node [fontname="Liberation Sans"];',
+         'edge [penwidth=3, arrowsize=0.8, fontname="Liberation Sans", fontsize=9, fontcolor="#f0f0f0"];']
+    for gi, (gname, colour, ids) in enumerate(groups):
+        L.append(f'subgraph cluster_{gi} {{ label=<<TABLE BORDER="0" CELLPADDING="6" BGCOLOR="{colour}"><TR><TD>'
+                 f'<B><FONT POINT-SIZE="16">{esc(gname)}</FONT></B></TD></TR></TABLE>>; labeljust=c; labelloc=t; '
+                 'style=filled; fillcolor="#565656"; color="#9a9a9a"; penwidth=2; margin=24;')
+        for i in ids:
+            L.append(f'  "{node[i]}" [shape=plain, label={card(recipes[i])}];')
         L.append("}")
-        L += edges
+    inputs, k = {}, 0
+    for i in order:
+        for item, fluid, n, _ in stacks(recipes[i]["in"]):
+            src = [p for p in made_by.get(item, []) if p != i]
+            if src:
+                for p in src:
+                    loop = item in recycled or order.index(p) >= order.index(i)
+                    L.append(f'"{node[p]}" -> "{node[i]}" [color="{PURPLE if loop else GREEN}", '
+                             f'xlabel="{esc(name(item))}"];')
+                if not any(order.index(p) < order.index(i) for p in src):
+                    k += 1
+                    L.append(f'"p{k}" [{tag("Prime: " + (qty(fluid, n) + " " + name(item)).strip(), RED)}]; '
+                             f'"p{k}" -> "{node[i]}" [color="{RED}"];')
+                continue
+            k += 1
+            if i in made_by.get(item, []):
+                # EN: a seed the recipe gives back (more than it takes): prime it once, no steady supply.
+                # PT: semente que a receita devolve (mais do que consome): basta iniciar, sem insumo contínuo.
+                # ZH: 配方会返还（多于消耗）的晶种：只需初始投放，无需持续供应。
+                L.append(f'"p{k}" [{tag("Prime: " + (qty(fluid, n) + " " + name(item)).strip(), RED)}]; '
+                         f'"p{k}" -> "{node[i]}" [color="{RED}"];')
+                continue
+            inputs.setdefault(item, set()).add(i)
+            L.append(f'"in{k}" [{tag((qty(fluid, n) + " " + name(item)).strip(), BLUE)}]; '
+                     f'"in{k}" -> "{node[i]}" [color="{BLUE}"];')
+        for item, fluid, n, _ in stacks(recipes[i]["out"]):
+            if any(c != i for c in eaten_by.get(item, [])):
+                continue
+            k += 1
+            label = (qty(fluid, n) + " " + name(item)).strip() + (" *" if item in products else "")
+            L.append(f'"out{k}" [{tag(label, ORANGE)}]; "{node[i]}" -> "out{k}" [color="{ORANGE}"];')
+    L.append('"start" [shape=rarrow, style=filled, fillcolor="#ffffff", color="#ffffff", fontsize=18, '
+             f'label=<<B>Start Here</B>>, margin="0.25,0.25"]; "start" -> "{node[order[0]]}" [color="#ffffff"];')
     L.append("}")
-    return "\n".join(L)
+    return "\n".join(L), sorted(inputs.items(), key=lambda kv: -len(kv[1]))
 
 
-def legend_and_title(svg: str, spec: dict) -> str:
-    w = float(re.search(r'width="([\d.]+)pt"', svg).group(1))
-    h = float(re.search(r'height="([\d.]+)pt"', svg).group(1))
-    top = 190.0
-    W, H = max(w, 760.0), h + top
-    grid = ('<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" '
-            'fill="none" stroke="#2a2a2a" stroke-width="0.6"/></pattern></defs>'
-            f'<rect width="{W}" height="{H}" fill="#161616"/><rect width="{W}" height="{H}" fill="url(#g)"/>')
-    words, about, line = spec.get("about", "").split(), [], ""
-    for wd in words:
-        if len(line) + len(wd) > 70:
-            about.append(line); line = ""
-        line += (" " if line else "") + wd
-    if line: about.append(line)
-    t = [f'<text x="24" y="54" font-family="Helvetica" font-weight="bold" font-size="40" fill="#fff">{esc(spec["title"])}</text>']
-    t += [f'<text x="24" y="{86 + 22 * i}" font-family="Helvetica" font-size="17" fill="#e0e0e0">{esc(a)}</text>'
-          for i, a in enumerate(about[:3])]
-    x = 24
-    for k, lab in (("input", "Input"), ("recycled", "Recycled"), ("byproduct", "Byproduct"), ("output", "Output"),
-                   ("intermediate", "Intermediate"), ("machine", "Machine (Tier)")):
-        fill, border, text = STYLE[k]
-        rx = 2 if k == "machine" else 7
-        t.append(f'<rect x="{x}" y="{top - 46}" width="104" height="30" rx="{rx}" fill="{fill}" stroke="{border}" stroke-width="1.5"/>'
-                 f'<text x="{x + 52}" y="{top - 26}" text-anchor="middle" font-family="Helvetica" font-size="12" fill="{text}">{lab}</text>')
-        x += 116
-    body = re.sub(r'^.*?<svg[^>]*>', "", svg, count=1, flags=re.S).rsplit("</svg>", 1)[0]
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}pt" '
-            f'height="{H}pt" viewBox="0 0 {W} {H}">{grid}{"".join(t)}<g transform="translate(0,{top})">{body}</g></svg>')
+def wrap(draw, text, font, width):
+    lines, line = [], ""
+    for w in text.split():
+        t = (line + " " + w).strip()
+        if draw.textlength(t, font=font) > width and line:
+            lines.append(line)
+            line = w
+        else:
+            line = t
+    return lines + ([line] if line else [])
+
+
+def compose(graph_png: Path, spec: dict, inputs: list, out: Path) -> None:
+    g = Image.open(graph_png).convert("RGBA")
+    f_title, f_sub = ImageFont.truetype(FONT_B, 56), ImageFont.truetype(FONT_B, 34)
+    f_bold, f_text = ImageFont.truetype(FONT_B, 22), ImageFont.truetype(FONT, 19)
+    side, banner, lh = 620, 150, 26
+    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    notes = spec.get("passives", {})
+    about = [("About this line:", True)] + [(a, False) for a in wrap(probe, spec.get("about", ""), f_text, side - 50)]
+    check = [("Passive Supply Checklist:", True)]
+    for item, users in inputs:
+        check.append((f"• {name(item)}:", True))
+        note = notes.get(item) or f"Used by {len(users)} step{'s' if len(users) > 1 else ''}; keep a steady supply."
+        check += [("    " + ln, False) for ln in wrap(probe, note, f_text, side - 80)]
+    legend = [("Legend:", True), ("Green: A normal processing chain", False), ("Purple: A recycling loop", False),
+              ("Red: Something that needs to be primed", False), ("Blue: Inputs", False),
+              ("Orange: Outputs (* = main product)", False)]
+    box_h = lambda rows: len(rows) * lh + 30  # noqa: E731
+    W = max(g.width + side + 70, 1600)
+    H = banner + max(g.height + 40, 40 + sum(box_h(b) + 20 for b in (about, check, legend)))
+    im = Image.new("RGBA", (W, H), "#4a4a4a")
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, banner], fill="#fdf2a6")
+    d.line([0, banner, W, banner], fill="#2b2b2b", width=3)
+    for text, font, y in ((spec["title"], f_title, 18), ("By: Type Omega", f_sub, 92)):
+        d.text(((W - d.textlength(text, font=font)) / 2, y), text, fill="#111111", font=font)
+    y = banner + 30
+    for rows in (about, check, legend):
+        h = box_h(rows)
+        d.rectangle([20, y, 20 + side, y + h], fill="#fdf2a6", outline="#2b2b2b", width=2)
+        for n, (text, bold) in enumerate(rows):
+            d.text((36, y + 14 + n * lh), text, fill="#111111", font=f_bold if bold else f_text)
+        y += h + 20
+    im.alpha_composite(g, (side + 50, banner + 20))
+    im.convert("RGB").save(out, optimize=True)
 
 
 def main(argv: list[str]) -> int:
-    recipes = load_recipes()
+    with gzip.open(RECIPES, "rt", encoding="utf-8") as f:
+        recipes = {r["id"]: r for r in map(json.loads, f)}
     OUT.mkdir(parents=True, exist_ok=True)
     files = [SRC / f"{n}.toml" for n in argv] if argv else sorted(SRC.glob("*.toml"))
     for f in files:
         spec = tomllib.loads(f.read_text(encoding="utf-8"))
-        dot = build(spec, recipes)
-        svg = subprocess.run(["dot", "-Tsvg"], input=dot, capture_output=True, text=True, check=True).stdout
-        svg = legend_and_title(svg, spec)
-        out_svg = OUT / f"{f.stem}.svg"
-        out_svg.write_text(svg, encoding="utf-8")
-        subprocess.run(["rsvg-convert", "-z", "1.5", str(out_svg), "-o", str(OUT / f"{f.stem}.png")], check=True)
-        out_svg.unlink()
+        dot, inputs = build(spec, recipes)
+        with tempfile.TemporaryDirectory() as tmp:
+            gpng = Path(tmp) / "graph.png"
+            r = subprocess.run(["dot", "-Tpng:cairo", "-Gdpi=110", "-o", str(gpng)], input=dot, text=True,
+                               capture_output=True)
+            if r.returncode:
+                raise SystemExit(f"{f.stem}: dot failed: {r.stderr[:400]}")
+            compose(gpng, spec, inputs, OUT / f"{f.stem}.png")
         print(OUT / f"{f.stem}.png")
     return 0
 

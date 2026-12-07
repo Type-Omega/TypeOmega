@@ -1,4 +1,4 @@
-title = "Wood-Line"
+title = "Wood Line"
 about = "The wood retort of the Steam Age: logs give charcoal and pyroligneous byproducts, distilled into wood tar, creosote, wood vinegar, acetic acid and methanol."
 products = ["minecraft:charcoal", "gtceu:creosote", "gtceu:acetic_acid", "gtceu:methanol"]
 [[group]]

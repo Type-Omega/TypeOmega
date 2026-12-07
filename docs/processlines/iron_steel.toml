@@ -1,4 +1,4 @@
-title = "Steel-Line"
+title = "Steel Line"
 about = "Iron ore to steel without the old shortcuts: pig iron in the blast furnace with a limestone flux, wrought iron worked from hot iron, and fluxed steel. Steam Age to LV."
 products = ["gtceu:steel_ingot"]
 [[group]]

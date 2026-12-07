@@ -48,5 +48,5 @@ Version <version> · Published MM/DD/YYYY
 - Keybinds, config keys and commands go in `backticks`.
 - Quantities and tiers as the game shows them: `1,000 mB`, `MV`, `480 EU/t`.
 - Name decision IDs (D-504) only in the developer docs, not in player notes.
-- A processing line that changes gets its chart from `tools/processline.py` attached to the Discord post.
+- A processing line we create or change gets its chart from `tools/processline.py` (C0bra5 style) attached to the Discord post.
 - English only; the Discord post may add a Portuguese summary line.

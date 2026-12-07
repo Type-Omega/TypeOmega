@@ -1,4 +1,4 @@
-title = "Nitrogen-Line"
+title = "Nitrogen Line"
 about = "Air to nitric acid: Haber-Bosch ammonia on a magnetite catalyst, then the Ostwald process oxidises it over cobalt oxide and absorbs the dioxide in water. MV."
 products = ["gtceu:nitric_acid", "gtceu:ammonia"]
 recycled = ["gtceu:magnetite_dust", "typeomega:cobalt_oxide_dust", "gtceu:nitric_oxide"]

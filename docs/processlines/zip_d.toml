@@ -1,6 +1,6 @@
-title = "Zip-D-Line"
+title = "Zip-D Line"
 about = "Boron rocket fuel: borax to boric acid, trimethyl borate and sodium borohydride, then diborane meets lunar desh as deshaborane. Fuel of the tier 2 rocket."
-products = ["typeomega:deshaborane"]
+products = ["typeomega:zip_d_rocket_fuel"]
 recycled = ["gtceu:methanol", "gtceu:sodium_hydroxide_dust"]
 [[group]]
 name = "Boric acid"
@@ -9,5 +9,13 @@ recipes = ["typeomega:chemical_reactor/zip_d/boric_acid", "typeomega:chemical_re
 name = "Borohydride"
 recipes = ["typeomega:chemical_reactor/zip_d/sodium_hydride", "typeomega:chemical_reactor/zip_d/sodium_borohydride", "typeomega:chemical_reactor/zip_d/sodium_methoxide_hydrolysis"]
 [[group]]
+name = "Diborane"
+recipes = ["typeomega:large_chemical_reactor/zip_d/boron_trifluoride", "typeomega:large_chemical_reactor/zip_d/diborane"]
+
+[[group]]
 name = "Deshaborane"
 recipes = ["typeomega:chemical_reactor/zip_d/deshaborane"]
+
+[[group]]
+name = "Zip-D fuel"
+recipes = ["typeomega:mixer/zip_d/zip_d_rocket_fuel"]
