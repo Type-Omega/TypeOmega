@@ -19,97 +19,29 @@ Every chemical of this tier band that the pack's chemistry machines make, one qu
 """
 
 [[quest]]
-key = "acidic_osmium_solution"
-title = "Acidic Osmium Solution"
-role = "side"
-deps = ["entry"]
-subtitle = "IV"
-icon = "gtceu:acidic_osmium_solution_bucket"
-x = -9.75
-y = 2.5
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtceu:acidic_osmium_solution", amount = 1000 }]
-text = """
-Made in the Large Chemical Reactor (IV) from Rarest Metal Mixture Dust, Hydrochloric Acid.
-"""
-
-[[quest]]
-key = "aluminium_sulfite_dust"
-title = "Aluminium Sulfite Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "EV"
-icon = "gtceu:aluminium_sulfite_dust"
-x = -8.25
-y = 2.5
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:aluminium_sulfite_dust" }]
-text = """
-Made in the Chemical Reactor (EV) from Aluminium Dust, Indium Concentrate.
-"""
-
-[[quest]]
-key = "bacterial_sludge"
-title = "Bacterial Sludge"
-role = "side"
-deps = ["entry"]
-subtitle = "EV"
-icon = "gtceu:bacterial_sludge_bucket"
-x = -6.75
-y = 2.5
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtceu:bacterial_sludge", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (EV) from Biomass, Bacteria.
-"""
-
-[[quest]]
-key = "diaminobenzidine"
-title = "Diaminobenzidine"
-role = "side"
-deps = ["dichlorobenzidine"]
-subtitle = "IV"
-icon = "gtceu:diaminobenzidine_bucket"
-x = 0.0
-y = 6.5
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtceu:diaminobenzidine", amount = 1000 }]
-text = """
-Made in the Large Chemical Reactor (IV) from Zinc Dust, Dichlorobenzidine, Ammonia.
-"""
-
-[[quest]]
 key = "dichlorobenzidine"
 title = "Dichlorobenzidine"
 role = "side"
-deps = ["entry"]
+deps = ["type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:dichlorobenzidine_bucket"
-x = -5.25
+x = -4.5
 y = 2.5
 shape = "square"
 size = 1.0
 task = [{ fluid = "gtceu:dichlorobenzidine", amount = 1000 }]
 text = """
-Made in the Chemical Reactor (EV) from Tiny Copper Dust, Nitrochlorobenzene, Hydrogen.
+Made in the Large Chemical Reactor (EV) from Tiny Copper Dust, Nitrochlorobenzene, Hydrogen.
 """
 
 [[quest]]
 key = "diethylenetriaminepentaacetic_acid_dust"
 title = "Diethylenetriaminepentaacetic Acid Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:soda", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:diethylenetriaminepentaacetic_acid_dust"
-x = -3.75
+x = -3.0
 y = 2.5
 shape = "circle"
 size = 1.0
@@ -119,29 +51,13 @@ Made in the Large Chemical Reactor (EV) from Sodium Hydroxide Dust, Diethylenetr
 """
 
 [[quest]]
-key = "diphenyl_isophthalate"
-title = "Diphenyl Isophthalate"
-role = "side"
-deps = ["entry"]
-subtitle = "IV"
-icon = "gtceu:diphenyl_isophthalate_bucket"
-x = -2.25
-y = 2.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtceu:diphenyl_isophthalate", amount = 1000 }]
-text = """
-Made in the Large Chemical Reactor (IV) from Phenol, Sulfuric Acid, Phthalic Acid.
-"""
-
-[[quest]]
 key = "ender_pearl_dust"
 title = "Ender Pearl Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_6_power_grid:torre"]
 subtitle = "IV"
 icon = "gtceu:ender_pearl_dust"
-x = -0.75
+x = -1.5
 y = 2.5
 shape = "circle"
 size = 1.0
@@ -154,10 +70,10 @@ Made in the Distillation Tower (IV) from Liquid Ender Air.
 key = "high_octane_gasoline"
 title = "High Octane Gasoline"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:octano", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:high_octane_gasoline_bucket"
-x = 2.25
+x = 0.0
 y = 2.5
 shape = "square"
 size = 1.0
@@ -167,212 +83,49 @@ Made in the Large Chemical Reactor (EV) from Gasoline, Octane, Nitrous Oxide, To
 """
 
 [[quest]]
-key = "iridium_metal_residue_dust"
-title = "Iridium Metal Residue Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "IV"
-icon = "gtceu:iridium_metal_residue_dust"
-x = 3.75
-y = 2.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:iridium_metal_residue_dust" }]
-text = """
-Made in the Large Chemical Reactor (IV) from Rarest Metal Mixture Dust, Hydrochloric Acid.
-"""
-
-[[quest]]
-key = "lead_zinc_solution"
-title = "Lead Zinc Solution"
-role = "side"
-deps = ["entry"]
-subtitle = "EV"
-icon = "gtceu:lead_zinc_solution_bucket"
-x = 5.25
-y = 2.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtceu:lead_zinc_solution", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (EV) from Aluminium Dust, Indium Concentrate.
-"""
-
-[[quest]]
-key = "lithium_chloride_dust"
-title = "Lithium Chloride Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "EV"
-icon = "gtceu:lithium_chloride_dust"
-x = 6.75
-y = 2.5
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:lithium_chloride_dust" }]
-text = """
-Made in the Chemical Bath (EV) from Tungstate Dust, Hydrochloric Acid.
-"""
-
-[[quest]]
-key = "mutagen"
-title = "Mutagen"
-role = "side"
-deps = ["entry"]
-subtitle = "IV"
-icon = "gtceu:mutagen_bucket"
-x = 8.25
-y = 2.5
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtceu:mutagen", amount = 1000 }]
-text = """
-Made in the Distillery (IV) from Enriched Bacterial Sludge.
-"""
-
-[[quest]]
-key = "polybenzimidazole"
-title = "Polybenzimidazole"
-role = "side"
-deps = ["diaminobenzidine", "diphenyl_isophthalate"]
-subtitle = "IV"
-icon = "gtceu:polybenzimidazole_bucket"
-x = 0.0
-y = 9.0
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtceu:polybenzimidazole", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (IV) from Diaminobenzidine, Diphenyl Isophthalate.
-"""
-
-[[quest]]
 key = "rhodium_sulfate"
 title = "Rhodium Sulfate"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:metais_inertes", "type0_chem:acido_sulfurico", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:rhodium_sulfate_bucket"
-x = -3.75
-y = 4.0
+x = 1.5
+y = 2.5
 shape = "square"
 size = 1.0
 task = [{ fluid = "gtceu:rhodium_sulfate", amount = 1000 }]
 text = """
-Made in the Chemical Reactor (EV) from Inert Metal Mixture Dust, Sulfuric Acid.
+Made in the Large Chemical Reactor (EV) from Inert Metal Mixture Dust, Sulfuric Acid.
 """
 
 [[quest]]
 key = "ruthenium_tetroxide_dust"
 title = "Ruthenium Tetroxide Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:metais_inertes", "type0_chem:acido_sulfurico", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:ruthenium_tetroxide_dust"
-x = -2.25
-y = 4.0
+x = 3.0
+y = 2.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:ruthenium_tetroxide_dust" }]
 text = """
-Made in the Chemical Reactor (EV) from Inert Metal Mixture Dust, Sulfuric Acid.
+Made in the Large Chemical Reactor (EV) from Inert Metal Mixture Dust, Sulfuric Acid.
 """
 
 [[quest]]
 key = "sodium_nitrite_dust"
 title = "Sodium Nitrite Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:soda", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:sodium_nitrite_dust"
-x = -0.75
-y = 4.0
+x = 4.5
+y = 2.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:sodium_nitrite_dust" }]
 text = """
 Made in the Large Chemical Reactor (EV) from Sodium Hydroxide Dust, Diethylenetriamine Pentaacetonitrile, Oxygen.
-"""
-
-[[quest]]
-key = "sterilized_growth_medium"
-title = "Sterilized Growth Medium"
-role = "side"
-deps = ["entry"]
-subtitle = "IV"
-icon = "gtceu:sterilized_growth_medium_bucket"
-x = 0.75
-y = 4.0
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtceu:sterilized_growth_medium", amount = 1000 }]
-text = """
-Made in the Fluid Heater (IV) from Raw Growth Medium.
-"""
-
-[[quest]]
-key = "titanium_trifluoride_dust"
-title = "Titanium Trifluoride Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "LuV"
-icon = "gtceu:titanium_trifluoride_dust"
-x = 2.25
-y = 4.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:titanium_trifluoride_dust" }]
-text = """
-Made in the Large Chemical Reactor (LuV) from Naquadah Dust, Fluoroantimonic Acid.
-"""
-
-[[quest]]
-key = "tungstic_acid_dust"
-title = "Tungstic Acid Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "EV"
-icon = "gtceu:tungstic_acid_dust"
-x = 3.75
-y = 4.0
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:tungstic_acid_dust" }]
-text = """
-Made in the Chemical Bath (EV) from Scheelite Dust, Hydrochloric Acid.
-"""
-
-[[quest]]
-key = "enriched_naquadah_fuel"
-title = "Enriched Naquadah Fuel"
-role = "side"
-deps = ["entry"]
-subtitle = "UV"
-icon = "gtna:enriched_naquadah_fuel_bucket"
-x = 0.75
-y = 2.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:enriched_naquadah_fuel", amount = 1000 }]
-text = """
-Made in the Large Chemical Reactor (UV) from Enriched Naquadah Dust, Antimony Dust, Hydrogen, Nitrogen, Fluorine, Xenon, Radon.
-"""
-
-[[quest]]
-key = "naquadah_fuel"
-title = "Naquadah Fuel"
-role = "side"
-deps = ["entry"]
-subtitle = "UV"
-icon = "gtna:naquadah_fuel_bucket"
-x = 9.75
-y = 2.5
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtna:naquadah_fuel", amount = 1000 }]
-text = """
-Made in the Large Chemical Reactor (UV) from Naquadah Dust, Hydrogen, Nitrogen, Fluorine, Nitric Acid.
 """

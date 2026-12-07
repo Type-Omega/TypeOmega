@@ -19,34 +19,16 @@ Every chemical of this tier band that the pack's chemistry machines make, one qu
 """
 
 [[quest]]
-key = "agar_dust"
-title = "Agar Dust"
+key = "biphenyl_dust"
+title = "Biphenyl Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:benzeno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
-icon = "gtceu:agar_dust"
+icon = "gtceu:biphenyl_dust"
 x = -8.25
 y = 2.5
 shape = "circle"
 size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:agar_dust" }]
-text = """
-Made in the Autoclave (HV) from Gelatin Dust, Distilled Water.
-"""
-
-[[quest]]
-key = "biphenyl_dust"
-title = "Biphenyl Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "HV"
-icon = "gtceu:biphenyl_dust"
-x = -6.75
-y = 2.5
-shape = "circle"
-size = 1.0
-hide_lines = true
 task = [{ item = "gtceu:biphenyl_dust" }]
 text = """
 Made in the Chemical Reactor (HV) from Benzene, Oxygen.
@@ -56,13 +38,14 @@ Made in the Chemical Reactor (HV) from Benzene, Oxygen.
 key = "butyraldehyde"
 title = "Butyraldehyde"
 role = "side"
-deps = ["entry"]
+deps = ["carbon_monoxide", "type0_chem:propeno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:butyraldehyde_bucket"
-x = -5.25
-y = 2.5
+x = 0.75
+y = 6.5
 shape = "square"
 size = 1.0
+hide_lines = true
 task = [{ fluid = "gtceu:butyraldehyde", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (HV) from Propene, Hydrogen, Carbon Monoxide.
@@ -72,11 +55,11 @@ Made in the Chemical Reactor (HV) from Propene, Hydrogen, Carbon Monoxide.
 key = "calcium_ferrocyanide_dust"
 title = "Calcium Ferrocyanide Dust"
 role = "side"
-deps = ["hydrogen_cyanide"]
+deps = ["hydrogen_cyanide", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "gtceu:calcium_ferrocyanide_dust"
-x = 0.0
-y = 8.0
+x = 2.25
+y = 6.5
 shape = "circle"
 size = 1.0
 hide_lines = true
@@ -89,10 +72,10 @@ Made in the Large Chemical Reactor (HV) from Calcium Hydroxide Dust, Hydrogen Cy
 key = "caprolactam_dust"
 title = "Caprolactam Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:acido_sulfurico", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:caprolactam_dust"
-x = -3.75
+x = -6.75
 y = 2.5
 shape = "circle"
 size = 1.0
@@ -102,26 +85,58 @@ Made in the Chemical Reactor (HV) from Cyclohexanone Oxime Dust, Sulfuric Acid.
 """
 
 [[quest]]
+key = "carbon_monoxide"
+title = "Carbon Monoxide"
+role = "side"
+deps = ["type0_5_end_of_mv:ponte_pirolise", "type0_6_power_grid:torre"]
+subtitle = "HV"
+icon = "gtceu:carbon_monoxide_bucket"
+x = -5.25
+y = 2.5
+shape = "square"
+size = 1.0
+task = [{ fluid = "gtceu:carbon_monoxide", amount = 1000 }]
+text = """
+Made in the Distillation Tower (HV) from Wood Gas.
+"""
+
+[[quest]]
 key = "cetane_boosted_diesel"
 title = "Cetane Boosted Diesel"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:diesel", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "gtceu:cetane_boosted_diesel_bucket"
-x = -2.25
+x = -3.75
 y = 2.5
 shape = "square"
 size = 1.0
 task = [{ fluid = "gtceu:cetane_boosted_diesel", amount = 1000 }]
 text = """
-Made in the Large Chemical Reactor (HV) from Bio Diesel, Tetranitromethane.
+Made in the Large Chemical Reactor (HV) from Diesel, Tetranitromethane.
+"""
+
+[[quest]]
+key = "charcoal_dust"
+title = "Charcoal Dust"
+role = "side"
+deps = ["type0_chem:subprodutos_carvao", "type0_6_power_grid:torre"]
+subtitle = "HV"
+icon = "gtceu:charcoal_dust"
+x = -2.25
+y = 2.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:charcoal_dust" }]
+text = """
+Made in the Distillation Tower (HV) from Charcoal Byproducts.
 """
 
 [[quest]]
 key = "collagen_dust"
 title = "Collagen Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:acido_sulfurico", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:collagen_dust"
 x = -0.75
@@ -134,29 +149,13 @@ Made in the Chemical Reactor (HV) from Meat Dust, Bone, Sulfuric Acid.
 """
 
 [[quest]]
-key = "cracked_bauxite_slurry"
-title = "Cracked Bauxite Slurry"
-role = "side"
-deps = ["entry"]
-subtitle = "HV"
-icon = "gtceu:cracked_bauxite_slurry_bucket"
-x = 0.75
-y = 2.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtceu:cracked_bauxite_slurry", amount = 1000 }]
-text = """
-Made in the Cracking Unit (HV) from Bauxite Slurry, Steam.
-"""
-
-[[quest]]
 key = "cyclohexane"
 title = "Cyclohexane"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:benzeno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:cyclohexane_bucket"
-x = 2.25
+x = 0.75
 y = 2.5
 shape = "square"
 size = 1.0
@@ -169,10 +168,10 @@ Made in the Chemical Reactor (HV) from Nickel Dust, Benzene, Hydrogen.
 key = "diethylenetriamine_pentaacetonitrile"
 title = "Diethylenetriamine Pentaacetonitrile"
 role = "side"
-deps = ["entry"]
+deps = ["type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:diethylenetriamine_pentaacetonitrile_bucket"
-x = 3.75
+x = 2.25
 y = 2.5
 shape = "square"
 size = 1.0
@@ -185,10 +184,10 @@ Made in the Chemical Reactor (HV) from Diethylenetriamine, Glycolonitrile.
 key = "ethyl_tertbutyl_ether"
 title = "Ethyl Tertbutyl Ether"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:etanol", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:ethyl_tertbutyl_ether_bucket"
-x = 5.25
+x = 3.75
 y = 2.5
 shape = "square"
 size = 1.0
@@ -201,14 +200,13 @@ Made in the Chemical Reactor (HV) from Butene, Ethanol.
 key = "fluoroantimonic_acid"
 title = "Fluoroantimonic Acid"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:hf", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:fluoroantimonic_acid_bucket"
-x = 6.75
+x = 5.25
 y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:fluoroantimonic_acid", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (HV) from Antimony Trifluoride Dust, Hydrofluoric Acid.
@@ -218,48 +216,29 @@ Made in the Chemical Reactor (HV) from Antimony Trifluoride Dust, Hydrofluoric A
 key = "formaldehyde"
 title = "Formaldehyde"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:metanol", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:formaldehyde_bucket"
-x = 8.25
+x = 6.75
 y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:formaldehyde", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (HV) from Silver Dust, Methanol, Oxygen.
 """
 
 [[quest]]
-key = "gasoline"
-title = "Gasoline"
-role = "side"
-deps = ["entry"]
-subtitle = "HV"
-icon = "gtceu:gasoline_bucket"
-x = 9.75
-y = 2.5
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtceu:gasoline", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Raw Gasoline, Toluene.
-"""
-
-[[quest]]
 key = "hydrogen_cyanide"
 title = "Hydrogen Cyanide"
 role = "side"
-deps = ["entry"]
+deps = ["type0_8_fusion:platina", "type0_chem:metano", "type0_chem:amonia", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:hydrogen_cyanide_bucket"
-x = -8.25
-y = 4.0
+x = 8.25
+y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:hydrogen_cyanide", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (HV) from Platinum Dust, Methane, Ammonia, Oxygen.
@@ -269,14 +248,13 @@ Made in the Chemical Reactor (HV) from Platinum Dust, Methane, Ammonia, Oxygen.
 key = "hydrogen_peroxide"
 title = "Hydrogen Peroxide"
 role = "side"
-deps = ["entry"]
+deps = ["type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:hydrogen_peroxide_bucket"
-x = -6.75
-y = 4.0
+x = 9.75
+y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:hydrogen_peroxide", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (HV) from Hydrogen, Oxygen.
@@ -286,27 +264,42 @@ Made in the Chemical Reactor (HV) from Hydrogen, Oxygen.
 key = "ice_dust"
 title = "Ice Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:ar_liquido", "type0_6_power_grid:torre"]
 subtitle = "HV"
 icon = "gtceu:ice_dust"
-x = -5.25
+x = -9.75
 y = 4.0
 shape = "circle"
 size = 1.0
-hide_lines = true
 task = [{ item = "gtceu:ice_dust" }]
 text = """
 Made in the Distillation Tower (HV) from Liquid Air.
 """
 
 [[quest]]
+key = "lithium_chloride_dust"
+title = "Lithium Chloride Dust"
+role = "side"
+deps = ["type0_chem:hcl", "type0_6_power_grid:reator_hv"]
+subtitle = "HV"
+icon = "gtceu:lithium_chloride_dust"
+x = -6.75
+y = 4.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:lithium_chloride_dust" }]
+text = """
+Made in the Chemical Reactor (HV) from Hydrochloric Acid, Lithium Carbonate Dust.
+"""
+
+[[quest]]
 key = "niobium_nitride_dust"
 title = "Niobium Nitride Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:nitrogenio", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:niobium_nitride_dust"
-x = -2.25
+x = -5.25
 y = 4.0
 shape = "circle"
 size = 1.0
@@ -319,10 +312,10 @@ Made in the Chemical Reactor (HV) from Niobium Dust, Nitrogen.
 key = "nitrobenzene"
 title = "Nitrobenzene"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:benzeno", "type0_chem:agua_destilada", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:nitrobenzene_bucket"
-x = -0.75
+x = -3.75
 y = 4.0
 shape = "square"
 size = 1.0
@@ -335,10 +328,10 @@ Made in the Chemical Reactor (HV) from Benzene, Nitration Mixture, Distilled Wat
 key = "nitrochlorobenzene"
 title = "Nitrochlorobenzene"
 role = "side"
-deps = ["entry"]
+deps = ["type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:nitrochlorobenzene_bucket"
-x = 0.75
+x = -2.25
 y = 4.0
 shape = "square"
 size = 1.0
@@ -348,30 +341,30 @@ Made in the Chemical Reactor (HV) from Nitration Mixture, Chlorobenzene.
 """
 
 [[quest]]
-key = "plutonium_dust"
-title = "Plutonium Dust"
+key = "phosphate_dust"
+title = "Phosphate Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:acido_sulfurico", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
-icon = "gtceu:plutonium_dust"
-x = 2.25
+icon = "gtceu:phosphate_dust"
+x = -0.75
 y = 4.0
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:plutonium_dust" }]
+task = [{ item = "gtceu:phosphate_dust" }]
 text = """
-Made in the Large Chemical Reactor (HV) from Plutonium Ingot, Uranium Dust, Air.
+Made in the Chemical Reactor (HV) from Monazite Dust, Sulfuric Acid.
 """
 
 [[quest]]
 key = "polychlorinated_biphenyl"
 title = "Polychlorinated Biphenyl"
 role = "side"
-deps = ["biphenyl_dust"]
+deps = ["biphenyl_dust", "type0_chem:cloro", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:polychlorinated_biphenyl_bucket"
-x = 1.5
-y = 8.0
+x = -2.25
+y = 6.5
 shape = "square"
 size = 1.0
 hide_lines = true
@@ -384,10 +377,10 @@ Made in the Chemical Reactor (HV) from Biphenyl Dust, Chlorine.
 key = "polyphenylene_sulfide"
 title = "Polyphenylene Sulfide"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:ar", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:polyphenylene_sulfide_bucket"
-x = 3.75
+x = 0.75
 y = 4.0
 shape = "square"
 size = 1.0
@@ -400,14 +393,13 @@ Made in the Chemical Reactor (HV) from Sodium Sulfide Dust, Dichlorobenzene, Air
 key = "polyvinyl_butyral"
 title = "Polyvinyl Butyral"
 role = "side"
-deps = ["butyraldehyde"]
+deps = ["butyraldehyde", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:polyvinyl_butyral_bucket"
-x = 3.0
-y = 8.0
+x = -0.75
+y = 9.0
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:polyvinyl_butyral", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (HV) from Butyraldehyde, Polyvinyl Acetate.
@@ -417,14 +409,13 @@ Made in the Chemical Reactor (HV) from Butyraldehyde, Polyvinyl Acetate.
 key = "potassium_dichromate_dust"
 title = "Potassium Dichromate Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:salitre", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:potassium_dichromate_dust"
-x = 5.25
+x = 2.25
 y = 4.0
 shape = "circle"
 size = 1.0
-hide_lines = true
 task = [{ item = "gtceu:potassium_dichromate_dust" }]
 text = """
 Made in the Chemical Reactor (HV) from Saltpeter Dust, Chromium Trioxide Dust.
@@ -434,11 +425,11 @@ Made in the Chemical Reactor (HV) from Saltpeter Dust, Chromium Trioxide Dust.
 key = "potassium_ferrocyanide_dust"
 title = "Potassium Ferrocyanide Dust"
 role = "side"
-deps = ["calcium_ferrocyanide_dust", "rock_salt_dust"]
+deps = ["calcium_ferrocyanide_dust", "rock_salt_dust", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "gtceu:potassium_ferrocyanide_dust"
-x = 0.0
-y = 13.0
+x = 0.75
+y = 9.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:potassium_ferrocyanide_dust" }]
@@ -450,11 +441,11 @@ Made in the Large Chemical Reactor (HV) from Calcium Ferrocyanide Dust, Rock Sal
 key = "prussian_blue_dust"
 title = "Prussian Blue Dust"
 role = "side"
-deps = ["potassium_ferrocyanide_dust"]
+deps = ["potassium_ferrocyanide_dust", "type0_8_fusion:cloreto_ferro", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:prussian_blue_dust"
-x = -1.5
-y = 15.5
+x = 0.0
+y = 11.5
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:prussian_blue_dust" }]
@@ -466,207 +457,58 @@ Made in the Chemical Reactor (HV) from Potassium Ferrocyanide Dust, Iron Iii Chl
 key = "rock_salt_dust"
 title = "Rock Salt Dust"
 role = "side"
-deps = ["hot_alkaline_debrominated_brine"]
+deps = ["type0_8_fusion:cloreto_ferro", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:rock_salt_dust"
-x = -0.75
-y = 10.5
+x = 3.75
+y = 4.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:rock_salt_dust" }]
 text = """
-Made in the Chemical Reactor (HV) from Potassium Dust, Hot Alkaline Debrominated Brine.
+Made in the Chemical Reactor (HV) from Potassium Ferrocyanide Dust, Iron Iii Chloride.
+"""
+
+[[quest]]
+key = "wood_dust"
+title = "Wood Dust"
+role = "side"
+deps = ["type0_5_end_of_mv:ponte_pirolise", "type0_6_power_grid:torre"]
+subtitle = "HV"
+icon = "gtceu:wood_dust"
+x = 9.75
+y = 4.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:wood_dust" }]
+text = """
+Made in the Distillation Tower (HV) from Biomass.
 """
 
 [[quest]]
 key = "abs"
 title = "Abs"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:butadieno", "type0_chem:estireno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtna:abs_bucket"
 x = -9.75
 y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtna:abs", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (HV) from Acrylonitrile, Butadiene, Styrene.
 """
 
 [[quest]]
-key = "acidic_bromine_exhaust"
-title = "Acidic Bromine Exhaust"
-role = "side"
-deps = ["acidic_bromine_solution"]
-subtitle = "HV"
-icon = "gtna:acidic_bromine_exhaust_bucket"
-x = 0.0
-y = 15.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:acidic_bromine_exhaust", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Acidic Bromine Solution, Steam.
-"""
-
-[[quest]]
-key = "acidic_bromine_solution"
-title = "Acidic Bromine Solution"
-role = "side"
-deps = ["brominated_chlorine_vapor"]
-subtitle = "HV"
-icon = "gtna:acidic_bromine_solution_bucket"
-x = 1.5
-y = 13.0
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:acidic_bromine_solution", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Brominated Chlorine Vapor, Water.
-"""
-
-[[quest]]
-key = "brominated_chlorine_vapor"
-title = "Brominated Chlorine Vapor"
-role = "side"
-deps = ["hot_chlorinated_brominated_brine"]
-subtitle = "HV"
-icon = "gtna:brominated_chlorine_vapor_bucket"
-x = 0.75
-y = 10.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:brominated_chlorine_vapor", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Hot Chlorinated Brominated Brine, Chlorine, Steam.
-"""
-
-[[quest]]
-key = "concentrated_bromine_solution"
-title = "Concentrated Bromine Solution"
-role = "side"
-deps = ["acidic_bromine_solution"]
-subtitle = "HV"
-icon = "gtna:concentrated_bromine_solution_bucket"
-x = 1.5
-y = 15.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:concentrated_bromine_solution", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Acidic Bromine Solution, Steam.
-"""
-
-[[quest]]
-key = "debrominated_brine"
-title = "Debrominated Brine"
-role = "side"
-deps = ["hot_debrominated_brine"]
-subtitle = "HV"
-icon = "gtna:debrominated_brine_bucket"
-x = -1.5
-y = 13.0
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:debrominated_brine", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Raw Brine, Hot Debrominated Brine.
-"""
-
-[[quest]]
-key = "hot_alkaline_debrominated_brine"
-title = "Hot Alkaline Debrominated Brine"
-role = "side"
-deps = ["hot_brine"]
-subtitle = "HV"
-icon = "gtna:hot_alkaline_debrominated_brine_bucket"
-x = -4.5
-y = 8.0
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtna:hot_alkaline_debrominated_brine", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Hot Brine, Hydrochloric Acid.
-"""
-
-[[quest]]
-key = "hot_brine"
-title = "Hot Brine"
-role = "side"
-deps = ["entry"]
-subtitle = "HV"
-icon = "gtna:hot_brine_bucket"
-x = -9.75
-y = 4.0
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtna:hot_brine", amount = 1000 }]
-text = """
-Made in the Fluid Heater (HV) from Raw Brine.
-"""
-
-[[quest]]
-key = "hot_chlorinated_brominated_brine"
-title = "Hot Chlorinated Brominated Brine"
-role = "side"
-deps = ["hot_brine"]
-subtitle = "HV"
-icon = "gtna:hot_chlorinated_brominated_brine_bucket"
-x = -3.0
-y = 8.0
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtna:hot_chlorinated_brominated_brine", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Acidic Bromine Exhaust, Hot Brine.
-"""
-
-[[quest]]
-key = "hot_debrominated_brine"
-title = "Hot Debrominated Brine"
-role = "side"
-deps = ["hot_alkaline_debrominated_brine"]
-subtitle = "HV"
-icon = "gtna:hot_debrominated_brine_bucket"
-x = -2.25
-y = 10.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:hot_debrominated_brine", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Potassium Dust, Hot Alkaline Debrominated Brine.
-"""
-
-[[quest]]
-key = "hydrogen_iodide"
-title = "Hydrogen Iodide"
-role = "side"
-deps = ["hot_brine"]
-subtitle = "HV"
-icon = "gtna:hydrogen_iodide_bucket"
-x = -1.5
-y = 8.0
-shape = "square"
-size = 1.0
-hide_lines = true
-task = [{ fluid = "gtna:hydrogen_iodide", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (HV) from Hot Brine, Hydrochloric Acid.
-"""
-
-[[quest]]
 key = "leached_turpentine"
 title = "Leached Turpentine"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:nafta", "type0_6_power_grid:banho_hv"]
 subtitle = "HV"
 icon = "gtna:leached_turpentine_bucket"
-x = -3.75
+x = -8.25
 y = 4.0
 shape = "square"
 size = 1.0
@@ -676,48 +518,14 @@ Made in the Chemical Bath (HV) from Dark Oak Log, Naphtha.
 """
 
 [[quest]]
-key = "potassium_ethylxanthate_dust"
-title = "Potassium Ethylxanthate Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "HV"
-icon = "gtna:potassium_ethylxanthate_dust"
-x = 6.75
-y = 4.0
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtna:potassium_ethylxanthate_dust" }]
-text = """
-Made in the Chemical Reactor (HV) from Potassium Ethylate Dust, Carbon Disulfide.
-"""
-
-[[quest]]
-key = "sodium_ethylxanthate_dust"
-title = "Sodium Ethylxanthate Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "HV"
-icon = "gtna:sodium_ethylxanthate_dust"
-x = 9.75
-y = 4.0
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtna:sodium_ethylxanthate_dust" }]
-text = """
-Made in the Chemical Reactor (HV) from Sodium Ethylate Dust, Carbon Disulfide.
-"""
-
-[[quest]]
 key = "steam_cracked_turpentine"
 title = "Steam Cracked Turpentine"
 role = "side"
-deps = ["leached_turpentine"]
+deps = ["leached_turpentine", "type0_6_power_grid:craqueamento"]
 subtitle = "HV"
 icon = "gtna:steam_cracked_turpentine_bucket"
-x = 4.5
-y = 8.0
+x = -0.75
+y = 6.5
 shape = "square"
 size = 1.0
 hide_lines = true
@@ -727,49 +535,16 @@ Made in the Cracking Unit (HV) from Leached Turpentine, Steam.
 """
 
 [[quest]]
-key = "turpentine"
-title = "Turpentine"
-role = "side"
-deps = ["steam_cracked_turpentine"]
-subtitle = "HV"
-icon = "gtna:turpentine_bucket"
-x = 2.25
-y = 10.5
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtna:turpentine", amount = 1000 }]
-text = """
-Made in the Distillery (HV) from Steam Cracked Turpentine.
-"""
-
-[[quest]]
-key = "zirconium_oxide_dust"
-title = "Zirconium Oxide Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "HV"
-icon = "gtna:zirconium_oxide_dust"
-x = 1.5
-y = 5.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtna:zirconium_oxide_dust" }]
-text = """
-Made in the Chemical Reactor (HV) from Zirconium Dust, Oxygen.
-"""
-
-[[quest]]
 key = "silica_aerogel_dust"
 title = "Silica Aerogel Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:co2", "type0_6_power_grid:versoes_hv2"]
 subtitle = "HV"
 icon = "typeomega:silica_aerogel_dust"
-x = 8.25
+x = 5.25
 y = 4.0
 shape = "circle"
 size = 1.0
-hide_lines = true
 task = [{ item = "typeomega:silica_aerogel_dust" }]
 text = """
 Made in the Autoclave (HV) from Silica Alcogel Dust, Carbon Dioxide.
@@ -779,11 +554,11 @@ Made in the Autoclave (HV) from Silica Alcogel Dust, Carbon Dioxide.
 key = "sodium_methoxide_dust"
 title = "Sodium Methoxide Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:hidreto_sodio", "type0_chem:borato_trimetila", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "typeomega:sodium_methoxide_dust"
-x = -1.5
-y = 5.5
+x = 6.75
+y = 4.0
 shape = "circle"
 size = 1.0
 task = [{ item = "typeomega:sodium_methoxide_dust" }]
@@ -795,11 +570,11 @@ Made in the Chemical Reactor (HV) from Sodium Hydride Dust, Trimethyl Borate.
 key = "sodium_tetrafluoroborate_dust"
 title = "Sodium Tetrafluoroborate Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_8_fusion:nabh4", "type0_8_fusion:bf3", "type0_chem:argonio", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "typeomega:sodium_tetrafluoroborate_dust"
-x = 0.0
-y = 5.5
+x = 8.25
+y = 4.0
 shape = "circle"
 size = 1.0
 task = [{ item = "typeomega:sodium_tetrafluoroborate_dust" }]

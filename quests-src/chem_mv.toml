@@ -22,14 +22,13 @@ Every chemical of this tier band that the pack's chemistry machines make, one qu
 key = "activated_carbon_dust"
 title = "Activated Carbon Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:nitrogenio", "type0_5_end_of_mv:forno_pirolise"]
 subtitle = "MV"
 icon = "gtceu:activated_carbon_dust"
 x = -8.25
 y = 2.5
 shape = "circle"
 size = 1.0
-hide_lines = true
 task = [{ item = "gtceu:activated_carbon_dust" }]
 text = """
 Made in the Pyrolyse Oven (MV) from Carbon Dust, Nitrogen.
@@ -39,43 +38,26 @@ Made in the Pyrolyse Oven (MV) from Carbon Dust, Nitrogen.
 key = "ammonium_formate"
 title = "Ammonium Formate"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:amonia", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:ammonium_formate_bucket"
 x = -6.75
 y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:ammonium_formate", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (MV) from Ammonia, Formic Acid.
 """
 
 [[quest]]
-key = "barium_sulfide_dust"
-title = "Barium Sulfide Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:barium_sulfide_dust"
-x = -5.25
-y = 2.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:barium_sulfide_dust" }]
-text = """
-Made in the Distillery (MV) from Enriched Naquadah Waste.
-"""
-
-[[quest]]
 key = "calcium_chloride_dust"
 title = "Calcium Chloride Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:cloreto_amonio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:calcium_chloride_dust"
-x = -2.25
+x = -3.75
 y = 2.5
 shape = "circle"
 size = 1.0
@@ -88,10 +70,10 @@ Made in the Chemical Reactor (MV) from Ammonium Chloride Dust, Quicklime Dust.
 key = "calcium_hydroxide_dust"
 title = "Calcium Hydroxide Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:calcium_hydroxide_dust"
-x = -0.75
+x = -2.25
 y = 2.5
 shape = "circle"
 size = 1.0
@@ -101,29 +83,13 @@ Made in the Chemical Reactor (MV) from Quicklime Dust, Water.
 """
 
 [[quest]]
-key = "charcoal_dust"
-title = "Charcoal Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:charcoal_dust"
-x = 0.75
-y = 2.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:charcoal_dust" }]
-text = """
-Made in the Distillery (MV) from Charcoal Byproducts.
-"""
-
-[[quest]]
 key = "chromium_trioxide_dust"
 title = "Chromium Trioxide Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_4_medium_voltage:cromo", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:chromium_trioxide_dust"
-x = 2.25
+x = -0.75
 y = 2.5
 shape = "circle"
 size = 1.0
@@ -136,64 +102,45 @@ Made in the Chemical Reactor (MV) from Chromium Dust, Oxygen.
 key = "coal_gas"
 title = "Coal Gas"
 role = "side"
-deps = ["entry"]
+deps = ["type0_0_first_fire:carvao", "type0_5_end_of_mv:forno_pirolise"]
 subtitle = "MV"
 icon = "gtceu:coal_gas_bucket"
-x = 3.75
+x = 0.75
 y = 2.5
 shape = "square"
 size = 1.0
 task = [{ fluid = "gtceu:coal_gas", amount = 1000 }]
 text = """
-Made in the Pyrolyse Oven (MV) from Coal Block, Steam.
+Made in the Pyrolyse Oven (MV) from Coal, Steam.
 """
 
 [[quest]]
-key = "cyclohexanone_oxime_dust"
-title = "Cyclohexanone Oxime Dust"
+key = "coal_tar"
+title = "Coal Tar"
 role = "side"
-deps = ["entry"]
+deps = ["type0_0_first_fire:carvao", "type0_5_end_of_mv:forno_pirolise"]
 subtitle = "MV"
-icon = "gtceu:cyclohexanone_oxime_dust"
-x = 6.75
-y = 2.5
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:cyclohexanone_oxime_dust" }]
-text = """
-Made in the Chemical Reactor (MV) from Cyclohexane, Nitrosyl Chloride.
-"""
-
-[[quest]]
-key = "decalcified_bauxite_sludge"
-title = "Decalcified Bauxite Sludge"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:decalcified_bauxite_sludge_bucket"
-x = 8.25
+icon = "gtceu:coal_tar_bucket"
+x = 2.25
 y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
-task = [{ fluid = "gtceu:decalcified_bauxite_sludge", amount = 1000 }]
+task = [{ fluid = "gtceu:coal_tar", amount = 1000 }]
 text = """
-Made in the Distillery (MV) from Bauxite Sludge.
+Made in the Pyrolyse Oven (MV) from Coal.
 """
 
 [[quest]]
 key = "dichloroethane"
 title = "Dichloroethane"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:etileno", "type0_chem:cloro", "type0_8_fusion:cloreto_ferro", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:dichloroethane_bucket"
-x = 9.75
+x = 5.25
 y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:dichloroethane", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (MV) from Ethylene, Chlorine, Iron Iii Chloride.
@@ -203,111 +150,90 @@ Made in the Chemical Reactor (MV) from Ethylene, Chlorine, Iron Iii Chloride.
 key = "diethylenetriamine"
 title = "Diethylenetriamine"
 role = "side"
-deps = ["dichloroethane"]
+deps = ["dichloroethane", "type0_chem:amonia", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:diethylenetriamine_bucket"
-x = 2.25
+x = 1.5
 y = 6.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:diethylenetriamine", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (MV) from Dichloroethane, Ammonia.
 """
 
 [[quest]]
+key = "diluted_sulfuric_acid"
+title = "Diluted Sulfuric Acid"
+role = "side"
+deps = ["type0_chem:acido_sulfurico", "type0_chem:acido_acetico", "type0_4_medium_voltage:reator_mv"]
+subtitle = "MV"
+icon = "gtceu:diluted_sulfuric_acid_bucket"
+x = 6.75
+y = 2.5
+shape = "square"
+size = 1.0
+task = [{ fluid = "gtceu:diluted_sulfuric_acid", amount = 1000 }]
+text = """
+Made in the Chemical Reactor (MV) from Sulfuric Acid, Acetic Acid.
+"""
+
+[[quest]]
 key = "dimethylbenzene"
 title = "Dimethylbenzene"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:metano", "type0_chem:benzeno", "type0_6_power_grid:lcr"]
 subtitle = "MV"
 icon = "gtceu:dimethylbenzene_bucket"
-x = -9.75
-y = 4.0
+x = 8.25
+y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:dimethylbenzene", amount = 1000 }]
 text = """
-Made in the Distillery (MV) from Charcoal Byproducts.
+Made in the Large Chemical Reactor (MV) from Methane, Benzene.
 """
 
 [[quest]]
 key = "dissolved_calcium_acetate"
 title = "Dissolved Calcium Acetate"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:acido_acetico", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:dissolved_calcium_acetate_bucket"
-x = -8.25
-y = 4.0
+x = 9.75
+y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:dissolved_calcium_acetate", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (MV) from Calcite Dust, Acetic Acid.
 """
 
 [[quest]]
-key = "enriched_naquadah_solution"
-title = "Enriched Naquadah Solution"
+key = "ethenone"
+title = "Ethenone"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:acido_sulfurico", "type0_chem:acido_acetico", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
-icon = "gtceu:enriched_naquadah_solution_bucket"
-x = -6.75
+icon = "gtceu:ethenone_bucket"
+x = -3.0
 y = 4.0
 shape = "square"
 size = 1.0
-hide_lines = true
-task = [{ fluid = "gtceu:enriched_naquadah_solution", amount = 1000 }]
+task = [{ fluid = "gtceu:ethenone", amount = 1000 }]
 text = """
-Made in the Distillery (MV) from Enriched Naquadah Waste.
-"""
-
-[[quest]]
-key = "gallium_sulfide_dust"
-title = "Gallium Sulfide Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:gallium_sulfide_dust"
-x = -5.25
-y = 4.0
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:gallium_sulfide_dust" }]
-text = """
-Made in the Distillery (MV) from Naquadria Waste.
-"""
-
-[[quest]]
-key = "glycolonitrile"
-title = "Glycolonitrile"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:glycolonitrile_bucket"
-x = -3.75
-y = 4.0
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtceu:glycolonitrile", amount = 1000 }]
-text = """
-Made in the Chemical Reactor (MV) from Formaldehyde, Hydrogen Cyanide.
+Made in the Chemical Reactor (MV) from Sulfuric Acid, Acetic Acid.
 """
 
 [[quest]]
 key = "iron_ii_chloride"
 title = "Iron Ii Chloride"
 role = "side"
-deps = ["entry"]
+deps = ["type0_8_fusion:cloreto_ferro", "type0_6_power_grid:lcr"]
 subtitle = "MV"
 icon = "gtceu:iron_ii_chloride_bucket"
-x = -2.25
+x = -1.5
 y = 4.0
 shape = "square"
 size = 1.0
@@ -317,78 +243,45 @@ Made in the Large Chemical Reactor (MV) from Iron Iii Chloride, Chlorobenzene.
 """
 
 [[quest]]
-key = "naquadria_solution"
-title = "Naquadria Solution"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:naquadria_solution_bucket"
-x = 0.75
-y = 4.0
-shape = "square"
-size = 1.0
-task = [{ fluid = "gtceu:naquadria_solution", amount = 1000 }]
-text = """
-Made in the Distillery (MV) from Enriched Naquadah Waste.
-"""
-
-[[quest]]
 key = "polydimethylsiloxane_dust"
 title = "Polydimethylsiloxane Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_4_medium_voltage:silicio", "type0_chem:hcl", "type0_chem:metanol", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:polydimethylsiloxane_dust"
-x = 2.25
+x = 1.5
 y = 4.0
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:polydimethylsiloxane_dust" }]
 text = """
-Made in the Chemical Reactor (MV) from Dimethyldichlorosilane, Water.
+Made in the Chemical Reactor (MV) from Silicon Dust, Hydrochloric Acid, Methanol.
 """
 
 [[quest]]
 key = "potassium_carbonate_dust"
 title = "Potassium Carbonate Dust"
 role = "side"
-deps = ["potassium_hydroxide_dust"]
+deps = ["potassium_hydroxide_dust", "type0_chem:co2", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:potassium_carbonate_dust"
-x = -2.25
+x = 0.0
 y = 6.5
 shape = "circle"
 size = 1.0
-hide_lines = true
 task = [{ item = "gtceu:potassium_carbonate_dust" }]
 text = """
 Made in the Chemical Reactor (MV) from Potassium Hydroxide Dust, Carbon Dioxide.
 """
 
 [[quest]]
-key = "potassium_cyanide_dust"
-title = "Potassium Cyanide Dust"
-role = "side"
-deps = ["potassium_hydroxide_dust"]
-subtitle = "MV"
-icon = "gtceu:potassium_cyanide_dust"
-x = -0.75
-y = 6.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:potassium_cyanide_dust" }]
-text = """
-Made in the Chemical Reactor (MV) from Potassium Hydroxide Dust, Formamide.
-"""
-
-[[quest]]
 key = "potassium_hydroxide_dust"
 title = "Potassium Hydroxide Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:potassium_hydroxide_dust"
-x = 3.75
+x = 3.0
 y = 4.0
 shape = "circle"
 size = 1.0
@@ -398,101 +291,32 @@ Made in the Chemical Reactor (MV) from Rock Salt Dust, Water.
 """
 
 [[quest]]
-key = "potassium_iodide_dust"
-title = "Potassium Iodide Dust"
-role = "side"
-deps = ["potassium_hydroxide_dust"]
-subtitle = "MV"
-icon = "gtceu:potassium_iodide_dust"
-x = 0.75
-y = 6.5
-shape = "circle"
-size = 1.0
-task = [{ item = "gtceu:potassium_iodide_dust" }]
-text = """
-Made in the Chemical Reactor (MV) from Potassium Hydroxide Dust, Iodine Dust.
-"""
-
-[[quest]]
 key = "tetranitromethane"
 title = "Tetranitromethane"
 role = "side"
-deps = ["entry"]
+deps = ["ethenone", "type0_8_fusion:acido_nitrico", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:tetranitromethane_bucket"
-x = 5.25
-y = 4.0
+x = -1.5
+y = 6.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtceu:tetranitromethane", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (MV) from Nitric Acid, Ethenone.
 """
 
 [[quest]]
-key = "uranium_235_dust"
-title = "Uranium 235 Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:uranium_235_dust"
-x = 6.75
-y = 4.0
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:uranium_235_dust" }]
-text = """
-Made in the Electrolyzer (MV) from Enriched Uranium Hexafluoride.
-"""
-
-[[quest]]
-key = "uranium_dust"
-title = "Uranium Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:uranium_dust"
-x = 8.25
-y = 4.0
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:uranium_dust" }]
-text = """
-Made in the Electrolyzer (MV) from Depleted Uranium Hexafluoride.
-"""
-
-[[quest]]
-key = "wood_dust"
-title = "Wood Dust"
-role = "side"
-deps = ["entry"]
-subtitle = "MV"
-icon = "gtceu:wood_dust"
-x = 9.75
-y = 4.0
-shape = "circle"
-size = 1.0
-hide_lines = true
-task = [{ item = "gtceu:wood_dust" }]
-text = """
-Made in the Distillery (MV) from Biomass.
-"""
-
-[[quest]]
 key = "acrylonitrile"
 title = "Acrylonitrile"
 role = "side"
-deps = ["entry"]
+deps = ["type0_8_fusion:platina", "type0_chem:amonia", "type0_chem:propeno", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtna:acrylonitrile_bucket"
 x = -9.75
 y = 2.5
 shape = "square"
 size = 1.0
-hide_lines = true
 task = [{ fluid = "gtna:acrylonitrile", amount = 1000 }]
 text = """
 Made in the Chemical Reactor (MV) from Platinum Dust, Oxygen, Ammonia, Propene.
@@ -502,10 +326,10 @@ Made in the Chemical Reactor (MV) from Platinum Dust, Oxygen, Ammonia, Propene.
 key = "cobalt_oxide_dust"
 title = "Cobalt Oxide Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_3_blast_furnace:cobalto", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtna:cobalt_oxide_dust"
-x = 5.25
+x = 3.75
 y = 2.5
 shape = "circle"
 size = 1.0
@@ -518,10 +342,10 @@ Made in the Chemical Reactor (MV) from Cobalt Dust, Oxygen.
 key = "lithium_oxide_dust"
 title = "Lithium Oxide Dust"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:litio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtna:lithium_oxide_dust"
-x = -0.75
+x = 0.0
 y = 4.0
 shape = "circle"
 size = 1.0
@@ -534,10 +358,10 @@ Made in the Chemical Reactor (MV) from Lithium Dust, Oxygen.
 key = "boron_trichloride"
 title = "Boron Trichloride"
 role = "side"
-deps = ["entry"]
+deps = ["type0_chem:cloro", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "typeomega:boron_trichloride_bucket"
-x = -3.75
+x = -5.25
 y = 2.5
 shape = "square"
 size = 1.0
