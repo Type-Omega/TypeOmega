@@ -217,19 +217,24 @@
   },
   "statusMessages": {
     "mainMenuData": {
-      "textOverride": "In the Main Menu"
+      "textOverride": "In the Main Menu",
+      "iconOverride": "typeomega"
     },
     "loadingData": {
-      "textOverride": "Loading the Type Omega"
+      "textOverride": "Loading the Type Omega",
+      "iconOverride": "typeomega"
     },
     "lanData": {
-      "textOverride": "LAN game"
+      "textOverride": "LAN game",
+      "iconOverride": "typeomega"
     },
     "singleplayerData": {
-      "textOverride": "Singleplayer"
+      "textOverride": "Singleplayer",
+      "iconOverride": "typeomega"
     },
     "realmData": {
-      "textOverride": "Playing on {server.motd.raw}"
+      "textOverride": "Playing on {server.motd.raw}",
+      "iconOverride": "typeomega"
     }
   },
   "advancedSettings": {
@@ -242,7 +247,7 @@
     "refreshRate": 2,
     "allowPlaceholderPreviews": false,
     "guiSettings": {
-      "fallbackGuiIcon": "unknown",
+      "fallbackGuiIcon": "typeomega",
       "guiData": {
         "default": {
           "textOverride": "In {screen.name}"
