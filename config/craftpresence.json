@@ -11,8 +11,8 @@
     "detectBiomeData": true,
     "detectDimensionData": true,
     "detectWorldData": true,
-    "clientId": "450485984333660181",
-    "defaultIcon": "grass",
+    "clientId": "1579993763206668321",
+    "defaultIcon": "typeomega",
     "enableJoinRequests": false,
     "preferredClientLevel": 3,
     "resetTimeOnInit": false,
@@ -30,55 +30,176 @@
     "fallbackDimensionIcon": "unknown",
     "dimensionData": {
       "default": {
-        "textOverride": "In {dimension.name}"
+        "textOverride": "In {dimension.name}",
+        "iconOverride": "personal_space"
       },
       "minecraft:overworld": {
-        "textOverride": "In the Overworld"
+        "textOverride": "In the Overworld",
+        "iconOverride": "overworld"
       },
       "minecraft:the_nether": {
-        "textOverride": "In the Nether"
+        "textOverride": "In the Nether",
+        "iconOverride": "the_nether"
       },
       "minecraft:the_end": {
-        "textOverride": "In the End"
+        "textOverride": "In the End",
+        "iconOverride": "the_end"
+      },
+      "ae2:spatial_storage": {
+        "textOverride": "In Spatial Storage",
+        "iconOverride": "spatial_storage"
       },
       "typeomega:nexus_system": {
-        "textOverride": "In the Nexus System"
-      },
-      "ad_astra:moon": {
-        "textOverride": "On the Moon"
-      },
-      "ad_astra:mars": {
-        "textOverride": "On Mars"
-      },
-      "ad_astra:venus": {
-        "textOverride": "On Venus"
-      },
-      "ad_astra:mercury": {
-        "textOverride": "On Mercury"
-      },
-      "ad_astra:glacio": {
-        "textOverride": "On Glacio"
-      },
-      "ad_astra:earth_orbit": {
-        "textOverride": "In Earth orbit"
+        "textOverride": "In the Nexus System",
+        "iconOverride": "typeomega"
       },
       "typeomega:stellar_system_1": {
-        "textOverride": "In Star System 1"
+        "textOverride": "In Star System 1",
+        "iconOverride": "typeomega"
       },
       "typeomega:stellar_system_2": {
-        "textOverride": "In Star System 2"
+        "textOverride": "In Star System 2",
+        "iconOverride": "typeomega"
       },
       "typeomega:stellar_system_3": {
-        "textOverride": "In Star System 3"
+        "textOverride": "In Star System 3",
+        "iconOverride": "typeomega"
       },
       "typeomega:stellar_system_4": {
-        "textOverride": "In Star System 4"
+        "textOverride": "In Star System 4",
+        "iconOverride": "typeomega"
       },
       "typeomega:stellar_system_5": {
-        "textOverride": "In Star System 5"
+        "textOverride": "In Star System 5",
+        "iconOverride": "typeomega"
       },
       "typeomega:stellar_system_6": {
-        "textOverride": "In Star System 6"
+        "textOverride": "In Star System 6",
+        "iconOverride": "typeomega"
+      },
+      "ad_astra:moon": {
+        "textOverride": "On the Moon",
+        "iconOverride": "moon"
+      },
+      "ad_astra:moon_orbit": {
+        "textOverride": "In lunar orbit",
+        "iconOverride": "moon"
+      },
+      "ad_astra:mars": {
+        "textOverride": "On Mars",
+        "iconOverride": "mars"
+      },
+      "ad_astra:mars_orbit": {
+        "textOverride": "In Mars orbit",
+        "iconOverride": "mars"
+      },
+      "ad_astra:venus": {
+        "textOverride": "On Venus",
+        "iconOverride": "venus"
+      },
+      "ad_astra:venus_orbit": {
+        "textOverride": "In Venus orbit",
+        "iconOverride": "venus"
+      },
+      "ad_astra:mercury": {
+        "textOverride": "On Mercury",
+        "iconOverride": "mercury"
+      },
+      "ad_astra:mercury_orbit": {
+        "textOverride": "In Mercury orbit",
+        "iconOverride": "mercury"
+      },
+      "ad_astra:glacio": {
+        "textOverride": "On Glacio",
+        "iconOverride": "glacio"
+      },
+      "ad_astra:glacio_orbit": {
+        "textOverride": "In Glacio orbit",
+        "iconOverride": "glacio"
+      },
+      "adastraextra:phobos": {
+        "textOverride": "On Phobos",
+        "iconOverride": "phobos"
+      },
+      "adastraextra:phobos_orbit": {
+        "textOverride": "In Phobos orbit",
+        "iconOverride": "phobos"
+      },
+      "adastraextra:deimos": {
+        "textOverride": "On Deimos",
+        "iconOverride": "deimos"
+      },
+      "adastraextra:deimos_orbit": {
+        "textOverride": "In Deimos orbit",
+        "iconOverride": "deimos"
+      },
+      "adastraextra:jupiter": {
+        "textOverride": "On Jupiter",
+        "iconOverride": "jupiter"
+      },
+      "adastraextra:jupiter_orbit": {
+        "textOverride": "In Jupiter orbit",
+        "iconOverride": "jupiter"
+      },
+      "adastraextra:metis": {
+        "textOverride": "On Metis",
+        "iconOverride": "metis"
+      },
+      "adastraextra:metis_orbit": {
+        "textOverride": "In Metis orbit",
+        "iconOverride": "metis"
+      },
+      "adastraextra:adrastea": {
+        "textOverride": "On Adrastea",
+        "iconOverride": "adrastea"
+      },
+      "adastraextra:adrastea_orbit": {
+        "textOverride": "In Adrastea orbit",
+        "iconOverride": "adrastea"
+      },
+      "adastraextra:amalthea": {
+        "textOverride": "On Amalthea",
+        "iconOverride": "amalthea"
+      },
+      "adastraextra:amalthea_orbit": {
+        "textOverride": "In Amalthea orbit",
+        "iconOverride": "amalthea"
+      },
+      "adastraextra:thebe": {
+        "textOverride": "On Thebe",
+        "iconOverride": "thebe"
+      },
+      "adastraextra:thebe_orbit": {
+        "textOverride": "In Thebe orbit",
+        "iconOverride": "thebe"
+      },
+      "adastraextra:saturn": {
+        "textOverride": "On Saturn",
+        "iconOverride": "saturn"
+      },
+      "adastraextra:saturn_orbit": {
+        "textOverride": "In Saturn orbit",
+        "iconOverride": "saturn"
+      },
+      "adastraextra:uranus": {
+        "textOverride": "On Uranus",
+        "iconOverride": "uranus"
+      },
+      "adastraextra:uranus_orbit": {
+        "textOverride": "In Uranus orbit",
+        "iconOverride": "uranus"
+      },
+      "adastraextra:neptune": {
+        "textOverride": "On Neptune",
+        "iconOverride": "neptune"
+      },
+      "adastraextra:neptune_orbit": {
+        "textOverride": "In Neptune orbit",
+        "iconOverride": "neptune"
+      },
+      "ad_astra:earth_orbit": {
+        "textOverride": "In Earth orbit",
+        "iconOverride": "earth_orbit"
       }
     }
   },
@@ -174,7 +295,7 @@
       "largeImageKey": "{getFirst(menu.icon, dimension.icon)}",
       "largeImageText": "{getFirst(menu.message, dimension.message)}",
       "largeImageUrl": "",
-      "smallImageKey": "{getFirst(server.icon, pack.icon)}",
+      "smallImageKey": "typeomega",
       "smallImageText": "Type Omega",
       "smallImageUrl": "",
       "startTimestamp": "{data.general.time}",

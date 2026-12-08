@@ -82,7 +82,7 @@ hash = "04a3493f1a07ccd33117de519c82ce4e6465b3e0b28f39919dafd17c3353fc96"
 
 [[files]]
 file = "config/craftpresence.json"
-hash = "fd86549e6af9d9fa03aba121469ac37b6557bbe745988a4b65104f31167cdd1b"
+hash = "aa8aac842229234f6252de3e793fa3dcd82972fd8323d20d6c27d1714bef8ef3"
 
 [[files]]
 file = "config/defaultoptions/extra/config/xaerohud.txt"
