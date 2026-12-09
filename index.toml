@@ -801,7 +801,7 @@ metafile = true
 
 [[files]]
 file = "mods/chloride.pw.toml"
-hash = "9a021fafc3cb71ddf3ea170f3ec4857920fc7c34490aa3800a90cf8631792953"
+hash = "c87ec498be6af5651f699b83733e5e0177526f9ee449089952e97486d12c819c"
 metafile = true
 
 [[files]]
