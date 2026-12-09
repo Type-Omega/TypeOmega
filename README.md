@@ -84,14 +84,14 @@ The script lists the backups, newest first, checks the chosen zip against the ch
 
 ### Java and memory
 
-Measured on the reference factory benchmark (~3,650 working machines, 5 runs each, `tools/perf_bench.py`): server ticks took 45 ms on Java 25, 49 ms on Java 21 and 53 ms on Java 17 (G1, 8 GB). On the client, ZGC removed the garbage-collection stutters (longest pause 173 ms with G1, 0.1 ms with ZGC) but needs room: with 4 GB it was worse than G1.
+Measured on the reference factory benchmark (~3,650 working machines, 5 runs each, `tools/perf_bench.py`): server ticks took 45 ms on Java 25, 49 ms on Java 21 and 53 ms on Java 17 (G1, 8 GB). On the client, ZGC removed the garbage-collection stutters (longest pause 173 ms with G1, 0.1 ms with ZGC) but needs room: with 4 GB it was worse than G1. Shenandoah fits 4 GB: on the server factory benchmark at 4 GB (Java 21, 3 runs of 10 minutes) it kept G1's tick time (57 ms vs 56.5 ms) and cut the longest garbage-collection pause from 83 ms to 1.1 ms, while ZGC was 6 ms per tick slower and used 270 MB more heap. The client was not measured with Shenandoah yet.
 
 | Setup | Java arguments |
 | --- | --- |
 | Client, Java 17 | `-XX:+UseG1GC` with 6 GB or more (the defaults below are fine) |
 | Client, Java 21 or newer, 8 GB or more for the game | `-XX:+UseZGC -XX:+ZGenerational` (Java 21-22; on 23+ just `-XX:+UseZGC`) |
-| Client, Java 21 or newer, less than 8 GB | keep G1 |
-| Server, any Java | G1, `-Xms4G -Xmx8G -XX:+UseG1GC` (the server installer adds this) |
+| Client, Java 17 or newer, less than 8 GB | `-XX:+UseShenandoahGC` (Temurin, Zulu, Microsoft and Linux OpenJDK builds; Oracle's JDK lacks it, keep G1 there) |
+| Server, any Java | `-Xms4G -Xmx8G -XX:+UseShenandoahGC`, or G1 if your Java has no Shenandoah (the server installer picks this) |
 
 Profiling note: spark's profiler crashes the game on Java 25; use Java Flight Recorder (`jcmd <pid> JFR.start`) there.
 

@@ -22,9 +22,12 @@ for /f "tokens=2 delims==" %%v in ('java -XshowSettings:properties -version 2^>^
 set "JAVA_MAJOR=%JAVA_MAJOR: =%"
 if %JAVA_MAJOR% LSS 25 echo Note: Java %JAVA_MAJOR% found. It works; Java 25 runs this pack's server about 7-15%% faster.
 rem Default memory flags, only when user_jvm_args.txt has no active line yet (never overwrites your settings).
+rem Shenandoah (D-531): same MSPT as G1 at 4 GB, 1 ms GC pauses instead of 83 ms; Oracle's JDK lacks it, so fall back to G1.
+set "GC_FLAG=-XX:+UseG1GC"
+java -XX:+UseShenandoahGC -version >nul 2>&1 && set "GC_FLAG=-XX:+UseShenandoahGC"
 findstr /r /v /c:"^#" /c:"^$" user_jvm_args.txt >nul 2>&1 || (
     echo -Xms4G
     echo -Xmx8G
-    echo -XX:+UseG1GC
+    echo %GC_FLAG%
 ) >> user_jvm_args.txt
 echo Done. Accept the EULA (eula.txt) and start the server with run.bat
