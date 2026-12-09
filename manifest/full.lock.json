@@ -276,10 +276,10 @@
     },
     {
       "mod_id": "ascopt",
-      "filename": "ascopt-0.3.1.jar",
-      "sha256": "e640b8b1597259aaa1434275d2aac6b96815af72103526337c036a447a1bb704",
+      "filename": "ascopt-0.3.2.jar",
+      "sha256": "4f71dd19d6391a9ef2aec1d012fdd4052b2da0576bbb8b65f51a3d496b2e8eba",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-09-releases/ascopt-0.3.1.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-09-releases/ascopt-0.3.2.jar",
       "requires": []
     },
     {
