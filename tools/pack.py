@@ -47,18 +47,18 @@ BUILT_IN = {"forge", "minecraft"}
 
 # Released jars kept in the archive; point TYPEOMEGA_JAR, GTNA_JAR, ... at a fresh build to test it.
 LOCAL_BUILDS = {
-    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-06b-releases/typeomega-0.1.0.jar")),
+    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/typeomega-0.1.0.jar")),
     "gtna": Path(os.environ.get(
-        "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-06-releases/gtna-0.6.6.jar")),
+        "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/gtna-0.6.7.jar")),
     # Shared library of the org's mods (D-262); TypeOmega Core and GTNA require it.
     "typeomegalib": Path(os.environ.get(
         "TYPEOMEGALIB_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-06-releases/typeomega-lib-0.9.10.jar")),
     # Measured performance fixes (D-263).
     "ascopt": Path(os.environ.get(
-        "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-01-releases/ascopt-0.2.3.jar")),
+        "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/ascopt-0.3.0.jar")),
     # Until ModernSpace 0.3.0 is on CurseForge, the GitHub release jar ships in the pack like the two above.
     "modernspace": Path(os.environ.get(
-        "MODERNSPACE_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-11-30-releases/modernspace-0.3.2.jar")),
+        "MODERNSPACE_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/modernspace-0.3.2.jar")),
     # Productive Bees for the HV bee line (D-259, D-268), Modrinth jar kept in the archive.
     "productivebees": Path(os.environ.get(
         "PRODUCTIVEBEES_JAR",
@@ -66,7 +66,7 @@ LOCAL_BUILDS = {
     # Crafting Chain replaces Fabricate (D-257); shipped in the pack until it is on CurseForge.
     "craftingchain": Path(os.environ.get(
         "CRAFTINGCHAIN_JAR",
-        ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-01-releases/craftingchain-0.2.1.jar")),
+        ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/craftingchain-0.3.0.jar")),
     # The org's planner (PlanOmega) and Better Quest Popup, shipped as release jars.
     "planomega": Path(os.environ.get(
         "PLANOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-06b-releases/planomega-0.1.2.jar")),

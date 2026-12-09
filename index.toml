@@ -751,8 +751,8 @@ hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true
 
 [[files]]
-file = "mods/ascopt-0.2.3.jar"
-hash = "2cf41836b3b1323453647916419fc76100f3534f793edfb37be11f7e4bf23c94"
+file = "mods/ascopt-0.3.0.jar"
+hash = "f7ed1516b31342ff7859efa19789295364c72c5be6ffb4fc7ded1131b4ffaca7"
 
 [[files]]
 file = "mods/asynclocator.pw.toml"
@@ -830,8 +830,8 @@ hash = "9f2bb57e05bad305f03c25c275c6d11e952835a41b2da68dba10a0bd1f3f6261"
 metafile = true
 
 [[files]]
-file = "mods/craftingchain-0.2.1.jar"
-hash = "06cfc1b84ae791ae9743dc39cbea133fea377d0f483cfd5c50540be4f17fe642"
+file = "mods/craftingchain-0.3.0.jar"
+hash = "6c6d121c233031174479e65ba327d69012688b842bba6a4e8ef3714f11dba522"
 
 [[files]]
 file = "mods/craftingtweaks.pw.toml"
@@ -1079,8 +1079,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.6.jar"
-hash = "f76dbc473c40612803186c9fe691485d029057114838cc5c8d4ce6e03e7f89e1"
+file = "mods/gtna-0.6.7.jar"
+hash = "48d51e56f71e666f44105ad01897c72e8828fbdea1f37a77f1468da489ca3703"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1179,7 +1179,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernspace-0.3.2.jar"
-hash = "4a8ea0263a7e85cb5ae65c21094894c820b562954267ac2c7005a745d68019c6"
+hash = "e11bcf9a0c5c50b3be24a234a72b39ae00b568ffd71a2c0a0006f032d704622a"
 
 [[files]]
 file = "mods/modernui.pw.toml"
@@ -1362,7 +1362,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "52cd1c159fba716798a4d80b80e1ebb35e81a2862f3bbd32dcaca14cad035994"
+hash = "d8171f2f40fedd9ac02c936f1cebe0508507c2ab08f9d817e12dce09642c26d9"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.10.jar"

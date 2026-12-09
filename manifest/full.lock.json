@@ -276,10 +276,10 @@
     },
     {
       "mod_id": "ascopt",
-      "filename": "ascopt-0.2.3.jar",
-      "sha256": "2cf41836b3b1323453647916419fc76100f3534f793edfb37be11f7e4bf23c94",
+      "filename": "ascopt-0.3.0.jar",
+      "sha256": "f7ed1516b31342ff7859efa19789295364c72c5be6ffb4fc7ded1131b4ffaca7",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/ascopt-0.2.3.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-08-releases/ascopt-0.3.0.jar",
       "requires": []
     },
     {
@@ -441,10 +441,10 @@
     },
     {
       "mod_id": "craftingchain",
-      "filename": "craftingchain-0.2.1.jar",
-      "sha256": "06cfc1b84ae791ae9743dc39cbea133fea377d0f483cfd5c50540be4f17fe642",
+      "filename": "craftingchain-0.3.0.jar",
+      "sha256": "6c6d121c233031174479e65ba327d69012688b842bba6a4e8ef3714f11dba522",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-01-releases/craftingchain-0.2.1.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-08-releases/craftingchain-0.3.0.jar",
       "requires": []
     },
     {
@@ -950,10 +950,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.6.jar",
-      "sha256": "f76dbc473c40612803186c9fe691485d029057114838cc5c8d4ce6e03e7f89e1",
+      "filename": "gtna-0.6.7.jar",
+      "sha256": "48d51e56f71e666f44105ad01897c72e8828fbdea1f37a77f1468da489ca3703",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06-releases/gtna-0.6.6.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-08-releases/gtna-0.6.7.jar",
       "requires": []
     },
     {
@@ -1142,9 +1142,9 @@
     {
       "mod_id": "modernspace",
       "filename": "modernspace-0.3.2.jar",
-      "sha256": "4a8ea0263a7e85cb5ae65c21094894c820b562954267ac2c7005a745d68019c6",
+      "sha256": "e11bcf9a0c5c50b3be24a234a72b39ae00b568ffd71a2c0a0006f032d704622a",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/modernspace-0.3.2.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-08-releases/modernspace-0.3.2.jar",
       "requires": []
     },
     {
@@ -1491,9 +1491,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "52cd1c159fba716798a4d80b80e1ebb35e81a2862f3bbd32dcaca14cad035994",
+      "sha256": "d8171f2f40fedd9ac02c936f1cebe0508507c2ab08f9d817e12dce09642c26d9",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06b-releases/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-08-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {
