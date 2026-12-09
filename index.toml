@@ -430,7 +430,7 @@ hash = "d40a0510a5eaf56e3c48e881348d7d826c5a1f61aa29b69cf0fc33dd96d6fdcd"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "cfe269dd56f38aa84a98c0ac7e1a015d628d0d9db93f59a6d1113008630c3cc9"
+hash = "6732f2e1c726c4e5a63b0fc7c99506c0682f635d4ba424ad67f12e96e854cf91"
 
 [[files]]
 file = "config/moremorelang-client.toml"
@@ -751,8 +751,8 @@ hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true
 
 [[files]]
-file = "mods/ascopt-0.3.0.jar"
-hash = "f7ed1516b31342ff7859efa19789295364c72c5be6ffb4fc7ded1131b4ffaca7"
+file = "mods/ascopt-0.3.1.jar"
+hash = "e640b8b1597259aaa1434275d2aac6b96815af72103526337c036a447a1bb704"
 
 [[files]]
 file = "mods/asynclocator.pw.toml"
