@@ -1242,8 +1242,8 @@ hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
 metafile = true
 
 [[files]]
-file = "mods/planomega-0.1.2.jar"
-hash = "e9ff98f11e846be39992b0bdb74d62eaa7402d8885978ead17dc746fc3a48910"
+file = "mods/planomega-0.1.3.jar"
+hash = "a7210363277f7b0e71d354686733624dddabf9714fb4819c2ebb40fcee412d1d"
 
 [[files]]
 file = "mods/polyeng.pw.toml"

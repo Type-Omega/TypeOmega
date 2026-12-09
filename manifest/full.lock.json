@@ -1259,10 +1259,10 @@
     },
     {
       "mod_id": "planomega",
-      "filename": "planomega-0.1.2.jar",
-      "sha256": "e9ff98f11e846be39992b0bdb74d62eaa7402d8885978ead17dc746fc3a48910",
+      "filename": "planomega-0.1.3.jar",
+      "sha256": "a7210363277f7b0e71d354686733624dddabf9714fb4819c2ebb40fcee412d1d",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-06b-releases/planomega-0.1.2.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-09-releases/planomega-0.1.3.jar",
       "requires": []
     },
     {
