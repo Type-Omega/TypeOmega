@@ -156,7 +156,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:hv_titanium_drill" }, { item = "gtceu:titanium_pickaxe" }, { item = "gtceu:hv_titanium_wrench" }]
 text = """
-Make it; later stages use it.
+Upgrade your hand tools and mining drills for hard EV-tier blocks. Forge Titanium Tools from titanium plates and rods.
 """
 
 [[quest]]
@@ -172,7 +172,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:titanium_rotor" }]
 text = """
-Make it; later stages use it.
+Build high-efficiency turbines and EV multiblocks. Craft the Titanium Rotor from titanium blades and a ring.
 """
 
 [[quest]]
@@ -654,7 +654,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:nano_processor_mainframe" }]
 text = """
-Make it; later stages use it.
+Gate EV/IV-class rocket electronics and late Type 0 machinery. Assemble the Nano Mainframe from Nano Supercomputers and EV circuits.
 """
 
 [[quest]]
@@ -1025,7 +1025,7 @@ shape = "circle"
 size = 1.25
 task = [{ fluid = "gtceu:helium_3", amount = 1000 }]
 text = """
-Make it; later stages use it.
+Double the HV Tokamak output compared to D-T fusion. Feed Deuterium and lunar Helium-3 into the Tokamak core.
 """
 
 [[quest]]
@@ -1042,7 +1042,7 @@ size = 1.0
 hide_lines = true
 task = [{ item = "typeomega:lithium_breeding_blanket" }]
 text = """
-Make it; later stages use it.
+Breed tritium inside the Tokamak so your fusion loop sustains itself. Craft the Lithium Breeding Blanket using lithium from spodumene.
 """
 
 [[quest]]

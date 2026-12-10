@@ -522,9 +522,7 @@ shape = "octagon"
 size = 1.0
 hide_lines = true
 text = """
-Chemistry bridge: [item]Iron Dust[/] + [num]3,000 mB[/] of [item]Hydrochloric Acid[/] from the chlor-alkali line, in the LV Chemical Reactor. It etches the copper off the board. Sodium persulfate does the same job once the Contact acid of 0.4 arrives.
-
-Needed for: Printed Phenolic Board.
+Etch copper off circuit boards to make Printed Phenolic Boards. React iron dust with hydrochloric acid in the LV Chemical Reactor (or use sodium persulfate once Contact acid arrives).
 """
 
 [[quest]]

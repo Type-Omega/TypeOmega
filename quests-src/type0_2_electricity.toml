@@ -543,7 +543,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:liquid_fuel_jetpack" }]
 text = """
-Make it; later stages use it.
+Fly over craters and tall multiblocks while building your LV base. Craft the Liquid Fuel Jetpack and fuel it with light fuel or diesel.
 """
 
 [[quest]]
@@ -577,7 +577,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_steel_drill" }]
 text = """
-Make it; later stages use it.
+Mine entire veins fast without burning through hand picks. Assemble the LV Drill from a drill head, battery, and LV motor.
 """
 
 [[quest]]
@@ -778,7 +778,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:lv_sensor" }]
 text = """
-Make it; later stages use it.
+Detect entities and drive machines like the Polarizer and Thermal Centrifuge. Craft the LV Sensor from Pulsating Alloy, brass, and a circuit.
 """
 
 [[quest]]

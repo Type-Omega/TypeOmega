@@ -774,7 +774,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:micro_processor_mainframe" }]
 text = """
-Make it; later stages use it.
+Unlock HV/EV multiblocks and advanced automation tiers. Assemble the IV Mainframe from IV circuits, SMD components, and aluminium frames.
 """
 
 [[quest]]
@@ -808,7 +808,7 @@ shape = "circle"
 size = 1.0
 task = [{ fluid = "gtceu:lubricant", amount = 1000 }]
 text = """
-Make it; later stages use it.
+Speed up cutters, lathes, and turbines while cutting tool wear. Brew Lubricant in the Chemical Reactor from oil or creosote and redstone.
 """
 
 [[quest]]

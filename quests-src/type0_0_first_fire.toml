@@ -91,7 +91,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "trashcans:item_trash_can" }]
 text = """
-Make it; later stages use it.
+Keep your inventory clear of cobble and slag while mining. Craft a Trash Can from stone and a chest.
 """
 
 [[quest]]
@@ -196,7 +196,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "sophisticatedbackpacks:backpack" }]
 text = """
-Make it; later stages use it.
+Carry extra ores and tools back from long vein trips. Craft a Backpack from leather and string.
 """
 
 [[quest]]
@@ -212,7 +212,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "toolbelt:belt" }]
 text = """
-Make it; later stages use it.
+Swap GregTech tools without filling your hotbar. Craft a Tool Belt from leather and iron.
 """
 
 [[quest]]

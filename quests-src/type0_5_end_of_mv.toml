@@ -315,7 +315,7 @@ size = 1.0
 hide_lines = true
 task = [{ item = "gtceu:mv_super_tank" }, { item = "gtceu:mv_super_chest" }]
 text = """
-Make it; later stages use it.
+Buffer huge volumes of single fluids and items at your chemical lines. Assemble the MV Super Tank and Super Chest from stainless steel and MV hulls.
 """
 
 [[quest]]

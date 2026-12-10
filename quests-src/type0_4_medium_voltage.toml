@@ -860,7 +860,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ae2:interface" }, { item = "ae2:import_bus" }, { item = "ae2:export_bus" }]
 text = """
-Make it; later stages use it.
+Connect GregTech machines and buses directly to your ME autocrafting network. Craft ME Interfaces and Buses from fluix and formation/annihilation cores.
 """
 
 [[quest]]
@@ -944,7 +944,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "ae2:item_storage_cell_4k" }]
 text = """
-Make it; later stages use it.
+Store thousands of dusts and ingots digitally instead of in chests. Assemble a 4k ME Storage Cell in an ME Drive.
 """
 
 [[quest]]
