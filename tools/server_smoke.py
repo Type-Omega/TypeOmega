@@ -89,6 +89,12 @@ def main() -> int:
         if outcome != "done" or missing:
             print("recipe export FAILED; missing:", ", ".join(missing) or "(server did not finish)")
             return 1
+        # An ingredient that resolved to no item comes out as minecraft:barrier: a mod read Ingredient#getItems()
+        # before tags were bound and poisoned the cache (GTNA 0.6.7-0.6.8). Refuse such an export.
+        empty = sum(1 for line in open(EXPORT / "recipes.jsonl", encoding="utf-8") if '"minecraft:barrier"' in line)
+        if empty:
+            print(f"recipe export FAILED: {empty} recipes have empty (barrier) inputs; the export was not copied")
+            return 1
         EXPORT_TARGET.mkdir(parents=True, exist_ok=True)
         for name in EXPORT_FILES:
             if name == "recipes.jsonl":
