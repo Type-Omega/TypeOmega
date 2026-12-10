@@ -998,8 +998,37 @@
 		}
 		{
 			dependencies: [
+				"3A61F8B357B47A39"
+			]
+			description: [
+				"{typeomega.quest.1F1A5B7FDCC7B16B.desc.0}"
+			]
+			icon: "typeomega:conductive_alloy_ingot"
+			id: "1F1A5B7FDCC7B16B"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1F1A5B7FDCC7B16B.subtitle}"
+			tasks: [
+				{
+					id: "15D355A24142878F"
+					type: "item"
+					item: "typeomega:conductive_alloy_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1F1A5B7FDCC7B16B.title}"
+			x: 3.0d
+			y: 28.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
 				"1F7510E76EBAA11D"
 				"58B69F32DECBAC26"
+				"1F1A5B7FDCC7B16B"
 			]
 			description: [
 				"{typeomega.quest.3C2D1FC738BD5E69.desc.0}"
@@ -1031,6 +1060,7 @@
 				"1F7510E76EBAA11D"
 				"6AB7C87E7ACDF9DA"
 				"58B69F32DECBAC26"
+				"1F1A5B7FDCC7B16B"
 			]
 			description: [
 				"{typeomega.quest.56C5B8D2880A85CC.desc.0}"

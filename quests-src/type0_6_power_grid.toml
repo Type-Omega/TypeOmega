@@ -567,10 +567,26 @@ Your team now shares one wireless energy network: generators feed it and machine
 """
 
 [[quest]]
+key = "liga_condutora"
+title = "Conductive Alloy"
+role = "side"
+deps = ["entry", "type0_2_electricity:liga_pulsante"]
+subtitle = "Material"
+icon = "typeomega:conductive_alloy_ingot"
+x = 3.0
+y = 28.5
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:conductive_alloy_ingot" }]
+text = """
+Conductive Alloy powers lossless cables and the HV wireless hatches of the Team Network. Smelt Red Alloy with Pulsating Alloy in the Alloy Smelter.
+"""
+
+[[quest]]
 key = "hatch_sem_fio"
 title = "HV Wireless Energy Hatch"
 role = "side"
-deps = ["exit", "emissor_sensor"]
+deps = ["exit", "emissor_sensor", "liga_condutora"]
 subtitle = "Machine"
 icon = "gtna:wireless_energy_hatch_1a_hv"
 x = 1.5
@@ -588,7 +604,7 @@ Needed for: Cosmodrome.
 key = "dynamo_sem_fio"
 title = "HV Wireless Dynamo"
 role = "side"
-deps = ["exit", "dynamo_hv", "emissor_sensor"]
+deps = ["exit", "dynamo_hv", "emissor_sensor", "liga_condutora"]
 subtitle = "Machine"
 icon = "gtna:wireless_dynamo_hatch_1a_hv"
 x = 4.5

@@ -750,10 +750,26 @@ Needed for: LV Sensor, LV Emitter and Certus Quartz.
 """
 
 [[quest]]
+key = "liga_pulsante"
+title = "Pulsating Alloy"
+role = "side"
+deps = ["entry"]
+subtitle = "Material"
+icon = "typeomega:pulsating_alloy_ingot"
+x = 4.5
+y = 1.0
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:pulsating_alloy_ingot" }]
+text = """
+Pulsating Alloy feeds LV and MV sensors and emitters. Smelt iron with an ender pearl in the Alloy Smelter, or use redstone for a slower mob-free route.
+"""
+
+[[quest]]
 key = "sensor"
 title = "LV Sensor"
 role = "side"
-deps = ["latao", "quartzito"]
+deps = ["latao", "quartzito", "liga_pulsante"]
 subtitle = "Material"
 icon = "gtceu:lv_sensor"
 x = 3.0
@@ -769,7 +785,7 @@ Make it; later stages use it.
 key = "emissor"
 title = "LV Emitter"
 role = "side"
-deps = ["latao", "quartzito"]
+deps = ["latao", "quartzito", "liga_pulsante"]
 subtitle = "Material"
 icon = "gtceu:lv_emitter"
 x = 3.0

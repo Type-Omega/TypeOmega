@@ -1355,8 +1355,37 @@
 		}
 		{
 			dependencies: [
+				"6C4C8852EB3DF733"
+			]
+			description: [
+				"{typeomega.quest.6826338CB30B8FC8.desc.0}"
+			]
+			icon: "typeomega:pulsating_alloy_ingot"
+			id: "6826338CB30B8FC8"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6826338CB30B8FC8.subtitle}"
+			tasks: [
+				{
+					id: "10D2588BAC94BF22"
+					type: "item"
+					item: "typeomega:pulsating_alloy_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6826338CB30B8FC8.title}"
+			x: 4.5d
+			y: 1.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
 				"7425592C2BF036E4"
 				"6B7A606485F61F30"
+				"6826338CB30B8FC8"
 			]
 			description: [
 				"{typeomega.quest.2C68292446A12B9C.desc.0}"
@@ -1385,6 +1414,7 @@
 			dependencies: [
 				"7425592C2BF036E4"
 				"6B7A606485F61F30"
+				"6826338CB30B8FC8"
 			]
 			description: [
 				"{typeomega.quest.16FF5A0B1AC70E89.desc.0}"
