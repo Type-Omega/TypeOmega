@@ -47,9 +47,9 @@ BUILT_IN = {"forge", "minecraft"}
 
 # Released jars kept in the archive; point TYPEOMEGA_JAR, GTNA_JAR, ... at a fresh build to test it.
 LOCAL_BUILDS = {
-    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/typeomega-0.1.0.jar")),
+    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-0.1.0.jar")),
     "gtna": Path(os.environ.get(
-        "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-09-releases/gtna-0.6.8.jar")),
+        "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/gtna-0.6.9.jar")),
     # Shared library of the org's mods (D-262); TypeOmega Core and GTNA require it.
     "typeomegalib": Path(os.environ.get(
         "TYPEOMEGALIB_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-09-releases/typeomega-lib-0.9.11.jar")),
