@@ -504,7 +504,7 @@
 				}
 			]
 			title: "{typeomega.quest.73CD9D12A732ECB8.title}"
-			x: 1.5d
+			x: -1.5d
 			y: 10.5d
 		}
 		{
@@ -1460,6 +1460,7 @@
 			title: "{typeomega.quest.15564BF91174FB74.title}"
 			x: 0.0d
 			y: 11.5d
+			hide_dependency_lines: true
 		}
 	]
 	title: "{typeomega.quest.chapter.7EAD3A014D53C19C}"
