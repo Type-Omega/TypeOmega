@@ -297,21 +297,6 @@ The [item]Prospector[/] shows the ores under you without digging. Mark every vei
 """
 
 [[new_quest]]
-key = "tip_phase"
-role = "hint"
-title = "Phase Matrix"
-icon = "typeomega:phase_matrix_ore"
-x = 17.5
-y = 1.25
-deps = ["A Wider Mineral Collection"]
-subtitle = "Type Omega's own ore."
-text = """
-[item]Phase Matrix[/] veins sit between [num]Y 40[/] and [num]Y 60[/]. Crushed twice, the ore gives Impure Phase Dust, which turns iron into [item]Pulsating Alloy[/] and, with Red Alloy, into [item]Conductive Alloy[/], a wire that loses nothing.
-
-You will need it in the Steam chapter.
-"""
-
-[[new_quest]]
 key = "tip_tools"
 role = "hint"
 title = "GregTech Tools 101"
