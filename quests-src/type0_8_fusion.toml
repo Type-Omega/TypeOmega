@@ -1272,3 +1272,20 @@ size = 1.0
 text = """
 Type I begins with the landing on Mars.
 """
+
+[[quest]]
+key = "kardashev_09"
+title = "Kardashev 0.9"
+role = "milestone"
+deps = ["exit"]
+subtitle = "Type 0 Complete"
+icon = "typeomega:kardashev_meter"
+x = 9.0
+y = 27.0
+shape = "hexagon"
+size = 2.0
+task = [{ checkmark = "Read and continue" }]
+reward = [{ item = "trofers:large_pillar", nbt = "{BlockEntityTag:{Trophy:\"typeomega:kardashev_1\"}}" }]
+text = """
+You started by banging two sticks together, survived steam, chlorine, and an alarming number of EBFs, and just parked a fusion-powered rocket on Mars. The Kardashev Meter now reads 0.9: congratulations, you have officially graduated from a planetary fire hazard to an interplanetary one.
+"""

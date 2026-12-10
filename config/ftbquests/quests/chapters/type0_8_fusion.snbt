@@ -2119,6 +2119,40 @@
 		}
 		{
 			dependencies: [
+				"788FBA4D18E8D159"
+			]
+			description: [
+				"{typeomega.quest.0F87772EC04565D9.desc.0}"
+			]
+			icon: "typeomega:kardashev_meter"
+			id: "0F87772EC04565D9"
+			rewards: [
+				{
+					id: "0874379AABE5335B"
+					item: {
+						Count: 1b
+						id: "trofers:large_pillar"
+						tag: {BlockEntityTag:{Trophy:"typeomega:kardashev_1"}}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{typeomega.quest.0F87772EC04565D9.subtitle}"
+			tasks: [
+				{
+					id: "293716DFE88B5260"
+					type: "checkmark"
+					title: "{typeomega.quest.0F87772EC04565D9.task.293716DFE88B5260}"
+				}
+			]
+			title: "{typeomega.quest.0F87772EC04565D9.title}"
+			x: 9.0d
+			y: 27.0d
+		}
+		{
+			dependencies: [
 				"58E0290D491D328D"
 				"351D0FD4BB6F02BB"
 			]
