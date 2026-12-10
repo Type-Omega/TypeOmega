@@ -1188,6 +1188,8 @@ size = 1.0
 task = [{ item = "gtceu:lithium_dust" }]
 text = """
 Electrolyze lithium chloride to recover pure lithium for HV batteries and the Tokamak Lithium Breeding Blanket in 0.8.
+
+Plan it in Plan Omega: Alt+P on Lithium Dust (flowchart: docs/processlines/png/lithium.png).
 """
 
 [[quest]]
@@ -1204,6 +1206,8 @@ size = 1.0
 task = [{ item = "gtceu:stainless_steel_ingot" }]
 text = """
 Smelt stainless steel dust with oxygen and argon in the EBF to decarburize it four times faster than the gasless route.
+
+Plan it in Plan Omega: Alt+P on Stainless Steel Ingot (flowchart: docs/processlines/png/stainless_aod.png).
 """
 
 [[quest]]
@@ -1220,4 +1224,6 @@ size = 1.0
 task = [{ item = "gtceu:borosilicate_glass_dust" }]
 text = """
 Mix glass dust with boric acid from the Zip-D line to produce borosilicate glass without raw boron.
+
+Plan it in Plan Omega: Alt+P on Borosilicate Glass Dust (flowchart: docs/processlines/png/borosilicate.png).
 """

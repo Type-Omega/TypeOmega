@@ -365,6 +365,8 @@ text = """
 Made in the Electric Blast Furnace (MV) from Polysilicon Dust and Small Gallium Arsenide Dust.
 
 Needed for: Silicon Wafer.
+
+Plan it in Plan Omega: Alt+P on Silicon Boule (flowchart: docs/processlines/png/silicon.png).
 """
 
 [[quest]]
@@ -990,6 +992,8 @@ size = 1.0
 task = [{ item = "minecraft:copper_ingot" }]
 text = """
 Refine blister copper in the MV Electrolyzer with sulfuric acid to recover pure copper and anode slime.
+
+Plan it in Plan Omega: Alt+P on Copper Ingot (flowchart: docs/processlines/png/copper_refining.png).
 """
 
 [[quest]]
@@ -1038,6 +1042,8 @@ size = 1.0
 task = [{ fluid = "gtceu:argon", amount = 1000 }]
 text = """
 Distill liquid air in the Distillation Tower to collect argon for HV Stainless Steel AOD and Kroll Titanium in 0.6 and 0.8.
+
+Plan it in Plan Omega: Alt+P on Argon (flowchart: docs/processlines/png/argon.png).
 """
 
 [exit]

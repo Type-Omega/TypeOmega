@@ -139,6 +139,8 @@ text = """
 Made in the Vacuum Freezer (HV) from Hot Titanium.
 
 Needed for: Titanium Tools, Titanium Rotor, EV Machine Hull, EV Motor, Titanium Chamber, Desh Tank and 1 more.
+
+Plan it in Plan Omega: Alt+P on Titanium Dust (flowchart: docs/processlines/png/titanium.png).
 """
 
 [[quest]]
@@ -1241,6 +1243,8 @@ size = 1.0
 task = [{ item = "gtceu:tungsten_dust" }]
 text = """
 Reduce tungsten trioxide with hydrogen in an EV EBF to produce pure tungsten dust.
+
+Plan it in Plan Omega: Alt+P on Tungsten Dust (flowchart: docs/processlines/png/tungsten.png).
 """
 
 [exit]

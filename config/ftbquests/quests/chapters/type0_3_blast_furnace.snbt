@@ -484,6 +484,31 @@
 		}
 		{
 			dependencies: [
+				"032B5DA0B689B7DE"
+			]
+			description: [
+				"{typeomega.quest.73CD9D12A732ECB8.desc.0}"
+			]
+			icon: "gtceu:electric_blast_furnace"
+			id: "73CD9D12A732ECB8"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.73CD9D12A732ECB8.subtitle}"
+			tasks: [
+				{
+					id: "5F98C7A5F7366504"
+					type: "checkmark"
+					title: "{typeomega.quest.73CD9D12A732ECB8.task.5F98C7A5F7366504}"
+				}
+			]
+			title: "{typeomega.quest.73CD9D12A732ECB8.title}"
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
 				"6CA0C8722BA7B083"
 			]
 			description: [
@@ -1285,6 +1310,8 @@
 				"{typeomega.quest.191DDE67898C4659.desc.0}"
 				""
 				"{typeomega.quest.191DDE67898C4659.desc.2}"
+				""
+				"{typeomega.quest.191DDE67898C4659.desc.4}"
 			]
 			icon: "gtceu:aluminium_ingot"
 			id: "191DDE67898C4659"

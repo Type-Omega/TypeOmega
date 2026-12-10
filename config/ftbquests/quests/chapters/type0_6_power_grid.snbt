@@ -2023,6 +2023,8 @@
 			]
 			description: [
 				"{typeomega.quest.4B354D12292AE4D0.desc.0}"
+				""
+				"{typeomega.quest.4B354D12292AE4D0.desc.2}"
 			]
 			icon: "gtceu:lithium_dust"
 			id: "4B354D12292AE4D0"
@@ -2051,6 +2053,8 @@
 			]
 			description: [
 				"{typeomega.quest.5B582B88D88346A5.desc.0}"
+				""
+				"{typeomega.quest.5B582B88D88346A5.desc.2}"
 			]
 			icon: "gtceu:stainless_steel_ingot"
 			id: "5B582B88D88346A5"
@@ -2079,6 +2083,8 @@
 			]
 			description: [
 				"{typeomega.quest.1B5EE4B6946333F2.desc.0}"
+				""
+				"{typeomega.quest.1B5EE4B6946333F2.desc.2}"
 			]
 			icon: "gtceu:borosilicate_glass_dust"
 			id: "1B5EE4B6946333F2"

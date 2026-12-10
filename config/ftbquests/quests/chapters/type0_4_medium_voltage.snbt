@@ -619,6 +619,8 @@
 				"{typeomega.quest.6FEB24A84042C923.desc.0}"
 				""
 				"{typeomega.quest.6FEB24A84042C923.desc.2}"
+				""
+				"{typeomega.quest.6FEB24A84042C923.desc.4}"
 			]
 			icon: "gtceu:silicon_boule"
 			id: "6FEB24A84042C923"
@@ -1732,6 +1734,8 @@
 			]
 			description: [
 				"{typeomega.quest.22DDFDE1B53ABBC7.desc.0}"
+				""
+				"{typeomega.quest.22DDFDE1B53ABBC7.desc.2}"
 			]
 			icon: "minecraft:copper_ingot"
 			id: "22DDFDE1B53ABBC7"
@@ -1814,6 +1818,8 @@
 			]
 			description: [
 				"{typeomega.quest.32CD7E6E18B23E1C.desc.0}"
+				""
+				"{typeomega.quest.32CD7E6E18B23E1C.desc.2}"
 			]
 			icon: "gtceu:argon_bucket"
 			id: "32CD7E6E18B23E1C"

@@ -212,6 +212,8 @@
 				"{typeomega.quest.511227EBD602283C.desc.0}"
 				""
 				"{typeomega.quest.511227EBD602283C.desc.2}"
+				""
+				"{typeomega.quest.511227EBD602283C.desc.4}"
 			]
 			icon: "gtceu:titanium_ingot"
 			id: "511227EBD602283C"
@@ -2072,6 +2074,8 @@
 			]
 			description: [
 				"{typeomega.quest.500D2ECF46301C8B.desc.0}"
+				""
+				"{typeomega.quest.500D2ECF46301C8B.desc.2}"
 			]
 			icon: "gtceu:tungsten_dust"
 			id: "500D2ECF46301C8B"

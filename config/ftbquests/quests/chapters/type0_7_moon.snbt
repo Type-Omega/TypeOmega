@@ -1682,6 +1682,8 @@
 			]
 			description: [
 				"{typeomega.quest.3E6BB08B49416A0B.desc.0}"
+				""
+				"{typeomega.quest.3E6BB08B49416A0B.desc.2}"
 			]
 			icon: "gtceu:neodymium_dust"
 			id: "3E6BB08B49416A0B"

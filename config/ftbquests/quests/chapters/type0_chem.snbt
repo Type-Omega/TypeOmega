@@ -535,6 +535,8 @@
 			]
 			description: [
 				"{typeomega.quest.127621DA94CD8E06.desc.0}"
+				""
+				"{typeomega.quest.127621DA94CD8E06.desc.2}"
 			]
 			icon: "gtceu:chlorine_bucket"
 			id: "127621DA94CD8E06"
@@ -818,6 +820,8 @@
 			]
 			description: [
 				"{typeomega.quest.39E0949C7D047500.desc.0}"
+				""
+				"{typeomega.quest.39E0949C7D047500.desc.2}"
 			]
 			icon: "gtceu:sulfuric_acid_bucket"
 			id: "39E0949C7D047500"
@@ -1019,6 +1023,8 @@
 			]
 			description: [
 				"{typeomega.quest.3F86223DC6B4576D.desc.0}"
+				""
+				"{typeomega.quest.3F86223DC6B4576D.desc.2}"
 			]
 			icon: "gtceu:ammonia_bucket"
 			id: "3F86223DC6B4576D"
@@ -1103,6 +1109,8 @@
 			]
 			description: [
 				"{typeomega.quest.6A0168C91687A8C7.desc.0}"
+				""
+				"{typeomega.quest.6A0168C91687A8C7.desc.2}"
 			]
 			icon: "gtceu:nitric_acid_bucket"
 			id: "6A0168C91687A8C7"
@@ -1214,6 +1222,8 @@
 			]
 			description: [
 				"{typeomega.quest.744733EE868896FB.desc.0}"
+				""
+				"{typeomega.quest.744733EE868896FB.desc.2}"
 			]
 			icon: "gtceu:soda_ash_dust"
 			id: "744733EE868896FB"
@@ -1977,6 +1987,8 @@
 			]
 			description: [
 				"{typeomega.quest.37E23EBBBEBA5BEC.desc.0}"
+				""
+				"{typeomega.quest.37E23EBBBEBA5BEC.desc.2}"
 			]
 			icon: "gtceu:silicon_dust"
 			id: "37E23EBBBEBA5BEC"
@@ -2575,6 +2587,8 @@
 			]
 			description: [
 				"{typeomega.quest.177D0ACD3364491B.desc.0}"
+				""
+				"{typeomega.quest.177D0ACD3364491B.desc.2}"
 			]
 			icon: "typeomega:alumina_dust"
 			id: "177D0ACD3364491B"
@@ -2660,6 +2674,8 @@
 			]
 			description: [
 				"{typeomega.quest.08DFD6B2E5423578.desc.0}"
+				""
+				"{typeomega.quest.08DFD6B2E5423578.desc.2}"
 			]
 			icon: "gtceu:aluminium_ingot"
 			id: "08DFD6B2E5423578"
@@ -2969,6 +2985,8 @@
 			]
 			description: [
 				"{typeomega.quest.4234B1F708B837AB.desc.0}"
+				""
+				"{typeomega.quest.4234B1F708B837AB.desc.2}"
 			]
 			icon: "gtceu:titanium_dust"
 			id: "4234B1F708B837AB"
@@ -3484,6 +3502,8 @@
 			]
 			description: [
 				"{typeomega.quest.1ADA8F6911B9328A.desc.0}"
+				""
+				"{typeomega.quest.1ADA8F6911B9328A.desc.2}"
 			]
 			icon: "gtceu:lithium_dust"
 			id: "1ADA8F6911B9328A"
@@ -3567,6 +3587,8 @@
 			]
 			description: [
 				"{typeomega.quest.49CC941ABFE9CC06.desc.0}"
+				""
+				"{typeomega.quest.49CC941ABFE9CC06.desc.2}"
 			]
 			icon: "gtceu:argon_bucket"
 			id: "49CC941ABFE9CC06"
@@ -3680,6 +3702,8 @@
 			]
 			description: [
 				"{typeomega.quest.0511E7A2AEBCFAD0.desc.0}"
+				""
+				"{typeomega.quest.0511E7A2AEBCFAD0.desc.2}"
 			]
 			icon: "minecraft:copper_ingot"
 			id: "0511E7A2AEBCFAD0"
@@ -3823,6 +3847,8 @@
 			]
 			description: [
 				"{typeomega.quest.682E6EFBAE603B1E.desc.0}"
+				""
+				"{typeomega.quest.682E6EFBAE603B1E.desc.2}"
 			]
 			icon: "gtceu:stainless_steel_ingot"
 			id: "682E6EFBAE603B1E"
@@ -3852,6 +3878,8 @@
 			]
 			description: [
 				"{typeomega.quest.3846045D5AA8533B.desc.0}"
+				""
+				"{typeomega.quest.3846045D5AA8533B.desc.2}"
 			]
 			icon: "gtceu:borosilicate_glass_dust"
 			id: "3846045D5AA8533B"
@@ -3990,6 +4018,8 @@
 			]
 			description: [
 				"{typeomega.quest.273DD3033B9C3220.desc.0}"
+				""
+				"{typeomega.quest.273DD3033B9C3220.desc.2}"
 			]
 			icon: "gtceu:neodymium_dust"
 			id: "273DD3033B9C3220"
@@ -4116,6 +4146,8 @@
 			]
 			description: [
 				"{typeomega.quest.1AF1282353B1FB74.desc.0}"
+				""
+				"{typeomega.quest.1AF1282353B1FB74.desc.2}"
 			]
 			icon: "gtceu:tungsten_dust"
 			id: "1AF1282353B1FB74"

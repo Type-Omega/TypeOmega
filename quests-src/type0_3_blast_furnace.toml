@@ -267,6 +267,22 @@ Needed for: Steel Gearbox Casing.
 """
 
 [[quest]]
+key = "plan_before_build"
+title = "Plan before you build"
+role = "hint"
+deps = ["aco_ebf"]
+subtitle = "Tip"
+icon = "gtceu:electric_blast_furnace"
+x = 1.5
+y = 10.5
+shape = "diamond"
+size = 1.0
+task = [{ checkmark = "Read and continue" }]
+text = """
+Before scaling up EBFs or chemical lines, press P to open the Plan Omega board, hover over any recipe in EMI, and press Alt+P to add it to your plan. Plan Omega calculates how many EBFs and how much EU/t your line needs before you place a single block.
+"""
+
+[[quest]]
 key = "large_furnace"
 title = "Large Furnace"
 role = "side"
@@ -757,6 +773,8 @@ text = """
 Made in the Electric Blast Furnace (MV) from Crude Aluminium Ingot.
 
 Needed for: Cobalt Brass Blade, MV Machine Hull, MV Super Tank and Super Chest and Frost Proof Casing.
+
+Plan it in Plan Omega: Alt+P on Aluminium Ingot (flowchart: docs/processlines/png/aluminium.png).
 """
 
 [[quest]]

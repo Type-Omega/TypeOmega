@@ -974,5 +974,7 @@ size = 1.0
 task = [{ item = "gtceu:neodymium_dust" }, { item = "gtceu:lanthanum_dust" }, { item = "gtceu:cerium_dust" }]
 text = """
 Electrolyze rare earth oxide in an EV Electrolyzer to deterministically separate neodymium, lanthanum, and cerium.
+
+Plan it in Plan Omega: Alt+P on Neodymium Dust (flowchart: docs/processlines/png/rare_earths.png).
 """
 

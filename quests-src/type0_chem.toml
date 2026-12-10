@@ -320,6 +320,8 @@ size = 1.0
 task = [{ fluid = "gtceu:chlorine", amount = 1000 }]
 text = """
 Made in the Electrolyzer from Asbestos Diaphragm and Salt Water. Needed for: Hydrochloric Acid, Hypochlorous Acid, Vinyl Chloride and Chloromethane.
+
+Plan it in Plan Omega: Alt+P on Chlorine (flowchart: docs/processlines/png/chlor_alkali.png).
 """
 
 [[quest]]
@@ -480,6 +482,8 @@ size = 1.0
 task = [{ fluid = "gtceu:sulfuric_acid", amount = 1000 }]
 text = """
 Made in the Chemical Reactor from Sulfur Dust, Vanadium Pentoxide Dust, Oxygen and Water. Needed for: Phosphoric Acid, Sodium Persulfate, Ethylene and Boric Acid Dust.
+
+Plan it in Plan Omega: Alt+P on Sulfuric Acid (flowchart: docs/processlines/png/sulfur_acid.png).
 """
 
 [[quest]]
@@ -592,6 +596,8 @@ size = 1.0
 task = [{ fluid = "gtceu:ammonia", amount = 1000 }]
 text = """
 Made in the Chemical Reactor from Magnetite Dust, Nitrogen and Hydrogen. Needed for: Nitric Oxide, Ammonium Chloride Dust, Monochloramine and Dimethylamine.
+
+Plan it in Plan Omega: Alt+P on Ammonia (flowchart: docs/processlines/png/nitrogen.png).
 """
 
 [[quest]]
@@ -640,6 +646,8 @@ size = 1.0
 task = [{ fluid = "gtceu:nitric_acid", amount = 1000 }]
 text = """
 Made in the Chemical Reactor from Nitrogen Dioxide and Water. Needed for: Aqua Regia and Platinum Group Sludge.
+
+Plan it in Plan Omega: Alt+P on Nitric Acid (flowchart: docs/processlines/png/nitrogen.png).
 """
 
 [[quest]]
@@ -704,6 +712,8 @@ size = 1.0
 task = [{ item = "gtceu:soda_ash_dust" }]
 text = """
 Made in the Electrolyzer from Sodium Bicarbonate Dust.
+
+Plan it in Plan Omega: Alt+P on Soda Ash Dust (flowchart: docs/processlines/png/chlor_alkali.png).
 """
 
 [[quest]]
@@ -1136,6 +1146,8 @@ size = 1.0
 task = [{ item = "gtceu:silicon_dust" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Dimethyldichlorosilane and Trichlorosilane.
+
+Plan it in Plan Omega: Alt+P on Silicon Boule (flowchart: docs/processlines/png/silicon.png).
 """
 
 [[quest]]
@@ -1472,6 +1484,8 @@ size = 1.0
 task = [{ item = "typeomega:alumina_dust" }]
 text = """
 Made in the Coke Oven from Aluminium Hydroxide Dust. Needed for: Aluminium Ingot.
+
+Plan it in Plan Omega: Alt+P on Alumina Dust (flowchart: docs/processlines/png/aluminium.png).
 """
 
 [[quest]]
@@ -1520,6 +1534,8 @@ size = 1.0
 task = [{ item = "gtceu:aluminium_ingot" }]
 text = """
 Made in the Electric Blast Furnace from Alumina Dust, Carbon Anode and Cryolite Dust.
+
+Plan it in Plan Omega: Alt+P on Aluminium Ingot (flowchart: docs/processlines/png/aluminium.png).
 """
 
 [[quest]]
@@ -1696,6 +1712,8 @@ size = 1.0
 task = [{ item = "gtceu:titanium_dust" }]
 text = """
 Made in the Chemical Reactor from Magnesium Dust, Titanium Tetrachloride and Argon.
+
+Plan it in Plan Omega: Alt+P on Titanium Dust (flowchart: docs/processlines/png/titanium.png).
 """
 
 [[quest]]
@@ -1984,6 +2002,8 @@ size = 1.0
 task = [{ item = "gtceu:lithium_dust" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
+
+Plan it in Plan Omega: Alt+P on Lithium Dust (flowchart: docs/processlines/png/lithium.png).
 """
 
 [[quest]]
@@ -2032,6 +2052,8 @@ size = 1.0
 task = [{ fluid = "gtceu:argon", amount = 1000 }]
 text = """
 Distilled from Liquid Air in the Distillation Tower; feeds Stainless Steel AOD (0.6) and Kroll Titanium (0.6/0.8).
+
+Plan it in Plan Omega: Alt+P on Argon (flowchart: docs/processlines/png/argon.png).
 """
 
 [[quest]]
@@ -2096,6 +2118,8 @@ size = 1.0
 task = [{ item = "minecraft:copper_ingot" }]
 text = """
 Electrorefined from blister copper in sulfuric acid to yield pure copper and anode slime.
+
+Plan it in Plan Omega: Alt+P on Copper Ingot (flowchart: docs/processlines/png/copper_refining.png).
 """
 
 [[quest]]
@@ -2176,6 +2200,8 @@ size = 1.0
 task = [{ item = "gtceu:stainless_steel_ingot" }]
 text = """
 Argon-Oxygen Decarburization in the EBF; four times faster than the nitrogen route.
+
+Plan it in Plan Omega: Alt+P on Stainless Steel Ingot (flowchart: docs/processlines/png/stainless_aod.png).
 """
 
 [[quest]]
@@ -2192,6 +2218,8 @@ size = 1.0
 task = [{ item = "gtceu:borosilicate_glass_dust" }]
 text = """
 Glass dust mixed with boric acid from the Zip-D line without raw boron.
+
+Plan it in Plan Omega: Alt+P on Borosilicate Glass Dust (flowchart: docs/processlines/png/borosilicate.png).
 """
 
 [[quest]]
@@ -2272,6 +2300,8 @@ size = 1.0
 task = [{ item = "gtceu:neodymium_dust" }, { item = "gtceu:lanthanum_dust" }, { item = "gtceu:cerium_dust" }]
 text = """
 Electrolyzed deterministically from rare earth oxide in an EV Electrolyzer.
+
+Plan it in Plan Omega: Alt+P on Neodymium Dust (flowchart: docs/processlines/png/rare_earths.png).
 """
 
 [[quest]]
@@ -2336,6 +2366,8 @@ size = 1.0
 task = [{ item = "gtceu:tungsten_dust" }]
 text = """
 Tungsten trioxide reduced with hydrogen in an EV EBF.
+
+Plan it in Plan Omega: Alt+P on Tungsten Dust (flowchart: docs/processlines/png/tungsten.png).
 """
 
 [exit]
