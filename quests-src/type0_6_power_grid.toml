@@ -283,7 +283,7 @@ size = 1.0
 task = [{ item = "minecraft:ender_eye" }]
 hide_lines = true
 text = """
-Needed for: HV Emitter and Sensor and MV Field Generator.
+Needed for: HV Emitter and Sensor.
 """
 
 [[quest]]
@@ -917,7 +917,7 @@ Needed for: MV Field Generator and Boric Acid.
 key = "campo_mv"
 title = "MV Field Generator"
 role = "side"
-deps = ["mgb2", "olho_ender"]
+deps = ["mgb2"]
 subtitle = "Material"
 icon = "gtceu:mv_field_generator"
 x = 0.0
@@ -926,6 +926,8 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:mv_field_generator" }]
 text = """
+Crafted with an Ender Pearl (not an Eye of Ender) to project high-tier containment fields.
+
 Needed for: Gravity Normalizer and MgB₂ Coil.
 """
 

@@ -1587,10 +1587,11 @@
 		{
 			dependencies: [
 				"01E28A1803F38B4A"
-				"59787607A3146FB1"
 			]
 			description: [
 				"{typeomega.quest.55773C0FE587BE72.desc.0}"
+				""
+				"{typeomega.quest.55773C0FE587BE72.desc.2}"
 			]
 			icon: "gtceu:mv_field_generator"
 			id: "55773C0FE587BE72"
