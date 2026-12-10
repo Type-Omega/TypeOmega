@@ -197,16 +197,12 @@ file = "config/fancymenu/assets/typeomega_text_logo.png"
 hash = "47483d9e2f48c38c3ca4de1a631d3395f21b4b3142311cca0e4724415cff5ee2"
 
 [[files]]
-file = "config/fancymenu/assets/typeomega_title_star_lifter.gif"
-hash = "598dabe9bce05d57e25671133fa55d268e480f7f68dab062c122d60319337674"
-
-[[files]]
 file = "config/fancymenu/customizablemenus.txt"
 hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/typeomega_title_screen.txt"
-hash = "f3613d7427c0159cac3633e4c4208de8e6a25bb5a5ab07a636605ec53f078dfd"
+hash = "b32c266f3f4455571cbaca69872ca61584e202d3c5fff7bb7deee056ff867071"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -294,19 +290,19 @@ hash = "d8120682982ada6c64b652555123dee50e96fa16eb58c5324f36b07df5311c1a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_0_first_fire.snbt"
-hash = "df236b3e14bdfaeba88a221daf15cc2f5a0e7a40500286846aacd5c915143b8a"
+hash = "dd2084bd557b27f9479465489c34ad491bf2f4fa1d2dc7c0c5802c21f5c0624f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
-hash = "2fe5a1b15669f2ee8e4d7c68f776569a4209e13df889d76b4cd197491805518b"
+hash = "4c4181113185be1c0e46f40fa7746beacd646d58bdbf7f74437d6cdab1312e33"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
-hash = "bddd12005a42f9fae8c816a3388d888d17fcd7922ff73f9c104cc8459f14530b"
+hash = "88e6a08a927aae0b0c2e8208f6ddda01f74460af7fcb5c58a6ce66b543c5a065"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_3_blast_furnace.snbt"
-hash = "75e4c6de657024370150e8e1185a777c1402f3ef78b14fb686b066443014736d"
+hash = "ff71f6f4acad900df7b38da8b2e10af60d56c98e98fc5bc0eb75563f49682399"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_4_medium_voltage.snbt"
@@ -314,19 +310,19 @@ hash = "0c47bfc36821a28723655939cba4ce6f9949e9a84a3f39926487a70cf51e8de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_5_end_of_mv.snbt"
-hash = "8064ab0f30cc8d2ee0458ede57ff3b4e88e0cae31570516e92d160035610def7"
+hash = "989723922f08d415fb2701ba627f9843c3fee7c202b8ecf244cb60b50942be8c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_6_power_grid.snbt"
-hash = "94b945b37d1d23689fecccf44391a7848c3730279ed287df2d2ba4d7749eb4a5"
+hash = "e55594af0b2f2304701861ba9e9a54f43f539943fd0df992ddb1b45694e04951"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_7_moon.snbt"
-hash = "f5124b5f98783a1646575c6f7037bf574a95a00bcdf16c833f83f81d99848bee"
+hash = "91f5debf7bc15be01ac12eabd4729706cf73e045430ef871daa1e5db890e2e49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_8_fusion.snbt"
-hash = "95a9f43d2f39006a53760da0d7e47e91dcce3a5e5c05e824cb0076ea701d7740"
+hash = "0757dbb1118bfeb82f493896843dd784ede1188f1e0e45c5685ccaebdd1a6662"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_chem.snbt"
@@ -334,7 +330,7 @@ hash = "1285cf275ef6df2d986ac9265ac0e4febd6038b28a86d4c745adf26e333bb231"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "263573eaa1c89f5477da772b99f3c5a88be4af56d363a8ed4e2b73ea15548c49"
+hash = "f4a7174ae1c0f35afea8d872289d2d7bfc0891700cfe0d61c66db3bb769a177a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wireless.snbt"
@@ -490,15 +486,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "e38313d5da6f975ebdb5cef84f9f86b3d8459227c385de79c37ed1a3a1e1d7d8"
+hash = "8fa1ed3a587df4a3186486c16552fd4e21cfa759e6c655e280d1f2ae2ed28457"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "743909a2100a8bba4249718e95b4923a1e00ea97ef0d062ae3546f3351bfc664"
+hash = "2529e78e8a44824921dd9faa4f2153aced90cd00576387c9f471dc909436a75e"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "3c784d7aca8ebcab270924777d636a8b88c3fb49feda3581f81b0359f0d28198"
+hash = "1644c621b766098457c6e7a9c0b3433a19b82e15d045c044641c83540b0fda4a"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -1366,7 +1362,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "040afe505f4aaccff4338b5eec9d057514c8b5d710fb81c4658937c601c6b602"
+hash = "8e1cbe20c2320e11088dd3a4af1091363a8c6a5e391084f16b492fa22d5bea0d"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.11.jar"
