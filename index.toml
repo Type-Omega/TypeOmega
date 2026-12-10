@@ -1079,8 +1079,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.7.jar"
-hash = "48d51e56f71e666f44105ad01897c72e8828fbdea1f37a77f1468da489ca3703"
+file = "mods/gtna-0.6.8.jar"
+hash = "6992cb583fa1e0bc84251f5385053bc7b5a1fd60416825831b7767042b6f458a"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1365,8 +1365,8 @@ file = "mods/typeomega-0.1.0.jar"
 hash = "d8171f2f40fedd9ac02c936f1cebe0508507c2ab08f9d817e12dce09642c26d9"
 
 [[files]]
-file = "mods/typeomega-lib-0.9.10.jar"
-hash = "cc24813d7e696d9599f047cb01903044cbc2efdad94fe0db298ec3b1ed958682"
+file = "mods/typeomega-lib-0.9.11.jar"
+hash = "ecb4929242b5c28b06f1891c268027317eb449e6c857e76dddc2f1d5d4c4dc28"
 
 [[files]]
 file = "mods/unilib.pw.toml"
