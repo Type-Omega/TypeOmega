@@ -1,0 +1,6 @@
+title = "Borosilicate Line"
+about = "Borosilicate glass from boric acid: mixing glass dust with boric acid (from the Zip-D line) produces borosilicate glass dust without raw boron. HV."
+products = ["gtceu:borosilicate_glass_dust", "gtceu:borosilicate_glass_ingot"]
+[[group]]
+name = "Boric Acid Mixing"
+recipes = ["typeomega:mixer/borosilicate_from_boric_acid"]

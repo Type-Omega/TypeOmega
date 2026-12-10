@@ -1570,6 +1570,157 @@
 		}
 		{
 			dependencies: [
+				"61F656C6F75044AF"
+			]
+			description: [
+				"{typeomega.quest.3F49FDFF1C73BE50.desc.0}"
+			]
+			icon: "typeomega:rare_earth_leach_bucket"
+			id: "3F49FDFF1C73BE50"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3F49FDFF1C73BE50.subtitle}"
+			tasks: [
+				{
+					id: "66E442C9A049B3ED"
+					type: "item"
+					item: "typeomega:rare_earth_leach_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3F49FDFF1C73BE50.title}"
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"3F49FDFF1C73BE50"
+			]
+			description: [
+				"{typeomega.quest.090DC22A81505E6B.desc.0}"
+			]
+			icon: "typeomega:rare_earth_sulfate_dust"
+			id: "090DC22A81505E6B"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.090DC22A81505E6B.subtitle}"
+			tasks: [
+				{
+					id: "07A7D7A7DADEE3FC"
+					type: "item"
+					item: "typeomega:rare_earth_sulfate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.090DC22A81505E6B.title}"
+			x: 12.0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"090DC22A81505E6B"
+			]
+			description: [
+				"{typeomega.quest.0BFF5B51EA574A88.desc.0}"
+			]
+			icon: "typeomega:rare_earth_oxalate_dust"
+			id: "0BFF5B51EA574A88"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0BFF5B51EA574A88.subtitle}"
+			tasks: [
+				{
+					id: "555DF972F4E9CB1B"
+					type: "item"
+					item: "typeomega:rare_earth_oxalate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0BFF5B51EA574A88.title}"
+			x: 12.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"0BFF5B51EA574A88"
+			]
+			description: [
+				"{typeomega.quest.36BCBEEADD199CB8.desc.0}"
+			]
+			icon: "typeomega:rare_earth_oxide_dust"
+			id: "36BCBEEADD199CB8"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.36BCBEEADD199CB8.subtitle}"
+			tasks: [
+				{
+					id: "3BE1136D26F3E7CE"
+					type: "item"
+					item: "typeomega:rare_earth_oxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.36BCBEEADD199CB8.title}"
+			x: 12.0d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"36BCBEEADD199CB8"
+			]
+			description: [
+				"{typeomega.quest.3E6BB08B49416A0B.desc.0}"
+			]
+			icon: "gtceu:neodymium_dust"
+			id: "3E6BB08B49416A0B"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3E6BB08B49416A0B.subtitle}"
+			tasks: [
+				{
+					id: "16D30FE6931A4AAF"
+					type: "item"
+					item: "gtceu:neodymium_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "377F991BFBD44D4A"
+					type: "item"
+					item: "gtceu:lanthanum_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "265B6E96CE1614D4"
+					type: "item"
+					item: "gtceu:cerium_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3E6BB08B49416A0B.title}"
+			x: 12.0d
+			y: 27.0d
+		}
+		{
+			dependencies: [
 				"0C09B9342F8E9FBE"
 				"34FEAE83F6629032"
 				"765A32A74435676D"
@@ -1621,7 +1772,7 @@
 			order: -100
 			rotation: 0.0d
 			width: 91.75d
-			x: 1.0d
+			x: 1.5d
 			y: 14.625d
 		}
 	]

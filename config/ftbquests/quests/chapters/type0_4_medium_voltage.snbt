@@ -1699,6 +1699,144 @@
 		}
 		{
 			dependencies: [
+				"45F4D3FA62FDF280"
+			]
+			description: [
+				"{typeomega.quest.4B2034C9014D4803.desc.0}"
+			]
+			icon: "typeomega:blister_copper_ingot"
+			id: "4B2034C9014D4803"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4B2034C9014D4803.subtitle}"
+			tasks: [
+				{
+					id: "0E95E8AE2803D244"
+					type: "item"
+					item: "typeomega:blister_copper_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4B2034C9014D4803.title}"
+			x: -7.5d
+			y: -6.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"4B2034C9014D4803"
+				"469BC29D567529A4"
+			]
+			description: [
+				"{typeomega.quest.22DDFDE1B53ABBC7.desc.0}"
+			]
+			icon: "minecraft:copper_ingot"
+			id: "22DDFDE1B53ABBC7"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.22DDFDE1B53ABBC7.subtitle}"
+			tasks: [
+				{
+					id: "726A2A28D6F34D31"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.22DDFDE1B53ABBC7.title}"
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"22DDFDE1B53ABBC7"
+			]
+			description: [
+				"{typeomega.quest.036E977788EF690D.desc.0}"
+			]
+			icon: "typeomega:anode_slime_dust"
+			id: "036E977788EF690D"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.036E977788EF690D.subtitle}"
+			tasks: [
+				{
+					id: "3F438066E4F5099C"
+					type: "item"
+					item: "typeomega:anode_slime_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.036E977788EF690D.title}"
+			x: -7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"45F4D3FA62FDF280"
+			]
+			description: [
+				"{typeomega.quest.5F4F4CED5360882D.desc.0}"
+			]
+			icon: "gtceu:liquid_air_bucket"
+			id: "5F4F4CED5360882D"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5F4F4CED5360882D.subtitle}"
+			tasks: [
+				{
+					id: "16A25A3CABAA6EDF"
+					type: "item"
+					item: "gtceu:liquid_air_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5F4F4CED5360882D.title}"
+			x: -9.0d
+			y: -6.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"5F4F4CED5360882D"
+			]
+			description: [
+				"{typeomega.quest.32CD7E6E18B23E1C.desc.0}"
+			]
+			icon: "gtceu:argon_bucket"
+			id: "32CD7E6E18B23E1C"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.32CD7E6E18B23E1C.subtitle}"
+			tasks: [
+				{
+					id: "60ACDFF54F9D227B"
+					type: "item"
+					item: "gtceu:argon_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.32CD7E6E18B23E1C.title}"
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
 				"2B4BC5E6AEDC1E44"
 				"023E8B6341875EE0"
 				"3ABE61227DE2448E"
@@ -1738,13 +1876,13 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 79.25d
+			height: 83.5d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/mv.png"
 			order: -100
 			rotation: 0.0d
-			width: 79.25d
-			x: 4.375d
+			width: 83.5d
+			x: 2.25d
 			y: -7.125d
 		}
 	]

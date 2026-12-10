@@ -1,0 +1,7 @@
+title = "Copper Refining Line"
+about = "Electrolytic copper refining: chalcopyrite is roasted with oxygen to blister copper (returning SO2 to the Contact process), electrorefined in sulfuric acid to pure copper and anode slime, and centrifuged for silver, gold, and trace platinum. MV."
+products = ["gtceu:copper_ingot", "typeomega:anode_slime_dust"]
+recycled = ["gtceu:sulfur_dioxide", "gtceu:silver_dust", "gtceu:gold_dust"]
+[[group]]
+name = "Blister & Electrorefining"
+recipes = ["typeomega:electric_blast_furnace/copper/blister_copper", "typeomega:electrolyzer/copper/electrorefining", "typeomega:centrifuge/copper/anode_slime"]

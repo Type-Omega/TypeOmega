@@ -1,0 +1,10 @@
+title = "Rare Earths Line"
+about = "Lunar rare earths from monazite and bastnasite: sulfuric leaching yields rare-earth leach, centrifuged into sulfate, precipitated with oxalic acid (from sugar and nitric acid, returning NO2 to Ostwald), calcined to oxide, and electrolysed deterministically into neodymium, lanthanum, and cerium. EV."
+products = ["gtceu:neodymium_dust", "gtceu:lanthanum_dust", "gtceu:cerium_dust"]
+recycled = ["gtceu:diluted_sulfuric_acid", "gtceu:nitrogen_dioxide", "gtceu:thorium_dust"]
+[[group]]
+name = "Oxalic Acid & Leaching"
+recipes = ["typeomega:chemical_reactor/rare_earth/oxalic_acid", "typeomega:chemical_reactor/rare_earth/leach_monazite", "typeomega:chemical_reactor/rare_earth/leach_bastnasite", "typeomega:centrifuge/rare_earth/sulfate"]
+[[group]]
+name = "Oxalate, Calcination & Electrolysis"
+recipes = ["typeomega:chemical_reactor/rare_earth/oxalate", "typeomega:electric_blast_furnace/rare_earth/oxide", "typeomega:electrolyzer/rare_earth/oxide_electrolysis"]

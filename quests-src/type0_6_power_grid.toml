@@ -1107,3 +1107,99 @@ task = [{ item = "gtceu:steam_large_turbine" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
 """
+
+[[quest]]
+key = "sulfato_litio"
+title = "Lithium Sulfate"
+role = "side"
+deps = ["reator_hv"]
+subtitle = "Material"
+icon = "typeomega:lithium_sulfate_bucket"
+x = -10.5
+y = 13.5
+shape = "circle"
+size = 1.0
+task = [{ fluid = "typeomega:lithium_sulfate", amount = 1000 }]
+text = """
+Leach spodumene with sulfuric acid in the HV Chemical Reactor to produce lithium sulfate and return alumina to Hall-Heroult.
+"""
+
+[[quest]]
+key = "carbonato_litio"
+title = "Lithium Carbonate"
+role = "side"
+deps = ["sulfato_litio"]
+subtitle = "Material"
+icon = "typeomega:lithium_carbonate_dust"
+x = -10.5
+y = 15.0
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:lithium_carbonate_dust" }]
+text = """
+Precipitate lithium sulfate with Solvay soda ash to form lithium carbonate.
+"""
+
+[[quest]]
+key = "cloreto_litio"
+title = "Lithium Chloride"
+role = "side"
+deps = ["carbonato_litio"]
+subtitle = "Material"
+icon = "gtceu:lithium_chloride_dust"
+x = -10.5
+y = 16.5
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:lithium_chloride_dust" }]
+text = """
+React lithium carbonate with hydrochloric acid in the HV Chemical Reactor to obtain lithium chloride.
+"""
+
+[[quest]]
+key = "litio_spodumeno"
+title = "Lithium from Spodumene"
+role = "side"
+deps = ["cloreto_litio"]
+subtitle = "Material"
+icon = "gtceu:lithium_dust"
+x = -10.5
+y = 18.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:lithium_dust" }]
+text = """
+Electrolyze lithium chloride to recover pure lithium for HV batteries and the Tokamak Lithium Breeding Blanket in 0.8.
+"""
+
+[[quest]]
+key = "inox_aod"
+title = "Stainless Steel (AOD)"
+role = "side"
+deps = ["torre", "reator_hv"]
+subtitle = "Material"
+icon = "gtceu:stainless_steel_ingot"
+x = -9.0
+y = 15.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:stainless_steel_ingot" }]
+text = """
+Smelt stainless steel dust with oxygen and argon in the EBF to decarburize it four times faster than the gasless route.
+"""
+
+[[quest]]
+key = "borossilicato"
+title = "Borosilicate Glass"
+role = "side"
+deps = ["reator_hv"]
+subtitle = "Material"
+icon = "gtceu:borosilicate_glass_dust"
+x = -12.0
+y = 15.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:borosilicate_glass_dust" }]
+text = """
+Mix glass dust with boric acid from the Zip-D line to produce borosilicate glass without raw boron.
+"""

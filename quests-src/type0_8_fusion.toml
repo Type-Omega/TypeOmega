@@ -1030,7 +1030,7 @@ Make it; later stages use it.
 key = "manta"
 title = "Lithium Breeding Blanket"
 role = "side"
-deps = ["ignicao"]
+deps = ["ignicao", "type0_6_power_grid:litio_spodumeno"]
 subtitle = "Material"
 icon = "typeomega:lithium_breeding_blanket"
 x = -3.0
@@ -1177,6 +1177,70 @@ shape = "diamond"
 size = 1.0
 text = """
 Mars is colder than the Moon: the netherite space suit from the Tier 2 Rocket quest keeps you alive there.
+"""
+
+[[quest]]
+key = "tungstato_sodio"
+title = "Sodium Tungstate"
+role = "side"
+deps = ["entry"]
+subtitle = "Material"
+icon = "typeomega:sodium_tungstate_bucket"
+x = -7.5
+y = 4.5
+shape = "circle"
+size = 1.0
+task = [{ fluid = "typeomega:sodium_tungstate", amount = 1000 }]
+text = """
+Digest scheelite or tungstate with soda ash in the Chemical Reactor to form sodium tungstate.
+"""
+
+[[quest]]
+key = "paratungstato_amonio"
+title = "Ammonium Paratungstate"
+role = "side"
+deps = ["tungstato_sodio"]
+subtitle = "Material"
+icon = "typeomega:ammonium_paratungstate_dust"
+x = -7.5
+y = 6.0
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:ammonium_paratungstate_dust" }]
+text = """
+Crystallize sodium tungstate with ammonium chloride to precipitate ammonium paratungstate (APT).
+"""
+
+[[quest]]
+key = "trioxido_tungstenio"
+title = "Tungsten Trioxide"
+role = "side"
+deps = ["paratungstato_amonio"]
+subtitle = "Material"
+icon = "typeomega:tungsten_trioxide_dust"
+x = -7.5
+y = 7.5
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:tungsten_trioxide_dust" }]
+text = """
+Calcine APT in the Electric Blast Furnace to obtain tungsten trioxide and return ammonia to the nitrogen line.
+"""
+
+[[quest]]
+key = "tungstenio_apt"
+title = "Tungsten (APT Reduction)"
+role = "side"
+deps = ["trioxido_tungstenio"]
+subtitle = "Material"
+icon = "gtceu:tungsten_dust"
+x = -7.5
+y = 9.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:tungsten_dust" }]
+text = """
+Reduce tungsten trioxide with hydrogen in an EV EBF to produce pure tungsten dust.
 """
 
 [exit]

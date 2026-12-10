@@ -1,0 +1,10 @@
+title = "Lithium Line"
+about = "Lithium from spodumene: sulfuric acid leaching yields lithium sulfate and returns alumina to Hall-Heroult; Solvay soda ash precipitates lithium carbonate, HCl converts it to lithium chloride, and electrolysis recovers lithium and chlorine. HV."
+products = ["gtceu:lithium_dust"]
+recycled = ["typeomega:alumina_dust", "gtceu:chlorine"]
+[[group]]
+name = "Leaching & Carbonate"
+recipes = ["typeomega:chemical_reactor/lithium/lithium_sulfate", "typeomega:chemical_reactor/lithium/lithium_carbonate"]
+[[group]]
+name = "Chlorination & Electrolysis"
+recipes = ["typeomega:chemical_reactor/lithium/lithium_chloride", "gtceu:electrolyzer/decomposition_electrolyzing_lithium_chloride"]

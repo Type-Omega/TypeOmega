@@ -1,0 +1,13 @@
+title = "Tungsten Line"
+about = "The APT process: scheelite or tungstate digested with soda ash into sodium tungstate, crystallised with ammonium chloride into ammonium paratungstate (APT), calcined to tungsten trioxide (returning ammonia), and reduced with hydrogen in an EV EBF. EV."
+products = ["gtceu:tungsten_dust"]
+recycled = ["gtceu:ammonia", "gtceu:calcite_dust", "typeomega:lithium_carbonate_dust"]
+[[group]]
+name = "Alkaline digestion"
+recipes = ["typeomega:chemical_reactor/apt/sodium_tungstate_from_scheelite", "typeomega:chemical_reactor/apt/sodium_tungstate_from_tungstate"]
+[[group]]
+name = "APT crystallisation & calcination"
+recipes = ["typeomega:chemical_reactor/apt/ammonium_paratungstate", "typeomega:electric_blast_furnace/apt/tungsten_trioxide"]
+[[group]]
+name = "Hydrogen reduction"
+recipes = ["typeomega:electric_blast_furnace/apt/tungsten_hydrogen_reduction"]

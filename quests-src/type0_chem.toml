@@ -2022,8 +2022,8 @@ Made in the Distillery from Lightly Hydro-Cracked Gas.
 key = "argonio"
 title = "Argon"
 role = "side"
-deps = ["ar", "type0_6_power_grid:torre", "type0_7_moon:exit"]
-subtitle = "0.7"
+deps = ["ar_liquido", "type0_6_power_grid:torre"]
+subtitle = "0.4"
 icon = "gtceu:argon_bucket"
 x = 70.0
 y = 49.5
@@ -2031,7 +2031,7 @@ shape = "square"
 size = 1.0
 task = [{ fluid = "gtceu:argon", amount = 1000 }]
 text = """
-Made in the Distillation Tower from Liquid Air.
+Distilled from Liquid Air in the Distillation Tower; feeds Stainless Steel AOD (0.6) and Kroll Titanium (0.6/0.8).
 """
 
 [[quest]]
@@ -2064,6 +2064,278 @@ size = 1.0
 task = [{ fluid = "gtceu:helium_3", amount = 1000 }]
 text = """
 Comes from the world: ores, fluid veins or plants.
+"""
+
+[[quest]]
+key = "cobre_blister_chem"
+title = "Blister Copper"
+role = "side"
+deps = ["oxigenio", "type0_4_medium_voltage:entry"]
+subtitle = "0.4"
+icon = "typeomega:blister_copper_ingot"
+x = 20.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:blister_copper_ingot" }]
+text = """
+Chalcopyrite roasted with oxygen in the EBF; returns sulfur dioxide to the Contact process.
+"""
+
+[[quest]]
+key = "cobre_refino_chem"
+title = "Electrolytic Copper Refining"
+role = "side"
+deps = ["cobre_blister_chem", "acido_sulfurico"]
+subtitle = "0.4"
+icon = "minecraft:copper_ingot"
+x = 22.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ item = "minecraft:copper_ingot" }]
+text = """
+Electrorefined from blister copper in sulfuric acid to yield pure copper and anode slime.
+"""
+
+[[quest]]
+key = "lama_anodica_chem"
+title = "Anode Slime"
+role = "side"
+deps = ["cobre_refino_chem"]
+subtitle = "0.4"
+icon = "typeomega:anode_slime_dust"
+x = 24.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:anode_slime_dust" }]
+text = """
+Centrifuged from copper electrorefining to recover silver, gold, and trace platinum.
+"""
+
+[[quest]]
+key = "sulfato_litio_chem"
+title = "Lithium Sulfate"
+role = "side"
+deps = ["acido_sulfurico", "type0_6_power_grid:reator_hv"]
+subtitle = "0.6"
+icon = "typeomega:lithium_sulfate_bucket"
+x = 30.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ fluid = "typeomega:lithium_sulfate", amount = 1000 }]
+text = """
+Spodumene leached with sulfuric acid; returns alumina to Hall-Heroult.
+"""
+
+[[quest]]
+key = "carbonato_litio_chem"
+title = "Lithium Carbonate"
+role = "side"
+deps = ["sulfato_litio_chem", "carbonato_sodio"]
+subtitle = "0.6"
+icon = "typeomega:lithium_carbonate_dust"
+x = 32.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:lithium_carbonate_dust" }]
+text = """
+Precipitated from lithium sulfate with Solvay soda ash.
+"""
+
+[[quest]]
+key = "cloreto_litio_chem"
+title = "Lithium Chloride"
+role = "side"
+deps = ["carbonato_litio_chem", "hcl"]
+subtitle = "0.6"
+icon = "gtceu:lithium_chloride_dust"
+x = 34.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ item = "gtceu:lithium_chloride_dust" }]
+text = """
+Lithium carbonate reacted with hydrochloric acid; electrolyzes to lithium and chlorine.
+"""
+
+[[quest]]
+key = "inox_aod_chem"
+title = "Stainless Steel (AOD)"
+role = "side"
+deps = ["argonio", "oxigenio"]
+subtitle = "0.6"
+icon = "gtceu:stainless_steel_ingot"
+x = 42.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ item = "gtceu:stainless_steel_ingot" }]
+text = """
+Argon-Oxygen Decarburization in the EBF; four times faster than the nitrogen route.
+"""
+
+[[quest]]
+key = "borossilicato_chem"
+title = "Borosilicate Glass"
+role = "side"
+deps = ["acido_borico", "type0_6_power_grid:reator_hv"]
+subtitle = "0.6"
+icon = "gtceu:borosilicate_glass_dust"
+x = 48.0
+y = 54.0
+shape = "square"
+size = 1.0
+task = [{ item = "gtceu:borosilicate_glass_dust" }]
+text = """
+Glass dust mixed with boric acid from the Zip-D line without raw boron.
+"""
+
+[[quest]]
+key = "lixivia_terras_raras_chem"
+title = "Rare Earth Leach"
+role = "side"
+deps = ["acido_sulfurico", "type0_7_moon:exit"]
+subtitle = "0.7"
+icon = "typeomega:rare_earth_leach_bucket"
+x = 20.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ fluid = "typeomega:rare_earth_leach", amount = 1000 }]
+text = """
+Lunar monazite or bastnasite leached with sulfuric acid.
+"""
+
+[[quest]]
+key = "sulfato_terras_raras_chem"
+title = "Rare Earth Sulfate"
+role = "side"
+deps = ["lixivia_terras_raras_chem"]
+subtitle = "0.7"
+icon = "typeomega:rare_earth_sulfate_dust"
+x = 22.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:rare_earth_sulfate_dust" }]
+text = """
+Centrifuged from rare earth leach, returning dilute sulfuric acid.
+"""
+
+[[quest]]
+key = "oxalato_terras_raras_chem"
+title = "Rare Earth Oxalate"
+role = "side"
+deps = ["sulfato_terras_raras_chem", "acido_nitrico"]
+subtitle = "0.7"
+icon = "typeomega:rare_earth_oxalate_dust"
+x = 24.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:rare_earth_oxalate_dust" }]
+text = """
+Precipitated with oxalic acid (from sugar and nitric acid, returning NO2 to Ostwald).
+"""
+
+[[quest]]
+key = "oxido_terras_raras_chem"
+title = "Rare Earth Oxide"
+role = "side"
+deps = ["oxalato_terras_raras_chem"]
+subtitle = "0.7"
+icon = "typeomega:rare_earth_oxide_dust"
+x = 26.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:rare_earth_oxide_dust" }]
+text = """
+Calcined from rare earth oxalate in the EBF.
+"""
+
+[[quest]]
+key = "terras_raras_ev_chem"
+title = "Neodymium, Lanthanum and Cerium"
+role = "side"
+deps = ["oxido_terras_raras_chem"]
+subtitle = "0.7"
+icon = "gtceu:neodymium_dust"
+x = 28.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ item = "gtceu:neodymium_dust" }, { item = "gtceu:lanthanum_dust" }, { item = "gtceu:cerium_dust" }]
+text = """
+Electrolyzed deterministically from rare earth oxide in an EV Electrolyzer.
+"""
+
+[[quest]]
+key = "tungstato_sodio_chem"
+title = "Sodium Tungstate"
+role = "side"
+deps = ["carbonato_sodio", "type0_8_fusion:entry"]
+subtitle = "0.8"
+icon = "typeomega:sodium_tungstate_bucket"
+x = 34.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ fluid = "typeomega:sodium_tungstate", amount = 1000 }]
+text = """
+Scheelite or tungstate digested with soda ash in the Chemical Reactor.
+"""
+
+[[quest]]
+key = "paratungstato_amonio_chem"
+title = "Ammonium Paratungstate"
+role = "side"
+deps = ["tungstato_sodio_chem", "cloreto_amonio"]
+subtitle = "0.8"
+icon = "typeomega:ammonium_paratungstate_dust"
+x = 36.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:ammonium_paratungstate_dust" }]
+text = """
+Crystallized from sodium tungstate with ammonium chloride.
+"""
+
+[[quest]]
+key = "trioxido_tungstenio_chem"
+title = "Tungsten Trioxide"
+role = "side"
+deps = ["paratungstato_amonio_chem"]
+subtitle = "0.8"
+icon = "typeomega:tungsten_trioxide_dust"
+x = 38.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ item = "typeomega:tungsten_trioxide_dust" }]
+text = """
+Calcined from APT in the EBF, returning ammonia to Haber/Ostwald.
+"""
+
+[[quest]]
+key = "tungstenio_apt_chem"
+title = "Tungsten (APT Reduction)"
+role = "side"
+deps = ["trioxido_tungstenio_chem", "hidrogenio"]
+subtitle = "0.8"
+icon = "gtceu:tungsten_dust"
+x = 40.0
+y = 55.5
+shape = "square"
+size = 1.0
+task = [{ item = "gtceu:tungsten_dust" }]
+text = """
+Tungsten trioxide reduced with hydrogen in an EV EBF.
 """
 
 [exit]

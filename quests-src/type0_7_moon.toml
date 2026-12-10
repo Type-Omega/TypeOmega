@@ -896,3 +896,83 @@ text = """
 Continues in chapter 0.8.
 """
 
+[[quest]]
+key = "lixivia_terras_raras"
+title = "Rare Earth Leach"
+role = "side"
+deps = ["neodimio"]
+subtitle = "Material"
+icon = "typeomega:rare_earth_leach_bucket"
+x = 12.0
+y = 21.0
+shape = "circle"
+size = 1.0
+task = [{ fluid = "typeomega:rare_earth_leach", amount = 1000 }]
+text = """
+Leach lunar monazite or bastnasite with sulfuric acid to extract rare earth leach and trace thorium.
+"""
+
+[[quest]]
+key = "sulfato_terras_raras"
+title = "Rare Earth Sulfate"
+role = "side"
+deps = ["lixivia_terras_raras"]
+subtitle = "Material"
+icon = "typeomega:rare_earth_sulfate_dust"
+x = 12.0
+y = 22.5
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:rare_earth_sulfate_dust" }]
+text = """
+Centrifuge the rare earth leach to precipitate rare earth sulfate and recover dilute sulfuric acid.
+"""
+
+[[quest]]
+key = "oxalato_terras_raras"
+title = "Rare Earth Oxalate"
+role = "side"
+deps = ["sulfato_terras_raras"]
+subtitle = "Material"
+icon = "typeomega:rare_earth_oxalate_dust"
+x = 12.0
+y = 24.0
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:rare_earth_oxalate_dust" }]
+text = """
+Precipitate rare earth sulfate with oxalic acid (made from sugar and nitric acid) to isolate rare earth oxalate.
+"""
+
+[[quest]]
+key = "oxido_terras_raras"
+title = "Rare Earth Oxide"
+role = "side"
+deps = ["oxalato_terras_raras"]
+subtitle = "Material"
+icon = "typeomega:rare_earth_oxide_dust"
+x = 12.0
+y = 25.5
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:rare_earth_oxide_dust" }]
+text = """
+Calcine rare earth oxalate in the EBF to drive off carbon dioxide and leave pure rare earth oxide.
+"""
+
+[[quest]]
+key = "terras_raras_ev"
+title = "Neodymium, Lanthanum and Cerium"
+role = "side"
+deps = ["oxido_terras_raras"]
+subtitle = "Material"
+icon = "gtceu:neodymium_dust"
+x = 12.0
+y = 27.0
+shape = "circle"
+size = 1.0
+task = [{ item = "gtceu:neodymium_dust" }, { item = "gtceu:lanthanum_dust" }, { item = "gtceu:cerium_dust" }]
+text = """
+Electrolyze rare earth oxide in an EV Electrolyzer to deterministically separate neodymium, lanthanum, and cerium.
+"""
+

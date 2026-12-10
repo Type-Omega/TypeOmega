@@ -959,6 +959,87 @@ size = 1.0
 text = """
 Encode a pattern, put it in the Pattern Provider and request the item from the terminal: the network crafts it.
 """
+
+[[quest]]
+key = "cobre_blister"
+title = "Blister Copper"
+role = "side"
+deps = ["entry"]
+subtitle = "Material"
+icon = "typeomega:blister_copper_ingot"
+x = -7.5
+y = -6.5
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:blister_copper_ingot" }]
+text = """
+Roast chalcopyrite with oxygen in the Electric Blast Furnace to obtain blister copper and return sulfur dioxide to the Contact process.
+"""
+
+[[quest]]
+key = "cobre_refino"
+title = "Electrolytic Copper Refining"
+role = "side"
+deps = ["cobre_blister", "eletrolisador_mv"]
+subtitle = "Material"
+icon = "minecraft:copper_ingot"
+x = -7.5
+y = -5.0
+shape = "circle"
+size = 1.0
+task = [{ item = "minecraft:copper_ingot" }]
+text = """
+Refine blister copper in the MV Electrolyzer with sulfuric acid to recover pure copper and anode slime.
+"""
+
+[[quest]]
+key = "lama_anodica"
+title = "Anode Slime"
+role = "side"
+deps = ["cobre_refino"]
+subtitle = "Material"
+icon = "typeomega:anode_slime_dust"
+x = -7.5
+y = -3.5
+shape = "circle"
+size = 1.0
+task = [{ item = "typeomega:anode_slime_dust" }]
+text = """
+Centrifuge the anode slime from copper electrorefining to recover silver, gold, and trace platinum.
+"""
+
+[[quest]]
+key = "ar_liquido_mv"
+title = "Liquid Air"
+role = "side"
+deps = ["entry"]
+subtitle = "Material"
+icon = "gtceu:liquid_air_bucket"
+x = -9.0
+y = -6.5
+shape = "circle"
+size = 1.0
+task = [{ fluid = "gtceu:liquid_air", amount = 1000 }]
+text = """
+Cool air in the Vacuum Freezer to condense liquid air for fractional distillation.
+"""
+
+[[quest]]
+key = "argonio_mv"
+title = "Argon"
+role = "side"
+deps = ["ar_liquido_mv"]
+subtitle = "Material"
+icon = "gtceu:argon_bucket"
+x = -9.0
+y = -5.0
+shape = "circle"
+size = 1.0
+task = [{ fluid = "gtceu:argon", amount = 1000 }]
+text = """
+Distill liquid air in the Distillation Tower to collect argon for HV Stainless Steel AOD and Kroll Titanium in 0.6 and 0.8.
+"""
+
 [exit]
 title = "Kanthal Coil"
 deps = ["kanthal", "integrado_bom", "solidificador"]

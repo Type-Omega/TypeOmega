@@ -1715,6 +1715,7 @@
 		{
 			dependencies: [
 				"351D0FD4BB6F02BB"
+				"4B354D12292AE4D0"
 			]
 			description: [
 				"{typeomega.quest.2010253D2E214AC5.desc.0}"
@@ -1983,6 +1984,114 @@
 			title: "{typeomega.quest.20F57677B976E8E4.title}"
 			x: 4.5d
 			y: 21.0d
+		}
+		{
+			dependencies: [
+				"708E39004F892C66"
+			]
+			description: [
+				"{typeomega.quest.053EF0C598BFDAA8.desc.0}"
+			]
+			icon: "typeomega:sodium_tungstate_bucket"
+			id: "053EF0C598BFDAA8"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.053EF0C598BFDAA8.subtitle}"
+			tasks: [
+				{
+					id: "2E3D2CD0C606C98C"
+					type: "item"
+					item: "typeomega:sodium_tungstate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.053EF0C598BFDAA8.title}"
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"053EF0C598BFDAA8"
+			]
+			description: [
+				"{typeomega.quest.12276C751171D790.desc.0}"
+			]
+			icon: "typeomega:ammonium_paratungstate_dust"
+			id: "12276C751171D790"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.12276C751171D790.subtitle}"
+			tasks: [
+				{
+					id: "29E27C7C16D910B6"
+					type: "item"
+					item: "typeomega:ammonium_paratungstate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.12276C751171D790.title}"
+			x: -7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"12276C751171D790"
+			]
+			description: [
+				"{typeomega.quest.205F66D8B7CBAACF.desc.0}"
+			]
+			icon: "typeomega:tungsten_trioxide_dust"
+			id: "205F66D8B7CBAACF"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.205F66D8B7CBAACF.subtitle}"
+			tasks: [
+				{
+					id: "6CBCD94D0FC5E188"
+					type: "item"
+					item: "typeomega:tungsten_trioxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.205F66D8B7CBAACF.title}"
+			x: -7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"205F66D8B7CBAACF"
+			]
+			description: [
+				"{typeomega.quest.500D2ECF46301C8B.desc.0}"
+			]
+			icon: "gtceu:tungsten_dust"
+			id: "500D2ECF46301C8B"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.500D2ECF46301C8B.subtitle}"
+			tasks: [
+				{
+					id: "62AE14F0654F4369"
+					type: "item"
+					item: "gtceu:tungsten_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.500D2ECF46301C8B.title}"
+			x: -7.5d
+			y: 9.0d
 		}
 		{
 			dependencies: [

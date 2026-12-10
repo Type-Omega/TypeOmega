@@ -1,0 +1,6 @@
+title = "Argon Line"
+about = "Air cooled in the Vacuum Freezer into Liquid Air and fractionated in the Distillation Tower for Argon, feeding Stainless Steel AOD and Kroll Titanium. MV."
+products = ["gtceu:argon"]
+[[group]]
+name = "Air liquefaction & distillation"
+recipes = ["gtceu:vacuum_freezer/liquid_air", "gtceu:distillation_tower/distill_liquid_air"]

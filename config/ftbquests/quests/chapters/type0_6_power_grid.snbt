@@ -1906,6 +1906,172 @@
 		}
 		{
 			dependencies: [
+				"40A07F7EAA8622EA"
+			]
+			description: [
+				"{typeomega.quest.3D812D71686EA8C9.desc.0}"
+			]
+			icon: "typeomega:lithium_sulfate_bucket"
+			id: "3D812D71686EA8C9"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3D812D71686EA8C9.subtitle}"
+			tasks: [
+				{
+					id: "2845FC3B178A792B"
+					type: "item"
+					item: "typeomega:lithium_sulfate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3D812D71686EA8C9.title}"
+			x: -10.5d
+			y: 13.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"3D812D71686EA8C9"
+			]
+			description: [
+				"{typeomega.quest.74CDEE6968B79407.desc.0}"
+			]
+			icon: "typeomega:lithium_carbonate_dust"
+			id: "74CDEE6968B79407"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.74CDEE6968B79407.subtitle}"
+			tasks: [
+				{
+					id: "79619D7721831A94"
+					type: "item"
+					item: "typeomega:lithium_carbonate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.74CDEE6968B79407.title}"
+			x: -10.5d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"74CDEE6968B79407"
+			]
+			description: [
+				"{typeomega.quest.293FBCBE30E378E7.desc.0}"
+			]
+			icon: "gtceu:lithium_chloride_dust"
+			id: "293FBCBE30E378E7"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.293FBCBE30E378E7.subtitle}"
+			tasks: [
+				{
+					id: "7EA599F9A137DE37"
+					type: "item"
+					item: "gtceu:lithium_chloride_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.293FBCBE30E378E7.title}"
+			x: -10.5d
+			y: 16.5d
+		}
+		{
+			dependencies: [
+				"293FBCBE30E378E7"
+			]
+			description: [
+				"{typeomega.quest.4B354D12292AE4D0.desc.0}"
+			]
+			icon: "gtceu:lithium_dust"
+			id: "4B354D12292AE4D0"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4B354D12292AE4D0.subtitle}"
+			tasks: [
+				{
+					id: "5BAF536ADD07E0EA"
+					type: "item"
+					item: "gtceu:lithium_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4B354D12292AE4D0.title}"
+			x: -10.5d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"28218EBE936F9C83"
+				"40A07F7EAA8622EA"
+			]
+			description: [
+				"{typeomega.quest.5B582B88D88346A5.desc.0}"
+			]
+			icon: "gtceu:stainless_steel_ingot"
+			id: "5B582B88D88346A5"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5B582B88D88346A5.subtitle}"
+			tasks: [
+				{
+					id: "7C4D3B53E8E099D7"
+					type: "item"
+					item: "gtceu:stainless_steel_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.5B582B88D88346A5.title}"
+			x: -9.0d
+			y: 15.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"40A07F7EAA8622EA"
+			]
+			description: [
+				"{typeomega.quest.1B5EE4B6946333F2.desc.0}"
+			]
+			icon: "gtceu:borosilicate_glass_dust"
+			id: "1B5EE4B6946333F2"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1B5EE4B6946333F2.subtitle}"
+			tasks: [
+				{
+					id: "7E040D7A09318486"
+					type: "item"
+					item: "gtceu:borosilicate_glass_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1B5EE4B6946333F2.title}"
+			x: -12.0d
+			y: 15.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
 				"47022DC0A95F643C"
 				"4D3AE0AAD24F4479"
 				"776434F27DFAF2F4"

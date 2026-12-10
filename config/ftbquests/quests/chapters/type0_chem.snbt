@@ -3562,9 +3562,8 @@
 		}
 		{
 			dependencies: [
-				"11227BAD4F060338"
+				"6D71A4BFE9D9E589"
 				"28218EBE936F9C83"
-				"4E58E598E246108B"
 			]
 			description: [
 				"{typeomega.quest.49CC941ABFE9CC06.desc.0}"
@@ -3588,7 +3587,6 @@
 			title: "{typeomega.quest.49CC941ABFE9CC06.title}"
 			x: 70.0d
 			y: 49.5d
-			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -3648,6 +3646,499 @@
 		}
 		{
 			dependencies: [
+				"21EFF9186A774E1C"
+				"45F4D3FA62FDF280"
+			]
+			description: [
+				"{typeomega.quest.1A36CB0CEB210517.desc.0}"
+			]
+			icon: "typeomega:blister_copper_ingot"
+			id: "1A36CB0CEB210517"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1A36CB0CEB210517.subtitle}"
+			tasks: [
+				{
+					id: "51B672731B9A7EB6"
+					type: "item"
+					item: "typeomega:blister_copper_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1A36CB0CEB210517.title}"
+			x: 20.0d
+			y: 54.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"1A36CB0CEB210517"
+				"39E0949C7D047500"
+			]
+			description: [
+				"{typeomega.quest.0511E7A2AEBCFAD0.desc.0}"
+			]
+			icon: "minecraft:copper_ingot"
+			id: "0511E7A2AEBCFAD0"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0511E7A2AEBCFAD0.subtitle}"
+			tasks: [
+				{
+					id: "0E19E36C432D7828"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0511E7A2AEBCFAD0.title}"
+			x: 22.0d
+			y: 54.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"0511E7A2AEBCFAD0"
+			]
+			description: [
+				"{typeomega.quest.1D9D97114AD78007.desc.0}"
+			]
+			icon: "typeomega:anode_slime_dust"
+			id: "1D9D97114AD78007"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1D9D97114AD78007.subtitle}"
+			tasks: [
+				{
+					id: "3E327A195555B40D"
+					type: "item"
+					item: "typeomega:anode_slime_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1D9D97114AD78007.title}"
+			x: 24.0d
+			y: 54.0d
+		}
+		{
+			dependencies: [
+				"39E0949C7D047500"
+				"40A07F7EAA8622EA"
+			]
+			description: [
+				"{typeomega.quest.285000F65A0AABFA.desc.0}"
+			]
+			icon: "typeomega:lithium_sulfate_bucket"
+			id: "285000F65A0AABFA"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.285000F65A0AABFA.subtitle}"
+			tasks: [
+				{
+					id: "5811A387777AB28E"
+					type: "item"
+					item: "typeomega:lithium_sulfate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.285000F65A0AABFA.title}"
+			x: 30.0d
+			y: 54.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"285000F65A0AABFA"
+				"744733EE868896FB"
+			]
+			description: [
+				"{typeomega.quest.7AD319C54067BFC0.desc.0}"
+			]
+			icon: "typeomega:lithium_carbonate_dust"
+			id: "7AD319C54067BFC0"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7AD319C54067BFC0.subtitle}"
+			tasks: [
+				{
+					id: "7E1CE4ABB45A65EF"
+					type: "item"
+					item: "typeomega:lithium_carbonate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7AD319C54067BFC0.title}"
+			x: 32.0d
+			y: 54.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"7AD319C54067BFC0"
+				"055B4D999885E2BF"
+			]
+			description: [
+				"{typeomega.quest.0DBA3A2BFDD55E20.desc.0}"
+			]
+			icon: "gtceu:lithium_chloride_dust"
+			id: "0DBA3A2BFDD55E20"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0DBA3A2BFDD55E20.subtitle}"
+			tasks: [
+				{
+					id: "19D7E1DAC776C1E5"
+					type: "item"
+					item: "gtceu:lithium_chloride_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0DBA3A2BFDD55E20.title}"
+			x: 34.0d
+			y: 54.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"49CC941ABFE9CC06"
+				"21EFF9186A774E1C"
+			]
+			description: [
+				"{typeomega.quest.682E6EFBAE603B1E.desc.0}"
+			]
+			icon: "gtceu:stainless_steel_ingot"
+			id: "682E6EFBAE603B1E"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.682E6EFBAE603B1E.subtitle}"
+			tasks: [
+				{
+					id: "6EE1DF10B5D42397"
+					type: "item"
+					item: "gtceu:stainless_steel_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.682E6EFBAE603B1E.title}"
+			x: 42.0d
+			y: 54.0d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"51D9A9E9905B026B"
+				"40A07F7EAA8622EA"
+			]
+			description: [
+				"{typeomega.quest.3846045D5AA8533B.desc.0}"
+			]
+			icon: "gtceu:borosilicate_glass_dust"
+			id: "3846045D5AA8533B"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3846045D5AA8533B.subtitle}"
+			tasks: [
+				{
+					id: "6D5631366191FA7C"
+					type: "item"
+					item: "gtceu:borosilicate_glass_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.3846045D5AA8533B.title}"
+			x: 48.0d
+			y: 54.0d
+		}
+		{
+			dependencies: [
+				"39E0949C7D047500"
+				"4E58E598E246108B"
+			]
+			description: [
+				"{typeomega.quest.4A4EABDB91B03EB4.desc.0}"
+			]
+			icon: "typeomega:rare_earth_leach_bucket"
+			id: "4A4EABDB91B03EB4"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4A4EABDB91B03EB4.subtitle}"
+			tasks: [
+				{
+					id: "69DE66970539F59F"
+					type: "item"
+					item: "typeomega:rare_earth_leach_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4A4EABDB91B03EB4.title}"
+			x: 20.0d
+			y: 55.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"4A4EABDB91B03EB4"
+			]
+			description: [
+				"{typeomega.quest.4EC6B24794455CB8.desc.0}"
+			]
+			icon: "typeomega:rare_earth_sulfate_dust"
+			id: "4EC6B24794455CB8"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4EC6B24794455CB8.subtitle}"
+			tasks: [
+				{
+					id: "135D122A7FFDDD08"
+					type: "item"
+					item: "typeomega:rare_earth_sulfate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4EC6B24794455CB8.title}"
+			x: 22.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"4EC6B24794455CB8"
+				"6A0168C91687A8C7"
+			]
+			description: [
+				"{typeomega.quest.6C44EC8454B9AAEA.desc.0}"
+			]
+			icon: "typeomega:rare_earth_oxalate_dust"
+			id: "6C44EC8454B9AAEA"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6C44EC8454B9AAEA.subtitle}"
+			tasks: [
+				{
+					id: "4218DCDAAEA4878F"
+					type: "item"
+					item: "typeomega:rare_earth_oxalate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6C44EC8454B9AAEA.title}"
+			x: 24.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"6C44EC8454B9AAEA"
+			]
+			description: [
+				"{typeomega.quest.50AFCF3BB197BB78.desc.0}"
+			]
+			icon: "typeomega:rare_earth_oxide_dust"
+			id: "50AFCF3BB197BB78"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.50AFCF3BB197BB78.subtitle}"
+			tasks: [
+				{
+					id: "5EBC3666542C5676"
+					type: "item"
+					item: "typeomega:rare_earth_oxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.50AFCF3BB197BB78.title}"
+			x: 26.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"50AFCF3BB197BB78"
+			]
+			description: [
+				"{typeomega.quest.273DD3033B9C3220.desc.0}"
+			]
+			icon: "gtceu:neodymium_dust"
+			id: "273DD3033B9C3220"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.273DD3033B9C3220.subtitle}"
+			tasks: [
+				{
+					id: "6E1FFF821975DB0E"
+					type: "item"
+					item: "gtceu:neodymium_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "5A70F8180F43E888"
+					type: "item"
+					item: "gtceu:lanthanum_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "07FE9C4324D372C7"
+					type: "item"
+					item: "gtceu:cerium_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.273DD3033B9C3220.title}"
+			x: 28.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"744733EE868896FB"
+				"708E39004F892C66"
+			]
+			description: [
+				"{typeomega.quest.6F8ADC3937EBB90D.desc.0}"
+			]
+			icon: "typeomega:sodium_tungstate_bucket"
+			id: "6F8ADC3937EBB90D"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6F8ADC3937EBB90D.subtitle}"
+			tasks: [
+				{
+					id: "6A496E5962EC4145"
+					type: "item"
+					item: "typeomega:sodium_tungstate_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6F8ADC3937EBB90D.title}"
+			x: 34.0d
+			y: 55.5d
+			hide_dependency_lines: true
+		}
+		{
+			dependencies: [
+				"6F8ADC3937EBB90D"
+			]
+			description: [
+				"{typeomega.quest.7EF339FF93D709FE.desc.0}"
+			]
+			icon: "typeomega:ammonium_paratungstate_dust"
+			id: "7EF339FF93D709FE"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.7EF339FF93D709FE.subtitle}"
+			tasks: [
+				{
+					id: "50862EA12AD0245F"
+					type: "item"
+					item: "typeomega:ammonium_paratungstate_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.7EF339FF93D709FE.title}"
+			x: 36.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"7EF339FF93D709FE"
+			]
+			description: [
+				"{typeomega.quest.17BDC56CB5F254C7.desc.0}"
+			]
+			icon: "typeomega:tungsten_trioxide_dust"
+			id: "17BDC56CB5F254C7"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.17BDC56CB5F254C7.subtitle}"
+			tasks: [
+				{
+					id: "01F18D29A88A72E8"
+					type: "item"
+					item: "typeomega:tungsten_trioxide_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.17BDC56CB5F254C7.title}"
+			x: 38.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"17BDC56CB5F254C7"
+			]
+			description: [
+				"{typeomega.quest.1AF1282353B1FB74.desc.0}"
+			]
+			icon: "gtceu:tungsten_dust"
+			id: "1AF1282353B1FB74"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1AF1282353B1FB74.subtitle}"
+			tasks: [
+				{
+					id: "0AADB959C2E0A22E"
+					type: "item"
+					item: "gtceu:tungsten_dust"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.1AF1282353B1FB74.title}"
+			x: 40.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
 				"0E6F6609434818D3"
 				"6A497D20A69EB242"
 				"45E7E8FFA3EEC872"
@@ -3694,7 +4185,7 @@
 			rotation: 0.0d
 			width: 150.0d
 			x: 40.0d
-			y: 26.0d
+			y: 27.5d
 		}
 	]
 }

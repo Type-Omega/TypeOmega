@@ -1,0 +1,6 @@
+title = "Stainless Steel AOD Line"
+about = "Argon-Oxygen Decarburisation (AOD) for stainless steel: blowing oxygen and argon in the EBF decarburises stainless steel faster than the nitrogen route. HV."
+products = ["gtceu:stainless_steel_ingot"]
+[[group]]
+name = "AOD EBF"
+recipes = ["typeomega:electric_blast_furnace/aod/stainless_steel"]
