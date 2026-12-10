@@ -158,16 +158,6 @@
 					item: "constructionwand:core_angel"
 					type: "item"
 				}
-				{
-					id: "3AA0835C64FD0ECC"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "2BE20D8D4A5A2701"
-					item: "minecraft:crying_obsidian"
-					type: "item"
-				}
 			]
 			tasks: [
 				{
@@ -187,8 +177,6 @@
 				"{typeomega.quest.290D8F8D57B5FA44.desc.2}"
 				""
 				"{typeomega.quest.290D8F8D57B5FA44.desc.4}"
-				""
-				"{typeomega.quest.290D8F8D57B5FA44.desc.6}"
 			]
 			size: 1.0d
 			shape: "hexagon"

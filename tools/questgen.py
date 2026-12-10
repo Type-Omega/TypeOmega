@@ -555,7 +555,15 @@ class Book:
             hits = [i for i, line in enumerate(lines) if fix["old"] in line]
             if len(hits) != 1:
                 raise SystemExit(f"start.toml text_fix: {fix['old']!r} found {len(hits)} times in {fix['title']!r}")
-            lines[hits[0]] = lines[hits[0]].replace(fix["old"], fix["new"])
+            replaced = lines[hits[0]].replace(fix["old"], fix["new"])
+            if replaced == "" and not fix["new"]:
+                del lines[hits[0]]
+                if hits[0] < len(lines) and lines[hits[0]] == "":
+                    del lines[hits[0]]
+                elif hits[0] > 0 and lines[hits[0] - 1] == "":
+                    del lines[hits[0] - 1]
+            else:
+                lines[hits[0]] = replaced
             if fix.get("new_title"):
                 quest["title"] = fix["new_title"]
         # D-279/D-436: some author rewards of the Start give way to a starting kit of tier tools, a quest of its own.

@@ -116,6 +116,11 @@ title = "Welcome to Type Omega"
 old = "Check this task and claim your Vanadium Steel Axe, Pickaxe and Shovel. They last about twice as long as Fluix tools and mine everything up to diamond level, so keep them for gathering wood and your first resources."
 new = "Check this task and claim your Starting Kit next to it."
 
+[[text_fix]]
+title = "Room for a Factory"
+old = "The Personal Space portal opens your own dimension: an empty, flat world (configurable: void, superflat, layers) where you can build the factory without terrain in the way. Place it, then right-click it to set the dimension up."
+new = ""
+
 # ------------------------------------------------------------------ Welcome: new quests and tips
 
 [[new_quest]]
@@ -431,4 +436,12 @@ reward = [
 [[reward_removal]]
 title = "Room for a Factory"
 item = "modernspace:personal_space_portal"
+
+[[reward_removal]]
+title = "Room for a Factory"
+item = "minecraft:obsidian"
+
+[[reward_removal]]
+title = "Room for a Factory"
+item = "minecraft:crying_obsidian"
 
