@@ -767,7 +767,7 @@ y = 9.5
 shape = "hexagon"
 size = 2.0
 task = [{ item = "gtceu:hv_machine_hull" }]
-reward = [{ item = "trofers:medium_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:medium_voltage\"}}" }]
+reward = [{ item = "trofers:large_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:medium_voltage\"}}" }]
 text = """
 Finishes this chapter and opens 0.6 · Power Grid.
 

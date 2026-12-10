@@ -1346,7 +1346,7 @@
 					id: "2D6A501D38A4C22A"
 					item: {
 						Count: 1b
-						id: "trofers:medium_plate"
+						id: "trofers:large_plate"
 						tag: {BlockEntityTag:{Trophy:"typeomega:medium_voltage"}}
 					}
 					type: "item"

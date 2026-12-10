@@ -2127,7 +2127,7 @@
 					id: "79D4CA7D7A7339D5"
 					item: {
 						Count: 1b
-						id: "trofers:medium_plate"
+						id: "trofers:large_plate"
 						tag: {BlockEntityTag:{Trophy:"typeomega:power_grid"}}
 					}
 					type: "item"

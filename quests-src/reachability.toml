@@ -51,7 +51,7 @@ fluids = ["minecraft:water", "minecraft:lava", "minecraft:milk"]
 # D-347: the personal dimension portal is the reward of a Steam quest.
 items = ["modernspace:personal_space_portal",
     # D-470: milestone trophies (Trofers blocks) and the Steam Age Vajra are prizes, never crafted.
-    "trofers:small_plate", "trofers:medium_plate", "trofers:medium_pillar", "trofers:large_pillar", "gtna:echoite_vajra",
+    "trofers:small_plate", "trofers:medium_plate", "trofers:medium_pillar", "trofers:large_pillar", "trofers:large_plate", "gtna:echoite_vajra",
     # D-427: the 0.0 starting kits (steel tools, LV prospector, coke) and D-409: the Nexus Terminal for the GTCEu
     # Terminal quest are handed out on purpose before the player can make them.
     "gtceu:coke_block", "gtceu:prospector.lv", "gtceu:rubber_mallet", "gtceu:steel_crowbar", "gtceu:steel_file",

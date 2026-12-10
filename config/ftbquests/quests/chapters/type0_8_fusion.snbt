@@ -2170,7 +2170,7 @@
 					id: "5AFD519255496F7C"
 					item: {
 						Count: 1b
-						id: "trofers:medium_pillar"
+						id: "trofers:large_pillar"
 						tag: {BlockEntityTag:{Trophy:"typeomega:fusion"}}
 					}
 					type: "item"

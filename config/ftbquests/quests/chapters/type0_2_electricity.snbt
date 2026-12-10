@@ -2074,7 +2074,7 @@
 					id: "6A3BB4E47222ECE8"
 					item: {
 						Count: 1b
-						id: "trofers:small_plate"
+						id: "trofers:large_plate"
 						tag: {BlockEntityTag:{Trophy:"typeomega:electricity"}}
 					}
 					type: "item"

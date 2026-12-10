@@ -529,7 +529,7 @@ y = 27.0
 shape = "hexagon"
 size = 3.0
 task = [{ item = "typeomega:national_dispatch_center" }]
-reward = [{ item = "trofers:medium_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:power_grid\"}}" }]
+reward = [{ item = "trofers:large_plate", nbt = "{BlockEntityTag:{Trophy:\"typeomega:power_grid\"}}" }]
 text = """
 Finishes this chapter and opens 0.7 · Moon.
 

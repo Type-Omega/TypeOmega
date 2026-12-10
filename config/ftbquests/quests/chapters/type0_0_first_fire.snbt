@@ -1082,7 +1082,7 @@
 					id: "6EE39A12FBC63CD3"
 					item: {
 						Count: 1b
-						id: "trofers:small_plate"
+						id: "trofers:large_plate"
 						tag: {BlockEntityTag:{Trophy:"typeomega:first_fire"}}
 					}
 					type: "item"

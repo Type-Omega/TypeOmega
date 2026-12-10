@@ -69,7 +69,7 @@ LOCAL_BUILDS = {
         ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/craftingchain-0.3.0.jar")),
     # The org's planner (PlanOmega) and Better Quest Popup, shipped as release jars.
     "planomega": Path(os.environ.get(
-        "PLANOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-09-releases/planomega-0.1.4.jar")),
+        "PLANOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/planomega-0.1.5.jar")),
     "better_quest_popup": Path(os.environ.get(
         "BETTERQUESTPOPUP_JAR",
         ROOT.parent / "GTIA-arquivo/jar-backups/2026-11-30-releases/BetterQuestPopup-1.20.1-forge-1.1.0.jar")),

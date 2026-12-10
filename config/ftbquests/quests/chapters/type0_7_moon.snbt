@@ -1739,7 +1739,7 @@
 					id: "338AC79D728208EB"
 					item: {
 						Count: 1b
-						id: "trofers:medium_pillar"
+						id: "trofers:large_pillar"
 						tag: {BlockEntityTag:{Trophy:"typeomega:first_landing"}}
 					}
 					type: "item"

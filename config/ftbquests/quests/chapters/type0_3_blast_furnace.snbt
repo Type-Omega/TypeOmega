@@ -1438,7 +1438,7 @@
 					id: "1FCEA383F8F2289F"
 					item: {
 						Count: 1b
-						id: "trofers:medium_plate"
+						id: "trofers:large_plate"
 						tag: {BlockEntityTag:{Trophy:"typeomega:industrial_steel"}}
 					}
 					type: "item"

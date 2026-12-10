@@ -1257,7 +1257,7 @@ y = 27.0
 shape = "hexagon"
 size = 3.0
 task = [{ dimension = "ad_astra:mars" }]
-reward = [{ item = "trofers:medium_pillar", nbt = "{BlockEntityTag:{Trophy:\"typeomega:fusion\"}}" }]
+reward = [{ item = "trofers:large_pillar", nbt = "{BlockEntityTag:{Trophy:\"typeomega:fusion\"}}" }]
 text = """
 Needed for: Type I · Mars.
 """

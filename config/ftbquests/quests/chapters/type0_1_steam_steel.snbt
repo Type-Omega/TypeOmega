@@ -2090,7 +2090,7 @@
 					id: "6C93E2BFC9B14120"
 					item: {
 						Count: 1b
-						id: "trofers:small_plate"
+						id: "trofers:large_plate"
 						tag: {BlockEntityTag:{Trophy:"typeomega:steam_age"}}
 					}
 					type: "item"
