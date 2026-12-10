@@ -149,66 +149,6 @@ file = "config/extremesoundmuffler-client.toml"
 hash = "1b411abdba711cc22542812c34d840a686c8ff50eac65e3917c8e27934fbdfb3"
 
 [[files]]
-file = "config/fancymenu/assets/typeomega_background.gif"
-hash = "7325cb226f07b5d45a2d4dee83873c2b5da6deba5cc443874cdfe019499e0f1f"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_background.png"
-hash = "dfec9048c2f788991ff0c31070ee55786712797238d87d1dffa926ba24c0b27d"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_button_hover.png"
-hash = "0e15e0e3d6a85bc828a1738bf31541617b6d3d1ea67ffbea0ed65c7581a6b82a"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_button_normal.png"
-hash = "2d8c7b48427594fdabafa77b3b04d0ff8c9281bb5a8b9d5cfdfc7cef970f89bd"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_discord.png"
-hash = "8a8d09ec0841babf98c2a055ea9cbe67dc3cce9bc73a0d467a55f8d607b773c0"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_discord_hover.png"
-hash = "1616ea993d8e6c863e78297f7aad1e6b18d6997485b2e213f2d999d4aba3a9a3"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_emblem.png"
-hash = "7df934bd19f0f5155dff03dc3d82f61724d69b970010cf5a383ac57cb2baae20"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_icon_128.png"
-hash = "c95377abc8643bb9470b1b4a149ef0cee90ea37be05853e9bdd7a9dc5612e56a"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_icon_16.png"
-hash = "9fec6619263c20c86e52fec150e77bb9610ce4bf06b4c870703b4cfd04a0af0c"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_icon_32.png"
-hash = "be2be25ad70c8fb61e9b1f639396352670a649165ffea73f8c0a9fd9875c8e9b"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_icon_mac.png"
-hash = "c95377abc8643bb9470b1b4a149ef0cee90ea37be05853e9bdd7a9dc5612e56a"
-
-[[files]]
-file = "config/fancymenu/assets/typeomega_text_logo.png"
-hash = "47483d9e2f48c38c3ca4de1a631d3395f21b4b3142311cca0e4724415cff5ee2"
-
-[[files]]
-file = "config/fancymenu/customizablemenus.txt"
-hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
-
-[[files]]
-file = "config/fancymenu/customization/typeomega_title_screen.txt"
-hash = "b32c266f3f4455571cbaca69872ca61584e202d3c5fff7bb7deee056ff867071"
-
-[[files]]
-file = "config/fancymenu/options.txt"
-hash = "fe6227178f7bf5311bf47ad84db6baa0e1648407456c44a8737826501fbf182e"
-
-[[files]]
 file = "config/fast_recipe_search.toml"
 hash = "4273903f1262e5b4d2df62e9c915eabc7df93349e75c8b6b9978a746680670fc"
 
@@ -939,11 +879,6 @@ hash = "7911c5a503b4d03de16b3e2d48256a707d4fd3fb99dee8afdc59e9523e68b2ff"
 metafile = true
 
 [[files]]
-file = "mods/fancymenu.pw.toml"
-hash = "8b1d69dadbb3bf5f823d0102e8012ca649e12516d1d8aa5f9eec3a93929e3121"
-metafile = true
-
-[[files]]
 file = "mods/fastbench.pw.toml"
 hash = "3655e4a8b92731c58b3699e03333821790e2bcae50bce27d0724f8fc4f2cb519"
 metafile = true
@@ -1079,8 +1014,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.9.jar"
-hash = "7b39fcd7a8a7302fb0cd1953f56761609d7746171fab233217182f3cb69e0983"
+file = "mods/gtna-0.6.10.jar"
+hash = "ef8be5f0c457cbfbcc516baeb4faa929169ba79402a145a091283f214029028d"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1113,11 +1048,6 @@ hash = "cf44b30f0e6641d1254dd551791adc6e27cdcb01a388e06a6f5f8299fa1cbdb5"
 metafile = true
 
 [[files]]
-file = "mods/konkrete.pw.toml"
-hash = "4069aa1c96b0a4968c00b8b4d8e7dae0c250b50a17213d32b0e699c7543f2fe0"
-metafile = true
-
-[[files]]
 file = "mods/kotlinforforge.pw.toml"
 hash = "2c9d4b14a7cb0dd1dc4bfe4c9ea3b6c4f4cfcbe8ae3fb587a77438416727ada8"
 metafile = true
@@ -1140,11 +1070,6 @@ metafile = true
 [[files]]
 file = "mods/littletiles.pw.toml"
 hash = "c66129d5a0cdb5fb962aa6c0ce4d72ecab1bc212d03acfaf86c5dcf749cbace6"
-metafile = true
-
-[[files]]
-file = "mods/melody.pw.toml"
-hash = "bd52722f1417e24a4acee3bf4fc59c5bf074627f7aaaaf8fd33056c7ef170bc3"
 metafile = true
 
 [[files]]
@@ -1362,11 +1287,11 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "8e1cbe20c2320e11088dd3a4af1091363a8c6a5e391084f16b492fa22d5bea0d"
+hash = "bee560a4c9d7f5f5e4854619087c389b75b78c3e2fabba0640c19912c5eeb187"
 
 [[files]]
-file = "mods/typeomega-lib-0.9.11.jar"
-hash = "ecb4929242b5c28b06f1891c268027317eb449e6c857e76dddc2f1d5d4c4dc28"
+file = "mods/typeomega-lib-0.9.12.jar"
+hash = "42d4520fee85042224933e1d58dcab9c8a7ba2f790692b9481b80efe6b173688"
 
 [[files]]
 file = "mods/unilib.pw.toml"

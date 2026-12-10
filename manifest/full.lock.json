@@ -55,7 +55,6 @@
     "extremesoundmuffler",
     "fabricate",
     "factory_blocks",
-    "fancymenu",
     "fastbench",
     "fastfurnace",
     "fastleafdecay",
@@ -91,13 +90,11 @@
     "infiniverse",
     "jade",
     "jadeaddons",
-    "konkrete",
     "kotlinforforge",
     "krypton",
     "ldlib",
     "leanobject",
     "littletiles",
-    "melody",
     "meplacementtool",
     "merequester",
     "mobtimizations",
@@ -655,18 +652,6 @@
       ]
     },
     {
-      "mod_id": "fancymenu",
-      "filename": "fancymenu_forge_3.11.1_MC_1.20.1.jar",
-      "sha256": "4e1f0b6b3bbacdcd754327ea516223cdb715c426d349e7fc03b392cc2402652c",
-      "source": "curseforge",
-      "project_id": 367706,
-      "file_id": 10089125,
-      "requires": [
-        "konkrete",
-        "melody"
-      ]
-    },
-    {
       "mod_id": "fastbench",
       "filename": "FastWorkbench-1.20.1-8.0.4.jar",
       "sha256": "86d20c6879bf86ef76b3fd94998d3e5c3327acb5d5324b6eb0b5348354766620",
@@ -950,10 +935,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.9.jar",
-      "sha256": "7b39fcd7a8a7302fb0cd1953f56761609d7746171fab233217182f3cb69e0983",
+      "filename": "gtna-0.6.10.jar",
+      "sha256": "ef8be5f0c457cbfbcc516baeb4faa929169ba79402a145a091283f214029028d",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/gtna-0.6.9.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/gtna-0.6.10.jar",
       "requires": []
     },
     {
@@ -1013,15 +998,6 @@
       ]
     },
     {
-      "mod_id": "konkrete",
-      "filename": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-      "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
-      "source": "curseforge",
-      "project_id": 410295,
-      "file_id": 5028413,
-      "requires": []
-    },
-    {
       "mod_id": "kotlinforforge",
       "filename": "kotlinforforge-4.13.0-all.jar",
       "sha256": "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e",
@@ -1067,15 +1043,6 @@
       "requires": [
         "creativecore"
       ]
-    },
-    {
-      "mod_id": "melody",
-      "filename": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-      "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8",
-      "source": "curseforge",
-      "project_id": 938643,
-      "file_id": 5109692,
-      "requires": []
     },
     {
       "mod_id": "meplacementtool",
@@ -1491,17 +1458,17 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "8e1cbe20c2320e11088dd3a4af1091363a8c6a5e391084f16b492fa22d5bea0d",
+      "sha256": "bee560a4c9d7f5f5e4854619087c389b75b78c3e2fabba0640c19912c5eeb187",
       "source": "local-build",
       "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {
       "mod_id": "typeomegalib",
-      "filename": "typeomega-lib-0.9.11.jar",
-      "sha256": "ecb4929242b5c28b06f1891c268027317eb449e6c857e76dddc2f1d5d4c4dc28",
+      "filename": "typeomega-lib-0.9.12.jar",
+      "sha256": "42d4520fee85042224933e1d58dcab9c8a7ba2f790692b9481b80efe6b173688",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-09-releases/typeomega-lib-0.9.11.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-lib-0.9.12.jar",
       "requires": []
     },
     {
