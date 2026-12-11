@@ -1174,7 +1174,7 @@ reward = [{ item = "gtna:echoite_vajra" }, { item = "trofers:large_plate", nbt =
 text = """
 Finishes this chapter and opens 0.2 · Electricity.
 
-The Type Omega rewards the end of the Steam Age with a &dVajra&r.
+The Type Omega rewards the end of the Steam Age with an &dArc Lance&r.
 
 The &eLV Machine Hull&r. Steam had a good run. Electricity is waiting, and it does not accept coal.
 """

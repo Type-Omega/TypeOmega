@@ -1458,17 +1458,17 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "bee560a4c9d7f5f5e4854619087c389b75b78c3e2fabba0640c19912c5eeb187",
+      "sha256": "a7467190d19b217f82af63af108f650cff5e1ce18241d86db60ff8314c81c1d9",
       "source": "local-build",
       "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {
       "mod_id": "typeomegalib",
-      "filename": "typeomega-lib-0.9.12.jar",
-      "sha256": "42d4520fee85042224933e1d58dcab9c8a7ba2f790692b9481b80efe6b173688",
+      "filename": "typeomega-lib-0.9.13.jar",
+      "sha256": "88134f4d03a1869d8d90ae1fbf5e6d32be0658a8280ae6001104d6ae4e650084",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-lib-0.9.12.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-lib-0.9.13.jar",
       "requires": []
     },
     {
