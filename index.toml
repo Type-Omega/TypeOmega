@@ -258,7 +258,7 @@ hash = "541c42c693994f75133a4c6a1e954772a7acb4bae8153bccb733d2fc2d075cd4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_7_moon.snbt"
-hash = "8846a3aaf2b6447655bae0f51dbceda094cda80d416664fc1860cf569de7252e"
+hash = "3d4b5257365142d62165cda91685f82333202a45c019c949ba513a5184cb69e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_8_fusion.snbt"
@@ -1287,7 +1287,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "25599fd2e2bd13d1024d20121f0ab7cda9b296bdec6ce4b27de576d126e1d498"
+hash = "3976f383b8614f1cd2c31b3e3958b6e51d146180eec1d7bc65cdb7d5efd4bcb9"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.13.jar"

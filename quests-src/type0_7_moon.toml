@@ -398,6 +398,7 @@ x = 1.5
 y = 6.5
 shape = "circle"
 size = 1.25
+hide_lines = true
 task = [{ fluid = "gtceu:dimethylhydrazine", amount = 1000 }]
 text = """
 React &eMonochloramine&r with &eDimethylamine&r for &eUDMH&r.
@@ -789,7 +790,7 @@ role = "side"
 deps = ["ilmenita", "magnesio"]
 subtitle = "Bridge"
 icon = "gtceu:titanium_ingot"
-x = 3.75
+x = 4.0
 y = 19.0
 shape = "octagon"
 size = 1.0
