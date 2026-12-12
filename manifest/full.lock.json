@@ -1465,10 +1465,10 @@
     },
     {
       "mod_id": "typeomegalib",
-      "filename": "typeomega-lib-0.9.13.jar",
-      "sha256": "88134f4d03a1869d8d90ae1fbf5e6d32be0658a8280ae6001104d6ae4e650084",
+      "filename": "typeomega-lib-0.9.14.jar",
+      "sha256": "5a4192bd327f1edb0be9a6ecec7bf22ee866b5e2794e39662e8fb080bd19ca92",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-lib-0.9.13.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-12-d542/typeomega-lib-0.9.14.jar",
       "requires": []
     },
     {

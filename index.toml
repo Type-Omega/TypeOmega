@@ -222,7 +222,7 @@ hash = "2e3abea0e963982f72073d34bb57f2aaedff0ec07b396bb43317dd6abd57d6b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/multiblocks.snbt"
-hash = "8454e7060aaae53315a264c8ffd5060bcc09a3b5bcf8e205c9a566e061e73727"
+hash = "1e9cd3c314fb470fe79c8fca26c4fcaeaaedcafcbe38532ff6c6cc480617c8ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/periodic.snbt"
@@ -426,15 +426,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "24fc2064ef2d4a6fae8987e449c7b41057aa02680809a0b0677d844857a37956"
+hash = "abd2f7ce0c00a5ab1b8c0abe232b2b6d130f6fdf38d7c4bed238869518214899"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "7616dcccb30834285fa4107dabc7e47f952ac0f36b8a13dd5cc1d2741a457525"
+hash = "b1ad1615ab95cd64eca155cd7cca292ceee5f201203c4b7165d9395a8bb89eca"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "cb60f597112d3fe3d5740c6fdfbed18afe51f0d896a194134fc921f51c56308b"
+hash = "ed82a33a94fb49fc5cfdfe0f4e1fa324b9197828ce260f7b64b4a38a917f28ac"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -1290,8 +1290,8 @@ file = "mods/typeomega-0.1.0.jar"
 hash = "6add7532c79aecec57b33ef0e49eeada4457c50739c1a39227b1889bdb90c841"
 
 [[files]]
-file = "mods/typeomega-lib-0.9.13.jar"
-hash = "88134f4d03a1869d8d90ae1fbf5e6d32be0658a8280ae6001104d6ae4e650084"
+file = "mods/typeomega-lib-0.9.14.jar"
+hash = "5a4192bd327f1edb0be9a6ecec7bf22ee866b5e2794e39662e8fb080bd19ca92"
 
 [[files]]
 file = "mods/unilib.pw.toml"
