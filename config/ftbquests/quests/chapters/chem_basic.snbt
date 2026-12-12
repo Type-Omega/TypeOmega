@@ -202,6 +202,7 @@
 		{
 			dependencies: [
 				"3131C3B52DB0C53F"
+				"09F174EFD13D02AF"
 			]
 			description: [
 				"{typeomega.quest.3F5E4537793646EA.desc.0}"
