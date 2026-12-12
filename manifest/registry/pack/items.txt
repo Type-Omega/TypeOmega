@@ -16900,6 +16900,8 @@ typeomega:lv_fluid_hull
 typeomega:lv_mechanical_hull
 typeomega:lv_precision_hull
 typeomega:lv_thermal_hull
+typeomega:mars_probe
+typeomega:mars_survey_data
 typeomega:matrioshka_brain
 typeomega:me_interface_ii
 typeomega:me_interface_iii

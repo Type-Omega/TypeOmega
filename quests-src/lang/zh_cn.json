@@ -4641,5 +4641,12 @@
  "The industrial route, in the same EBF at &e120 EU/t&r: &e2 Alumina&r + &e1 Carbon Anode&r + a little &eCryolite&r give &e4 Aluminium Ingots&r in 30 s, against 1 ingot in 75 s from crude aluminium.": "工业路线，同一台 EBF、&e120 EU/t&r：&e2 份氧化铝&r + &e1 个碳阳极&r + 少量&e冰晶石&r在 30 秒内产出 &e4 个铝锭&r，而粗铝路线 75 秒才出 1 个。",
  "Two Energy Hatches of one tier let a multiblock run recipes of the tier above: 2 LV hatches -> &e120 EU/t&r recipes. Amperage adds up, voltage does not.": "同一电压等级的两个能源仓能让多方块运行高一级的配方：2 个 LV 仓 -> &e120 EU/t&r 配方。电流相加，电压不变。",
  "Two LV Electric Motors": "两个 LV 电动机",
- "Two LV Energy Hatches": "两个 LV 能源仓"
+ "Two LV Energy Hatches": "两个 LV 能源仓",
+ "&6Input:&r 1 &eMars Probe&r and &e1,000 mB of Zip-D Rocket Fuel&r.": "&6输入：&r1 个&e火星探测器&r和 &e1,000 mB Zip-D 火箭燃料&r。",
+ "&6Input:&r Data Orb, EV Sensor, EV Emitter, 8 NOR Memory Chips, 4 Titanium Plates and an EV Battery.": "&6输入：&r数据球、EV 传感器、EV 发射器、8 个 NOR 存储芯片、4 块钛板和 1 块 EV 电池。",
+ "&6Machine:&r &6Cosmodrome&r linked to a Rocket Assembler, &e480 EU/t&r, 60 s.": "&6机器：&r与火箭组装机连接的&6航天发射中心&r，&e480 EU/t&r，60 秒。",
+ "&6Machine:&r Assembler inside the &6Cleanroom&r, &e480 EU/t&r, 30 s.": "&6机器：&r&6超净间&r内的组装机，&e480 EU/t&r，30 秒。",
+ "&6Output:&r 1 &eMars Probe&r.": "&6输出：&r1 个&e火星探测器&r。",
+ "&6Output:&r 1 &eMars Survey Data&r. A Data Stick copies it for the rest of the team.": "&6输出：&r1 份&e火星勘测数据&r。用闪存可为队友复制。",
+ "&6Prove it:&r finish one D-T cycle with the Dynamo Hatches in place. The Tokamak marks your team and the quest completes for every member, even one who logs in later.": "&6证明：&r在装好动力仓的情况下完成一个 D-T 周期。托卡马克会标记你的队伍，所有成员都会完成此任务，之后登录的成员也一样。"
 }

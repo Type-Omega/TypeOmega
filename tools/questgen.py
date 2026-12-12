@@ -340,6 +340,14 @@ class Book:
                     out.append({"id": tid, "type": "item", "item": task["fluid"] + "_bucket",
                                 "count": long(max(1, task.get("amount", 1000) // 1000)),
                                 "consume_items": snbt.boolean(False), "match_nbt": snbt.boolean(False)})
+                elif "advancement" in task:
+                    # EN: A core advancement as proof (D-541: the first D-T ignition is granted by the Tokamak).
+                    # PT: Um avanço do core como prova (D-541: a primeira ignição D-T é dada pelo Tokamak).
+                    # ZH: 以核心模组的进度作为证明（D-541：首次 D-T 点火由托卡马克授予）。
+                    entry = {"advancement": task["advancement"], "criterion": "", "id": tid, "type": "advancement"}
+                    if task.get("icon"):
+                        entry["icon"] = task["icon"]
+                    out.append(entry)
                 elif "observe" in task:
                     entry = {"icon": task.get("icon", task["observe"]), "id": tid, "observe_type": Raw("0"),
                              "timer": long(task.get("timer", 0)), "to_observe": task["observe"], "type": "observation"}

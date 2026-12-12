@@ -1110,12 +1110,11 @@
 			subtitle: "{typeomega.quest.351D0FD4BB6F02BB.subtitle}"
 			tasks: [
 				{
+					advancement: "typeomega:type_zero/dt_ignition"
+					criterion: ""
 					id: "688D54034E90931D"
-					type: "item"
-					item: "gtceu:tritium_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
+					type: "advancement"
+					icon: "gtceu:tritium_bucket"
 				}
 			]
 			title: "{typeomega.quest.351D0FD4BB6F02BB.title}"
@@ -1617,8 +1616,10 @@
 				"{typeomega.quest.748E4245D9CE7095.desc.0}"
 				""
 				"{typeomega.quest.748E4245D9CE7095.desc.2}"
+				""
+				"{typeomega.quest.748E4245D9CE7095.desc.4}"
 			]
-			icon: "typeomega:lunar_probe"
+			icon: "typeomega:mars_probe"
 			id: "748E4245D9CE7095"
 			hide_dependency_lines: true
 			rewards: [ ]
@@ -1628,8 +1629,11 @@
 			tasks: [
 				{
 					id: "0ABD5F1F36EAC327"
-					type: "checkmark"
-					title: "{typeomega.quest.748E4245D9CE7095.task.0ABD5F1F36EAC327}"
+					type: "item"
+					item: "typeomega:mars_probe"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.748E4245D9CE7095.title}"
@@ -1644,8 +1648,10 @@
 				"{typeomega.quest.58E0290D491D328D.desc.0}"
 				""
 				"{typeomega.quest.58E0290D491D328D.desc.2}"
+				""
+				"{typeomega.quest.58E0290D491D328D.desc.4}"
 			]
-			icon: "typeomega:lunar_survey_data"
+			icon: "typeomega:mars_survey_data"
 			id: "58E0290D491D328D"
 			rewards: [ ]
 			shape: "circle"
@@ -1654,8 +1660,11 @@
 			tasks: [
 				{
 					id: "303136FED9E441A9"
-					type: "checkmark"
-					title: "{typeomega.quest.58E0290D491D328D.task.303136FED9E441A9}"
+					type: "item"
+					item: "typeomega:mars_survey_data"
+					count: 1L
+					consume_items: false
+					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.58E0290D491D328D.title}"

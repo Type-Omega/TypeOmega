@@ -673,11 +673,11 @@ x = -3.0
 y = 22.0
 shape = "pentagon"
 size = 1.75
-task = [{ fluid = "gtceu:tritium", amount = 1000 }]
+task = [{ advancement = "typeomega:type_zero/dt_ignition", icon = "gtceu:tritium_bucket" }]
 text = """
 Ignite &eD–T Fusion&r (150M K) in the &6HV Tokamak&r: feeds &e100 mB Deuterium + 100 mB Tritium + 1x Lithium Dust + 50 mB Liquid Helium&r per 200-tick cycle, generating &e2 A HV (960 EU/t)&r continuously and breeding &e90 mB Tritium&r back.
 
-&7Note:&r Currently detects Tritium; verify live EU output on your HV Dynamo / Wireless Dynamo!
+&6Prove it:&r finish one D-T cycle with the Dynamo Hatches in place. The Tokamak marks your team and the quest completes for every member, even one who logs in later.
 
 Needed for: Output in EU, Lithium Breeding Blanket, Deuterium–Helium-3, and On to Mars.
 """
@@ -973,17 +973,19 @@ title = "Mars Probe"
 role = "spine"
 deps = ["foguete_t2", "data_orb"]
 subtitle = "Material"
-icon = "typeomega:lunar_probe"
+icon = "typeomega:mars_probe"
 x = 2.0
 y = 22.5
 shape = "circle"
 size = 1.25
 hide_lines = true
-task = [{ checkmark = "Read and continue" }]
+task = [{ item = "typeomega:mars_probe" }]
 text = """
-Prepare your Mars orbital telemetry using &eData Orbs&r and &eEV electronics&r.
+&6Input:&r Data Orb, EV Sensor, EV Emitter, 8 NOR Memory Chips, 4 Titanium Plates and an EV Battery.
 
-&7Beta note:&r Dedicated Mars Probe item/recipe is pending; confirm here once your T2 Rocket and Data Orb are ready.
+&6Machine:&r Assembler inside the &6Cleanroom&r, &e480 EU/t&r, 30 s.
+
+&6Output:&r 1 &eMars Probe&r.
 """
 
 [[quest]]
@@ -992,16 +994,18 @@ title = "Mars Map"
 role = "spine"
 deps = ["sonda_marte"]
 subtitle = "Milestone"
-icon = "typeomega:lunar_survey_data"
+icon = "typeomega:mars_survey_data"
 x = 2.0
 y = 24.5
 shape = "circle"
 size = 1.5
-task = [{ checkmark = "Read and continue" }]
+task = [{ item = "typeomega:mars_survey_data" }]
 text = """
-Lock in Mars coordinates on your Cosmodrome / Planet Screen before launching.
+&6Input:&r 1 &eMars Probe&r and &e1,000 mB of Zip-D Rocket Fuel&r.
 
-&7Beta note:&r Mars Survey Data item is pending; confirm here to proceed to Mars landing.
+&6Machine:&r &6Cosmodrome&r linked to a Rocket Assembler, &e480 EU/t&r, 60 s.
+
+&6Output:&r 1 &eMars Survey Data&r. A Data Stick copies it for the rest of the team.
 """
 
 # --- Outer Left Wing: Tungsten (APT, D-520) ---

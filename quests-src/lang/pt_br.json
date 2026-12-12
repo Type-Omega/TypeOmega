@@ -4642,5 +4642,12 @@
  "The industrial route, in the same EBF at &e120 EU/t&r: &e2 Alumina&r + &e1 Carbon Anode&r + a little &eCryolite&r give &e4 Aluminium Ingots&r in 30 s, against 1 ingot in 75 s from crude aluminium.": "A rota industrial, no mesmo EBF a &e120 EU/t&r: &e2 Alumina&r + &e1 Ânodo de Carbono&r + um pouco de &eCriolita&r dão &e4 Lingotes de Alumínio&r em 30 s, contra 1 lingote em 75 s pelo alumínio bruto.",
  "Two Energy Hatches of one tier let a multiblock run recipes of the tier above: 2 LV hatches -> &e120 EU/t&r recipes. Amperage adds up, voltage does not.": "Duas Escotilhas de Energia de um tier deixam um multibloco rodar receitas do tier acima: 2 escotilhas LV -> receitas de &e120 EU/t&r. A amperagem soma, a tensão não.",
  "Two LV Electric Motors": "Dois Motores Elétricos LV",
- "Two LV Energy Hatches": "Duas Escotilhas de Energia LV"
+ "Two LV Energy Hatches": "Duas Escotilhas de Energia LV",
+ "&6Input:&r 1 &eMars Probe&r and &e1,000 mB of Zip-D Rocket Fuel&r.": "&6Entrada:&r 1 &eSonda de Marte&r e &e1.000 mB de Combustível de Foguete Zip-D&r.",
+ "&6Input:&r Data Orb, EV Sensor, EV Emitter, 8 NOR Memory Chips, 4 Titanium Plates and an EV Battery.": "&6Entrada:&r Orbe de Dados, Sensor EV, Emissor EV, 8 Chips de Memória NOR, 4 Placas de Titânio e uma Bateria EV.",
+ "&6Machine:&r &6Cosmodrome&r linked to a Rocket Assembler, &e480 EU/t&r, 60 s.": "&6Máquina:&r &6Cosmódromo&r ligado a uma Montadora de Foguetes, &e480 EU/t&r, 60 s.",
+ "&6Machine:&r Assembler inside the &6Cleanroom&r, &e480 EU/t&r, 30 s.": "&6Máquina:&r Montadora dentro da &6Sala Limpa&r, &e480 EU/t&r, 30 s.",
+ "&6Output:&r 1 &eMars Probe&r.": "&6Saída:&r 1 &eSonda de Marte&r.",
+ "&6Output:&r 1 &eMars Survey Data&r. A Data Stick copies it for the rest of the team.": "&6Saída:&r 1 &eMapa de Marte&r. Um Data Stick faz cópias para o resto do time.",
+ "&6Prove it:&r finish one D-T cycle with the Dynamo Hatches in place. The Tokamak marks your team and the quest completes for every member, even one who logs in later.": "&6Prove:&r complete um ciclo D-T com os Dynamo Hatches no lugar. O Tokamak marca seu time e a quest conclui para todos os membros, mesmo quem entrar depois."
 }
