@@ -263,6 +263,7 @@ x = 6.0
 y = -10.0
 shape = "octagon"
 size = 1.0
+optional = true
 text = """
 Chemistry bridge: scale your &eAlumina&r production at 120 EU/t; the full line is in the Chemistry chapters.
 """
@@ -351,6 +352,7 @@ x = 4.0
 y = -13.5
 shape = "hexagon"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:mv_gas_turbine" }]
 text = """
 Optional &e120 EU/t&r generator burning Benzene, Light Fuel, or Ethylene.
@@ -388,6 +390,7 @@ x = 12.0
 y = -12.0
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "ae2:interface" }, { item = "ae2:import_bus" }, { item = "ae2:export_bus" }]
 text = """
 Connect GregTech machines and buses directly to your ME network for automated item and fluid logistics.
@@ -475,6 +478,7 @@ x = 10.0
 y = -7.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "ae2:item_storage_cell_4k" }]
 text = """
 Store thousands of dusts and ingots digitally in your ME Drive.
@@ -561,6 +565,7 @@ x = -8.0
 y = -3.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "typeomega:anode_slime_dust" }]
 text = """
 Centrifuge &eAnode Slime Dust&r from copper electrorefining to recover Silver, Gold, and trace Platinum.
@@ -984,6 +989,7 @@ x = 10.0
 y = -2.0
 shape = "hexagon"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:mv_transformer_1a" }]
 text = """
 Steps LV <-> MV power cleanly across your base grid.

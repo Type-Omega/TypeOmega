@@ -253,6 +253,7 @@
 			]
 			icon: "gtceu:auto_maintenance_hatch"
 			id: "1284D83DEFD434D9"
+			optional: true
 			rewards: [ ]
 			shape: "hexagon"
 			size: 1.0d
@@ -343,6 +344,7 @@
 			icon: "gtceu:steam_large_turbine"
 			id: "556C06C87CBBA4CC"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.5d
@@ -933,6 +935,7 @@
 			icon: "typeomega:mixing_plus"
 			id: "402519C2C61633D7"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.25d
@@ -1420,6 +1423,7 @@
 			]
 			icon: "gtceu:micro_processor_mainframe"
 			id: "24520172BED37E87"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1565,6 +1569,7 @@
 			]
 			icon: "gtceu:lubricant_bucket"
 			id: "23AA613AD2715F79"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1789,6 +1794,7 @@
 			icon: "gtceu:stainless_steel_ingot"
 			id: "5B582B88D88346A5"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1928,6 +1934,7 @@
 			icon: "gtceu:borosilicate_glass_dust"
 			id: "1B5EE4B6946333F2"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d

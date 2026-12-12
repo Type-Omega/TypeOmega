@@ -157,6 +157,7 @@ x = -2.0
 y = 8.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:hv_titanium_drill" }, { item = "gtceu:titanium_pickaxe" }, { item = "gtceu:hv_titanium_wrench" }]
 text = """
 High-durability Titanium tools and HV mining drill for lunar and Mars excavation.
@@ -173,6 +174,7 @@ x = 2.0
 y = 8.5
 shape = "circle"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "gtceu:titanium_rotor" }]
 text = """
@@ -693,6 +695,7 @@ x = -6.0
 y = 22.0
 shape = "circle"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "typeomega:lithium_breeding_blanket" }]
 text = """
@@ -726,6 +729,7 @@ x = -3.0
 y = 24.0
 shape = "circle"
 size = 1.25
+optional = true
 hide_lines = true
 task = [{ fluid = "gtceu:helium_3", amount = 1000 }]
 text = """
@@ -1070,6 +1074,7 @@ x = -8.5
 y = 8.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:tungsten_dust" }]
 text = """
 Reduce &eTungsten Trioxide&r with &eHydrogen&r into pure &eTungsten Dust&r.
@@ -1259,6 +1264,7 @@ x = 8.0
 y = 12.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:nano_processor_mainframe" }]
 text = """
 Your first &eLuV Circuit&r, opening the door to Type I megastructures.

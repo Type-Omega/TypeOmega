@@ -156,6 +156,7 @@ x = 0.0
 y = 6.5
 shape = "hexagon"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:auto_maintenance_hatch" }]
 text = """
 Eliminates manual wrench/screwdriver maintenance checks on your multiblocks.
@@ -210,6 +211,7 @@ x = 0.0
 y = 14.0
 shape = "gear"
 size = 1.5
+optional = true
 hide_lines = true
 task = [{ item = "gtceu:steam_large_turbine" }]
 text = """
@@ -554,6 +556,7 @@ x = 8.0
 y = 12.5
 shape = "gear"
 size = 1.25
+optional = true
 hide_lines = true
 task = [{ item = "typeomega:mixing_plus" }]
 text = """
@@ -824,6 +827,7 @@ x = -8.0
 y = 8.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:micro_processor_mainframe" }]
 text = """
 Your first &eIV Circuit&r, assembled from &eWorkstations (EV)&r in the &6HV Circuit Assembler&r.
@@ -911,6 +915,7 @@ x = -6.5
 y = 10.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ fluid = "gtceu:lubricant", amount = 1000 }]
 text = """
 Distill heavy oil fractions or mix Creosote/Seed Oil with Talc/Redstone for &eLubricant&r.
@@ -1048,6 +1053,7 @@ x = -8.5
 y = 10.5
 shape = "circle"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "gtceu:stainless_steel_ingot" }]
 text = """
@@ -1132,6 +1138,7 @@ x = -10.5
 y = 4.5
 shape = "circle"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "gtceu:borosilicate_glass_dust" }]
 text = """

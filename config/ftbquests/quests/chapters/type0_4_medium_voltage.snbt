@@ -449,6 +449,7 @@
 			]
 			icon: "typeomega:alumina_dust"
 			id: "30098E649D399ED8"
+			optional: true
 			rewards: [ ]
 			shape: "octagon"
 			size: 1.0d
@@ -591,6 +592,7 @@
 			]
 			icon: "gtceu:mv_gas_turbine"
 			id: "47117E6DD52EBE9B"
+			optional: true
 			rewards: [ ]
 			shape: "hexagon"
 			size: 1.0d
@@ -658,6 +660,7 @@
 			]
 			icon: "ae2:interface"
 			id: "4CBE6DED66412220"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -839,6 +842,7 @@
 			]
 			icon: "ae2:item_storage_cell_4k"
 			id: "1D2C9335115ACD99"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -982,6 +986,7 @@
 			]
 			icon: "typeomega:anode_slime_dust"
 			id: "036E977788EF690D"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1693,6 +1698,7 @@
 			]
 			icon: "gtceu:mv_transformer_1a"
 			id: "4607640F82F07C94"
+			optional: true
 			rewards: [ ]
 			shape: "hexagon"
 			size: 1.0d

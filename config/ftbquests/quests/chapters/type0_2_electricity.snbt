@@ -632,6 +632,7 @@
 			]
 			icon: "gtceu:lv_battery_buffer_4x"
 			id: "4514A79F58C6115F"
+			optional: true
 			rewards: [ ]
 			shape: "hexagon"
 			size: 1.0d
@@ -771,6 +772,7 @@
 			]
 			icon: "gtceu:lv_chemical_reactor"
 			id: "7BA1B5F4C276C340"
+			optional: true
 			rewards: [ ]
 			shape: "octagon"
 			size: 1.0d
@@ -879,6 +881,7 @@
 			icon: "gtceu:lv_combustion"
 			id: "44339478B86644AF"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "hexagon"
 			size: 1.0d
@@ -960,6 +963,7 @@
 			]
 			icon: "gtceu:lv_pump"
 			id: "342E5EB42FF8B4CC"
+			optional: true
 			rewards: [ ]
 			shape: "hexagon"
 			size: 1.0d
@@ -988,6 +992,7 @@
 			]
 			icon: "gtceu:liquid_fuel_jetpack"
 			id: "046216CC4C8562C1"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1046,6 +1051,7 @@
 			]
 			icon: "gtceu:lv_steel_drill"
 			id: "0C2F4E6CD2A22E76"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1411,6 +1417,7 @@
 			icon: "gtceu:lv_sensor"
 			id: "2C68292446A12B9C"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1830,6 +1837,7 @@
 			]
 			icon: "gtna:large_steam_circuit_assembler"
 			id: "1E9423D0E1B81D95"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -1857,6 +1865,7 @@
 			]
 			icon: "gtna:large_steam_cutting"
 			id: "7F2B2A04DE406042"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -1885,6 +1894,7 @@
 			]
 			icon: "gtna:large_steam_centrifuge"
 			id: "170FEB5262739F9B"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -1914,6 +1924,7 @@
 			icon: "gtna:large_steam_mixer"
 			id: "300B0F0B24E908FD"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -1943,6 +1954,7 @@
 			icon: "gtna:large_steam_ore_washer"
 			id: "53C6BE0D4A181A97"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -1970,6 +1982,7 @@
 			]
 			icon: "gtna:large_steam_thermal_centrifuge"
 			id: "1CC763CDE1F4F52C"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -1997,6 +2010,7 @@
 			]
 			icon: "gtna:large_steam_sifter"
 			id: "7B910B6C3A138730"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -2024,6 +2038,7 @@
 			]
 			icon: "gtna:large_steam_lathe"
 			id: "3EB4314C353387CB"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d
@@ -2051,6 +2066,7 @@
 			]
 			icon: "gtna:large_steam_bending"
 			id: "48F11E6251BA82BA"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.0d

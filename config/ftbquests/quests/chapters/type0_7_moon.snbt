@@ -1230,6 +1230,7 @@
 			]
 			icon: "gtceu:helium_3_bucket"
 			id: "65DD81A17537A81B"
+			optional: true
 			rewards: [ ]
 			shape: "octagon"
 			size: 1.0d
@@ -1333,6 +1334,7 @@
 			]
 			icon: "gtceu:titanium_ingot"
 			id: "3F0CB19689D55D7C"
+			optional: true
 			rewards: [ ]
 			shape: "octagon"
 			size: 1.0d
@@ -1533,6 +1535,7 @@
 			icon: "gtceu:ev_electric_motor"
 			id: "664C06B0C3936938"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "octagon"
 			size: 1.0d
@@ -1665,6 +1668,7 @@
 			]
 			icon: "gtceu:neodymium_dust"
 			id: "3E6BB08B49416A0B"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d

@@ -949,6 +949,7 @@
 			icon: "gtceu:mv_super_tank"
 			id: "5EB7B36448CC56AC"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1312,6 +1313,7 @@
 			]
 			icon: "gtna:component_assembler"
 			id: "72830C4CD02D8FB9"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.5d

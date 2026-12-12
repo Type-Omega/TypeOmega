@@ -575,7 +575,7 @@
  "typeomega.quest.6B7A606485F61F30.desc.2": "Needed for: LV Sensor, LV Emitter and Certus Quartz.",
  "typeomega.quest.6826338CB30B8FC8.title": "Pulsating Alloy",
  "typeomega.quest.6826338CB30B8FC8.subtitle": "Material",
- "typeomega.quest.6826338CB30B8FC8.desc.0": "Pulsating Alloy feeds LV and MV sensors and emitters. Smelt iron with an ender pearl in the LV Alloy Smelter (from Electric Versions), or use redstone for a slower mob-free route.",
+ "typeomega.quest.6826338CB30B8FC8.desc.0": "Pulsating Alloy rods replace the brass and electrum rods of the LV and MV &eEmitters&r and &eSensors&r (D-537): no emitter, no Laser Engraver. Smelt iron with an ender pearl in the LV Alloy Smelter (from Electric Versions), or use redstone for a slower mob-free route.",
  "typeomega.quest.2C68292446A12B9C.title": "LV Sensor",
  "typeomega.quest.2C68292446A12B9C.subtitle": "Material",
  "typeomega.quest.2C68292446A12B9C.desc.0": "Detect entities and drive machines like the Polarizer and Thermal Centrifuge. Craft the LV Sensor from Pulsating Alloy, brass, and a circuit.",

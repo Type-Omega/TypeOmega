@@ -354,6 +354,7 @@ x = 1.5
 y = 10.5
 shape = "hexagon"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:lv_battery_buffer_4x" }]
 text = """
 Optional: holds turbine power, so machines keep running while the boilers catch up.
@@ -439,6 +440,7 @@ x = 9.0
 y = 9.0
 shape = "octagon"
 size = 1.0
+optional = true
 text = """
 Chemistry bridge: make the product now; its full line gets a chapter of its own later.
 """
@@ -505,6 +507,7 @@ x = 3.0
 y = 13.5
 shape = "hexagon"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "gtceu:lv_combustion" }]
 text = """
@@ -554,6 +557,7 @@ x = 6.0
 y = 10.5
 shape = "hexagon"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:lv_pump" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -570,6 +574,7 @@ x = 1.5
 y = 13.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:liquid_fuel_jetpack" }]
 text = """
 Fly over craters and tall multiblocks while building your LV base. Craft the Liquid Fuel Jetpack and fuel it with light fuel or diesel.
@@ -604,6 +609,7 @@ x = 7.5
 y = 4.5
 shape = "circle"
 size = 1.0
+optional = true
 task = [{ item = "gtceu:lv_steel_drill" }]
 text = """
 Mine entire veins fast without burning through hand picks. Assemble the LV Drill from a drill head, battery, and LV motor.
@@ -793,7 +799,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "typeomega:pulsating_alloy_ingot" }]
 text = """
-Pulsating Alloy feeds LV and MV sensors and emitters. Smelt iron with an ender pearl in the LV Alloy Smelter (from Electric Versions), or use redstone for a slower mob-free route.
+Pulsating Alloy rods replace the brass and electrum rods of the LV and MV &eEmitters&r and &eSensors&r (D-537): no emitter, no Laser Engraver. Smelt iron with an ender pearl in the LV Alloy Smelter (from Electric Versions), or use redstone for a slower mob-free route.
 """
 
 [[quest]]
@@ -807,6 +813,7 @@ x = -6.0
 y = 13.5
 shape = "circle"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "gtceu:lv_sensor" }]
 text = """
@@ -1050,6 +1057,7 @@ x = -3.0
 y = 3.0
 shape = "gear"
 size = 1.0
+optional = true
 task = [{ item = "gtna:large_steam_circuit_assembler" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -1066,6 +1074,7 @@ x = -3.0
 y = -1.5
 shape = "gear"
 size = 1.0
+optional = true
 task = [{ item = "gtna:large_steam_cutting" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -1082,6 +1091,7 @@ x = -4.5
 y = 3.0
 shape = "gear"
 size = 1.0
+optional = true
 task = [{ item = "gtna:large_steam_centrifuge" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -1098,6 +1108,7 @@ x = 3.0
 y = 6.0
 shape = "gear"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "gtna:large_steam_mixer" }]
 text = """
@@ -1115,6 +1126,7 @@ x = -1.5
 y = 4.5
 shape = "gear"
 size = 1.0
+optional = true
 hide_lines = true
 task = [{ item = "gtna:large_steam_ore_washer" }]
 text = """
@@ -1132,6 +1144,7 @@ x = -3.0
 y = 13.5
 shape = "gear"
 size = 1.0
+optional = true
 task = [{ item = "gtna:large_steam_thermal_centrifuge" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -1148,6 +1161,7 @@ x = -7.5
 y = 10.5
 shape = "gear"
 size = 1.0
+optional = true
 task = [{ item = "gtna:large_steam_sifter" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -1164,6 +1178,7 @@ x = -6.0
 y = 4.5
 shape = "gear"
 size = 1.0
+optional = true
 task = [{ item = "gtna:large_steam_lathe" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -1180,6 +1195,7 @@ x = -7.5
 y = 6.0
 shape = "gear"
 size = 1.0
+optional = true
 task = [{ item = "gtna:large_steam_bending" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.

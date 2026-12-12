@@ -4648,5 +4648,6 @@
  "&6Machine:&r Assembler inside the &6Cleanroom&r, &e480 EU/t&r, 30 s.": "&6机器：&r&6超净间&r内的组装机，&e480 EU/t&r，30 秒。",
  "&6Output:&r 1 &eMars Probe&r.": "&6输出：&r1 个&e火星探测器&r。",
  "&6Output:&r 1 &eMars Survey Data&r. A Data Stick copies it for the rest of the team.": "&6输出：&r1 份&e火星勘测数据&r。用闪存可为队友复制。",
- "&6Prove it:&r finish one D-T cycle with the Dynamo Hatches in place. The Tokamak marks your team and the quest completes for every member, even one who logs in later.": "&6证明：&r在装好动力仓的情况下完成一个 D-T 周期。托卡马克会标记你的队伍，所有成员都会完成此任务，之后登录的成员也一样。"
+ "&6Prove it:&r finish one D-T cycle with the Dynamo Hatches in place. The Tokamak marks your team and the quest completes for every member, even one who logs in later.": "&6证明：&r在装好动力仓的情况下完成一个 D-T 周期。托卡马克会标记你的队伍，所有成员都会完成此任务，之后登录的成员也一样。",
+ "Pulsating Alloy rods replace the brass and electrum rods of the LV and MV &eEmitters&r and &eSensors&r (D-537): no emitter, no Laser Engraver. Smelt iron with an ender pearl in the LV Alloy Smelter (from Electric Versions), or use redstone for a slower mob-free route.": "脉冲合金杆取代 LV 与 MV &e发射器&r和&e传感器&r中的黄铜杆与琥珀金杆（D-537）：没有发射器就没有激光蚀刻机。在 LV 合金炉（来自电力版本）中用铁和末影珍珠熔炼，或用红石走较慢但无需刷怪的路线。"
 }

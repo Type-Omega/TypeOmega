@@ -312,6 +312,7 @@ x = 2.0
 y = 4.5
 shape = "gear"
 size = 1.25
+optional = true
 task = [{ item = "typeomega:large_furnace" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.
@@ -431,6 +432,7 @@ x = -12.0
 y = 9.0
 shape = "gear"
 size = 1.25
+optional = true
 task = [{ item = "gtna:large_steam_bath" }]
 text = """
 An optional machine of this stage: nothing in the book waits for it.

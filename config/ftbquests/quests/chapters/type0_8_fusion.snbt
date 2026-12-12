@@ -246,6 +246,7 @@
 			]
 			icon: "gtceu:hv_titanium_drill"
 			id: "0B0F6A2D4C76085C"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -291,6 +292,7 @@
 			icon: "gtceu:titanium_rotor"
 			id: "6F457AAD21C5B204"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1132,6 +1134,7 @@
 			icon: "typeomega:lithium_breeding_blanket"
 			id: "2010253D2E214AC5"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -1188,6 +1191,7 @@
 			icon: "gtceu:helium_3_bucket"
 			id: "278F5E0DDE1C2535"
 			hide_dependency_lines: true
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.25d
@@ -1762,6 +1766,7 @@
 			]
 			icon: "gtceu:tungsten_dust"
 			id: "500D2ECF46301C8B"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d
@@ -2072,6 +2077,7 @@
 			]
 			icon: "gtceu:nano_processor_mainframe"
 			id: "54614A45FEF9C2F1"
+			optional: true
 			rewards: [ ]
 			shape: "circle"
 			size: 1.0d

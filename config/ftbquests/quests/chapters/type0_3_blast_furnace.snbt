@@ -529,6 +529,7 @@
 			]
 			icon: "typeomega:large_furnace"
 			id: "6779A797E97C9C1B"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.25d
@@ -727,6 +728,7 @@
 			]
 			icon: "gtna:large_steam_bath"
 			id: "3D52E65AA7B083D8"
+			optional: true
 			rewards: [ ]
 			shape: "gear"
 			size: 1.25d
