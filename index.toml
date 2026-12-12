@@ -205,20 +205,8 @@ file = "config/ftbquests/quests/chapters/bees.snbt"
 hash = "2ca8f26e5fe1162232cc051da7e07451b61922c52f7bba0e528732475b6fc5d8"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/chem_basic.snbt"
-hash = "46bdfb11c7b0f429fe21e5475d7469775fa4b7ec4c4ee4567fe632e8c500af17"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/chem_ev.snbt"
-hash = "585969aa93a684a1429cf2383f9e4ea6b4328e7f15952c6e8fe60250123c858c"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/chem_hv.snbt"
-hash = "28b12e9e8124af2225c4de26c63ec2da48d60dfeb4171db94d5748fd162eeaaf"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/chem_mv.snbt"
-hash = "2e3abea0e963982f72073d34bb57f2aaedff0ec07b396bb43317dd6abd57d6b0"
+file = "config/ftbquests/quests/chapters/chemistry.snbt"
+hash = "ad3acf01f657b7fa5275ab186505e7fdd016cb0f11e33a2ca56bce6ca174c896"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/multiblocks.snbt"
@@ -263,10 +251,6 @@ hash = "788002fcaa9cc42fce20185e79903f21e2261a44e7c97a6960587f14d3cbfdbd"
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_8_fusion.snbt"
 hash = "e05f88e49a03ab910ba243aa8f7f11a48d29773d1311f36f7b6c999bfcb56004"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/type0_chem.snbt"
-hash = "5b3b7d5eac1c38328cdc3ff7d6630eb58f4f92efe8b2d04fb38f9c623bbaf152"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -426,15 +410,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "abd2f7ce0c00a5ab1b8c0abe232b2b6d130f6fdf38d7c4bed238869518214899"
+hash = "4f083a1580cc35e2e55e55f5fda6d8e71fb8a6e76b9f78661029473ebb398df7"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "b1ad1615ab95cd64eca155cd7cca292ceee5f201203c4b7165d9395a8bb89eca"
+hash = "d76ae37cbf1be879882455d807eb1aa40505552bd654537fd1b10c32aece08ca"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "ed82a33a94fb49fc5cfdfe0f4e1fa324b9197828ce260f7b64b4a38a917f28ac"
+hash = "f16b6fb69fbcea583314de0e16017d3297c0af4c45b1d883153b8d86447ebf90"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
