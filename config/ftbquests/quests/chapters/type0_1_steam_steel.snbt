@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "type0_1_steam_steel"
 	group: "390D444A6AEBE3D2"
-	icon: "gtceu:lp_steam_solid_boiler"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/steam.png"}
+	}
 	id: "3FD84147AE15B05C"
 	order_index: 3
 	quest_links: [
@@ -2122,14 +2126,29 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 91.5d
+			height: 95.75d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/steam.png"
 			order: -100
 			rotation: 0.0d
-			width: 91.5d
-			x: 13.0d
+			width: 95.75d
+			x: 10.875d
 			y: 1.375d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 3.0d
+			hover: [ ]
+			image: "typeomega_quests:textures/quests/banners/steam.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: -3.5d
+			y: -6.0d
 		}
 	]
 }

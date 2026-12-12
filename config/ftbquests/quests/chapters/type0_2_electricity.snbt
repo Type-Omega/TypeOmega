@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "type0_2_electricity"
 	group: "390D444A6AEBE3D2"
-	icon: "gtceu:lv_steam_turbine"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/lv.png"}
+	}
 	id: "68E3FA8312843E36"
 	order_index: 4
 	quest_links: [
@@ -2141,14 +2145,29 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 83.5d
+			height: 86.0d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/lv.png"
 			order: -100
 			rotation: 0.0d
-			width: 83.5d
+			width: 86.0d
 			x: 0.75d
-			y: 9.75d
+			y: 8.5d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 2.0d
+			hover: [ ]
+			image: "typeomega_quests:textures/quests/banners/lv.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: -1.0d
+			y: -3.5d
 		}
 	]
 }

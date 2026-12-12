@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "type0_7_moon"
 	group: "390D444A6AEBE3D2"
-	icon: "ad_astra:tier_1_rocket"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/ev.png"}
+	}
 	id: "21A163F0C149F17B"
 	order_index: 9
 	quest_links: [
@@ -1749,14 +1753,29 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 84.5d
+			height: 89.75d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/hv.png"
 			order: -100
 			rotation: 0.0d
-			width: 84.5d
+			width: 89.75d
 			x: 2.0d
-			y: 11.25d
+			y: 8.625d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 4.25d
+			hover: [ ]
+			image: "typeomega_quests:textures/quests/banners/ev.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: -1.0d
+			y: -4.125d
 		}
 	]
 }

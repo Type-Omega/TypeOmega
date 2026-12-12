@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "bees"
 	group: "3FDC799CF6961510"
-	icon: "productivebees:bee_cage"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/bees.png"}
+	}
 	id: "6E798AA6D038ED8A"
 	order_index: 12
 	quest_links: [ ]
@@ -392,14 +396,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 77.625d
+			height: 77.375d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/bees.png"
 			order: -100
 			rotation: 0.0d
-			width: 77.625d
+			width: 77.375d
 			x: 1.5625d
-			y: -4.9375d
+			y: -4.8125d
 		}
 		{
 			alpha: 255
@@ -407,14 +411,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 4.25d
+			height: 4.0d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/banners/bees.png"
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
 			x: -2.0d
-			y: -11.625d
+			y: -11.5d
 		}
 	]
 }

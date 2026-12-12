@@ -820,6 +820,12 @@ class Book:
                         (self.start_quest("Welcome to Type Omega") if file == "welcome" else
                          ident("quest:start:wood") if file == "start" else None))
             place_images(out, chapter.get("banner"), entry_id, chapter.get("background"), chapter.get("texture"))
+            if chapter.get("emblem"):
+                # EN: the era emblem (16x16 under textures/quests/icons/) as the chapter icon, through FTB Quests' custom icon item.
+                # PT: o emblema da era (16x16 em textures/quests/icons/) como ícone do capítulo, pelo item de ícone próprio do FTB Quests.
+                # ZH: 时代徽章（textures/quests/icons/ 下的 16x16）通过 FTB Quests 的自定义图标物品作为章节图标。
+                out["icon"] = {"Count": Raw("1b"), "id": "ftbquests:custom_icon",
+                               "tag": Raw(f'{{Icon:"typeomega_quests:textures/quests/icons/{chapter["emblem"]}.png"}}')}
 
     def fixed_positions(self, file: str, out: dict) -> None:
         """The x/y written in quests-src/<file>.toml (the v7 layout, back while the GTNH layout is redone). Quests

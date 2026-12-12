@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "type0_4_medium_voltage"
 	group: "390D444A6AEBE3D2"
-	icon: "gtceu:mv_machine_casing"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/mv.png"}
+	}
 	id: "379593972890903B"
 	order_index: 6
 	quest_links: [
@@ -1907,7 +1911,22 @@
 			rotation: 0.0d
 			width: 82.5d
 			x: 2.75d
-			y: -7.0d
+			y: -9.5d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 4.0d
+			hover: [ ]
+			image: "typeomega_quests:textures/quests/banners/mv.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: -1.0d
+			y: -18.0d
 		}
 	]
 }

@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "type0_8_fusion"
 	group: "390D444A6AEBE3D2"
-	icon: "gtceu:helium_3_bucket"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/luv.png"}
+	}
 	id: "4DEFDA1066FE1E0F"
 	order_index: 10
 	quest_links: [ ]
@@ -2228,14 +2232,29 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 90.0d
+			height: 94.25d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/ev.png"
 			order: -100
 			rotation: 0.0d
-			width: 90.0d
+			width: 94.25d
 			x: 2.5d
-			y: 14.0d
+			y: 11.875d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 3.25d
+			hover: [ ]
+			image: "typeomega_quests:textures/quests/banners/luv.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: -1.0d
+			y: -3.625d
 		}
 	]
 }

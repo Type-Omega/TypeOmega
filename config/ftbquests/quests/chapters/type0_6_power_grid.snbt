@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "type0_6_power_grid"
 	group: "390D444A6AEBE3D2"
-	icon: "typeomega:national_dispatch_center"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/hv.png"}
+	}
 	id: "159220D6FDD9752B"
 	order_index: 8
 	quest_links: [
@@ -2182,14 +2186,29 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 81.875d
+			height: 83.5d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/hv.png"
 			order: -100
 			rotation: 0.0d
-			width: 81.875d
+			width: 83.5d
 			x: -0.1875d
-			y: 9.0d
+			y: 7.25d
+		}
+		{
+			alpha: 255
+			click: ""
+			color: 16777215
+			corner: false
+			dev: false
+			height: 2.5d
+			hover: [ ]
+			image: "typeomega_quests:textures/quests/banners/hv.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: -1.0d
+			y: -3.25d
 		}
 	]
 }
