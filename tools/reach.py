@@ -86,6 +86,7 @@ class Model:
                 free_types.discard(recipe["type"])
         multiblock_tiers = config.get("generators", {})
         steam_any_eu = set(config.get("steam_any_eu", {}).get("machines", []))
+        hosts = set(config.get("generator_hosts", {}).get("machines", []))
         self.unknown_generators: list[str] = []
 
         for machine in self.machines:
@@ -106,8 +107,15 @@ class Model:
                         self.unknown_generators.append(machine["item"])
                         tier = 1
                 fuels = set().union(*(fuel.get(t, set()) for t in types))
-                if fuels:
-                    self.rule([(item,), tuple(sorted(fuels))], [f"p:{k}" for k in range(tier + 1)], "generator")
+                slots = [(item,), tuple(sorted(fuels))]
+                if machine["item"] in hosts:
+                    # A host multiblock (GTNA Generator Array) makes no power while empty: it needs a single-block
+                    # generator of one of its types inside.
+                    inner = sorted("q:" + m["item"] for m in self.machines
+                                   if not m["multiblock"] and set(m["types"]) & set(types) & generator_types)
+                    slots.append(tuple(inner))
+                if fuels and all(slots):
+                    self.rule(slots, [f"p:{k}" for k in range(tier + 1)], "generator")
                 continue
             if set(types) & {"gtceu:steam_boiler", "gtceu:large_boiler"} or "boiler" in path:
                 slots = [(item,), ("f:minecraft:water",)]

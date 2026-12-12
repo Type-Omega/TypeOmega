@@ -97,6 +97,11 @@ items = ["modernspace:personal_space_portal",
 "gtna:supercritical_steam_turbine" = 6
 "gtna:annihilate_generator" = 13
 
+# Multiblock generators that only host other generators: they make power only with a single-block generator of one
+# of their types inside, so the check asks for one (an empty GTNA Generator Array is not a power source).
+[generator_hosts]
+machines = ["gtna:generator_array"]
+
 # Steam multiblocks whose recipe logic charges a fixed steam cost and ignores the recipe's EU/t, so they run recipes
 # of any tier (GTNA SteamManufacturer: 16 steam per parallel).
 [steam_any_eu]
