@@ -219,7 +219,7 @@ text = []
 
 [[multiblock]]
 item = "gtna:primitive_stone_furnace"
-tier = "steam"
+tier = "luv"
 family = "steam"
 text = []
 
@@ -273,7 +273,7 @@ text = ["gtceu.multiblock.electric_blast_furnace.description", "gtceu.machine.el
 
 [[multiblock]]
 item = "gtna:dimensionally_transcendent_dirt_forge"
-tier = "lv"
+tier = "iv"
 family = "metal"
 text = []
 
@@ -309,7 +309,7 @@ text = []
 
 [[multiblock]]
 item = "gtna:dimensionally_transcendent_steam_oven"
-tier = "lv"
+tier = "iv"
 family = "steam"
 text = []
 

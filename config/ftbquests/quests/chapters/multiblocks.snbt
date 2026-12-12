@@ -933,42 +933,6 @@
 			]
 			description: [
 				""
-				"{typeomega.quest.1FA42C055EB1D5D9.desc.1}"
-			]
-			icon: "gtna:primitive_stone_furnace"
-			id: "1FA42C055EB1D5D9"
-			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "51E48F73F5FE5FDE"
-					item: "gtceu:bronze_ingot"
-					type: "item"
-				}
-			]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.1FA42C055EB1D5D9.subtitle}"
-			tasks: [
-				{
-					consume_items: false
-					count: 1L
-					id: "42AB1563796B44C6"
-					item: "gtna:primitive_stone_furnace"
-					match_nbt: false
-					type: "item"
-				}
-			]
-			title: "{block.gtna.primitive_stone_furnace}"
-			x: 0.0d
-			y: 7.5d
-		}
-		{
-			dependencies: [
-				"4209FD70FEF1AA25"
-			]
-			description: [
-				""
 				"{typeomega.quest.459B4B94349A4DB0.desc.1}"
 			]
 			icon: "gtna:steam_cactus_wonder"
@@ -996,7 +960,7 @@
 				}
 			]
 			title: "{block.gtna.steam_cactus_wonder}"
-			x: 1.25d
+			x: 0.0d
 			y: 7.5d
 		}
 		{
@@ -1032,7 +996,7 @@
 				}
 			]
 			title: "{block.gtna.steam_cobbler}"
-			x: 2.5d
+			x: 1.25d
 			y: 7.5d
 		}
 		{
@@ -1068,7 +1032,7 @@
 				}
 			]
 			title: "{block.gtna.steam_cracking}"
-			x: 3.75d
+			x: 2.5d
 			y: 7.5d
 		}
 		{
@@ -1104,8 +1068,8 @@
 				}
 			]
 			title: "{block.gtna.steam_manufacturer}"
-			x: 0.0d
-			y: 8.75d
+			x: 3.75d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -1140,7 +1104,7 @@
 				}
 			]
 			title: "{block.gtna.steam_woodcutter}"
-			x: 1.25d
+			x: 0.0d
 			y: 8.75d
 		}
 		{
@@ -1601,7 +1565,7 @@
 			]
 			title: "{typeomega.quest.12109EC3AFEE15F3.title}"
 			x: -2.5d
-			y: 14.25d
+			y: 13.625d
 		}
 		{
 			dependencies: [
@@ -1645,42 +1609,6 @@
 			]
 			description: [
 				""
-				"{typeomega.quest.4E4E0C746B413E7C.desc.1}"
-			]
-			icon: "gtna:dimensionally_transcendent_steam_oven"
-			id: "4E4E0C746B413E7C"
-			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "6201B2CE7EF1522E"
-					item: "gtceu:steel_ingot"
-					type: "item"
-				}
-			]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.4E4E0C746B413E7C.subtitle}"
-			tasks: [
-				{
-					consume_items: false
-					count: 1L
-					id: "076465976413B879"
-					item: "gtna:dimensionally_transcendent_steam_oven"
-					match_nbt: false
-					type: "item"
-				}
-			]
-			title: "{block.gtna.dimensionally_transcendent_steam_oven}"
-			x: 1.25d
-			y: 11.75d
-		}
-		{
-			dependencies: [
-				"12109EC3AFEE15F3"
-			]
-			description: [
-				""
 				"{typeomega.quest.6A793A317538935E.desc.1}"
 			]
 			icon: "gtna:infernal_coke_oven"
@@ -1708,7 +1636,7 @@
 				}
 			]
 			title: "{block.gtna.infernal_coke_oven}"
-			x: 2.5d
+			x: 1.25d
 			y: 11.75d
 		}
 		{
@@ -1744,7 +1672,7 @@
 				}
 			]
 			title: "{block.gtna.large_steam_storage_tank}"
-			x: 3.75d
+			x: 2.5d
 			y: 11.75d
 		}
 		{
@@ -1780,8 +1708,8 @@
 				}
 			]
 			title: "{block.gtna.primitive_distillation_tower}"
-			x: 0.0d
-			y: 13.0d
+			x: 3.75d
+			y: 11.75d
 		}
 		{
 			dependencies: [
@@ -1816,7 +1744,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator}"
-			x: 1.25d
+			x: 0.0d
 			y: 13.0d
 		}
 		{
@@ -1852,7 +1780,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_apiary_module}"
-			x: 2.5d
+			x: 1.25d
 			y: 13.0d
 		}
 		{
@@ -1888,7 +1816,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_beacon_module_i}"
-			x: 3.75d
+			x: 2.5d
 			y: 13.0d
 		}
 		{
@@ -1924,8 +1852,8 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_beacon_module_ii}"
-			x: 0.0d
-			y: 14.25d
+			x: 3.75d
+			y: 13.0d
 		}
 		{
 			dependencies: [
@@ -1960,7 +1888,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_entity_crusher_module_i}"
-			x: 1.25d
+			x: 0.0d
 			y: 14.25d
 		}
 		{
@@ -1996,7 +1924,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_greenhouse_module}"
-			x: 2.5d
+			x: 1.25d
 			y: 14.25d
 		}
 		{
@@ -2032,7 +1960,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_monster_repellent_module_i}"
-			x: 3.75d
+			x: 2.5d
 			y: 14.25d
 		}
 		{
@@ -2068,8 +1996,8 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_monster_repellent_module_ii}"
-			x: 0.0d
-			y: 15.5d
+			x: 3.75d
+			y: 14.25d
 		}
 		{
 			dependencies: [
@@ -2104,7 +2032,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_oil_drill_module_i}"
-			x: 1.25d
+			x: 0.0d
 			y: 15.5d
 		}
 		{
@@ -2140,7 +2068,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_ore_processor_module}"
-			x: 2.5d
+			x: 1.25d
 			y: 15.5d
 		}
 		{
@@ -2176,7 +2104,7 @@
 				}
 			]
 			title: "{block.gtna.steam_elevator_weather_module_i}"
-			x: 3.75d
+			x: 2.5d
 			y: 15.5d
 		}
 		{
@@ -2212,8 +2140,8 @@
 				}
 			]
 			title: "{block.gtna.steam_item_vault}"
-			x: 0.0d
-			y: 16.75d
+			x: 3.75d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -2262,42 +2190,6 @@
 			]
 			description: [
 				""
-				"{typeomega.quest.72ACF73851F95519.desc.1}"
-			]
-			icon: "gtna:dimensionally_transcendent_dirt_forge"
-			id: "72ACF73851F95519"
-			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "56384712D6B2596E"
-					item: "gtceu:steel_ingot"
-					type: "item"
-				}
-			]
-			shape: "hexagon"
-			size: 1.0d
-			subtitle: "{typeomega.quest.72ACF73851F95519.subtitle}"
-			tasks: [
-				{
-					consume_items: false
-					count: 1L
-					id: "721E7B0D66BB93D5"
-					item: "gtna:dimensionally_transcendent_dirt_forge"
-					match_nbt: false
-					type: "item"
-				}
-			]
-			title: "{block.gtna.dimensionally_transcendent_dirt_forge}"
-			x: 7.5d
-			y: 11.75d
-		}
-		{
-			dependencies: [
-				"12109EC3AFEE15F3"
-			]
-			description: [
-				""
 				"{typeomega.quest.09A3D01C979D9128.desc.1}"
 			]
 			icon: "gtna:liquefaction_furnace"
@@ -2325,7 +2217,7 @@
 				}
 			]
 			title: "{block.gtna.liquefaction_furnace}"
-			x: 8.75d
+			x: 7.5d
 			y: 11.75d
 		}
 		{
@@ -2366,7 +2258,7 @@
 				}
 			]
 			title: "{block.typeomega.large_furnace}"
-			x: 10.0d
+			x: 8.75d
 			y: 11.75d
 		}
 		{
@@ -2549,7 +2441,7 @@
 			]
 			title: "{typeomega.quest.0FB6866EFDE3AE94.title}"
 			x: -2.5d
-			y: 21.0d
+			y: 19.75d
 		}
 		{
 			dependencies: [
@@ -2585,7 +2477,7 @@
 			]
 			title: "{block.gtna.large_steam_bath}"
 			x: 0.0d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2621,7 +2513,7 @@
 			]
 			title: "{block.gtna.large_steam_extruder}"
 			x: 1.25d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2657,7 +2549,7 @@
 			]
 			title: "{block.gtna.steam_elevator_beacon_module_iii}"
 			x: 2.5d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2693,7 +2585,7 @@
 			]
 			title: "{block.gtna.steam_elevator_bee_breeding_module}"
 			x: 3.75d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2729,7 +2621,7 @@
 			]
 			title: "{block.gtna.steam_elevator_entity_crusher_module_ii}"
 			x: 0.0d
-			y: 21.0d
+			y: 19.75d
 		}
 		{
 			dependencies: [
@@ -2765,7 +2657,7 @@
 			]
 			title: "{block.gtna.steam_elevator_flight_module_i}"
 			x: 1.25d
-			y: 21.0d
+			y: 19.75d
 		}
 		{
 			dependencies: [
@@ -2801,7 +2693,7 @@
 			]
 			title: "{block.gtna.steam_elevator_flight_module_ii}"
 			x: 2.5d
-			y: 21.0d
+			y: 19.75d
 		}
 		{
 			dependencies: [
@@ -2837,7 +2729,7 @@
 			]
 			title: "{block.gtna.steam_elevator_monster_repellent_module_iii}"
 			x: 3.75d
-			y: 21.0d
+			y: 19.75d
 		}
 		{
 			dependencies: [
@@ -2873,7 +2765,7 @@
 			]
 			title: "{block.gtna.steam_elevator_oil_drill_module_ii}"
 			x: 0.0d
-			y: 22.25d
+			y: 21.0d
 		}
 		{
 			dependencies: [
@@ -2909,7 +2801,7 @@
 			]
 			title: "{block.gtna.steam_elevator_weather_module_ii}"
 			x: 1.25d
-			y: 22.25d
+			y: 21.0d
 		}
 		{
 			dependencies: [
@@ -2947,7 +2839,7 @@
 			]
 			title: "{block.gtceu.pyrolyse_oven}"
 			x: 6.25d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2983,7 +2875,7 @@
 			]
 			title: "{block.gtna.reaction_furnace}"
 			x: 7.5d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3019,7 +2911,7 @@
 			]
 			title: "{block.gtceu.mv_bedrock_ore_miner}"
 			x: 18.75d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3056,7 +2948,7 @@
 			]
 			title: "{block.gtceu.mv_fluid_drilling_rig}"
 			x: 20.0d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3098,7 +2990,7 @@
 			]
 			title: "{block.typeomega.ore_processing_plant}"
 			x: 21.25d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3134,7 +3026,7 @@
 			]
 			title: "{block.gtna.component_assembler}"
 			x: 25.0d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3170,7 +3062,7 @@
 			]
 			title: "{block.gtna.universal_factory}"
 			x: 26.25d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3208,7 +3100,7 @@
 			]
 			title: "{block.typeomega.assembling_plus}"
 			x: 27.5d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3244,7 +3136,7 @@
 			]
 			title: "{block.gtna.greenhouse}"
 			x: 37.5d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3281,7 +3173,7 @@
 			]
 			title: "{block.gtceu.central_monitor}"
 			x: 41.25d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3319,7 +3211,7 @@
 			]
 			title: "{block.typeomega.mixing_plus}"
 			x: 52.5d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3357,7 +3249,7 @@
 			]
 			title: "{block.typeomega.processing_plus}"
 			x: 53.75d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3395,7 +3287,7 @@
 			]
 			title: "{block.typeomega.separating_plus}"
 			x: 55.0d
-			y: 19.75d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3423,7 +3315,7 @@
 			]
 			title: "{typeomega.quest.7083ACEA5E57DB44.title}"
 			x: -2.5d
-			y: 25.875d
+			y: 24.625d
 		}
 		{
 			dependencies: [
@@ -3459,7 +3351,7 @@
 			]
 			title: "{block.gtceu.steam_large_turbine}"
 			x: 0.0d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3495,7 +3387,7 @@
 			]
 			title: "{block.gtna.steam_elevator_entity_crusher_module_iii}"
 			x: 1.25d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3531,7 +3423,7 @@
 			]
 			title: "{block.gtna.steam_elevator_flight_module_iii}"
 			x: 2.5d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3567,7 +3459,7 @@
 			]
 			title: "{block.gtna.steam_elevator_oil_drill_module_iii}"
 			x: 3.75d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3603,7 +3495,7 @@
 			]
 			title: "{block.gtna.steam_elevator_weather_module_iii}"
 			x: 0.0d
-			y: 26.5d
+			y: 25.25d
 		}
 		{
 			dependencies: [
@@ -3639,7 +3531,7 @@
 			]
 			title: "{block.gtna.steam_lava_maker}"
 			x: 1.25d
-			y: 26.5d
+			y: 25.25d
 		}
 		{
 			dependencies: [
@@ -3675,7 +3567,7 @@
 			]
 			title: "{block.gtceu.multi_smelter}"
 			x: 6.25d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3713,7 +3605,7 @@
 			]
 			title: "{block.gtceu.cracker}"
 			x: 12.5d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3751,7 +3643,7 @@
 			]
 			title: "{block.gtceu.large_chemical_reactor}"
 			x: 13.75d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3787,7 +3679,7 @@
 			]
 			title: "{block.gtna.evaporation_plant}"
 			x: 15.0d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3823,7 +3715,7 @@
 			]
 			title: "{block.gtceu.hv_bedrock_ore_miner}"
 			x: 18.75d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3860,7 +3752,7 @@
 			]
 			title: "{block.gtceu.hv_fluid_drilling_rig}"
 			x: 20.0d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3898,7 +3790,7 @@
 			]
 			title: "{block.gtceu.implosion_compressor}"
 			x: 25.0d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3939,7 +3831,7 @@
 			]
 			title: "{block.typeomega.rocket_assembler}"
 			x: 26.25d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -3975,7 +3867,7 @@
 			]
 			title: "{block.gtceu.steel_large_boiler}"
 			x: 31.25d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -4011,7 +3903,7 @@
 			]
 			title: "{block.gtna.incubator}"
 			x: 37.5d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -4047,7 +3939,7 @@
 			]
 			title: "{block.gtna.nexus_flux_matrix}"
 			x: 41.25d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -4092,7 +3984,7 @@
 			]
 			title: "{block.gtceu.cleanroom}"
 			x: 52.5d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -4133,7 +4025,7 @@
 			]
 			title: "{block.typeomega.national_dispatch_center}"
 			x: 53.75d
-			y: 25.25d
+			y: 24.0d
 		}
 		{
 			dependencies: [
@@ -4161,7 +4053,7 @@
 			]
 			title: "{typeomega.quest.49C023B9BBA75B98.title}"
 			x: -2.5d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4197,7 +4089,7 @@
 			]
 			title: "{block.gtna.steam_mega_compressor}"
 			x: 0.0d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4233,7 +4125,7 @@
 			]
 			title: "{block.gtceu.alloy_blast_smelter}"
 			x: 6.25d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4271,7 +4163,7 @@
 			]
 			title: "{block.gtceu.vacuum_freezer}"
 			x: 7.5d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4309,7 +4201,7 @@
 			]
 			title: "{block.gtceu.distillation_tower}"
 			x: 12.5d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4345,7 +4237,7 @@
 			]
 			title: "{block.gtna.desulfurizer}"
 			x: 13.75d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4381,7 +4273,7 @@
 			]
 			title: "{block.gtceu.ev_bedrock_ore_miner}"
 			x: 18.75d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4418,7 +4310,7 @@
 			]
 			title: "{block.gtceu.ev_fluid_drilling_rig}"
 			x: 20.0d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4454,7 +4346,7 @@
 			]
 			title: "{block.gtceu.ev_large_miner}"
 			x: 21.25d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4490,7 +4382,7 @@
 			]
 			title: "{block.gtna.void_fluid_drilling_rig}"
 			x: 22.5d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4526,7 +4418,7 @@
 			]
 			title: "{block.gtceu.large_packer}"
 			x: 25.0d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4562,7 +4454,7 @@
 			]
 			title: "{block.gtna.compact_hyper_pressure_reactor}"
 			x: 26.25d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4598,7 +4490,7 @@
 			]
 			title: "{block.gtceu.gas_large_turbine}"
 			x: 31.25d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4634,7 +4526,7 @@
 			]
 			title: "{block.gtceu.titanium_large_boiler}"
 			x: 32.5d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4670,7 +4562,7 @@
 			]
 			title: "{block.gtna.fishing_ground}"
 			x: 37.5d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4710,7 +4602,7 @@
 			]
 			title: "{block.typeomega.cosmodrome}"
 			x: 52.5d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4751,7 +4643,7 @@
 			]
 			title: "{block.typeomega.large_fragment_collector}"
 			x: 53.75d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4798,7 +4690,7 @@
 			]
 			title: "{block.typeomega.tokamak_hv}"
 			x: 55.0d
-			y: 29.5d
+			y: 28.25d
 		}
 		{
 			dependencies: [
@@ -4826,7 +4718,43 @@
 			]
 			title: "{typeomega.quest.115C73CDB4D2A517.title}"
 			x: -2.5d
-			y: 33.75d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"115C73CDB4D2A517"
+			]
+			description: [
+				""
+				"{typeomega.quest.4E4E0C746B413E7C.desc.1}"
+			]
+			icon: "gtna:dimensionally_transcendent_steam_oven"
+			id: "4E4E0C746B413E7C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6201B2CE7EF1522E"
+					item: "gtceu:tungsten_steel_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4E4E0C746B413E7C.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					count: 1L
+					id: "076465976413B879"
+					item: "gtna:dimensionally_transcendent_steam_oven"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "{block.gtna.dimensionally_transcendent_steam_oven}"
+			x: 0.0d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -4861,8 +4789,44 @@
 				}
 			]
 			title: "{block.gtna.dimensionally_transcendent_steam_boiler}"
-			x: 0.0d
-			y: 32.5d
+			x: 1.25d
+			y: 31.25d
+		}
+		{
+			dependencies: [
+				"115C73CDB4D2A517"
+			]
+			description: [
+				""
+				"{typeomega.quest.72ACF73851F95519.desc.1}"
+			]
+			icon: "gtna:dimensionally_transcendent_dirt_forge"
+			id: "72ACF73851F95519"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "56384712D6B2596E"
+					item: "gtceu:tungsten_steel_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.72ACF73851F95519.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					count: 1L
+					id: "721E7B0D66BB93D5"
+					item: "gtna:dimensionally_transcendent_dirt_forge"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "{block.gtna.dimensionally_transcendent_dirt_forge}"
+			x: 6.25d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -4897,8 +4861,8 @@
 				}
 			]
 			title: "{block.gtceu.large_arc_smelter}"
-			x: 6.25d
-			y: 32.5d
+			x: 7.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -4933,8 +4897,8 @@
 				}
 			]
 			title: "{block.gtna.blaze_blast_furnace}"
-			x: 7.5d
-			y: 32.5d
+			x: 8.75d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -4969,8 +4933,8 @@
 				}
 			]
 			title: "{block.gtna.cold_ice_freezer}"
-			x: 8.75d
-			y: 32.5d
+			x: 10.0d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5005,7 +4969,7 @@
 				}
 			]
 			title: "{block.gtna.large_pyrolyse_oven}"
-			x: 10.0d
+			x: 6.25d
 			y: 32.5d
 		}
 		{
@@ -5041,8 +5005,8 @@
 				}
 			]
 			title: "{block.gtna.vacuum_drying_furnace}"
-			x: 6.25d
-			y: 33.75d
+			x: 7.5d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5078,7 +5042,7 @@
 			]
 			title: "{block.gtceu.large_autoclave}"
 			x: 12.5d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5114,7 +5078,7 @@
 			]
 			title: "{block.gtceu.large_brewer}"
 			x: 13.75d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5150,7 +5114,7 @@
 			]
 			title: "{block.gtceu.large_centrifuge}"
 			x: 15.0d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5186,7 +5150,7 @@
 			]
 			title: "{block.gtceu.large_chemical_bath}"
 			x: 16.25d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5222,7 +5186,7 @@
 			]
 			title: "{block.gtceu.large_distillery}"
 			x: 12.5d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5258,7 +5222,7 @@
 			]
 			title: "{block.gtceu.large_electrolyzer}"
 			x: 13.75d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5294,7 +5258,7 @@
 			]
 			title: "{block.gtceu.large_mixer}"
 			x: 15.0d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5330,7 +5294,7 @@
 			]
 			title: "{block.gtceu.iv_large_miner}"
 			x: 18.75d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5366,7 +5330,7 @@
 			]
 			title: "{block.gtceu.large_sifting_funnel}"
 			x: 20.0d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5402,7 +5366,7 @@
 			]
 			title: "{block.gtceu.large_wiremill}"
 			x: 21.25d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5438,7 +5402,7 @@
 			]
 			title: "{block.gtna.integrated_ore_processor}"
 			x: 22.5d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5474,7 +5438,7 @@
 			]
 			title: "{block.gtna.nexus_me_hypercore}"
 			x: 18.75d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5512,7 +5476,7 @@
 			]
 			title: "{block.gtceu.assembly_line}"
 			x: 25.0d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5548,7 +5512,7 @@
 			]
 			title: "{block.gtceu.large_assembler}"
 			x: 26.25d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5584,7 +5548,7 @@
 			]
 			title: "{block.gtceu.large_circuit_assembler}"
 			x: 27.5d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5620,7 +5584,7 @@
 			]
 			title: "{block.gtceu.large_cutter}"
 			x: 28.75d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5656,7 +5620,7 @@
 			]
 			title: "{block.gtceu.large_electromagnet}"
 			x: 25.0d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5692,7 +5656,7 @@
 			]
 			title: "{block.gtceu.large_engraving_laser}"
 			x: 26.25d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5728,7 +5692,7 @@
 			]
 			title: "{block.gtceu.large_extruder}"
 			x: 27.5d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5764,7 +5728,7 @@
 			]
 			title: "{block.gtceu.large_material_press}"
 			x: 28.75d
-			y: 33.75d
+			y: 32.5d
 		}
 		{
 			dependencies: [
@@ -5800,7 +5764,7 @@
 			]
 			title: "{block.gtceu.large_solidifier}"
 			x: 25.0d
-			y: 35.0d
+			y: 33.75d
 		}
 		{
 			dependencies: [
@@ -5838,7 +5802,7 @@
 			]
 			title: "{block.gtceu.large_combustion_engine}"
 			x: 31.25d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5874,7 +5838,7 @@
 			]
 			title: "{block.gtceu.tungstensteel_large_boiler}"
 			x: 32.5d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5910,7 +5874,7 @@
 			]
 			title: "{block.gtna.rocket_large_turbine}"
 			x: 33.75d
-			y: 32.5d
+			y: 31.25d
 		}
 		{
 			dependencies: [
@@ -5938,7 +5902,43 @@
 			]
 			title: "{typeomega.quest.29709A919A32319C.title}"
 			x: -2.5d
-			y: 38.625d
+			y: 37.375d
+		}
+		{
+			dependencies: [
+				"29709A919A32319C"
+			]
+			description: [
+				""
+				"{typeomega.quest.1FA42C055EB1D5D9.desc.1}"
+			]
+			icon: "gtna:primitive_stone_furnace"
+			id: "1FA42C055EB1D5D9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "51E48F73F5FE5FDE"
+					item: "gtceu:rhodium_plated_palladium_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "{typeomega.quest.1FA42C055EB1D5D9.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					count: 1L
+					id: "42AB1563796B44C6"
+					item: "gtna:primitive_stone_furnace"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "{block.gtna.primitive_stone_furnace}"
+			x: 0.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -5973,8 +5973,8 @@
 				}
 			]
 			title: "{block.gtna.supercritical_steam_turbine}"
-			x: 0.0d
-			y: 38.0d
+			x: 1.25d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6009,8 +6009,8 @@
 				}
 			]
 			title: "{block.gtna.void_miner_steam_gate_aged}"
-			x: 1.25d
-			y: 38.0d
+			x: 2.5d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6046,7 +6046,7 @@
 			]
 			title: "{block.gtna.chemical_plant}"
 			x: 12.5d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6082,7 +6082,7 @@
 			]
 			title: "{block.gtceu.luv_large_miner}"
 			x: 18.75d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6118,7 +6118,7 @@
 			]
 			title: "{block.gtna.industrial_flotation_cell}"
 			x: 20.0d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6154,7 +6154,7 @@
 			]
 			title: "{block.gtna.isa_mill}"
 			x: 21.25d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6194,7 +6194,7 @@
 			]
 			title: "{block.gtceu.active_transformer}"
 			x: 31.25d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6232,7 +6232,7 @@
 			]
 			title: "{block.gtceu.extreme_combustion_engine}"
 			x: 32.5d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6269,7 +6269,7 @@
 			]
 			title: "{block.gtceu.luv_fusion_reactor}"
 			x: 33.75d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6305,7 +6305,7 @@
 			]
 			title: "{block.gtceu.plasma_large_turbine}"
 			x: 35.0d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6341,7 +6341,7 @@
 			]
 			title: "{block.gtna.advanced_fusion_reactor}"
 			x: 31.25d
-			y: 39.25d
+			y: 38.0d
 		}
 		{
 			dependencies: [
@@ -6377,7 +6377,7 @@
 			]
 			title: "{block.gtna.fuel_cell_generator}"
 			x: 32.5d
-			y: 39.25d
+			y: 38.0d
 		}
 		{
 			dependencies: [
@@ -6413,7 +6413,7 @@
 			]
 			title: "{block.gtna.large_greenhouse}"
 			x: 37.5d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6455,7 +6455,7 @@
 			]
 			title: "{block.gtceu.data_bank}"
 			x: 41.25d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6498,7 +6498,7 @@
 			]
 			title: "{block.gtceu.power_substation}"
 			x: 46.25d
-			y: 38.0d
+			y: 36.75d
 		}
 		{
 			dependencies: [
@@ -6526,7 +6526,7 @@
 			]
 			title: "{typeomega.quest.629451595D51E47B.title}"
 			x: -2.5d
-			y: 42.875d
+			y: 41.625d
 		}
 		{
 			dependencies: [
@@ -6562,7 +6562,7 @@
 			]
 			title: "{block.gtceu.mega_blast_furnace}"
 			x: 6.25d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6598,7 +6598,7 @@
 			]
 			title: "{block.gtceu.mega_vacuum_freezer}"
 			x: 7.5d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6639,7 +6639,7 @@
 			]
 			title: "{block.gtceu.research_station}"
 			x: 8.75d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6675,7 +6675,7 @@
 			]
 			title: "{block.gtna.mega_alloy_blast_smelter}"
 			x: 10.0d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6711,7 +6711,7 @@
 			]
 			title: "{block.gtna.nexus_molecular_forge}"
 			x: 6.25d
-			y: 43.5d
+			y: 42.25d
 		}
 		{
 			dependencies: [
@@ -6748,7 +6748,7 @@
 			]
 			title: "{block.gtceu.zpm_fusion_reactor}"
 			x: 31.25d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6784,7 +6784,7 @@
 			]
 			title: "{block.gtna.large_incubator}"
 			x: 37.5d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6823,7 +6823,7 @@
 			]
 			title: "{block.gtceu.high_performance_computation_array}"
 			x: 41.25d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6859,7 +6859,7 @@
 			]
 			title: "{block.gtna.me_storage}"
 			x: 42.5d
-			y: 42.25d
+			y: 41.0d
 		}
 		{
 			dependencies: [
@@ -6887,7 +6887,7 @@
 			]
 			title: "{typeomega.quest.1EAE745962F21944.title}"
 			x: -2.5d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -6923,7 +6923,7 @@
 			]
 			title: "{block.gtna.analysis_and_research_center}"
 			x: 6.25d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -6959,7 +6959,7 @@
 			]
 			title: "{block.gtna.nano_forge}"
 			x: 7.5d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -6995,7 +6995,7 @@
 			]
 			title: "{block.gtna.large_cracker}"
 			x: 12.5d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -7031,7 +7031,7 @@
 			]
 			title: "{block.gtna.infinity_fluid_drilling_rig}"
 			x: 18.75d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -7068,7 +7068,7 @@
 			]
 			title: "{block.gtceu.uv_fusion_reactor}"
 			x: 31.25d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -7109,7 +7109,7 @@
 			]
 			title: "{block.gtceu.network_switch}"
 			x: 41.25d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -7145,7 +7145,7 @@
 			]
 			title: "{block.modern_manipulator.mm_uplink}"
 			x: 42.5d
-			y: 46.5d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -7173,7 +7173,7 @@
 			]
 			title: "{typeomega.quest.487D50379431F8D5.title}"
 			x: -2.5d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -7208,7 +7208,7 @@
 			]
 			title: "{block.gtna.compound_extreme_cooling_unit}"
 			x: 6.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7243,7 +7243,7 @@
 			]
 			title: "{block.gtna.forge_of_gods}"
 			x: 7.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7278,7 +7278,7 @@
 			]
 			title: "{block.gtna.giant_sintering_array}"
 			x: 8.75d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7313,7 +7313,7 @@
 			]
 			title: "{block.gtna.godforge_exotic_module}"
 			x: 10.0d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7348,7 +7348,7 @@
 			]
 			title: "{block.gtna.godforge_molten_module}"
 			x: 6.25d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -7383,7 +7383,7 @@
 			]
 			title: "{block.gtna.godforge_smelting_module}"
 			x: 7.5d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -7418,7 +7418,7 @@
 			]
 			title: "{block.gtna.magnetic_energy_reaction_furnace}"
 			x: 8.75d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -7453,7 +7453,7 @@
 			]
 			title: "{block.gtna.mega_vacuum_drying_furnace}"
 			x: 10.0d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -7488,7 +7488,7 @@
 			]
 			title: "{block.gtna.star_ultimate_material_forge_factory}"
 			x: 6.25d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -7523,7 +7523,7 @@
 			]
 			title: "{block.gtna.super_blast_smelter}"
 			x: 7.5d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -7558,7 +7558,7 @@
 			]
 			title: "{block.gtna.cracker_hub}"
 			x: 12.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7593,7 +7593,7 @@
 			]
 			title: "{block.gtna.giant_electrochemical_workstation}"
 			x: 13.75d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7628,7 +7628,7 @@
 			]
 			title: "{block.gtna.integrated_vapor_deposition_system}"
 			x: 15.0d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7663,7 +7663,7 @@
 			]
 			title: "{block.gtna.mega_brewer}"
 			x: 16.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7698,7 +7698,7 @@
 			]
 			title: "{block.gtna.mega_distillery}"
 			x: 12.5d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -7733,7 +7733,7 @@
 			]
 			title: "{block.gtna.rare_earth_centrifugal}"
 			x: 13.75d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -7768,7 +7768,7 @@
 			]
 			title: "{block.gtna.space_elevator}"
 			x: 15.0d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -7803,7 +7803,7 @@
 			]
 			title: "{block.gtna.advanced_integrated_ore_processor}"
 			x: 18.75d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7838,7 +7838,7 @@
 			]
 			title: "{block.gtna.giant_flotation_tank}"
 			x: 20.0d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7873,7 +7873,7 @@
 			]
 			title: "{block.gtna.mega_wiremill}"
 			x: 21.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7908,7 +7908,7 @@
 			]
 			title: "{block.gtna.resource_collection_module}"
 			x: 22.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7943,7 +7943,7 @@
 			]
 			title: "{block.gtna.assembler_module}"
 			x: 25.0d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -7978,7 +7978,7 @@
 			]
 			title: "{block.gtna.bec_assembler}"
 			x: 26.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8013,7 +8013,7 @@
 			]
 			title: "{block.gtna.component_assembly_line}"
 			x: 27.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8048,7 +8048,7 @@
 			]
 			title: "{block.gtna.dimensional_focus_engraving_array}"
 			x: 28.75d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8083,7 +8083,7 @@
 			]
 			title: "{block.gtna.engraving_laser_plant}"
 			x: 25.0d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8118,7 +8118,7 @@
 			]
 			title: "{block.gtna.extreme_compressor}"
 			x: 26.25d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8153,7 +8153,7 @@
 			]
 			title: "{block.gtna.heavy_rolling}"
 			x: 27.5d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8188,7 +8188,7 @@
 			]
 			title: "{block.gtna.high_energy_laser_lathe}"
 			x: 28.75d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8223,7 +8223,7 @@
 			]
 			title: "{block.gtna.integrated_assembler}"
 			x: 25.0d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -8258,7 +8258,7 @@
 			]
 			title: "{block.gtna.nanites_circuit_assembly_factory}"
 			x: 26.25d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -8293,7 +8293,7 @@
 			]
 			title: "{block.gtna.neutronium_wire_cutting}"
 			x: 27.5d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -8328,7 +8328,7 @@
 			]
 			title: "{block.gtna.pcb_factory}"
 			x: 28.75d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -8363,7 +8363,7 @@
 			]
 			title: "{block.gtna.superconducting_electromagnetism}"
 			x: 25.0d
-			y: 53.25d
+			y: 52.0d
 		}
 		{
 			dependencies: [
@@ -8398,7 +8398,7 @@
 			]
 			title: "{block.gtna.annihilate_generator}"
 			x: 31.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8433,7 +8433,7 @@
 			]
 			title: "{block.gtna.bec_generator}"
 			x: 32.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8468,7 +8468,7 @@
 			]
 			title: "{block.gtna.dimensionally_transcendent_plasma_forge}"
 			x: 33.75d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8503,7 +8503,7 @@
 			]
 			title: "{block.gtna.godforge_plasma_module}"
 			x: 35.0d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8538,7 +8538,7 @@
 			]
 			title: "{block.gtna.hyperdimensional_plasma_fusion_core}"
 			x: 31.25d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8573,7 +8573,7 @@
 			]
 			title: "{block.gtna.lightning_rod}"
 			x: 32.5d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8608,7 +8608,7 @@
 			]
 			title: "{block.gtna.transcendent_plasma_mixer}"
 			x: 33.75d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8643,7 +8643,7 @@
 			]
 			title: "{block.gtna.bec_storage}"
 			x: 41.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8678,7 +8678,7 @@
 			]
 			title: "{block.gtna.data_center}"
 			x: 42.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8713,7 +8713,7 @@
 			]
 			title: "{block.gtna.dimensional_rift_gate}"
 			x: 46.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8748,7 +8748,7 @@
 			]
 			title: "{block.gtna.dyson_sphere_launch_silo}"
 			x: 47.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8783,7 +8783,7 @@
 			]
 			title: "{block.gtna.dyson_sphere_receiving_station}"
 			x: 48.75d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8818,7 +8818,7 @@
 			]
 			title: "{block.gtna.kinetic_orbital_lance}"
 			x: 50.0d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8853,7 +8853,7 @@
 			]
 			title: "{block.gtna.space_probe_surface_reception}"
 			x: 46.25d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -8888,7 +8888,7 @@
 			]
 			title: "{block.gtna.advanced_hyper_reactor}"
 			x: 52.5d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8923,7 +8923,7 @@
 			]
 			title: "{block.gtna.antimatter_collider_ring}"
 			x: 53.75d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8958,7 +8958,7 @@
 			]
 			title: "{block.gtna.bec_diode}"
 			x: 55.0d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -8993,7 +8993,7 @@
 			]
 			title: "{block.gtna.bec_io_node}"
 			x: 56.25d
-			y: 49.5d
+			y: 48.25d
 		}
 		{
 			dependencies: [
@@ -9028,7 +9028,7 @@
 			]
 			title: "{block.gtna.crystal_builder}"
 			x: 52.5d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -9063,7 +9063,7 @@
 			]
 			title: "{block.gtna.eye_of_harmony}"
 			x: 53.75d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -9098,7 +9098,7 @@
 			]
 			title: "{block.gtna.gemini_containment_system}"
 			x: 55.0d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -9133,7 +9133,7 @@
 			]
 			title: "{block.gtna.hand_of_arachne}"
 			x: 56.25d
-			y: 50.75d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -9168,7 +9168,7 @@
 			]
 			title: "{block.gtna.holy_separator}"
 			x: 52.5d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -9203,7 +9203,7 @@
 			]
 			title: "{block.gtna.hyper_reactor}"
 			x: 53.75d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -9238,7 +9238,7 @@
 			]
 			title: "{block.gtna.kerr_newman_homogenizer}"
 			x: 55.0d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -9273,7 +9273,7 @@
 			]
 			title: "{block.gtna.large_naquadah_reactor}"
 			x: 56.25d
-			y: 52.0d
+			y: 50.75d
 		}
 		{
 			dependencies: [
@@ -9308,7 +9308,7 @@
 			]
 			title: "{block.gtna.naquadah_hyper_reactor}"
 			x: 52.5d
-			y: 53.25d
+			y: 52.0d
 		}
 		{
 			dependencies: [
@@ -9343,7 +9343,7 @@
 			]
 			title: "{block.gtna.nyarlathoteps_tentacle}"
 			x: 53.75d
-			y: 53.25d
+			y: 52.0d
 		}
 		{
 			dependencies: [
@@ -9378,7 +9378,7 @@
 			]
 			title: "{block.gtna.particle_stream_matrix_filling_machine}"
 			x: 55.0d
-			y: 53.25d
+			y: 52.0d
 		}
 		{
 			dependencies: [
@@ -9413,7 +9413,7 @@
 			]
 			title: "{block.gtna.phase_change_cube}"
 			x: 56.25d
-			y: 53.25d
+			y: 52.0d
 		}
 		{
 			dependencies: [
@@ -9448,7 +9448,7 @@
 			]
 			title: "{block.gtna.stellar_containment_chamber}"
 			x: 52.5d
-			y: 54.5d
+			y: 53.25d
 		}
 		{
 			dependencies: [
@@ -9483,7 +9483,7 @@
 			]
 			title: "{block.gtna.supercomputing_center}"
 			x: 53.75d
-			y: 54.5d
+			y: 53.25d
 		}
 	]
 	title: "{typeomega.quest.chapter.0B1C7545E6CBD57C}"
@@ -9501,7 +9501,7 @@
 			rotation: 0.0d
 			width: 120.25d
 			x: 26.625d
-			y: 25.5d
+			y: 24.875d
 		}
 	]
 }
