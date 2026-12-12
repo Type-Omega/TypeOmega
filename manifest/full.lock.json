@@ -935,10 +935,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.10.jar",
-      "sha256": "ef8be5f0c457cbfbcc516baeb4faa929169ba79402a145a091283f214029028d",
+      "filename": "gtna-0.6.11.jar",
+      "sha256": "c369d37fbf5212d3c12c004d89e50cbb6af886af3060ef394c3a2215fd0431f0",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/gtna-0.6.10.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-12-tipo0/gtna-0.6.11.jar",
       "requires": []
     },
     {
