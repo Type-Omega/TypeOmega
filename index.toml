@@ -1014,8 +1014,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.10.jar"
-hash = "ef8be5f0c457cbfbcc516baeb4faa929169ba79402a145a091283f214029028d"
+file = "mods/gtna-0.6.11.jar"
+hash = "c369d37fbf5212d3c12c004d89e50cbb6af886af3060ef394c3a2215fd0431f0"
 
 [[files]]
 file = "mods/guideme.pw.toml"
