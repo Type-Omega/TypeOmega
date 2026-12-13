@@ -26,7 +26,7 @@ role = "optional"
 deps = ["type0_1_steam_steel:forno_coque"]
 subtitle = "0.1"
 icon = "gtceu:charcoal_byproducts_bucket"
-x = 10.0
+x = 2.5
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -40,8 +40,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:forno_coque"]
 subtitle = "0.1"
 icon = "gtceu:creosote_bucket"
-x = 10.0
-y = 1.5
+x = 2.5
+y = 1.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Coke Oven from Coal.
@@ -54,7 +54,7 @@ role = "optional"
 deps = ["subprodutos_carvao", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:wood_tar_bucket"
-x = 30.0
+x = 15.0
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -68,8 +68,8 @@ role = "optional"
 deps = ["subprodutos_carvao", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:wood_vinegar_bucket"
-x = 30.0
-y = 1.5
+x = 15.0
+y = 1.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Charcoal Byproducts. Needed for: Methanol, Acetic Acid and Acetone.
@@ -82,7 +82,7 @@ role = "optional"
 deps = ["subprodutos_carvao", "type0_8_fusion:exit"]
 subtitle = "0.8"
 icon = "gtceu:wood_gas_bucket"
-x = 80.0
+x = 34.75
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -96,8 +96,8 @@ role = "optional"
 deps = ["vinagre", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:methanol_bucket"
-x = 30.0
-y = 3.0
+x = 15.0
+y = 2.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Wood Vinegar. Needed for: Dimethylamine and Trimethyl Borate.
@@ -110,7 +110,7 @@ role = "optional"
 deps = ["vinagre", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:acetic_acid_bucket"
-x = 32.0
+x = 16.25
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -124,7 +124,7 @@ role = "optional"
 deps = ["vinagre", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:acetone_bucket"
-x = 40.0
+x = 21.25
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -138,8 +138,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:l_centrifuga"]
 subtitle = "0.1"
 icon = "gtceu:glue_bucket"
-x = 10.0
-y = 3.0
+x = 2.5
+y = 2.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Centrifuge from Sticky Resin.
@@ -152,7 +152,7 @@ role = "optional"
 deps = ["type0_1_steam_steel:l_centrifuga"]
 subtitle = "0.1"
 icon = "gtceu:raw_rubber_dust"
-x = 12.0
+x = 3.75
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -166,7 +166,7 @@ role = "optional"
 deps = ["borracha_crua", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:rubber_bucket"
-x = 20.0
+x = 8.75
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -180,7 +180,7 @@ role = "optional"
 deps = ["bees:brewery"]
 subtitle = "0.5"
 icon = "gtceu:biomass_bucket"
-x = 50.0
+x = 27.5
 y = 0.0
 task = [{ checkmark = "Done" }]
 text = """
@@ -194,8 +194,8 @@ role = "optional"
 deps = ["type0_2_electricity:eletrolisador"]
 subtitle = "0.2"
 icon = "gtceu:hydrogen_bucket"
-x = 20.0
-y = 5.5
+x = 8.75
+y = 4.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Water. Needed for: Hydrochloric Acid, Methane, Hydrogen Sulfide and Hydrofluoric Acid.
@@ -208,8 +208,8 @@ role = "optional"
 deps = ["type0_2_electricity:eletrolisador"]
 subtitle = "0.2"
 icon = "gtceu:oxygen_bucket"
-x = 20.0
-y = 7.0
+x = 8.75
+y = 6.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Water. Needed for: Carbon Dioxide, Sulfur Dioxide and Nitric Oxide.
@@ -222,8 +222,8 @@ role = "optional"
 deps = ["type0_2_electricity:coletor"]
 subtitle = "0.2"
 icon = "gtceu:air_bucket"
-x = 20.0
-y = 8.5
+x = 8.75
+y = 7.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Gas Collector. Needed for: Nitrogen, Argon and Liquid Air.
@@ -236,8 +236,8 @@ role = "optional"
 deps = ["ar", "type0_1_steam_steel:l_centrifuga"]
 subtitle = "0.2"
 icon = "gtceu:nitrogen_bucket"
-x = 22.0
-y = 5.5
+x = 10.0
+y = 4.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Centrifuge from Air. Needed for: Ammonia.
@@ -250,8 +250,8 @@ role = "optional"
 deps = ["oxigenio", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:carbon_dioxide_bucket"
-x = 22.0
-y = 7.0
+x = 10.0
+y = 6.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Carbon Dust and Oxygen. Needed for: Ammonium Chloride Dust.
@@ -265,7 +265,7 @@ deps = ["entry"]
 subtitle = "0.0"
 icon = "gtceu:salt_water_bucket"
 x = 0.0
-y = 5.5
+y = 4.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Evaporation from Water. Needed for: Chlorine and Cell Liquor.
@@ -278,8 +278,8 @@ role = "optional"
 deps = ["agua_salgada", "type0_2_electricity:eletrolisador"]
 subtitle = "0.2"
 icon = "gtceu:chlorine_bucket"
-x = 22.0
-y = 8.5
+x = 10.0
+y = 7.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Asbestos Diaphragm and Salt Water. Needed for: Hydrochloric Acid, Hypochlorous Acid, Vinyl Chloride and Chloromethane.
@@ -294,8 +294,8 @@ role = "optional"
 deps = ["agua_salgada", "type0_2_electricity:eletrolisador"]
 subtitle = "0.2"
 icon = "typeomega:cell_liquor_bucket"
-x = 24.0
-y = 5.5
+x = 11.25
+y = 4.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Asbestos Diaphragm and Salt Water. Needed for: Sodium Hydroxide Dust.
@@ -308,8 +308,8 @@ role = "optional"
 deps = ["licor", "type0_1_steam_steel:l_centrifuga"]
 subtitle = "0.2"
 icon = "gtceu:sodium_hydroxide_dust"
-x = 24.0
-y = 7.0
+x = 11.25
+y = 6.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Centrifuge from Cell Liquor. Needed for: Sodium Dust, Sodium Aluminate and Cryolite Dust.
@@ -322,8 +322,8 @@ role = "optional"
 deps = ["soda", "type0_2_electricity:eletrolisador"]
 subtitle = "0.2"
 icon = "gtceu:sodium_dust"
-x = 24.0
-y = 8.5
+x = 11.25
+y = 7.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Sodium Hydroxide Dust. Needed for: Sodium Persulfate and Sodium Hydride Dust.
@@ -336,8 +336,8 @@ role = "optional"
 deps = ["cloro", "hidrogenio", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:hydrochloric_acid_bucket"
-x = 26.0
-y = 5.5
+x = 12.5
+y = 4.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Chlorine and Hydrogen. Needed for: Iron III Chloride, Epichlorohydrin, Trichlorosilane and Aqua Regia.
@@ -350,8 +350,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:distilled_water_bucket"
-x = 30.0
-y = 5.5
+x = 15.0
+y = 4.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Water. Needed for: Heavy Water.
@@ -364,8 +364,8 @@ role = "optional"
 deps = ["hidrogenio", "type0_3_blast_furnace:destilaria", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:methane_bucket"
-x = 40.0
-y = 5.5
+x = 21.25
+y = 4.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Severely Hydro-Cracked Gas. Needed for: Chloromethane and Chloroform.
@@ -378,8 +378,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador"]
 subtitle = "0.1"
 icon = "gtceu:sulfur_dust"
-x = 10.0
-y = 11.0
+x = 2.5
+y = 9.5
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Sulfur Dioxide and Hydrogen Sulfide.
@@ -392,8 +392,8 @@ role = "optional"
 deps = ["enxofre", "oxigenio", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:sulfur_dioxide_bucket"
-x = 20.0
-y = 11.0
+x = 8.75
+y = 9.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sulfur Dust and Oxygen. Needed for: Sulfur Trioxide.
@@ -406,8 +406,8 @@ role = "optional"
 deps = ["so2", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:sulfur_trioxide_bucket"
-x = 20.0
-y = 12.5
+x = 8.75
+y = 10.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sulfur Dioxide and Oxygen. Needed for: Sulfuric Acid.
@@ -420,8 +420,8 @@ role = "optional"
 deps = ["so3", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:sulfuric_acid_bucket"
-x = 40.0
-y = 11.0
+x = 21.25
+y = 9.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sulfur Dust, Vanadium Pentoxide Dust, Oxygen and Water. Needed for: Phosphoric Acid, Sodium Persulfate, Ethylene and Boric Acid Dust.
@@ -436,8 +436,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:phosphoric_acid_bucket"
-x = 40.0
-y = 12.5
+x = 21.25
+y = 10.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Apatite Dust, Sulfuric Acid and Water. Needed for: Cumene.
@@ -450,8 +450,8 @@ role = "optional"
 deps = ["enxofre", "hidrogenio", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:hydrogen_sulfide_bucket"
-x = 20.0
-y = 14.0
+x = 8.75
+y = 12.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sulfur Dust and Hydrogen.
@@ -464,8 +464,8 @@ role = "optional"
 deps = ["acido_sulfurico", "sodio", "type0_2_electricity:eletrolisador"]
 subtitle = "0.4"
 icon = "gtceu:sodium_persulfate_bucket"
-x = 40.0
-y = 14.0
+x = 21.25
+y = 12.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Sodium Bisulfate Dust.
@@ -478,8 +478,8 @@ role = "optional"
 deps = ["hcl", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:iron_iii_chloride_bucket"
-x = 22.0
-y = 11.0
+x = 10.0
+y = 9.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Iron Dust and Hydrochloric Acid.
@@ -492,8 +492,8 @@ role = "optional"
 deps = ["type0_2_electricity:eletrolisador"]
 subtitle = "0.2"
 icon = "gtceu:fluorine_bucket"
-x = 22.0
-y = 12.5
+x = 10.0
+y = 10.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Lepidolite Dust. Needed for: Hydrofluoric Acid.
@@ -506,8 +506,8 @@ role = "optional"
 deps = ["hidrogenio", "fluor", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:hydrofluoric_acid_bucket"
-x = 22.0
-y = 14.0
+x = 10.0
+y = 12.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Hydrogen and Fluorine. Needed for: Tetrafluoroethylene, Cryolite Dust and Boron Trifluoride.
@@ -520,8 +520,8 @@ role = "optional"
 deps = ["nitrogenio", "hidrogenio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:ammonia_bucket"
-x = 40.0
-y = 16.5
+x = 21.25
+y = 14.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Magnetite Dust, Nitrogen and Hydrogen. Needed for: Nitric Oxide, Ammonium Chloride Dust, Monochloramine and Dimethylamine.
@@ -536,8 +536,8 @@ role = "optional"
 deps = ["amonia", "oxigenio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:nitric_oxide_bucket"
-x = 40.0
-y = 18.0
+x = 21.25
+y = 15.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Cobalt Oxide Dust, Ammonia and Oxygen. Needed for: Nitrogen Dioxide.
@@ -550,8 +550,8 @@ role = "optional"
 deps = ["no", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:nitrogen_dioxide_bucket"
-x = 40.0
-y = 19.5
+x = 21.25
+y = 16.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Nitric Oxide and Oxygen. Needed for: Nitric Acid and Dinitrogen Tetroxide.
@@ -564,8 +564,8 @@ role = "optional"
 deps = ["no2", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:nitric_acid_bucket"
-x = 42.0
-y = 16.5
+x = 22.5
+y = 14.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Nitrogen Dioxide and Water. Needed for: Aqua Regia and Platinum Group Sludge.
@@ -580,8 +580,8 @@ role = "optional"
 deps = ["no2", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:dinitrogen_tetroxide_bucket"
-x = 42.0
-y = 18.0
+x = 22.5
+y = 15.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Oxygen and Ammonia. Needed for: Rocket Fuel.
@@ -594,8 +594,8 @@ role = "optional"
 deps = ["amonia", "co2", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:ammonium_chloride_dust"
-x = 42.0
-y = 19.5
+x = 22.5
+y = 16.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Salt Water, Ammonia and Carbon Dioxide. Needed for: Sodium Bicarbonate Dust.
@@ -608,8 +608,8 @@ role = "optional"
 deps = ["cloreto_amonio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:sodium_bicarbonate_dust"
-x = 44.0
-y = 16.5
+x = 23.75
+y = 14.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Salt Water, Ammonia and Carbon Dioxide. Needed for: Soda Ash Dust.
@@ -622,8 +622,8 @@ role = "optional"
 deps = ["bicarbonato", "type0_4_medium_voltage:eletrolisador_mv"]
 subtitle = "0.4"
 icon = "gtceu:soda_ash_dust"
-x = 44.0
-y = 18.0
+x = 23.75
+y = 15.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Sodium Bicarbonate Dust.
@@ -638,8 +638,8 @@ role = "optional"
 deps = ["cloro", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "gtceu:hypochlorous_acid_bucket"
-x = 20.0
-y = 16.5
+x = 8.75
+y = 14.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Mercury, Water and Chlorine. Needed for: Monochloramine.
@@ -652,8 +652,8 @@ role = "optional"
 deps = ["amonia", "hipocloroso", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:monochloramine_bucket"
-x = 44.0
-y = 19.5
+x = 23.75
+y = 16.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Hypochlorous Acid and Ammonia. Needed for: Dimethylhydrazine.
@@ -666,8 +666,8 @@ role = "optional"
 deps = ["amonia", "metanol", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:dimethylamine_bucket"
-x = 46.0
-y = 16.5
+x = 25.0
+y = 14.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Ammonia and Methanol. Needed for: Dimethylhydrazine.
@@ -680,8 +680,8 @@ role = "optional"
 deps = ["dimetilamina", "monocloramina", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "gtceu:dimethylhydrazine_bucket"
-x = 60.0
-y = 16.5
+x = 30.0
+y = 14.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Dimethylamine and Monochloramine. Needed for: Rocket Fuel.
@@ -694,8 +694,8 @@ role = "optional"
 deps = ["dimetilhidrazina", "n2o4", "type0_1_steam_steel:l_misturador"]
 subtitle = "0.6"
 icon = "gtceu:rocket_fuel_bucket"
-x = 60.0
-y = 18.0
+x = 30.0
+y = 15.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Mixer from Oxygen and Dimethylhydrazine.
@@ -708,8 +708,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
 subtitle = "0.3"
 icon = "gtceu:saltpeter_dust"
-x = 30.0
-y = 16.5
+x = 15.0
+y = 14.25
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
@@ -722,8 +722,8 @@ role = "optional"
 deps = ["type0_2_electricity:fermentador"]
 subtitle = "0.2"
 icon = "gtceu:ethanol_bucket"
-x = 20.0
-y = 22.0
+x = 8.75
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Fermenter from Sugar and Water. Needed for: Ethylene.
@@ -736,8 +736,8 @@ role = "optional"
 deps = ["etanol", "acido_sulfurico", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:ethylene_bucket"
-x = 40.0
-y = 22.0
+x = 21.25
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Ethanol and Steam. Needed for: Polyethylene, Vinyl Chloride and Styrene.
@@ -750,8 +750,8 @@ role = "optional"
 deps = ["etileno", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:polyethylene_bucket"
-x = 40.0
-y = 23.5
+x = 21.25
+y = 20.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Oxygen and Ethylene.
@@ -764,8 +764,8 @@ role = "optional"
 deps = ["etileno", "cloro", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:vinyl_chloride_bucket"
-x = 40.0
-y = 25.0
+x = 21.25
+y = 21.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Chlorine and Ethylene. Needed for: Polyvinyl Chloride.
@@ -778,8 +778,8 @@ role = "optional"
 deps = ["cloreto_vinila", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:polyvinyl_chloride_bucket"
-x = 42.0
-y = 22.0
+x = 22.5
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Oxygen and Vinyl Chloride.
@@ -792,8 +792,8 @@ role = "optional"
 deps = ["metano", "cloro", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:chloromethane_bucket"
-x = 42.0
-y = 23.5
+x = 22.5
+y = 20.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Chlorine and Methane. Needed for: Dimethyldichlorosilane.
@@ -806,8 +806,8 @@ role = "optional"
 deps = ["metano", "cloro", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:chloroform_bucket"
-x = 42.0
-y = 25.0
+x = 22.5
+y = 21.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Chlorine and Methane. Needed for: Tetrafluoroethylene.
@@ -820,8 +820,8 @@ role = "optional"
 deps = ["cloroformio", "hf", "type0_6_power_grid:lcr"]
 subtitle = "0.6"
 icon = "gtceu:tetrafluoroethylene_bucket"
-x = 60.0
-y = 22.0
+x = 30.0
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Large Chemical Reactor from Hydrofluoric Acid, Methane and Chlorine. Needed for: Polytetrafluoroethylene.
@@ -834,8 +834,8 @@ role = "optional"
 deps = ["tetrafluoroetileno", "type0_2_electricity:reator"]
 subtitle = "0.6"
 icon = "gtceu:polytetrafluoroethylene_bucket"
-x = 60.0
-y = 23.5
+x = 30.0
+y = 20.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Oxygen and Tetrafluoroethylene.
@@ -848,8 +848,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:destilaria", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:benzene_bucket"
-x = 44.0
-y = 22.0
+x = 23.75
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Heavy Fuel. Needed for: Cumene and Styrene.
@@ -862,8 +862,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:destilaria", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:propene_bucket"
-x = 44.0
-y = 23.5
+x = 23.75
+y = 20.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Hydro-Cracked Butene. Needed for: Cumene.
@@ -876,8 +876,8 @@ role = "optional"
 deps = ["benzeno", "propeno", "acido_fosforico", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:cumene_bucket"
-x = 44.0
-y = 25.0
+x = 23.75
+y = 21.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Phosphoric Acid, Benzene and Propene. Needed for: Phenol.
@@ -890,8 +890,8 @@ role = "optional"
 deps = ["cumeno", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:phenol_bucket"
-x = 46.0
-y = 22.0
+x = 25.0
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Oxygen and Cumene. Needed for: Bisphenol A.
@@ -904,8 +904,8 @@ role = "optional"
 deps = ["fenol", "acetona", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:bisphenol_a_bucket"
-x = 46.0
-y = 23.5
+x = 25.0
+y = 20.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Hydrochloric Acid, Acetone and Phenol. Needed for: Epoxy.
@@ -918,8 +918,8 @@ role = "optional"
 deps = ["type0_2_electricity:reator", "type0_3_blast_furnace:exit"]
 subtitle = "0.3"
 icon = "gtceu:glycerol_bucket"
-x = 30.0
-y = 22.0
+x = 15.0
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Fish Oil and Ethanol. Needed for: Epichlorohydrin.
@@ -932,8 +932,8 @@ role = "optional"
 deps = ["glicerol", "hcl", "type0_6_power_grid:lcr"]
 subtitle = "0.6"
 icon = "gtceu:epichlorohydrin_bucket"
-x = 60.0
-y = 25.0
+x = 30.0
+y = 21.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Large Chemical Reactor from Sodium Hydroxide Dust, Chlorine, Propene and Hypochlorous Acid. Needed for: Epoxy.
@@ -946,8 +946,8 @@ role = "optional"
 deps = ["bisfenol", "epicloridrina", "type0_2_electricity:reator"]
 subtitle = "0.6"
 icon = "gtceu:epoxy_bucket"
-x = 62.0
-y = 22.0
+x = 31.25
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sodium Hydroxide Dust, Epichlorohydrin and Bisphenol A.
@@ -960,8 +960,8 @@ role = "optional"
 deps = ["benzeno", "etileno", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:styrene_bucket"
-x = 46.0
-y = 25.0
+x = 25.0
+y = 21.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Ethylene and Benzene. Needed for: Styrene Butadiene Rubber.
@@ -974,8 +974,8 @@ role = "optional"
 deps = ["type0_4_medium_voltage:eletrolisador_mv"]
 subtitle = "0.4"
 icon = "gtceu:butadiene_bucket"
-x = 48.0
-y = 22.0
+x = 26.25
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Butene. Needed for: Styrene Butadiene Rubber.
@@ -988,8 +988,8 @@ role = "optional"
 deps = ["estireno", "butadieno", "type0_2_electricity:reator", "type0_7_moon:exit"]
 subtitle = "0.7"
 icon = "gtceu:styrene_butadiene_rubber_bucket"
-x = 70.0
-y = 22.0
+x = 32.5
+y = 19.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Raw Styrene Butadiene Rubber Dust and Sulfur Dust.
@@ -1002,8 +1002,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
 subtitle = "0.2"
 icon = "gtceu:silicon_dust"
-x = 20.0
-y = 33.0
+x = 8.75
+y = 28.5
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Dimethyldichlorosilane and Trichlorosilane.
@@ -1018,8 +1018,8 @@ role = "optional"
 deps = ["clorometano", "silicio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "gtceu:dimethyldichlorosilane_bucket"
-x = 48.0
-y = 23.5
+x = 26.25
+y = 20.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Silicon Dust and Chloromethane. Needed for: Silicone Rubber.
@@ -1032,8 +1032,8 @@ role = "optional"
 deps = ["dimetildiclorossilano", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:silicone_rubber_bucket"
-x = 48.0
-y = 25.0
+x = 26.25
+y = 21.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Polydimethylsiloxane Dust and Sulfur Dust.
@@ -1047,7 +1047,7 @@ deps = ["entry"]
 subtitle = "0.0"
 icon = "gtceu:oil_bucket"
 x = 0.0
-y = 27.5
+y = 23.75
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Sulfuric Light Fuel, Sulfuric Heavy Fuel, Sulfuric Naphtha and Sulfuric Gas.
@@ -1061,7 +1061,7 @@ deps = ["entry"]
 subtitle = "0.0"
 icon = "gtceu:oil_heavy_bucket"
 x = 0.0
-y = 29.0
+y = 25.0
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Lubricant.
@@ -1075,7 +1075,7 @@ deps = ["entry"]
 subtitle = "0.0"
 icon = "gtceu:oil_light_bucket"
 x = 0.0
-y = 30.5
+y = 26.25
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
@@ -1088,8 +1088,8 @@ role = "optional"
 deps = ["oleo", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_light_fuel_bucket"
-x = 30.0
-y = 27.5
+x = 15.0
+y = 23.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Oil. Needed for: Light Fuel.
@@ -1102,8 +1102,8 @@ role = "optional"
 deps = ["oleo", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_heavy_fuel_bucket"
-x = 30.0
-y = 29.0
+x = 15.0
+y = 25.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Light Oil. Needed for: Heavy Fuel.
@@ -1116,8 +1116,8 @@ role = "optional"
 deps = ["oleo", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_naphtha_bucket"
-x = 30.0
-y = 30.5
+x = 15.0
+y = 26.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Raw Oil. Needed for: Naphtha.
@@ -1130,8 +1130,8 @@ role = "optional"
 deps = ["oleo", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:sulfuric_gas_bucket"
-x = 32.0
-y = 27.5
+x = 16.25
+y = 23.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Light Oil. Needed for: Refinery Gas.
@@ -1144,8 +1144,8 @@ role = "optional"
 deps = ["combustivel_leve_sulf", "hidrogenio", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:light_fuel_bucket"
-x = 40.0
-y = 27.5
+x = 21.25
+y = 23.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Desulfurizer from Sulfuric Light Fuel. Needed for: Diesel.
@@ -1158,8 +1158,8 @@ role = "optional"
 deps = ["combustivel_pesado_sulf", "hidrogenio", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:heavy_fuel_bucket"
-x = 40.0
-y = 29.0
+x = 21.25
+y = 25.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Desulfurizer from Sulfuric Heavy Fuel. Needed for: Diesel.
@@ -1172,8 +1172,8 @@ role = "optional"
 deps = ["nafta_sulf", "hidrogenio", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:naphtha_bucket"
-x = 40.0
-y = 30.5
+x = 21.25
+y = 26.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Desulfurizer from Sulfuric Naphtha.
@@ -1186,8 +1186,8 @@ role = "optional"
 deps = ["gas_sulf", "hidrogenio", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:refinery_gas_bucket"
-x = 42.0
-y = 27.5
+x = 22.5
+y = 23.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Desulfurizer from Sulfuric Gas.
@@ -1200,8 +1200,8 @@ role = "optional"
 deps = ["combustivel_leve", "combustivel_pesado", "type0_4_medium_voltage:misturador_mv"]
 subtitle = "0.4"
 icon = "gtceu:diesel_bucket"
-x = 42.0
-y = 29.0
+x = 22.5
+y = 25.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Mixer from Light Fuel and Heavy Fuel.
@@ -1214,8 +1214,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:destilaria", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:octane_bucket"
-x = 42.0
-y = 30.5
+x = 22.5
+y = 26.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Lightly Hydro-Cracked Light Fuel.
@@ -1228,8 +1228,8 @@ role = "optional"
 deps = ["oleo_pesado", "type0_3_blast_furnace:destilaria"]
 subtitle = "0.3"
 icon = "gtceu:lubricant_bucket"
-x = 32.0
-y = 29.0
+x = 16.25
+y = 25.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Fish Oil.
@@ -1242,8 +1242,8 @@ role = "optional"
 deps = ["entry"]
 subtitle = "0.0"
 icon = "gtceu:natural_gas_bucket"
-x = 2.0
-y = 27.5
+x = 1.25
+y = 23.75
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
@@ -1256,8 +1256,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador"]
 subtitle = "0.1"
 icon = "gtceu:bauxite_dust"
-x = 10.0
-y = 33.0
+x = 2.5
+y = 28.5
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Sodium Aluminate.
@@ -1270,8 +1270,8 @@ role = "optional"
 deps = ["bauxita", "soda", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "typeomega:sodium_aluminate_bucket"
-x = 20.0
-y = 34.5
+x = 8.75
+y = 29.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Bauxite Dust, Cell Liquor and Steam. Needed for: Aluminium Hydroxide Dust.
@@ -1284,8 +1284,8 @@ role = "optional"
 deps = ["aluminato", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "typeomega:aluminium_hydroxide_dust"
-x = 20.0
-y = 36.0
+x = 8.75
+y = 31.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sodium Aluminate and Carbon Dioxide. Needed for: Alumina Dust.
@@ -1298,8 +1298,8 @@ role = "optional"
 deps = ["hidroxido_aluminio", "type0_1_steam_steel:forno_coque"]
 subtitle = "0.2"
 icon = "typeomega:alumina_dust"
-x = 22.0
-y = 33.0
+x = 10.0
+y = 28.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Coke Oven from Aluminium Hydroxide Dust. Needed for: Aluminium Ingot.
@@ -1314,8 +1314,8 @@ role = "optional"
 deps = ["hf", "soda", "type0_2_electricity:reator"]
 subtitle = "0.2"
 icon = "typeomega:cryolite_dust"
-x = 22.0
-y = 34.5
+x = 10.0
+y = 29.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Aluminium Hydroxide Dust, Cell Liquor and Hydrofluoric Acid. Needed for: Aluminium Ingot.
@@ -1328,8 +1328,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:l_misturador", "type0_3_blast_furnace:exit"]
 subtitle = "0.2"
 icon = "typeomega:carbon_anode"
-x = 22.0
-y = 36.0
+x = 10.0
+y = 31.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Mixer from Coke Dust and Wood Tar. Needed for: Aluminium Ingot.
@@ -1342,8 +1342,8 @@ role = "optional"
 deps = ["alumina", "criolita", "anodo", "type0_3_blast_furnace:entry"]
 subtitle = "0.3"
 icon = "gtceu:aluminium_ingot"
-x = 30.0
-y = 33.0
+x = 15.0
+y = 28.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electric Blast Furnace from Alumina Dust, Carbon Anode and Cryolite Dust.
@@ -1358,8 +1358,8 @@ role = "optional"
 deps = ["silicio", "hcl", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "typeomega:trichlorosilane_bucket"
-x = 60.0
-y = 33.0
+x = 30.0
+y = 28.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Silicon Dust and Hydrochloric Acid. Needed for: Polysilicon Dust.
@@ -1372,8 +1372,8 @@ role = "optional"
 deps = ["triclorossilano", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "typeomega:polysilicon_dust"
-x = 60.0
-y = 34.5
+x = 30.0
+y = 29.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Trichlorosilane and Hydrogen.
@@ -1386,8 +1386,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
 subtitle = "0.3"
 icon = "gtceu:gallium_dust"
-x = 30.0
-y = 34.5
+x = 15.0
+y = 29.75
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Gallium Arsenide Dust.
@@ -1400,8 +1400,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
 subtitle = "0.3"
 icon = "gtceu:arsenic_dust"
-x = 30.0
-y = 36.0
+x = 15.0
+y = 31.0
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Gallium Arsenide Dust.
@@ -1414,8 +1414,8 @@ role = "optional"
 deps = ["galio", "arsenio", "type0_1_steam_steel:l_misturador"]
 subtitle = "0.3"
 icon = "gtceu:gallium_arsenide_dust"
-x = 32.0
-y = 33.0
+x = 16.25
+y = 28.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Mixer from Gallium Dust and Arsenic Dust.
@@ -1428,8 +1428,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
 subtitle = "0.3"
 icon = "gtceu:rutile_dust"
-x = 30.0
-y = 38.5
+x = 15.0
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Titanium Tetrachloride.
@@ -1442,8 +1442,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador", "type0_7_moon:exit"]
 subtitle = "0.7"
 icon = "gtceu:ilmenite_dust"
-x = 70.0
-y = 38.5
+x = 32.5
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
@@ -1456,8 +1456,8 @@ role = "optional"
 deps = ["rutilo", "cloro", "type0_6_power_grid:lcr"]
 subtitle = "0.6"
 icon = "gtceu:titanium_tetrachloride_bucket"
-x = 60.0
-y = 38.5
+x = 30.0
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Large Chemical Reactor from Rutile Dust, Carbon Dust and Chlorine. Needed for: Magnesium Chloride Dust and Titanium Dust.
@@ -1470,8 +1470,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador"]
 subtitle = "0.1"
 icon = "gtceu:magnesium_dust"
-x = 10.0
-y = 38.5
+x = 2.5
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Magnesium Chloride Dust and Titanium Dust.
@@ -1484,8 +1484,8 @@ role = "optional"
 deps = ["ticl4", "magnesio", "type0_6_power_grid:reator_hv", "type0_8_fusion:exit"]
 subtitle = "0.8"
 icon = "gtceu:magnesium_chloride_dust"
-x = 80.0
-y = 38.5
+x = 34.75
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Magnesium Dust, Titanium Tetrachloride and Argon.
@@ -1498,8 +1498,8 @@ role = "optional"
 deps = ["ticl4", "magnesio", "type0_6_power_grid:reator_hv", "type0_8_fusion:exit"]
 subtitle = "0.8"
 icon = "gtceu:titanium_dust"
-x = 80.0
-y = 40.0
+x = 34.75
+y = 34.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Magnesium Dust, Titanium Tetrachloride and Argon.
@@ -1514,8 +1514,8 @@ role = "optional"
 deps = ["acido_nitrico", "hcl", "type0_1_steam_steel:l_misturador"]
 subtitle = "0.4"
 icon = "gtceu:aqua_regia_bucket"
-x = 40.0
-y = 38.5
+x = 21.25
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Mixer from Nitric Acid and Hydrochloric Acid. Needed for: Raw Platinum Powder, Raw Palladium Powder and Inert Metal Mixture.
@@ -1528,8 +1528,8 @@ role = "optional"
 deps = ["acido_nitrico", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "gtceu:platinum_group_sludge_dust"
-x = 40.0
-y = 40.0
+x = 21.25
+y = 34.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Nitric Acid. Needed for: Raw Platinum Powder, Raw Palladium Powder and Inert Metal Mixture.
@@ -1542,8 +1542,8 @@ role = "optional"
 deps = ["lama_pgm", "agua_regia", "type0_5_end_of_mv:separating_plus"]
 subtitle = "0.5"
 icon = "gtceu:platinum_raw_dust"
-x = 50.0
-y = 38.5
+x = 27.5
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Centrifuge from Platinum Group Sludge and Aqua Regia. Needed for: Platinum Dust.
@@ -1556,8 +1556,8 @@ role = "optional"
 deps = ["lama_pgm", "agua_regia", "type0_5_end_of_mv:separating_plus"]
 subtitle = "0.5"
 icon = "gtceu:palladium_raw_dust"
-x = 50.0
-y = 40.0
+x = 27.5
+y = 34.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Centrifuge from Platinum Group Sludge and Aqua Regia.
@@ -1570,8 +1570,8 @@ role = "optional"
 deps = ["platina_bruta", "type0_4_medium_voltage:eletrolisador_mv"]
 subtitle = "0.5"
 icon = "gtceu:platinum_dust"
-x = 50.0
-y = 41.5
+x = 27.5
+y = 35.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Raw Platinum Powder.
@@ -1584,8 +1584,8 @@ role = "optional"
 deps = ["lama_pgm", "agua_regia", "type0_5_end_of_mv:separating_plus"]
 subtitle = "0.5"
 icon = "gtceu:inert_metal_mixture_dust"
-x = 52.0
-y = 38.5
+x = 28.75
+y = 33.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Centrifuge from Platinum Group Sludge and Aqua Regia.
@@ -1598,8 +1598,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador", "type0_3_blast_furnace:exit"]
 subtitle = "0.3"
 icon = "gtceu:borax_dust"
-x = 30.0
-y = 44.0
+x = 15.0
+y = 38.0
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Boric Acid Dust.
@@ -1612,8 +1612,8 @@ role = "optional"
 deps = ["borax", "acido_sulfurico", "type0_2_electricity:reator"]
 subtitle = "0.4"
 icon = "typeomega:boric_acid_dust"
-x = 40.0
-y = 44.0
+x = 21.25
+y = 38.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Borax Dust, Hydrochloric Acid and Water. Needed for: Trimethyl Borate and Boron Trifluoride.
@@ -1626,8 +1626,8 @@ role = "optional"
 deps = ["acido_borico", "metanol", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "typeomega:trimethyl_borate_bucket"
-x = 40.0
-y = 45.5
+x = 21.25
+y = 39.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Boric Acid Dust and Methanol. Needed for: Sodium Borohydride Dust.
@@ -1640,8 +1640,8 @@ role = "optional"
 deps = ["sodio", "hidrogenio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "0.4"
 icon = "typeomega:sodium_hydride_dust"
-x = 40.0
-y = 47.0
+x = 21.25
+y = 40.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sodium Dust and Hydrogen. Needed for: Sodium Borohydride Dust.
@@ -1654,8 +1654,8 @@ role = "optional"
 deps = ["borato_trimetila", "hidreto_sodio", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "typeomega:sodium_borohydride_dust"
-x = 60.0
-y = 44.0
+x = 30.0
+y = 38.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sodium Hydride Dust and Trimethyl Borate. Needed for: Diborane.
@@ -1668,8 +1668,8 @@ role = "optional"
 deps = ["acido_borico", "hf", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "typeomega:boron_trifluoride_bucket"
-x = 60.0
-y = 45.5
+x = 30.0
+y = 39.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Boron Dust and Fluorine. Needed for: Diborane.
@@ -1682,8 +1682,8 @@ role = "optional"
 deps = ["borohidreto", "bf3", "type0_6_power_grid:lcr"]
 subtitle = "0.6"
 icon = "typeomega:diborane_bucket"
-x = 60.0
-y = 47.0
+x = 30.0
+y = 40.5
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Large Chemical Reactor from Boron Trichloride and Hydrogen. Needed for: Deshaborane.
@@ -1696,8 +1696,8 @@ role = "optional"
 deps = ["diborano", "type0_6_power_grid:reator_hv", "type0_8_fusion:exit"]
 subtitle = "0.8"
 icon = "typeomega:deshaborane_bucket"
-x = 80.0
-y = 44.0
+x = 34.75
+y = 38.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Desh Dust and Diborane. Needed for: Zip-D Rocket Fuel.
@@ -1710,8 +1710,8 @@ role = "optional"
 deps = ["deshaborano", "type0_6_power_grid:versoes_hv2"]
 subtitle = "0.8"
 icon = "typeomega:zip_d_rocket_fuel_bucket"
-x = 80.0
-y = 45.5
+x = 34.75
+y = 39.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Mixer from Deshaborane.
@@ -1724,8 +1724,8 @@ role = "optional"
 deps = ["agua_destilada", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "typeomega:heavy_water_bucket"
-x = 60.0
-y = 49.5
+x = 30.0
+y = 42.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Water and Hydrogen Sulfide. Needed for: Deuterium.
@@ -1738,8 +1738,8 @@ role = "optional"
 deps = ["agua_pesada", "type0_2_electricity:eletrolisador"]
 subtitle = "0.6"
 icon = "gtceu:deuterium_bucket"
-x = 60.0
-y = 51.0
+x = 30.0
+y = 44.0
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Heavy Water. Needed for: Tritium.
@@ -1752,8 +1752,8 @@ role = "optional"
 deps = ["type0_1_steam_steel:macerador"]
 subtitle = "0.1"
 icon = "gtceu:lithium_dust"
-x = 10.0
-y = 49.5
+x = 2.5
+y = 42.75
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
@@ -1768,8 +1768,8 @@ role = "optional"
 deps = ["deuterio", "type0_5_end_of_mv:maquinas_minerio"]
 subtitle = "0.6"
 icon = "gtceu:tritium_bucket"
-x = 60.0
-y = 52.5
+x = 30.0
+y = 45.25
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Centrifuge from Deuterium.
@@ -1782,8 +1782,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:destilaria", "type0_5_end_of_mv:exit"]
 subtitle = "0.4"
 icon = "gtceu:helium_bucket"
-x = 40.0
-y = 49.5
+x = 21.25
+y = 42.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Distillery from Lightly Hydro-Cracked Gas.
@@ -1796,8 +1796,8 @@ role = "optional"
 deps = ["ar_liquido", "type0_6_power_grid:torre"]
 subtitle = "0.4"
 icon = "gtceu:argon_bucket"
-x = 70.0
-y = 49.5
+x = 32.5
+y = 42.75
 task = [{ checkmark = "Done" }]
 text = """
 Distilled from Liquid Air in the Distillation Tower; feeds Stainless Steel AOD (0.6) and Kroll Titanium (0.6/0.8).
@@ -1812,8 +1812,8 @@ role = "optional"
 deps = ["ar", "type0_6_power_grid:freezer"]
 subtitle = "0.6"
 icon = "gtceu:liquid_air_bucket"
-x = 62.0
-y = 49.5
+x = 31.25
+y = 42.75
 task = [{ checkmark = "Done" }]
 text = """
 Made in the Vacuum Freezer from Air.
@@ -1826,8 +1826,8 @@ role = "optional"
 deps = ["type0_8_fusion:exit"]
 subtitle = "0.8"
 icon = "gtceu:helium_3_bucket"
-x = 80.0
-y = 49.5
+x = 34.75
+y = 42.75
 task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
@@ -1840,8 +1840,8 @@ role = "optional"
 deps = ["oxigenio", "type0_4_medium_voltage:entry"]
 subtitle = "0.4"
 icon = "typeomega:blister_copper_ingot"
-x = 20.0
-y = 54.0
+x = 8.75
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Chalcopyrite roasted with oxygen in the EBF; returns sulfur dioxide to the Contact process.
@@ -1854,8 +1854,8 @@ role = "optional"
 deps = ["cobre_blister_chem", "acido_sulfurico"]
 subtitle = "0.4"
 icon = "minecraft:copper_ingot"
-x = 22.0
-y = 54.0
+x = 10.0
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Electrorefined from blister copper in sulfuric acid to yield pure copper and anode slime.
@@ -1870,8 +1870,8 @@ role = "optional"
 deps = ["cobre_refino_chem"]
 subtitle = "0.4"
 icon = "typeomega:anode_slime_dust"
-x = 24.0
-y = 54.0
+x = 11.25
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Centrifuged from copper electrorefining to recover silver, gold, and trace platinum.
@@ -1884,8 +1884,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "typeomega:lithium_sulfate_bucket"
-x = 30.0
-y = 54.0
+x = 15.0
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Spodumene leached with sulfuric acid; returns alumina to Hall-Heroult.
@@ -1898,8 +1898,8 @@ role = "optional"
 deps = ["sulfato_litio_chem", "carbonato_sodio"]
 subtitle = "0.6"
 icon = "typeomega:lithium_carbonate_dust"
-x = 32.0
-y = 54.0
+x = 16.25
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Precipitated from lithium sulfate with Solvay soda ash.
@@ -1912,8 +1912,8 @@ role = "optional"
 deps = ["carbonato_litio_chem", "hcl"]
 subtitle = "0.6"
 icon = "gtceu:lithium_chloride_dust"
-x = 34.0
-y = 54.0
+x = 17.5
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Lithium carbonate reacted with hydrochloric acid; electrolyzes to lithium and chlorine.
@@ -1926,8 +1926,8 @@ role = "optional"
 deps = ["argonio", "oxigenio"]
 subtitle = "0.6"
 icon = "gtceu:stainless_steel_ingot"
-x = 42.0
-y = 54.0
+x = 22.5
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Argon-Oxygen Decarburization in the EBF; four times faster than the nitrogen route.
@@ -1942,8 +1942,8 @@ role = "optional"
 deps = ["acido_borico", "type0_6_power_grid:reator_hv"]
 subtitle = "0.6"
 icon = "gtceu:borosilicate_glass_dust"
-x = 48.0
-y = 54.0
+x = 26.25
+y = 46.5
 task = [{ checkmark = "Done" }]
 text = """
 Glass dust mixed with boric acid from the Zip-D line without raw boron.
@@ -1958,8 +1958,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_7_moon:exit"]
 subtitle = "0.7"
 icon = "typeomega:rare_earth_leach_bucket"
-x = 20.0
-y = 55.5
+x = 8.75
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Lunar monazite or bastnasite leached with sulfuric acid.
@@ -1972,8 +1972,8 @@ role = "optional"
 deps = ["lixivia_terras_raras_chem"]
 subtitle = "0.7"
 icon = "typeomega:rare_earth_sulfate_dust"
-x = 22.0
-y = 55.5
+x = 10.0
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Centrifuged from rare earth leach, returning dilute sulfuric acid.
@@ -1986,8 +1986,8 @@ role = "optional"
 deps = ["sulfato_terras_raras_chem", "acido_nitrico"]
 subtitle = "0.7"
 icon = "typeomega:rare_earth_oxalate_dust"
-x = 24.0
-y = 55.5
+x = 11.25
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Precipitated with oxalic acid (from sugar and nitric acid, returning NO2 to Ostwald).
@@ -2000,8 +2000,8 @@ role = "optional"
 deps = ["oxalato_terras_raras_chem"]
 subtitle = "0.7"
 icon = "typeomega:rare_earth_oxide_dust"
-x = 26.0
-y = 55.5
+x = 12.5
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Calcined from rare earth oxalate in the EBF.
@@ -2014,8 +2014,8 @@ role = "optional"
 deps = ["oxido_terras_raras_chem"]
 subtitle = "0.7"
 icon = "gtceu:neodymium_dust"
-x = 28.0
-y = 55.5
+x = 13.75
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Electrolyzed deterministically from rare earth oxide in an EV Electrolyzer.
@@ -2030,8 +2030,8 @@ role = "optional"
 deps = ["carbonato_sodio", "type0_8_fusion:entry"]
 subtitle = "0.8"
 icon = "typeomega:sodium_tungstate_bucket"
-x = 34.0
-y = 55.5
+x = 17.5
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Scheelite or tungstate digested with soda ash in the Chemical Reactor.
@@ -2044,8 +2044,8 @@ role = "optional"
 deps = ["tungstato_sodio_chem", "cloreto_amonio"]
 subtitle = "0.8"
 icon = "typeomega:ammonium_paratungstate_dust"
-x = 36.0
-y = 55.5
+x = 18.75
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Crystallized from sodium tungstate with ammonium chloride.
@@ -2058,8 +2058,8 @@ role = "optional"
 deps = ["paratungstato_amonio_chem"]
 subtitle = "0.8"
 icon = "typeomega:tungsten_trioxide_dust"
-x = 38.0
-y = 55.5
+x = 20.0
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Calcined from APT in the EBF, returning ammonia to Haber/Ostwald.
@@ -2072,8 +2072,8 @@ role = "optional"
 deps = ["trioxido_tungstenio_chem", "hidrogenio"]
 subtitle = "0.8"
 icon = "gtceu:tungsten_dust"
-x = 40.0
-y = 55.5
+x = 21.25
+y = 47.75
 task = [{ checkmark = "Done" }]
 text = """
 Tungsten trioxide reduced with hydrogen in an EV EBF.
@@ -2088,8 +2088,8 @@ role = "optional"
 deps = ["propeno", "cloro", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:allyl_chloride_bucket"
-x = 90.0
-y = 22.0
+x = 37.0
+y = 19.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2103,8 +2103,8 @@ role = "optional"
 deps = ["fenol", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:aminophenol_bucket"
-x = 90.0
-y = 23.5
+x = 37.0
+y = 20.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2118,8 +2118,8 @@ role = "optional"
 deps = ["antimony_trioxide_dust", "hf", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:antimony_trifluoride_dust"
-x = 90.0
-y = 11.0
+x = 37.0
+y = 9.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2133,8 +2133,8 @@ role = "optional"
 deps = ["type0_2_electricity:zinco", "type0_6_power_grid:lcr"]
 subtitle = "ULV"
 icon = "gtceu:antimony_trioxide_dust"
-x = 10.0
-y = 59.5
+x = 2.5
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2148,8 +2148,8 @@ role = "optional"
 deps = ["soda", "etanol", "type0_6_power_grid:lcr"]
 subtitle = "LV"
 icon = "gtceu:bio_diesel_bucket"
-x = 90.0
-y = 5.5
+x = 37.0
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2163,8 +2163,8 @@ role = "optional"
 deps = ["gas_refinaria", "type0_3_blast_furnace:destilaria"]
 subtitle = "LV"
 icon = "gtceu:butane_bucket"
-x = 90.0
-y = 27.5
+x = 37.0
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2178,8 +2178,8 @@ role = "optional"
 deps = ["hydro_cracked_butadiene", "type0_3_blast_furnace:destilaria"]
 subtitle = "LV"
 icon = "gtceu:butene_bucket"
-x = 12.0
-y = 59.5
+x = 3.75
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2193,8 +2193,8 @@ role = "optional"
 deps = ["quicklime_dust", "co2", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:calcite_dust"
-x = 90.0
-y = 7.0
+x = 37.0
+y = 6.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2208,8 +2208,8 @@ role = "optional"
 deps = ["cloro", "benzeno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:chlorobenzene_bucket"
-x = 90.0
-y = 8.5
+x = 37.0
+y = 7.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2223,8 +2223,8 @@ role = "optional"
 deps = ["persulfato", "type0_3_blast_furnace:banho"]
 subtitle = "LV"
 icon = "gtceu:cinnabar_dust"
-x = 90.0
-y = 12.5
+x = 37.0
+y = 10.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2238,8 +2238,8 @@ role = "optional"
 deps = ["persulfato", "type0_3_blast_furnace:banho"]
 subtitle = "LV"
 icon = "gtceu:cobalt_oxide_dust"
-x = 90.0
-y = 14.0
+x = 37.0
+y = 12.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2253,8 +2253,8 @@ role = "optional"
 deps = ["persulfato", "type0_3_blast_furnace:banho"]
 subtitle = "LV"
 icon = "gtceu:cobaltite_dust"
-x = 92.0
-y = 11.0
+x = 38.25
+y = 9.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2268,8 +2268,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:destilaria"]
 subtitle = "LV"
 icon = "gtceu:coke_dust"
-x = 14.0
-y = 59.5
+x = 5.0
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2283,8 +2283,8 @@ role = "optional"
 deps = ["cloro", "benzeno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:dichlorobenzene_bucket"
-x = 92.0
-y = 5.5
+x = 38.25
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2298,8 +2298,8 @@ role = "optional"
 deps = ["hcl", "acetona", "fenol", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:diluted_hydrochloric_acid_bucket"
-x = 92.0
-y = 7.0
+x = 38.25
+y = 6.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2313,8 +2313,8 @@ role = "optional"
 deps = ["gas_refinaria", "type0_3_blast_furnace:destilaria"]
 subtitle = "LV"
 icon = "gtceu:ethane_bucket"
-x = 90.0
-y = 29.0
+x = 37.0
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2328,8 +2328,8 @@ role = "optional"
 deps = ["type0_5_end_of_mv:ponte_pirolise"]
 subtitle = "ULV"
 icon = "gtceu:fermented_biomass_bucket"
-x = 16.0
-y = 59.5
+x = 6.25
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2343,8 +2343,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:gypsum_dust"
-x = 92.0
-y = 12.5
+x = 38.25
+y = 10.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2358,8 +2358,8 @@ role = "optional"
 deps = ["butadieno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:hydro_cracked_butadiene_bucket"
-x = 90.0
-y = 25.0
+x = 37.0
+y = 21.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2373,8 +2373,8 @@ role = "optional"
 deps = ["butane", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:hydro_cracked_butane_bucket"
-x = 18.0
-y = 59.5
+x = 7.5
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2388,8 +2388,8 @@ role = "optional"
 deps = ["butene", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:hydro_cracked_butene_bucket"
-x = 20.0
-y = 59.5
+x = 8.75
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2403,8 +2403,8 @@ role = "optional"
 deps = ["ethane", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:hydro_cracked_ethane_bucket"
-x = 22.0
-y = 59.5
+x = 10.0
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2418,8 +2418,8 @@ role = "optional"
 deps = ["etileno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:hydro_cracked_ethylene_bucket"
-x = 92.0
-y = 22.0
+x = 38.25
+y = 19.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2433,8 +2433,8 @@ role = "optional"
 deps = ["propane", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:hydro_cracked_propane_bucket"
-x = 24.0
-y = 59.5
+x = 11.25
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2448,8 +2448,8 @@ role = "optional"
 deps = ["propeno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:hydro_cracked_propene_bucket"
-x = 92.0
-y = 23.5
+x = 38.25
+y = 20.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2463,8 +2463,8 @@ role = "optional"
 deps = ["propeno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:isoprene_bucket"
-x = 92.0
-y = 25.0
+x = 38.25
+y = 21.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2478,8 +2478,8 @@ role = "optional"
 deps = ["gas_refinaria", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_hydro_cracked_gas_bucket"
-x = 90.0
-y = 30.5
+x = 37.0
+y = 26.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2493,8 +2493,8 @@ role = "optional"
 deps = ["combustivel_pesado", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_hydro_cracked_heavy_fuel_bucket"
-x = 92.0
-y = 27.5
+x = 38.25
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2508,8 +2508,8 @@ role = "optional"
 deps = ["combustivel_leve", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_hydro_cracked_light_fuel_bucket"
-x = 92.0
-y = 29.0
+x = 38.25
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2523,8 +2523,8 @@ role = "optional"
 deps = ["nafta", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_hydro_cracked_naphtha_bucket"
-x = 92.0
-y = 30.5
+x = 38.25
+y = 26.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2538,8 +2538,8 @@ role = "optional"
 deps = ["gas_refinaria", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_steam_cracked_gas_bucket"
-x = 94.0
-y = 27.5
+x = 39.5
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2553,8 +2553,8 @@ role = "optional"
 deps = ["combustivel_pesado", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_steam_cracked_heavy_fuel_bucket"
-x = 94.0
-y = 29.0
+x = 39.5
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2568,8 +2568,8 @@ role = "optional"
 deps = ["combustivel_leve", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_steam_cracked_light_fuel_bucket"
-x = 94.0
-y = 30.5
+x = 39.5
+y = 26.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2583,8 +2583,8 @@ role = "optional"
 deps = ["nafta", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:lightly_steam_cracked_naphtha_bucket"
-x = 96.0
-y = 27.5
+x = 40.75
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2598,8 +2598,8 @@ role = "optional"
 deps = ["cloro", "no", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:nitrosyl_chloride_bucket"
-x = 92.0
-y = 8.5
+x = 38.25
+y = 7.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2613,8 +2613,8 @@ role = "optional"
 deps = ["aminophenol", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:paracetamol_dust"
-x = 26.0
-y = 59.5
+x = 12.5
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2628,8 +2628,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_6_power_grid:lcr"]
 subtitle = "LV"
 icon = "gtceu:phthalic_acid_bucket"
-x = 92.0
-y = 14.0
+x = 38.25
+y = 12.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2643,8 +2643,8 @@ role = "optional"
 deps = ["vinyl_acetate", "ar", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:polyvinyl_acetate_bucket"
-x = 94.0
-y = 5.5
+x = 39.5
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2658,8 +2658,8 @@ role = "optional"
 deps = ["gas_refinaria", "type0_3_blast_furnace:destilaria"]
 subtitle = "LV"
 icon = "gtceu:propane_bucket"
-x = 96.0
-y = 29.0
+x = 40.75
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2673,8 +2673,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:destilaria"]
 subtitle = "LV"
 icon = "gtceu:quicklime_dust"
-x = 28.0
-y = 59.5
+x = 13.75
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2688,8 +2688,8 @@ role = "optional"
 deps = ["type0_2_electricity:sodio", "cloro", "type0_6_power_grid:lcr"]
 subtitle = "ULV"
 icon = "gtceu:salt_dust"
-x = 94.0
-y = 7.0
+x = 39.5
+y = 6.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2703,8 +2703,8 @@ role = "optional"
 deps = ["gas_refinaria", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_hydro_cracked_gas_bucket"
-x = 96.0
-y = 30.5
+x = 40.75
+y = 26.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2718,8 +2718,8 @@ role = "optional"
 deps = ["combustivel_pesado", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_hydro_cracked_heavy_fuel_bucket"
-x = 98.0
-y = 27.5
+x = 42.0
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2733,8 +2733,8 @@ role = "optional"
 deps = ["combustivel_leve", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_hydro_cracked_light_fuel_bucket"
-x = 98.0
-y = 29.0
+x = 42.0
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2748,8 +2748,8 @@ role = "optional"
 deps = ["nafta", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_hydro_cracked_naphtha_bucket"
-x = 98.0
-y = 30.5
+x = 42.0
+y = 26.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2763,8 +2763,8 @@ role = "optional"
 deps = ["gas_refinaria", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_steam_cracked_gas_bucket"
-x = 100.0
-y = 27.5
+x = 43.25
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2778,8 +2778,8 @@ role = "optional"
 deps = ["combustivel_pesado", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_steam_cracked_heavy_fuel_bucket"
-x = 100.0
-y = 29.0
+x = 43.25
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2793,8 +2793,8 @@ role = "optional"
 deps = ["combustivel_leve", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_steam_cracked_light_fuel_bucket"
-x = 100.0
-y = 30.5
+x = 43.25
+y = 26.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2808,8 +2808,8 @@ role = "optional"
 deps = ["nafta", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:severely_steam_cracked_naphtha_bucket"
-x = 102.0
-y = 27.5
+x = 44.5
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2823,8 +2823,8 @@ role = "optional"
 deps = ["type0_2_electricity:eletrolisador"]
 subtitle = "LV"
 icon = "gtceu:silicon_dioxide_dust"
-x = 30.0
-y = 59.5
+x = 15.0
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2838,8 +2838,8 @@ role = "optional"
 deps = ["soda", "acido_sulfurico", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:sodium_bisulfate_dust"
-x = 94.0
-y = 8.5
+x = 39.5
+y = 7.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2853,8 +2853,8 @@ role = "optional"
 deps = ["butadieno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:steam_cracked_butadiene_bucket"
-x = 94.0
-y = 22.0
+x = 39.5
+y = 19.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2868,8 +2868,8 @@ role = "optional"
 deps = ["butane", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:steam_cracked_butane_bucket"
-x = 32.0
-y = 59.5
+x = 16.25
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2883,8 +2883,8 @@ role = "optional"
 deps = ["butene", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:steam_cracked_butene_bucket"
-x = 34.0
-y = 59.5
+x = 17.5
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2898,8 +2898,8 @@ role = "optional"
 deps = ["ethane", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:steam_cracked_ethane_bucket"
-x = 36.0
-y = 59.5
+x = 18.75
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2913,8 +2913,8 @@ role = "optional"
 deps = ["etileno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:steam_cracked_ethylene_bucket"
-x = 94.0
-y = 23.5
+x = 39.5
+y = 20.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2928,8 +2928,8 @@ role = "optional"
 deps = ["propane", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:steam_cracked_propane_bucket"
-x = 38.0
-y = 59.5
+x = 20.0
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2943,8 +2943,8 @@ role = "optional"
 deps = ["propeno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:steam_cracked_propene_bucket"
-x = 94.0
-y = 25.0
+x = 39.5
+y = 21.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2958,8 +2958,8 @@ role = "optional"
 deps = ["type0_8_fusion:acido_nitrico", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:sulfuric_copper_solution_bucket"
-x = 40.0
-y = 59.5
+x = 21.25
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2973,8 +2973,8 @@ role = "optional"
 deps = ["type0_8_fusion:acido_nitrico", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:sulfuric_nickel_solution_bucket"
-x = 42.0
-y = 59.5
+x = 22.5
+y = 50.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -2988,8 +2988,8 @@ role = "optional"
 deps = ["combustivel_pesado", "type0_3_blast_furnace:destilaria"]
 subtitle = "LV"
 icon = "gtceu:toluene_bucket"
-x = 102.0
-y = 29.0
+x = 44.5
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3003,7 +3003,7 @@ role = "optional"
 deps = ["acido_acetico", "etileno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtceu:vinyl_acetate_bucket"
-x = 90.0
+x = 37.0
 y = 0.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
@@ -3018,8 +3018,8 @@ role = "optional"
 deps = ["persulfato", "type0_3_blast_furnace:banho"]
 subtitle = "LV"
 icon = "gtceu:zincite_dust"
-x = 94.0
-y = 11.0
+x = 39.5
+y = 9.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3033,8 +3033,8 @@ role = "optional"
 deps = ["estireno", "type0_2_electricity:reator"]
 subtitle = "LV"
 icon = "gtna:polystyrene_bucket"
-x = 96.0
-y = 22.0
+x = 40.75
+y = 19.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3048,8 +3048,8 @@ role = "optional"
 deps = ["nitrogenio", "type0_5_end_of_mv:forno_pirolise"]
 subtitle = "MV"
 icon = "gtceu:activated_carbon_dust"
-x = 96.0
-y = 5.5
+x = 40.75
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3063,8 +3063,8 @@ role = "optional"
 deps = ["amonia", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:ammonium_formate_bucket"
-x = 90.0
-y = 16.5
+x = 37.0
+y = 14.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3078,8 +3078,8 @@ role = "optional"
 deps = ["cloreto_amonio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:calcium_chloride_dust"
-x = 90.0
-y = 18.0
+x = 37.0
+y = 15.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3093,8 +3093,8 @@ role = "optional"
 deps = ["type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:calcium_hydroxide_dust"
-x = 10.0
-y = 61.5
+x = 2.5
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3108,8 +3108,8 @@ role = "optional"
 deps = ["type0_4_medium_voltage:cromo", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:chromium_trioxide_dust"
-x = 12.0
-y = 61.5
+x = 3.75
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3123,8 +3123,8 @@ role = "optional"
 deps = ["type0_0_first_fire:carvao", "type0_5_end_of_mv:forno_pirolise"]
 subtitle = "MV"
 icon = "gtceu:coal_gas_bucket"
-x = 14.0
-y = 61.5
+x = 5.0
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3138,8 +3138,8 @@ role = "optional"
 deps = ["type0_0_first_fire:carvao", "type0_5_end_of_mv:forno_pirolise"]
 subtitle = "MV"
 icon = "gtceu:coal_tar_bucket"
-x = 16.0
-y = 61.5
+x = 6.25
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3153,8 +3153,8 @@ role = "optional"
 deps = ["etileno", "cloro", "type0_8_fusion:cloreto_ferro", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:dichloroethane_bucket"
-x = 96.0
-y = 23.5
+x = 40.75
+y = 20.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3168,8 +3168,8 @@ role = "optional"
 deps = ["dichloroethane", "amonia", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:diethylenetriamine_bucket"
-x = 90.0
-y = 19.5
+x = 37.0
+y = 16.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3183,8 +3183,8 @@ role = "optional"
 deps = ["acido_sulfurico", "acido_acetico", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:diluted_sulfuric_acid_bucket"
-x = 94.0
-y = 12.5
+x = 39.5
+y = 10.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3198,8 +3198,8 @@ role = "optional"
 deps = ["metano", "benzeno", "type0_6_power_grid:lcr"]
 subtitle = "MV"
 icon = "gtceu:dimethylbenzene_bucket"
-x = 96.0
-y = 7.0
+x = 40.75
+y = 6.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3213,8 +3213,8 @@ role = "optional"
 deps = ["acido_acetico", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:dissolved_calcium_acetate_bucket"
-x = 90.0
-y = 1.5
+x = 37.0
+y = 1.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3228,8 +3228,8 @@ role = "optional"
 deps = ["acido_sulfurico", "acido_acetico", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:ethenone_bucket"
-x = 94.0
-y = 14.0
+x = 39.5
+y = 12.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3243,8 +3243,8 @@ role = "optional"
 deps = ["type0_8_fusion:cloreto_ferro", "type0_6_power_grid:lcr"]
 subtitle = "MV"
 icon = "gtceu:iron_ii_chloride_bucket"
-x = 18.0
-y = 61.5
+x = 7.5
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3258,8 +3258,8 @@ role = "optional"
 deps = ["type0_4_medium_voltage:silicio", "hcl", "metanol", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:polydimethylsiloxane_dust"
-x = 96.0
-y = 8.5
+x = 40.75
+y = 7.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3273,8 +3273,8 @@ role = "optional"
 deps = ["potassium_hydroxide_dust", "co2", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:potassium_carbonate_dust"
-x = 98.0
-y = 5.5
+x = 42.0
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3288,8 +3288,8 @@ role = "optional"
 deps = ["type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:potassium_hydroxide_dust"
-x = 20.0
-y = 61.5
+x = 8.75
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3303,8 +3303,8 @@ role = "optional"
 deps = ["ethenone", "type0_8_fusion:acido_nitrico", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtceu:tetranitromethane_bucket"
-x = 22.0
-y = 61.5
+x = 10.0
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3318,8 +3318,8 @@ role = "optional"
 deps = ["type0_8_fusion:platina", "amonia", "propeno", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtna:acrylonitrile_bucket"
-x = 92.0
-y = 16.5
+x = 38.25
+y = 14.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3333,8 +3333,8 @@ role = "optional"
 deps = ["type0_3_blast_furnace:cobalto", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtna:cobalt_oxide_dust"
-x = 24.0
-y = 61.5
+x = 11.25
+y = 52.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3348,8 +3348,8 @@ role = "optional"
 deps = ["litio", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "gtna:lithium_oxide_dust"
-x = 90.0
-y = 49.5
+x = 37.0
+y = 42.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3363,8 +3363,8 @@ role = "optional"
 deps = ["cloro", "type0_4_medium_voltage:reator_mv"]
 subtitle = "MV"
 icon = "typeomega:boron_trichloride_bucket"
-x = 98.0
-y = 7.0
+x = 42.0
+y = 6.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3378,8 +3378,8 @@ role = "optional"
 deps = ["benzeno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:biphenyl_dust"
-x = 96.0
-y = 25.0
+x = 40.75
+y = 21.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3393,8 +3393,8 @@ role = "optional"
 deps = ["carbon_monoxide", "propeno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:butyraldehyde_bucket"
-x = 98.0
-y = 22.0
+x = 42.0
+y = 19.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3408,8 +3408,8 @@ role = "optional"
 deps = ["hydrogen_cyanide", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "gtceu:calcium_ferrocyanide_dust"
-x = 10.0
-y = 63.5
+x = 2.5
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3423,8 +3423,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:caprolactam_dust"
-x = 96.0
-y = 11.0
+x = 40.75
+y = 9.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3438,8 +3438,8 @@ role = "optional"
 deps = ["type0_5_end_of_mv:ponte_pirolise", "type0_6_power_grid:torre"]
 subtitle = "HV"
 icon = "gtceu:carbon_monoxide_bucket"
-x = 12.0
-y = 63.5
+x = 3.75
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3453,8 +3453,8 @@ role = "optional"
 deps = ["diesel", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "gtceu:cetane_boosted_diesel_bucket"
-x = 102.0
-y = 30.5
+x = 44.5
+y = 26.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3468,8 +3468,8 @@ role = "optional"
 deps = ["subprodutos_carvao", "type0_6_power_grid:torre"]
 subtitle = "HV"
 icon = "gtceu:charcoal_dust"
-x = 90.0
-y = 3.0
+x = 37.0
+y = 2.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3483,8 +3483,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:collagen_dust"
-x = 96.0
-y = 12.5
+x = 40.75
+y = 10.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3498,8 +3498,8 @@ role = "optional"
 deps = ["benzeno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:cyclohexane_bucket"
-x = 98.0
-y = 23.5
+x = 42.0
+y = 20.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3513,8 +3513,8 @@ role = "optional"
 deps = ["type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:diethylenetriamine_pentaacetonitrile_bucket"
-x = 14.0
-y = 63.5
+x = 5.0
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3528,8 +3528,8 @@ role = "optional"
 deps = ["etanol", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:ethyl_tertbutyl_ether_bucket"
-x = 98.0
-y = 25.0
+x = 42.0
+y = 21.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3543,8 +3543,8 @@ role = "optional"
 deps = ["hf", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:fluoroantimonic_acid_bucket"
-x = 96.0
-y = 14.0
+x = 40.75
+y = 12.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3558,7 +3558,7 @@ role = "optional"
 deps = ["metanol", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:formaldehyde_bucket"
-x = 92.0
+x = 38.25
 y = 0.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
@@ -3573,8 +3573,8 @@ role = "optional"
 deps = ["type0_8_fusion:platina", "metano", "amonia", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:hydrogen_cyanide_bucket"
-x = 98.0
-y = 8.5
+x = 42.0
+y = 7.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3588,8 +3588,8 @@ role = "optional"
 deps = ["type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:hydrogen_peroxide_bucket"
-x = 16.0
-y = 63.5
+x = 6.25
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3603,8 +3603,8 @@ role = "optional"
 deps = ["ar_liquido", "type0_6_power_grid:torre"]
 subtitle = "HV"
 icon = "gtceu:ice_dust"
-x = 90.0
-y = 51.0
+x = 37.0
+y = 44.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3618,8 +3618,8 @@ role = "optional"
 deps = ["hcl", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:lithium_chloride_dust"
-x = 100.0
-y = 5.5
+x = 43.25
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3633,8 +3633,8 @@ role = "optional"
 deps = ["nitrogenio", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:niobium_nitride_dust"
-x = 100.0
-y = 7.0
+x = 43.25
+y = 6.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3648,8 +3648,8 @@ role = "optional"
 deps = ["benzeno", "agua_destilada", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:nitrobenzene_bucket"
-x = 100.0
-y = 22.0
+x = 43.25
+y = 19.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3663,8 +3663,8 @@ role = "optional"
 deps = ["type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:nitrochlorobenzene_bucket"
-x = 18.0
-y = 63.5
+x = 7.5
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3678,8 +3678,8 @@ role = "optional"
 deps = ["acido_sulfurico", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:phosphate_dust"
-x = 98.0
-y = 11.0
+x = 42.0
+y = 9.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3693,8 +3693,8 @@ role = "optional"
 deps = ["biphenyl_dust", "cloro", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:polychlorinated_biphenyl_bucket"
-x = 100.0
-y = 8.5
+x = 43.25
+y = 7.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3708,8 +3708,8 @@ role = "optional"
 deps = ["ar", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:polyphenylene_sulfide_bucket"
-x = 102.0
-y = 5.5
+x = 44.5
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3723,8 +3723,8 @@ role = "optional"
 deps = ["butyraldehyde", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:polyvinyl_butyral_bucket"
-x = 20.0
-y = 63.5
+x = 8.75
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3738,8 +3738,8 @@ role = "optional"
 deps = ["salitre", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:potassium_dichromate_dust"
-x = 92.0
-y = 18.0
+x = 38.25
+y = 15.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3753,8 +3753,8 @@ role = "optional"
 deps = ["calcium_ferrocyanide_dust", "rock_salt_dust", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "gtceu:potassium_ferrocyanide_dust"
-x = 22.0
-y = 63.5
+x = 10.0
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3768,8 +3768,8 @@ role = "optional"
 deps = ["potassium_ferrocyanide_dust", "type0_8_fusion:cloreto_ferro", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:prussian_blue_dust"
-x = 24.0
-y = 63.5
+x = 11.25
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3783,8 +3783,8 @@ role = "optional"
 deps = ["type0_8_fusion:cloreto_ferro", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtceu:rock_salt_dust"
-x = 26.0
-y = 63.5
+x = 12.5
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3798,8 +3798,8 @@ role = "optional"
 deps = ["type0_5_end_of_mv:ponte_pirolise", "type0_6_power_grid:torre"]
 subtitle = "HV"
 icon = "gtceu:wood_dust"
-x = 28.0
-y = 63.5
+x = 13.75
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3813,8 +3813,8 @@ role = "optional"
 deps = ["butadieno", "estireno", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "gtna:abs_bucket"
-x = 100.0
-y = 23.5
+x = 43.25
+y = 20.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3828,8 +3828,8 @@ role = "optional"
 deps = ["nafta", "type0_6_power_grid:banho_hv"]
 subtitle = "HV"
 icon = "gtna:leached_turpentine_bucket"
-x = 104.0
-y = 27.5
+x = 45.75
+y = 23.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3843,8 +3843,8 @@ role = "optional"
 deps = ["leached_turpentine", "type0_6_power_grid:craqueamento"]
 subtitle = "HV"
 icon = "gtna:steam_cracked_turpentine_bucket"
-x = 30.0
-y = 63.5
+x = 15.0
+y = 54.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3858,8 +3858,8 @@ role = "optional"
 deps = ["co2", "type0_6_power_grid:versoes_hv2"]
 subtitle = "HV"
 icon = "typeomega:silica_aerogel_dust"
-x = 102.0
-y = 7.0
+x = 44.5
+y = 6.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3873,8 +3873,8 @@ role = "optional"
 deps = ["hidreto_sodio", "borato_trimetila", "type0_6_power_grid:reator_hv"]
 subtitle = "HV"
 icon = "typeomega:sodium_methoxide_dust"
-x = 90.0
-y = 44.0
+x = 37.0
+y = 38.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3888,8 +3888,8 @@ role = "optional"
 deps = ["type0_8_fusion:nabh4", "type0_8_fusion:bf3", "argonio", "type0_6_power_grid:lcr"]
 subtitle = "HV"
 icon = "typeomega:sodium_tetrafluoroborate_dust"
-x = 90.0
-y = 52.5
+x = 37.0
+y = 45.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3903,8 +3903,8 @@ role = "optional"
 deps = ["type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:dichlorobenzidine_bucket"
-x = 10.0
-y = 65.5
+x = 2.5
+y = 56.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3918,8 +3918,8 @@ role = "optional"
 deps = ["soda", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:diethylenetriaminepentaacetic_acid_dust"
-x = 102.0
-y = 8.5
+x = 44.5
+y = 7.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3933,8 +3933,8 @@ role = "optional"
 deps = ["type0_6_power_grid:torre"]
 subtitle = "IV"
 icon = "gtceu:ender_pearl_dust"
-x = 12.0
-y = 65.5
+x = 3.75
+y = 56.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3948,8 +3948,8 @@ role = "optional"
 deps = ["octano", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:high_octane_gasoline_bucket"
-x = 104.0
-y = 29.0
+x = 45.75
+y = 25.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3963,8 +3963,8 @@ role = "optional"
 deps = ["metais_inertes", "acido_sulfurico", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:rhodium_sulfate_bucket"
-x = 90.0
-y = 38.5
+x = 37.0
+y = 33.25
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3978,8 +3978,8 @@ role = "optional"
 deps = ["metais_inertes", "acido_sulfurico", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:ruthenium_tetroxide_dust"
-x = 90.0
-y = 40.0
+x = 37.0
+y = 34.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
@@ -3993,8 +3993,8 @@ role = "optional"
 deps = ["soda", "type0_6_power_grid:lcr"]
 subtitle = "EV"
 icon = "gtceu:sodium_nitrite_dust"
-x = 104.0
-y = 5.5
+x = 45.75
+y = 4.75
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """

@@ -54,7 +54,7 @@
 				}
 			]
 			title: "{typeomega.quest.6C0E51F0D90272DC.title}"
-			x: 10.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -79,8 +79,8 @@
 				}
 			]
 			title: "{typeomega.quest.11A4518FF9D8B18F.title}"
-			x: 10.0d
-			y: 1.5d
+			x: 2.5d
+			y: 1.25d
 		}
 		{
 			dependencies: [
@@ -105,7 +105,7 @@
 				}
 			]
 			title: "{typeomega.quest.5D2B41188836A809.title}"
-			x: 30.0d
+			x: 15.0d
 			y: 0.0d
 			hide_dependency_lines: true
 		}
@@ -132,8 +132,8 @@
 				}
 			]
 			title: "{typeomega.quest.309047CEFADD3D2C.title}"
-			x: 30.0d
-			y: 1.5d
+			x: 15.0d
+			y: 1.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -159,7 +159,7 @@
 				}
 			]
 			title: "{typeomega.quest.394F8FE7556FB8D7.title}"
-			x: 80.0d
+			x: 34.75d
 			y: 0.0d
 			hide_dependency_lines: true
 		}
@@ -185,8 +185,8 @@
 				}
 			]
 			title: "{typeomega.quest.537A81EB222F2D76.title}"
-			x: 30.0d
-			y: 3.0d
+			x: 15.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -210,7 +210,7 @@
 				}
 			]
 			title: "{typeomega.quest.351F45CF5C07767F.title}"
-			x: 32.0d
+			x: 16.25d
 			y: 0.0d
 		}
 		{
@@ -236,7 +236,7 @@
 				}
 			]
 			title: "{typeomega.quest.2BBB9F00ADA6DC59.title}"
-			x: 40.0d
+			x: 21.25d
 			y: 0.0d
 		}
 		{
@@ -261,8 +261,8 @@
 				}
 			]
 			title: "{typeomega.quest.63F90017E3BF42A8.title}"
-			x: 10.0d
-			y: 3.0d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -286,7 +286,7 @@
 				}
 			]
 			title: "{typeomega.quest.4C442CDAEE9655B1.title}"
-			x: 12.0d
+			x: 3.75d
 			y: 0.0d
 		}
 		{
@@ -312,7 +312,7 @@
 				}
 			]
 			title: "{typeomega.quest.6274FCFB4A5B1165.title}"
-			x: 20.0d
+			x: 8.75d
 			y: 0.0d
 		}
 		{
@@ -337,7 +337,7 @@
 				}
 			]
 			title: "{typeomega.quest.7827D741E783DFC6.title}"
-			x: 50.0d
+			x: 27.5d
 			y: 0.0d
 		}
 		{
@@ -362,8 +362,8 @@
 				}
 			]
 			title: "{typeomega.quest.3362263A843796EA.title}"
-			x: 20.0d
-			y: 5.5d
+			x: 8.75d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -387,8 +387,8 @@
 				}
 			]
 			title: "{typeomega.quest.79B35C7911CAF955.title}"
-			x: 20.0d
-			y: 7.0d
+			x: 8.75d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -412,8 +412,8 @@
 				}
 			]
 			title: "{typeomega.quest.22F7BD7591C6C651.title}"
-			x: 20.0d
-			y: 8.5d
+			x: 8.75d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -438,8 +438,8 @@
 				}
 			]
 			title: "{typeomega.quest.409279432FB9F991.title}"
-			x: 22.0d
-			y: 5.5d
+			x: 10.0d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -464,8 +464,8 @@
 				}
 			]
 			title: "{typeomega.quest.7B29E13AE0CDCF19.title}"
-			x: 22.0d
-			y: 7.0d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -490,7 +490,7 @@
 			]
 			title: "{typeomega.quest.4568FE31C18E4429.title}"
 			x: 0.0d
-			y: 5.5d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -517,8 +517,8 @@
 				}
 			]
 			title: "{typeomega.quest.3CFB839E8248694E.title}"
-			x: 22.0d
-			y: 8.5d
+			x: 10.0d
+			y: 7.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -544,8 +544,8 @@
 				}
 			]
 			title: "{typeomega.quest.2AB2B191A8ECF499.title}"
-			x: 24.0d
-			y: 5.5d
+			x: 11.25d
+			y: 4.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -571,8 +571,8 @@
 				}
 			]
 			title: "{typeomega.quest.0503B52AA0A5EA02.title}"
-			x: 24.0d
-			y: 7.0d
+			x: 11.25d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -596,8 +596,8 @@
 				}
 			]
 			title: "{typeomega.quest.2B09657C9EE75C74.title}"
-			x: 24.0d
-			y: 8.5d
+			x: 11.25d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -623,8 +623,8 @@
 				}
 			]
 			title: "{typeomega.quest.2DEB10F0C4ABE055.title}"
-			x: 26.0d
-			y: 5.5d
+			x: 12.5d
+			y: 4.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -649,8 +649,8 @@
 				}
 			]
 			title: "{typeomega.quest.27034817CCECA63D.title}"
-			x: 30.0d
-			y: 5.5d
+			x: 15.0d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -676,8 +676,8 @@
 				}
 			]
 			title: "{typeomega.quest.128B817894B80F24.title}"
-			x: 40.0d
-			y: 5.5d
+			x: 21.25d
+			y: 4.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -702,8 +702,8 @@
 				}
 			]
 			title: "{typeomega.quest.7CF7328BA1C24675.title}"
-			x: 10.0d
-			y: 11.0d
+			x: 2.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -729,8 +729,8 @@
 				}
 			]
 			title: "{typeomega.quest.4C35E407A46AAE88.title}"
-			x: 20.0d
-			y: 11.0d
+			x: 8.75d
+			y: 9.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -755,8 +755,8 @@
 				}
 			]
 			title: "{typeomega.quest.679C941B88EA71FC.title}"
-			x: 20.0d
-			y: 12.5d
+			x: 8.75d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -783,8 +783,8 @@
 				}
 			]
 			title: "{typeomega.quest.7027978B1A41559C.title}"
-			x: 40.0d
-			y: 11.0d
+			x: 21.25d
+			y: 9.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -809,8 +809,8 @@
 				}
 			]
 			title: "{typeomega.quest.4FA3473B422007A8.title}"
-			x: 40.0d
-			y: 12.5d
+			x: 21.25d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -836,8 +836,8 @@
 				}
 			]
 			title: "{typeomega.quest.11EB42D9DEB62037.title}"
-			x: 20.0d
-			y: 14.0d
+			x: 8.75d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -863,8 +863,8 @@
 				}
 			]
 			title: "{typeomega.quest.55B9E4A1217B219A.title}"
-			x: 40.0d
-			y: 14.0d
+			x: 21.25d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -889,8 +889,8 @@
 				}
 			]
 			title: "{typeomega.quest.5610B2CA5C0D8428.title}"
-			x: 22.0d
-			y: 11.0d
+			x: 10.0d
+			y: 9.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -915,8 +915,8 @@
 				}
 			]
 			title: "{typeomega.quest.2F95C7544758B0DB.title}"
-			x: 22.0d
-			y: 12.5d
+			x: 10.0d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -942,8 +942,8 @@
 				}
 			]
 			title: "{typeomega.quest.13BA9F8FC84F2FD3.title}"
-			x: 22.0d
-			y: 14.0d
+			x: 10.0d
+			y: 12.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -972,8 +972,8 @@
 				}
 			]
 			title: "{typeomega.quest.749EF62113EFDF34.title}"
-			x: 40.0d
-			y: 16.5d
+			x: 21.25d
+			y: 14.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -999,8 +999,8 @@
 				}
 			]
 			title: "{typeomega.quest.19E4805EA563E6A0.title}"
-			x: 40.0d
-			y: 18.0d
+			x: 21.25d
+			y: 15.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -1025,8 +1025,8 @@
 				}
 			]
 			title: "{typeomega.quest.1A159F02DE6DD205.title}"
-			x: 40.0d
-			y: 19.5d
+			x: 21.25d
+			y: 16.75d
 		}
 		{
 			dependencies: [
@@ -1052,8 +1052,8 @@
 				}
 			]
 			title: "{typeomega.quest.085963F78F9D6E45.title}"
-			x: 42.0d
-			y: 16.5d
+			x: 22.5d
+			y: 14.25d
 		}
 		{
 			dependencies: [
@@ -1077,8 +1077,8 @@
 				}
 			]
 			title: "{typeomega.quest.5B8B89790447D531.title}"
-			x: 42.0d
-			y: 18.0d
+			x: 22.5d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -1103,8 +1103,8 @@
 				}
 			]
 			title: "{typeomega.quest.13755F153C8AEDF1.title}"
-			x: 42.0d
-			y: 19.5d
+			x: 22.5d
+			y: 16.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -1129,8 +1129,8 @@
 				}
 			]
 			title: "{typeomega.quest.554947E12E7E2C5B.title}"
-			x: 44.0d
-			y: 16.5d
+			x: 23.75d
+			y: 14.25d
 		}
 		{
 			dependencies: [
@@ -1157,8 +1157,8 @@
 				}
 			]
 			title: "{typeomega.quest.5BEEC17142399804.title}"
-			x: 44.0d
-			y: 18.0d
+			x: 23.75d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -1183,8 +1183,9 @@
 				}
 			]
 			title: "{typeomega.quest.55BF53252E807E67.title}"
-			x: 20.0d
-			y: 16.5d
+			x: 8.75d
+			y: 14.25d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1209,8 +1210,8 @@
 				}
 			]
 			title: "{typeomega.quest.6CCA636214B6FCA4.title}"
-			x: 44.0d
-			y: 19.5d
+			x: 23.75d
+			y: 16.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -1236,8 +1237,8 @@
 				}
 			]
 			title: "{typeomega.quest.7CF00560326D2D0F.title}"
-			x: 46.0d
-			y: 16.5d
+			x: 25.0d
+			y: 14.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -1264,8 +1265,8 @@
 				}
 			]
 			title: "{typeomega.quest.32DDC1FF582BFFFA.title}"
-			x: 60.0d
-			y: 16.5d
+			x: 30.0d
+			y: 14.25d
 		}
 		{
 			dependencies: [
@@ -1290,8 +1291,8 @@
 				}
 			]
 			title: "{typeomega.quest.0DC984E02A99755F.title}"
-			x: 60.0d
-			y: 18.0d
+			x: 30.0d
+			y: 15.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -1316,8 +1317,8 @@
 				}
 			]
 			title: "{typeomega.quest.09BE074206F5722F.title}"
-			x: 30.0d
-			y: 16.5d
+			x: 15.0d
+			y: 14.25d
 		}
 		{
 			dependencies: [
@@ -1341,8 +1342,8 @@
 				}
 			]
 			title: "{typeomega.quest.6582FBEF40604E70.title}"
-			x: 20.0d
-			y: 22.0d
+			x: 8.75d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -1367,8 +1368,8 @@
 				}
 			]
 			title: "{typeomega.quest.2A93E58E2E54716B.title}"
-			x: 40.0d
-			y: 22.0d
+			x: 21.25d
+			y: 19.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -1393,8 +1394,8 @@
 				}
 			]
 			title: "{typeomega.quest.58D2D895973CFB35.title}"
-			x: 40.0d
-			y: 23.5d
+			x: 21.25d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -1419,8 +1420,8 @@
 				}
 			]
 			title: "{typeomega.quest.0B67EDC979861EEF.title}"
-			x: 40.0d
-			y: 25.0d
+			x: 21.25d
+			y: 21.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -1445,8 +1446,8 @@
 				}
 			]
 			title: "{typeomega.quest.1620CF0B941A9AF7.title}"
-			x: 42.0d
-			y: 22.0d
+			x: 22.5d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -1471,8 +1472,8 @@
 				}
 			]
 			title: "{typeomega.quest.4D7C84A970CCF92A.title}"
-			x: 42.0d
-			y: 23.5d
+			x: 22.5d
+			y: 20.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -1498,8 +1499,8 @@
 				}
 			]
 			title: "{typeomega.quest.3790F9A570E74CFA.title}"
-			x: 42.0d
-			y: 25.0d
+			x: 22.5d
+			y: 21.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -1526,8 +1527,8 @@
 				}
 			]
 			title: "{typeomega.quest.558FABDF948B0856.title}"
-			x: 60.0d
-			y: 22.0d
+			x: 30.0d
+			y: 19.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -1552,8 +1553,8 @@
 				}
 			]
 			title: "{typeomega.quest.7997DE11F53A08FE.title}"
-			x: 60.0d
-			y: 23.5d
+			x: 30.0d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -1578,8 +1579,8 @@
 				}
 			]
 			title: "{typeomega.quest.33A0F406926C65B1.title}"
-			x: 44.0d
-			y: 22.0d
+			x: 23.75d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -1604,8 +1605,8 @@
 				}
 			]
 			title: "{typeomega.quest.350BE37353D0ABFE.title}"
-			x: 44.0d
-			y: 23.5d
+			x: 23.75d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -1631,8 +1632,8 @@
 				}
 			]
 			title: "{typeomega.quest.34709F31729C8E88.title}"
-			x: 44.0d
-			y: 25.0d
+			x: 23.75d
+			y: 21.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -1657,8 +1658,8 @@
 				}
 			]
 			title: "{typeomega.quest.5335E4596A319B78.title}"
-			x: 46.0d
-			y: 22.0d
+			x: 25.0d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -1683,8 +1684,8 @@
 				}
 			]
 			title: "{typeomega.quest.74149D1229C0BA3F.title}"
-			x: 46.0d
-			y: 23.5d
+			x: 25.0d
+			y: 20.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -1709,8 +1710,8 @@
 				}
 			]
 			title: "{typeomega.quest.3703B503F79FD247.title}"
-			x: 30.0d
-			y: 22.0d
+			x: 15.0d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -1736,8 +1737,8 @@
 				}
 			]
 			title: "{typeomega.quest.3388750632081921.title}"
-			x: 60.0d
-			y: 25.0d
+			x: 30.0d
+			y: 21.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -1763,8 +1764,8 @@
 				}
 			]
 			title: "{typeomega.quest.40308944BA0342F3.title}"
-			x: 62.0d
-			y: 22.0d
+			x: 31.25d
+			y: 19.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -1790,8 +1791,9 @@
 				}
 			]
 			title: "{typeomega.quest.4B5A7E52334D0102.title}"
-			x: 46.0d
-			y: 25.0d
+			x: 25.0d
+			y: 21.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -1815,8 +1817,8 @@
 				}
 			]
 			title: "{typeomega.quest.5A4BFDE06FF6D43B.title}"
-			x: 48.0d
-			y: 22.0d
+			x: 26.25d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -1842,8 +1844,8 @@
 				}
 			]
 			title: "{typeomega.quest.45E51BA819F3D751.title}"
-			x: 70.0d
-			y: 22.0d
+			x: 32.5d
+			y: 19.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -1870,8 +1872,8 @@
 				}
 			]
 			title: "{typeomega.quest.5B4BF22E9AB278A7.title}"
-			x: 20.0d
-			y: 33.0d
+			x: 8.75d
+			y: 28.5d
 		}
 		{
 			dependencies: [
@@ -1897,8 +1899,8 @@
 				}
 			]
 			title: "{typeomega.quest.174757CF7C22E607.title}"
-			x: 48.0d
-			y: 23.5d
+			x: 26.25d
+			y: 20.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -1923,8 +1925,8 @@
 				}
 			]
 			title: "{typeomega.quest.7FCA5F47BD955342.title}"
-			x: 48.0d
-			y: 25.0d
+			x: 26.25d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -1949,7 +1951,7 @@
 			]
 			title: "{typeomega.quest.5AEEAD9416369E09.title}"
 			x: 0.0d
-			y: 27.5d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -1974,7 +1976,7 @@
 			]
 			title: "{typeomega.quest.1B8B382DCF94B9BB.title}"
 			x: 0.0d
-			y: 29.0d
+			y: 25.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -2000,7 +2002,7 @@
 			]
 			title: "{typeomega.quest.15F8E4F8E28DD98E.title}"
 			x: 0.0d
-			y: 30.5d
+			y: 26.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -2026,8 +2028,8 @@
 				}
 			]
 			title: "{typeomega.quest.12BBF5924D6C5E16.title}"
-			x: 30.0d
-			y: 27.5d
+			x: 15.0d
+			y: 23.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -2053,8 +2055,8 @@
 				}
 			]
 			title: "{typeomega.quest.4DBD41C8E96DD070.title}"
-			x: 30.0d
-			y: 29.0d
+			x: 15.0d
+			y: 25.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -2080,8 +2082,8 @@
 				}
 			]
 			title: "{typeomega.quest.4AF68D69894D6B5B.title}"
-			x: 30.0d
-			y: 30.5d
+			x: 15.0d
+			y: 26.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -2107,8 +2109,8 @@
 				}
 			]
 			title: "{typeomega.quest.1E1658FEAF33F5F4.title}"
-			x: 32.0d
-			y: 27.5d
+			x: 16.25d
+			y: 23.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -2135,8 +2137,8 @@
 				}
 			]
 			title: "{typeomega.quest.51202C890BCEB811.title}"
-			x: 40.0d
-			y: 27.5d
+			x: 21.25d
+			y: 23.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -2163,8 +2165,8 @@
 				}
 			]
 			title: "{typeomega.quest.45C0CF619F8D3FA3.title}"
-			x: 40.0d
-			y: 29.0d
+			x: 21.25d
+			y: 25.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -2191,8 +2193,8 @@
 				}
 			]
 			title: "{typeomega.quest.3ED56E5F33E1C32C.title}"
-			x: 40.0d
-			y: 30.5d
+			x: 21.25d
+			y: 26.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -2219,8 +2221,8 @@
 				}
 			]
 			title: "{typeomega.quest.7930A3583808AAA7.title}"
-			x: 42.0d
-			y: 27.5d
+			x: 22.5d
+			y: 23.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -2246,8 +2248,8 @@
 				}
 			]
 			title: "{typeomega.quest.1599BEDE7EF8A5AE.title}"
-			x: 42.0d
-			y: 29.0d
+			x: 22.5d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -2272,8 +2274,8 @@
 				}
 			]
 			title: "{typeomega.quest.7A4BD38DA95E0FF9.title}"
-			x: 42.0d
-			y: 30.5d
+			x: 22.5d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -2298,8 +2300,8 @@
 				}
 			]
 			title: "{typeomega.quest.563C832E4882B157.title}"
-			x: 32.0d
-			y: 29.0d
+			x: 16.25d
+			y: 25.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -2324,8 +2326,8 @@
 				}
 			]
 			title: "{typeomega.quest.34F7BB4B9EE4F1AC.title}"
-			x: 2.0d
-			y: 27.5d
+			x: 1.25d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -2349,8 +2351,8 @@
 				}
 			]
 			title: "{typeomega.quest.11DAE5A6E4932193.title}"
-			x: 10.0d
-			y: 33.0d
+			x: 2.5d
+			y: 28.5d
 		}
 		{
 			dependencies: [
@@ -2376,8 +2378,8 @@
 				}
 			]
 			title: "{typeomega.quest.36E9D256DB3E6C1C.title}"
-			x: 20.0d
-			y: 34.5d
+			x: 8.75d
+			y: 29.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -2402,8 +2404,8 @@
 				}
 			]
 			title: "{typeomega.quest.37EA97DC81413FBD.title}"
-			x: 20.0d
-			y: 36.0d
+			x: 8.75d
+			y: 31.0d
 		}
 		{
 			dependencies: [
@@ -2429,8 +2431,8 @@
 				}
 			]
 			title: "{typeomega.quest.396CB92788D4EDD4.title}"
-			x: 22.0d
-			y: 33.0d
+			x: 10.0d
+			y: 28.5d
 		}
 		{
 			dependencies: [
@@ -2455,8 +2457,8 @@
 				}
 			]
 			title: "{typeomega.quest.356F7EACB577E14D.title}"
-			x: 22.0d
-			y: 34.5d
+			x: 10.0d
+			y: 29.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -2481,8 +2483,8 @@
 				}
 			]
 			title: "{typeomega.quest.3DAA9E351958E05D.title}"
-			x: 22.0d
-			y: 36.0d
+			x: 10.0d
+			y: 31.0d
 		}
 		{
 			dependencies: [
@@ -2510,8 +2512,8 @@
 				}
 			]
 			title: "{typeomega.quest.69DE23DAE08B0828.title}"
-			x: 30.0d
-			y: 33.0d
+			x: 15.0d
+			y: 28.5d
 		}
 		{
 			dependencies: [
@@ -2537,8 +2539,8 @@
 				}
 			]
 			title: "{typeomega.quest.257C1E601955B776.title}"
-			x: 60.0d
-			y: 33.0d
+			x: 30.0d
+			y: 28.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -2563,8 +2565,8 @@
 				}
 			]
 			title: "{typeomega.quest.35288B0741388E00.title}"
-			x: 60.0d
-			y: 34.5d
+			x: 30.0d
+			y: 29.75d
 		}
 		{
 			dependencies: [
@@ -2588,8 +2590,8 @@
 				}
 			]
 			title: "{typeomega.quest.220E22E9C657051C.title}"
-			x: 30.0d
-			y: 34.5d
+			x: 15.0d
+			y: 29.75d
 		}
 		{
 			dependencies: [
@@ -2613,8 +2615,8 @@
 				}
 			]
 			title: "{typeomega.quest.1BDB526413F01066.title}"
-			x: 30.0d
-			y: 36.0d
+			x: 15.0d
+			y: 31.0d
 		}
 		{
 			dependencies: [
@@ -2639,8 +2641,8 @@
 				}
 			]
 			title: "{typeomega.quest.1819DC0F40DFBEC6.title}"
-			x: 32.0d
-			y: 33.0d
+			x: 16.25d
+			y: 28.5d
 		}
 		{
 			dependencies: [
@@ -2664,8 +2666,8 @@
 				}
 			]
 			title: "{typeomega.quest.79547444978EC671.title}"
-			x: 30.0d
-			y: 38.5d
+			x: 15.0d
+			y: 33.25d
 		}
 		{
 			dependencies: [
@@ -2689,8 +2691,8 @@
 				}
 			]
 			title: "{typeomega.quest.0AA712814BEE783A.title}"
-			x: 70.0d
-			y: 38.5d
+			x: 32.5d
+			y: 33.25d
 		}
 		{
 			dependencies: [
@@ -2716,8 +2718,8 @@
 				}
 			]
 			title: "{typeomega.quest.46509E11CEA7C3C2.title}"
-			x: 60.0d
-			y: 38.5d
+			x: 30.0d
+			y: 33.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -2742,8 +2744,8 @@
 				}
 			]
 			title: "{typeomega.quest.38DD806816D70B46.title}"
-			x: 10.0d
-			y: 38.5d
+			x: 2.5d
+			y: 33.25d
 		}
 		{
 			dependencies: [
@@ -2769,8 +2771,8 @@
 				}
 			]
 			title: "{typeomega.quest.5B5949BF1C8A28CA.title}"
-			x: 80.0d
-			y: 38.5d
+			x: 34.75d
+			y: 33.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -2799,8 +2801,9 @@
 				}
 			]
 			title: "{typeomega.quest.3C3DF6BCED3413E9.title}"
-			x: 80.0d
-			y: 40.0d
+			x: 34.75d
+			y: 34.5d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -2825,8 +2828,8 @@
 				}
 			]
 			title: "{typeomega.quest.1EE3AF8ED80D00CD.title}"
-			x: 40.0d
-			y: 38.5d
+			x: 21.25d
+			y: 33.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -2851,8 +2854,8 @@
 				}
 			]
 			title: "{typeomega.quest.3D01E2A0E2618D0C.title}"
-			x: 40.0d
-			y: 40.0d
+			x: 21.25d
+			y: 34.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -2879,8 +2882,8 @@
 				}
 			]
 			title: "{typeomega.quest.1D0DE319DD20249E.title}"
-			x: 50.0d
-			y: 38.5d
+			x: 27.5d
+			y: 33.25d
 		}
 		{
 			dependencies: [
@@ -2906,8 +2909,8 @@
 				}
 			]
 			title: "{typeomega.quest.035FFB873904CFEF.title}"
-			x: 50.0d
-			y: 40.0d
+			x: 27.5d
+			y: 34.5d
 		}
 		{
 			dependencies: [
@@ -2931,8 +2934,8 @@
 				}
 			]
 			title: "{typeomega.quest.05F1FF8C448AA204.title}"
-			x: 50.0d
-			y: 41.5d
+			x: 27.5d
+			y: 35.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -2959,8 +2962,8 @@
 				}
 			]
 			title: "{typeomega.quest.78D9E2F0372F0EF4.title}"
-			x: 52.0d
-			y: 38.5d
+			x: 28.75d
+			y: 33.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -2985,8 +2988,8 @@
 				}
 			]
 			title: "{typeomega.quest.7C6D1DB8671D4DDF.title}"
-			x: 30.0d
-			y: 44.0d
+			x: 15.0d
+			y: 38.0d
 		}
 		{
 			dependencies: [
@@ -3011,8 +3014,8 @@
 				}
 			]
 			title: "{typeomega.quest.61C86473E99FCCE1.title}"
-			x: 40.0d
-			y: 44.0d
+			x: 21.25d
+			y: 38.0d
 			hide_dependency_lines: true
 		}
 		{
@@ -3038,8 +3041,8 @@
 				}
 			]
 			title: "{typeomega.quest.71B2FFE80FEF331B.title}"
-			x: 40.0d
-			y: 45.5d
+			x: 21.25d
+			y: 39.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -3066,8 +3069,8 @@
 				}
 			]
 			title: "{typeomega.quest.34CDFD54C1D984B0.title}"
-			x: 40.0d
-			y: 47.0d
+			x: 21.25d
+			y: 40.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3094,8 +3097,8 @@
 				}
 			]
 			title: "{typeomega.quest.0819FF26305B02EE.title}"
-			x: 60.0d
-			y: 44.0d
+			x: 30.0d
+			y: 38.0d
 		}
 		{
 			dependencies: [
@@ -3121,8 +3124,8 @@
 				}
 			]
 			title: "{typeomega.quest.419C48C7CDC6302C.title}"
-			x: 60.0d
-			y: 45.5d
+			x: 30.0d
+			y: 39.25d
 			hide_dependency_lines: true
 		}
 		{
@@ -3149,8 +3152,8 @@
 				}
 			]
 			title: "{typeomega.quest.631AADC57979D998.title}"
-			x: 60.0d
-			y: 47.0d
+			x: 30.0d
+			y: 40.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3176,8 +3179,8 @@
 				}
 			]
 			title: "{typeomega.quest.0848000906402B37.title}"
-			x: 80.0d
-			y: 44.0d
+			x: 34.75d
+			y: 38.0d
 		}
 		{
 			dependencies: [
@@ -3201,8 +3204,8 @@
 				}
 			]
 			title: "{typeomega.quest.36D10E570CCF6474.title}"
-			x: 80.0d
-			y: 45.5d
+			x: 34.75d
+			y: 39.25d
 		}
 		{
 			dependencies: [
@@ -3227,8 +3230,8 @@
 				}
 			]
 			title: "{typeomega.quest.23C7C8B90E03D6FB.title}"
-			x: 60.0d
-			y: 49.5d
+			x: 30.0d
+			y: 42.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -3253,8 +3256,8 @@
 				}
 			]
 			title: "{typeomega.quest.77BAE92A73FCC029.title}"
-			x: 60.0d
-			y: 51.0d
+			x: 30.0d
+			y: 44.0d
 		}
 		{
 			dependencies: [
@@ -3280,8 +3283,8 @@
 				}
 			]
 			title: "{typeomega.quest.60DAE74A0F5E00C0.title}"
-			x: 10.0d
-			y: 49.5d
+			x: 2.5d
+			y: 42.75d
 		}
 		{
 			dependencies: [
@@ -3306,8 +3309,8 @@
 				}
 			]
 			title: "{typeomega.quest.15D0939CBDBAB9F1.title}"
-			x: 60.0d
-			y: 52.5d
+			x: 30.0d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -3332,8 +3335,8 @@
 				}
 			]
 			title: "{typeomega.quest.72D99226F30ED00E.title}"
-			x: 40.0d
-			y: 49.5d
+			x: 21.25d
+			y: 42.75d
 		}
 		{
 			dependencies: [
@@ -3360,8 +3363,8 @@
 				}
 			]
 			title: "{typeomega.quest.12B6AE12DFFD2522.title}"
-			x: 70.0d
-			y: 49.5d
+			x: 32.5d
+			y: 42.75d
 		}
 		{
 			dependencies: [
@@ -3386,8 +3389,8 @@
 				}
 			]
 			title: "{typeomega.quest.28D1EBB3F762158F.title}"
-			x: 62.0d
-			y: 49.5d
+			x: 31.25d
+			y: 42.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -3412,8 +3415,8 @@
 				}
 			]
 			title: "{typeomega.quest.23EC4BA65149D5D9.title}"
-			x: 80.0d
-			y: 49.5d
+			x: 34.75d
+			y: 42.75d
 		}
 		{
 			dependencies: [
@@ -3438,8 +3441,8 @@
 				}
 			]
 			title: "{typeomega.quest.25B92A6FE0A84DC3.title}"
-			x: 20.0d
-			y: 54.0d
+			x: 8.75d
+			y: 46.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3467,8 +3470,8 @@
 				}
 			]
 			title: "{typeomega.quest.53493F3D25E37C36.title}"
-			x: 22.0d
-			y: 54.0d
+			x: 10.0d
+			y: 46.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3493,8 +3496,8 @@
 				}
 			]
 			title: "{typeomega.quest.4E7E9528CBF86EBC.title}"
-			x: 24.0d
-			y: 54.0d
+			x: 11.25d
+			y: 46.5d
 		}
 		{
 			dependencies: [
@@ -3519,8 +3522,8 @@
 				}
 			]
 			title: "{typeomega.quest.64BBE927692763A3.title}"
-			x: 30.0d
-			y: 54.0d
+			x: 15.0d
+			y: 46.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3546,8 +3549,8 @@
 				}
 			]
 			title: "{typeomega.quest.7E2829A294045980.title}"
-			x: 32.0d
-			y: 54.0d
+			x: 16.25d
+			y: 46.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3573,8 +3576,8 @@
 				}
 			]
 			title: "{typeomega.quest.6FD8324835BFE04E.title}"
-			x: 34.0d
-			y: 54.0d
+			x: 17.5d
+			y: 46.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3602,8 +3605,8 @@
 				}
 			]
 			title: "{typeomega.quest.5A116308BD67636D.title}"
-			x: 42.0d
-			y: 54.0d
+			x: 22.5d
+			y: 46.5d
 			hide_dependency_lines: true
 		}
 		{
@@ -3631,8 +3634,8 @@
 				}
 			]
 			title: "{typeomega.quest.7DC3EAC6C1B282D1.title}"
-			x: 48.0d
-			y: 54.0d
+			x: 26.25d
+			y: 46.5d
 		}
 		{
 			dependencies: [
@@ -3657,8 +3660,8 @@
 				}
 			]
 			title: "{typeomega.quest.6440C07710F96A63.title}"
-			x: 20.0d
-			y: 55.5d
+			x: 8.75d
+			y: 47.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -3683,8 +3686,8 @@
 				}
 			]
 			title: "{typeomega.quest.110FE798854D4D04.title}"
-			x: 22.0d
-			y: 55.5d
+			x: 10.0d
+			y: 47.75d
 		}
 		{
 			dependencies: [
@@ -3709,8 +3712,9 @@
 				}
 			]
 			title: "{typeomega.quest.4441903B4309C993.title}"
-			x: 24.0d
-			y: 55.5d
+			x: 11.25d
+			y: 47.75d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: [
@@ -3734,8 +3738,8 @@
 				}
 			]
 			title: "{typeomega.quest.6C0FC9491854A09A.title}"
-			x: 26.0d
-			y: 55.5d
+			x: 12.5d
+			y: 47.75d
 		}
 		{
 			dependencies: [
@@ -3761,8 +3765,8 @@
 				}
 			]
 			title: "{typeomega.quest.467D971EAF8CFB2F.title}"
-			x: 28.0d
-			y: 55.5d
+			x: 13.75d
+			y: 47.75d
 		}
 		{
 			dependencies: [
@@ -3787,8 +3791,8 @@
 				}
 			]
 			title: "{typeomega.quest.6E03FE93AFC9F595.title}"
-			x: 34.0d
-			y: 55.5d
+			x: 17.5d
+			y: 47.75d
 			hide_dependency_lines: true
 		}
 		{
@@ -3813,8 +3817,8 @@
 				}
 			]
 			title: "{typeomega.quest.5C7E8AB3AFDB732C.title}"
-			x: 36.0d
-			y: 55.5d
+			x: 18.75d
+			y: 47.75d
 		}
 		{
 			dependencies: [
@@ -3838,8 +3842,8 @@
 				}
 			]
 			title: "{typeomega.quest.585FF9B12738C0E7.title}"
-			x: 38.0d
-			y: 55.5d
+			x: 20.0d
+			y: 47.75d
 		}
 		{
 			dependencies: [
@@ -3865,8 +3869,8 @@
 				}
 			]
 			title: "{typeomega.quest.13CEFA9FACDD873E.title}"
-			x: 40.0d
-			y: 55.5d
+			x: 21.25d
+			y: 47.75d
 		}
 		{
 			dependencies: [
@@ -3892,8 +3896,8 @@
 				}
 			]
 			title: "{typeomega.quest.372BEE9839CDED54.title}"
-			x: 90.0d
-			y: 22.0d
+			x: 37.0d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -3918,8 +3922,8 @@
 				}
 			]
 			title: "{typeomega.quest.602BA459904CBE9D.title}"
-			x: 90.0d
-			y: 23.5d
+			x: 37.0d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -3945,8 +3949,8 @@
 				}
 			]
 			title: "{typeomega.quest.1925A8DD9DA0E1D5.title}"
-			x: 90.0d
-			y: 11.0d
+			x: 37.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -3971,8 +3975,8 @@
 				}
 			]
 			title: "{typeomega.quest.3EAF36768AA0B731.title}"
-			x: 10.0d
-			y: 59.5d
+			x: 2.5d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -3999,8 +4003,8 @@
 				}
 			]
 			title: "{typeomega.quest.224FEA3FA0EE02A5.title}"
-			x: 90.0d
-			y: 5.5d
+			x: 37.0d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -4025,8 +4029,8 @@
 				}
 			]
 			title: "{typeomega.quest.35204D1163E03DF5.title}"
-			x: 90.0d
-			y: 27.5d
+			x: 37.0d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -4052,8 +4056,8 @@
 				}
 			]
 			title: "{typeomega.quest.1CB84FA42582CCBA.title}"
-			x: 12.0d
-			y: 59.5d
+			x: 3.75d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4079,8 +4083,8 @@
 				}
 			]
 			title: "{typeomega.quest.2A83DD866CA37992.title}"
-			x: 90.0d
-			y: 7.0d
+			x: 37.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -4106,8 +4110,8 @@
 				}
 			]
 			title: "{typeomega.quest.3721C580FCCD2496.title}"
-			x: 90.0d
-			y: 8.5d
+			x: 37.0d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -4132,8 +4136,8 @@
 				}
 			]
 			title: "{typeomega.quest.0BDB5DCE08A2C97C.title}"
-			x: 90.0d
-			y: 12.5d
+			x: 37.0d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -4158,8 +4162,8 @@
 				}
 			]
 			title: "{typeomega.quest.63394EB11D0BC3D3.title}"
-			x: 90.0d
-			y: 14.0d
+			x: 37.0d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -4184,8 +4188,8 @@
 				}
 			]
 			title: "{typeomega.quest.1C2CEF5FA4D9907D.title}"
-			x: 92.0d
-			y: 11.0d
+			x: 38.25d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -4210,8 +4214,8 @@
 				}
 			]
 			title: "{typeomega.quest.30DDF32E37CDE0B9.title}"
-			x: 14.0d
-			y: 59.5d
+			x: 5.0d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4237,8 +4241,8 @@
 				}
 			]
 			title: "{typeomega.quest.19D2089D8C89290E.title}"
-			x: 92.0d
-			y: 5.5d
+			x: 38.25d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -4265,8 +4269,8 @@
 				}
 			]
 			title: "{typeomega.quest.7B9B301FA2D204BC.title}"
-			x: 92.0d
-			y: 7.0d
+			x: 38.25d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -4291,8 +4295,8 @@
 				}
 			]
 			title: "{typeomega.quest.583190C72827A2CB.title}"
-			x: 90.0d
-			y: 29.0d
+			x: 37.0d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -4317,8 +4321,8 @@
 				}
 			]
 			title: "{typeomega.quest.6A54D97B2B3A56C3.title}"
-			x: 16.0d
-			y: 59.5d
+			x: 6.25d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4343,8 +4347,8 @@
 				}
 			]
 			title: "{typeomega.quest.0D5B4B9243EBEF42.title}"
-			x: 92.0d
-			y: 12.5d
+			x: 38.25d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -4369,8 +4373,8 @@
 				}
 			]
 			title: "{typeomega.quest.4DDAFB0091458EC9.title}"
-			x: 90.0d
-			y: 25.0d
+			x: 37.0d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -4395,8 +4399,8 @@
 				}
 			]
 			title: "{typeomega.quest.0929C717020C85EC.title}"
-			x: 18.0d
-			y: 59.5d
+			x: 7.5d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4421,8 +4425,8 @@
 				}
 			]
 			title: "{typeomega.quest.02FD70AB6F28F4E7.title}"
-			x: 20.0d
-			y: 59.5d
+			x: 8.75d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4447,8 +4451,8 @@
 				}
 			]
 			title: "{typeomega.quest.67200C0411D366D2.title}"
-			x: 22.0d
-			y: 59.5d
+			x: 10.0d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4473,8 +4477,8 @@
 				}
 			]
 			title: "{typeomega.quest.54166269CD90FA4D.title}"
-			x: 92.0d
-			y: 22.0d
+			x: 38.25d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -4499,8 +4503,8 @@
 				}
 			]
 			title: "{typeomega.quest.0D54A27199728612.title}"
-			x: 24.0d
-			y: 59.5d
+			x: 11.25d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4525,8 +4529,8 @@
 				}
 			]
 			title: "{typeomega.quest.60B8FDEA36633C51.title}"
-			x: 92.0d
-			y: 23.5d
+			x: 38.25d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -4551,8 +4555,8 @@
 				}
 			]
 			title: "{typeomega.quest.50CC25CD4B0EB554.title}"
-			x: 92.0d
-			y: 25.0d
+			x: 38.25d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -4577,8 +4581,8 @@
 				}
 			]
 			title: "{typeomega.quest.3C5A622E69103DF1.title}"
-			x: 90.0d
-			y: 30.5d
+			x: 37.0d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -4603,8 +4607,8 @@
 				}
 			]
 			title: "{typeomega.quest.7968E66F2FED327F.title}"
-			x: 92.0d
-			y: 27.5d
+			x: 38.25d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -4629,8 +4633,8 @@
 				}
 			]
 			title: "{typeomega.quest.070FC10CAB16094C.title}"
-			x: 92.0d
-			y: 29.0d
+			x: 38.25d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -4655,8 +4659,8 @@
 				}
 			]
 			title: "{typeomega.quest.6F9EDEBAB9196468.title}"
-			x: 92.0d
-			y: 30.5d
+			x: 38.25d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -4681,8 +4685,8 @@
 				}
 			]
 			title: "{typeomega.quest.723F2FF31C259C6D.title}"
-			x: 94.0d
-			y: 27.5d
+			x: 39.5d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -4707,8 +4711,8 @@
 				}
 			]
 			title: "{typeomega.quest.4429394008BE97A0.title}"
-			x: 94.0d
-			y: 29.0d
+			x: 39.5d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -4733,8 +4737,8 @@
 				}
 			]
 			title: "{typeomega.quest.72C113EB6688196F.title}"
-			x: 94.0d
-			y: 30.5d
+			x: 39.5d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -4759,8 +4763,8 @@
 				}
 			]
 			title: "{typeomega.quest.2B7FB1B1742BAFA9.title}"
-			x: 96.0d
-			y: 27.5d
+			x: 40.75d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -4786,8 +4790,8 @@
 				}
 			]
 			title: "{typeomega.quest.6C269D0DAFEC5371.title}"
-			x: 92.0d
-			y: 8.5d
+			x: 38.25d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -4812,8 +4816,8 @@
 				}
 			]
 			title: "{typeomega.quest.46AB4C8FAF6FB3A6.title}"
-			x: 26.0d
-			y: 59.5d
+			x: 12.5d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4839,8 +4843,8 @@
 				}
 			]
 			title: "{typeomega.quest.7FF40BEF3B704BC4.title}"
-			x: 92.0d
-			y: 14.0d
+			x: 38.25d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -4866,8 +4870,8 @@
 				}
 			]
 			title: "{typeomega.quest.1FCABFA7986F1349.title}"
-			x: 94.0d
-			y: 5.5d
+			x: 39.5d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -4892,8 +4896,8 @@
 				}
 			]
 			title: "{typeomega.quest.2B5D2BF69C92171D.title}"
-			x: 96.0d
-			y: 29.0d
+			x: 40.75d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -4918,8 +4922,8 @@
 				}
 			]
 			title: "{typeomega.quest.3EFCEFD54354E2E1.title}"
-			x: 28.0d
-			y: 59.5d
+			x: 13.75d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -4946,8 +4950,8 @@
 				}
 			]
 			title: "{typeomega.quest.0547450E2B762403.title}"
-			x: 94.0d
-			y: 7.0d
+			x: 39.5d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -4972,8 +4976,8 @@
 				}
 			]
 			title: "{typeomega.quest.4C287165F12FC536.title}"
-			x: 96.0d
-			y: 30.5d
+			x: 40.75d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -4998,8 +5002,8 @@
 				}
 			]
 			title: "{typeomega.quest.72B9DD1B446AA152.title}"
-			x: 98.0d
-			y: 27.5d
+			x: 42.0d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -5024,8 +5028,8 @@
 				}
 			]
 			title: "{typeomega.quest.0F37F4BF78AFCE7D.title}"
-			x: 98.0d
-			y: 29.0d
+			x: 42.0d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -5050,8 +5054,8 @@
 				}
 			]
 			title: "{typeomega.quest.12F752DC0CC2F6B1.title}"
-			x: 98.0d
-			y: 30.5d
+			x: 42.0d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -5076,8 +5080,8 @@
 				}
 			]
 			title: "{typeomega.quest.1261D5DC9D8FF80A.title}"
-			x: 100.0d
-			y: 27.5d
+			x: 43.25d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -5102,8 +5106,8 @@
 				}
 			]
 			title: "{typeomega.quest.4D868620DD62D307.title}"
-			x: 100.0d
-			y: 29.0d
+			x: 43.25d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -5128,8 +5132,8 @@
 				}
 			]
 			title: "{typeomega.quest.0B926847F62F9DF2.title}"
-			x: 100.0d
-			y: 30.5d
+			x: 43.25d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -5154,8 +5158,8 @@
 				}
 			]
 			title: "{typeomega.quest.7DA0AF8BBA5E211A.title}"
-			x: 102.0d
-			y: 27.5d
+			x: 44.5d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -5180,8 +5184,8 @@
 				}
 			]
 			title: "{typeomega.quest.0B747AEC595B364B.title}"
-			x: 30.0d
-			y: 59.5d
+			x: 15.0d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -5207,8 +5211,8 @@
 				}
 			]
 			title: "{typeomega.quest.2743DEB5261E8ABF.title}"
-			x: 94.0d
-			y: 8.5d
+			x: 39.5d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -5233,8 +5237,8 @@
 				}
 			]
 			title: "{typeomega.quest.1D139FE794FC9044.title}"
-			x: 94.0d
-			y: 22.0d
+			x: 39.5d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -5259,8 +5263,8 @@
 				}
 			]
 			title: "{typeomega.quest.2C1C0991809425A0.title}"
-			x: 32.0d
-			y: 59.5d
+			x: 16.25d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -5285,8 +5289,8 @@
 				}
 			]
 			title: "{typeomega.quest.5C090779CB17919B.title}"
-			x: 34.0d
-			y: 59.5d
+			x: 17.5d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -5311,8 +5315,8 @@
 				}
 			]
 			title: "{typeomega.quest.0623940196C83FB3.title}"
-			x: 36.0d
-			y: 59.5d
+			x: 18.75d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -5337,8 +5341,8 @@
 				}
 			]
 			title: "{typeomega.quest.4422DFCF65D69B20.title}"
-			x: 94.0d
-			y: 23.5d
+			x: 39.5d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -5363,8 +5367,8 @@
 				}
 			]
 			title: "{typeomega.quest.231114E009176FEA.title}"
-			x: 38.0d
-			y: 59.5d
+			x: 20.0d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -5389,8 +5393,8 @@
 				}
 			]
 			title: "{typeomega.quest.481CE16D1F1D243D.title}"
-			x: 94.0d
-			y: 25.0d
+			x: 39.5d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -5415,8 +5419,8 @@
 				}
 			]
 			title: "{typeomega.quest.5A473F1B2ED13BA5.title}"
-			x: 40.0d
-			y: 59.5d
+			x: 21.25d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -5441,8 +5445,8 @@
 				}
 			]
 			title: "{typeomega.quest.2114505F4719CA53.title}"
-			x: 42.0d
-			y: 59.5d
+			x: 22.5d
+			y: 50.0d
 		}
 		{
 			dependencies: [
@@ -5467,8 +5471,8 @@
 				}
 			]
 			title: "{typeomega.quest.27D8FC0C245E59C8.title}"
-			x: 102.0d
-			y: 29.0d
+			x: 44.5d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -5494,7 +5498,7 @@
 				}
 			]
 			title: "{typeomega.quest.543FACF342E9C6A8.title}"
-			x: 90.0d
+			x: 37.0d
 			y: 0.0d
 		}
 		{
@@ -5520,8 +5524,8 @@
 				}
 			]
 			title: "{typeomega.quest.0D53D556166D2C0E.title}"
-			x: 94.0d
-			y: 11.0d
+			x: 39.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -5546,8 +5550,8 @@
 				}
 			]
 			title: "{typeomega.quest.350E64C1DEA5166B.title}"
-			x: 96.0d
-			y: 22.0d
+			x: 40.75d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -5573,8 +5577,8 @@
 				}
 			]
 			title: "{typeomega.quest.25D97B29E8981E85.title}"
-			x: 96.0d
-			y: 5.5d
+			x: 40.75d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -5599,8 +5603,8 @@
 				}
 			]
 			title: "{typeomega.quest.572CFBE0729FAB30.title}"
-			x: 90.0d
-			y: 16.5d
+			x: 37.0d
+			y: 14.25d
 		}
 		{
 			dependencies: [
@@ -5625,8 +5629,8 @@
 				}
 			]
 			title: "{typeomega.quest.3FCAA964C49B4A84.title}"
-			x: 90.0d
-			y: 18.0d
+			x: 37.0d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -5651,8 +5655,8 @@
 				}
 			]
 			title: "{typeomega.quest.1C9230A35736BDE9.title}"
-			x: 10.0d
-			y: 61.5d
+			x: 2.5d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -5678,8 +5682,8 @@
 				}
 			]
 			title: "{typeomega.quest.7C80BE228B000EA3.title}"
-			x: 12.0d
-			y: 61.5d
+			x: 3.75d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -5704,8 +5708,8 @@
 				}
 			]
 			title: "{typeomega.quest.42EE0D6C1AB79720.title}"
-			x: 14.0d
-			y: 61.5d
+			x: 5.0d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -5730,8 +5734,8 @@
 				}
 			]
 			title: "{typeomega.quest.58B43106037D26B4.title}"
-			x: 16.0d
-			y: 61.5d
+			x: 6.25d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -5758,8 +5762,8 @@
 				}
 			]
 			title: "{typeomega.quest.79DD0A69F6D9022C.title}"
-			x: 96.0d
-			y: 23.5d
+			x: 40.75d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -5785,8 +5789,8 @@
 				}
 			]
 			title: "{typeomega.quest.689BA4B009DA0CE6.title}"
-			x: 90.0d
-			y: 19.5d
+			x: 37.0d
+			y: 16.75d
 		}
 		{
 			dependencies: [
@@ -5812,8 +5816,8 @@
 				}
 			]
 			title: "{typeomega.quest.5605589C601751C6.title}"
-			x: 94.0d
-			y: 12.5d
+			x: 39.5d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -5840,8 +5844,8 @@
 				}
 			]
 			title: "{typeomega.quest.2CFE3351895BBAA0.title}"
-			x: 96.0d
-			y: 7.0d
+			x: 40.75d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -5867,8 +5871,8 @@
 				}
 			]
 			title: "{typeomega.quest.4CA30448C0806979.title}"
-			x: 90.0d
-			y: 1.5d
+			x: 37.0d
+			y: 1.25d
 		}
 		{
 			dependencies: [
@@ -5894,8 +5898,8 @@
 				}
 			]
 			title: "{typeomega.quest.6DC67C6BE4F84C4B.title}"
-			x: 94.0d
-			y: 14.0d
+			x: 39.5d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -5920,8 +5924,8 @@
 				}
 			]
 			title: "{typeomega.quest.3EE4F0EE234E2306.title}"
-			x: 18.0d
-			y: 61.5d
+			x: 7.5d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -5949,8 +5953,8 @@
 				}
 			]
 			title: "{typeomega.quest.1456FA74D880DE73.title}"
-			x: 96.0d
-			y: 8.5d
+			x: 40.75d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -5976,8 +5980,8 @@
 				}
 			]
 			title: "{typeomega.quest.4720F43BDF1AD269.title}"
-			x: 98.0d
-			y: 5.5d
+			x: 42.0d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -6002,8 +6006,8 @@
 				}
 			]
 			title: "{typeomega.quest.1837FFD8E81928F3.title}"
-			x: 20.0d
-			y: 61.5d
+			x: 8.75d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -6029,8 +6033,8 @@
 				}
 			]
 			title: "{typeomega.quest.2570F744F73AD4AD.title}"
-			x: 22.0d
-			y: 61.5d
+			x: 10.0d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -6057,8 +6061,8 @@
 				}
 			]
 			title: "{typeomega.quest.21B1C8C0190B805F.title}"
-			x: 92.0d
-			y: 16.5d
+			x: 38.25d
+			y: 14.25d
 		}
 		{
 			dependencies: [
@@ -6083,8 +6087,8 @@
 				}
 			]
 			title: "{typeomega.quest.7BB4C7DE61881A47.title}"
-			x: 24.0d
-			y: 61.5d
+			x: 11.25d
+			y: 52.25d
 		}
 		{
 			dependencies: [
@@ -6110,8 +6114,8 @@
 				}
 			]
 			title: "{typeomega.quest.4CAD700F7968B59A.title}"
-			x: 90.0d
-			y: 49.5d
+			x: 37.0d
+			y: 42.75d
 		}
 		{
 			dependencies: [
@@ -6137,8 +6141,8 @@
 				}
 			]
 			title: "{typeomega.quest.2D3215F4DDAE5F1D.title}"
-			x: 98.0d
-			y: 7.0d
+			x: 42.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -6164,8 +6168,8 @@
 				}
 			]
 			title: "{typeomega.quest.4AF5842A96B96480.title}"
-			x: 96.0d
-			y: 25.0d
+			x: 40.75d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -6192,8 +6196,8 @@
 				}
 			]
 			title: "{typeomega.quest.55AE3AB9A04A648D.title}"
-			x: 98.0d
-			y: 22.0d
+			x: 42.0d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -6218,8 +6222,8 @@
 				}
 			]
 			title: "{typeomega.quest.4AED0A87429B623E.title}"
-			x: 10.0d
-			y: 63.5d
+			x: 2.5d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6245,8 +6249,8 @@
 				}
 			]
 			title: "{typeomega.quest.6953E9CBC62B8CD5.title}"
-			x: 96.0d
-			y: 11.0d
+			x: 40.75d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -6272,8 +6276,8 @@
 				}
 			]
 			title: "{typeomega.quest.788996902C8E6AAB.title}"
-			x: 12.0d
-			y: 63.5d
+			x: 3.75d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6299,8 +6303,8 @@
 				}
 			]
 			title: "{typeomega.quest.393C12A6A6E7D213.title}"
-			x: 102.0d
-			y: 30.5d
+			x: 44.5d
+			y: 26.25d
 		}
 		{
 			dependencies: [
@@ -6326,8 +6330,8 @@
 				}
 			]
 			title: "{typeomega.quest.11036A7768B59E26.title}"
-			x: 90.0d
-			y: 3.0d
+			x: 37.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -6353,8 +6357,8 @@
 				}
 			]
 			title: "{typeomega.quest.0CA7AD573D67C4DB.title}"
-			x: 96.0d
-			y: 12.5d
+			x: 40.75d
+			y: 10.75d
 		}
 		{
 			dependencies: [
@@ -6380,8 +6384,8 @@
 				}
 			]
 			title: "{typeomega.quest.4073EF3179F0D5DE.title}"
-			x: 98.0d
-			y: 23.5d
+			x: 42.0d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -6406,8 +6410,8 @@
 				}
 			]
 			title: "{typeomega.quest.078CC1DBE918516F.title}"
-			x: 14.0d
-			y: 63.5d
+			x: 5.0d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6433,8 +6437,8 @@
 				}
 			]
 			title: "{typeomega.quest.19D59F5F6DAC35C0.title}"
-			x: 98.0d
-			y: 25.0d
+			x: 42.0d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -6460,8 +6464,8 @@
 				}
 			]
 			title: "{typeomega.quest.465E1DD14E97891E.title}"
-			x: 96.0d
-			y: 14.0d
+			x: 40.75d
+			y: 12.0d
 		}
 		{
 			dependencies: [
@@ -6487,7 +6491,7 @@
 				}
 			]
 			title: "{typeomega.quest.2FAA16E35C7836AD.title}"
-			x: 92.0d
+			x: 38.25d
 			y: 0.0d
 		}
 		{
@@ -6515,8 +6519,8 @@
 				}
 			]
 			title: "{typeomega.quest.3303C8B8B0598E2C.title}"
-			x: 98.0d
-			y: 8.5d
+			x: 42.0d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -6541,8 +6545,8 @@
 				}
 			]
 			title: "{typeomega.quest.036C20840D4478C9.title}"
-			x: 16.0d
-			y: 63.5d
+			x: 6.25d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6568,8 +6572,8 @@
 				}
 			]
 			title: "{typeomega.quest.0549F368BE96E783.title}"
-			x: 90.0d
-			y: 51.0d
+			x: 37.0d
+			y: 44.0d
 		}
 		{
 			dependencies: [
@@ -6595,8 +6599,8 @@
 				}
 			]
 			title: "{typeomega.quest.62880711D37D1073.title}"
-			x: 100.0d
-			y: 5.5d
+			x: 43.25d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -6622,8 +6626,8 @@
 				}
 			]
 			title: "{typeomega.quest.56E71F3DBB714285.title}"
-			x: 100.0d
-			y: 7.0d
+			x: 43.25d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -6650,8 +6654,8 @@
 				}
 			]
 			title: "{typeomega.quest.06E09B4D1558D3F7.title}"
-			x: 100.0d
-			y: 22.0d
+			x: 43.25d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -6676,8 +6680,8 @@
 				}
 			]
 			title: "{typeomega.quest.219C74491ADA3CED.title}"
-			x: 18.0d
-			y: 63.5d
+			x: 7.5d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6703,8 +6707,8 @@
 				}
 			]
 			title: "{typeomega.quest.314AE7B09A604BD1.title}"
-			x: 98.0d
-			y: 11.0d
+			x: 42.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -6730,8 +6734,8 @@
 				}
 			]
 			title: "{typeomega.quest.7E8542ED4D710E74.title}"
-			x: 100.0d
-			y: 8.5d
+			x: 43.25d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -6757,8 +6761,8 @@
 				}
 			]
 			title: "{typeomega.quest.7A7EBD59000C00DC.title}"
-			x: 102.0d
-			y: 5.5d
+			x: 44.5d
+			y: 4.75d
 		}
 		{
 			dependencies: [
@@ -6783,8 +6787,8 @@
 				}
 			]
 			title: "{typeomega.quest.01B1699CAB638B4A.title}"
-			x: 20.0d
-			y: 63.5d
+			x: 8.75d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6810,8 +6814,8 @@
 				}
 			]
 			title: "{typeomega.quest.63C4834606A037AC.title}"
-			x: 92.0d
-			y: 18.0d
+			x: 38.25d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -6837,8 +6841,8 @@
 				}
 			]
 			title: "{typeomega.quest.32DA824910BC3B24.title}"
-			x: 22.0d
-			y: 63.5d
+			x: 10.0d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6863,8 +6867,8 @@
 				}
 			]
 			title: "{typeomega.quest.3C0B2F9ADA94334D.title}"
-			x: 24.0d
-			y: 63.5d
+			x: 11.25d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6889,8 +6893,8 @@
 				}
 			]
 			title: "{typeomega.quest.77B394962F12188A.title}"
-			x: 26.0d
-			y: 63.5d
+			x: 12.5d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6916,8 +6920,8 @@
 				}
 			]
 			title: "{typeomega.quest.544991230BCB02D0.title}"
-			x: 28.0d
-			y: 63.5d
+			x: 13.75d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -6944,8 +6948,8 @@
 				}
 			]
 			title: "{typeomega.quest.62BA2D07C7F9F736.title}"
-			x: 100.0d
-			y: 23.5d
+			x: 43.25d
+			y: 20.25d
 		}
 		{
 			dependencies: [
@@ -6971,8 +6975,8 @@
 				}
 			]
 			title: "{typeomega.quest.4695A4ABA15ECBAC.title}"
-			x: 104.0d
-			y: 27.5d
+			x: 45.75d
+			y: 23.75d
 		}
 		{
 			dependencies: [
@@ -6998,8 +7002,8 @@
 				}
 			]
 			title: "{typeomega.quest.3E4BF4E3E8707612.title}"
-			x: 30.0d
-			y: 63.5d
+			x: 15.0d
+			y: 54.5d
 		}
 		{
 			dependencies: [
@@ -7025,8 +7029,8 @@
 				}
 			]
 			title: "{typeomega.quest.2D7DADA45FEE7CA6.title}"
-			x: 102.0d
-			y: 7.0d
+			x: 44.5d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -7053,8 +7057,8 @@
 				}
 			]
 			title: "{typeomega.quest.6CC3D163ABD0CB60.title}"
-			x: 90.0d
-			y: 44.0d
+			x: 37.0d
+			y: 38.0d
 		}
 		{
 			dependencies: [
@@ -7081,8 +7085,8 @@
 				}
 			]
 			title: "{typeomega.quest.2FA07E275E197444.title}"
-			x: 90.0d
-			y: 52.5d
+			x: 37.0d
+			y: 45.25d
 		}
 		{
 			dependencies: [
@@ -7107,8 +7111,8 @@
 				}
 			]
 			title: "{typeomega.quest.3EA7EB784375B4EA.title}"
-			x: 10.0d
-			y: 65.5d
+			x: 2.5d
+			y: 56.75d
 		}
 		{
 			dependencies: [
@@ -7134,8 +7138,8 @@
 				}
 			]
 			title: "{typeomega.quest.22AC64A8F1993191.title}"
-			x: 102.0d
-			y: 8.5d
+			x: 44.5d
+			y: 7.25d
 		}
 		{
 			dependencies: [
@@ -7160,8 +7164,8 @@
 				}
 			]
 			title: "{typeomega.quest.1F1DF48A7A397B57.title}"
-			x: 12.0d
-			y: 65.5d
+			x: 3.75d
+			y: 56.75d
 		}
 		{
 			dependencies: [
@@ -7187,8 +7191,8 @@
 				}
 			]
 			title: "{typeomega.quest.7D4AAF5DF2E0459C.title}"
-			x: 104.0d
-			y: 29.0d
+			x: 45.75d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -7215,8 +7219,8 @@
 				}
 			]
 			title: "{typeomega.quest.6D014B49C583ACF1.title}"
-			x: 90.0d
-			y: 38.5d
+			x: 37.0d
+			y: 33.25d
 		}
 		{
 			dependencies: [
@@ -7243,8 +7247,8 @@
 				}
 			]
 			title: "{typeomega.quest.17CF6A78511D3700.title}"
-			x: 90.0d
-			y: 40.0d
+			x: 37.0d
+			y: 34.5d
 		}
 		{
 			dependencies: [
@@ -7270,8 +7274,8 @@
 				}
 			]
 			title: "{typeomega.quest.18D50B3A3C398F24.title}"
-			x: 104.0d
-			y: 5.5d
+			x: 45.75d
+			y: 4.75d
 		}
 	]
 	title: "{typeomega.quest.chapter.61DC33A760252263}"
@@ -7282,14 +7286,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 169.5d
+			height: 118.25d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/lv.png"
 			order: -100
 			rotation: 0.0d
-			width: 169.5d
-			x: 49.75d
-			y: 32.5d
+			width: 118.25d
+			x: 20.625d
+			y: 28.125d
 		}
 	]
 }

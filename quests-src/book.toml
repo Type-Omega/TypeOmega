@@ -44,8 +44,6 @@ order = 0
 
 [[chapter]]
 file = "type0_0_first_fire"
-banner = "steam"
-emblem = "steam"
 layout = "fixed"
 background = "#4E4E52"
 texture = "start"

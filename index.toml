@@ -206,7 +206,7 @@ hash = "1739fe5a5ac6a0bef2aa93903e5089f039889e222114d885fcfe150c6a3a9844"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
-hash = "ad3acf01f657b7fa5275ab186505e7fdd016cb0f11e33a2ca56bce6ca174c896"
+hash = "f1d4d8776b0b45e3d9a07a294ae63498634ff949d6952eb3aa2c387fee800974"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/multiblocks.snbt"
@@ -218,7 +218,7 @@ hash = "d8120682982ada6c64b652555123dee50e96fa16eb58c5324f36b07df5311c1a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_0_first_fire.snbt"
-hash = "176977301c011acf87bd777d85b78b2a400d169bdd1f71301920be1ef2c0474a"
+hash = "dd2084bd557b27f9479465489c34ad491bf2f4fa1d2dc7c0c5802c21f5c0624f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
@@ -542,7 +542,7 @@ hash = "dda184e302e5d7c68955b6c2a9fc4e990172369e5386e002016f2fd23079eefa"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/steam.png"
-hash = "a6d240a2d2213df71afa42ead74ed4328cf650779e968ac0a533c8df1ae28af9"
+hash = "f599a3336a9465f4d6bfb41e0a6d403cabc2873c3c4c35342983466b5e2587cd"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/pack.mcmeta"
