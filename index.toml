@@ -719,8 +719,8 @@ hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true
 
 [[files]]
-file = "mods/ascopt-0.3.3.jar"
-hash = "8cfcb62b2941f847fe4d78da17ddeeda25358e4e8414504c9c67ffef6381e667"
+file = "mods/ascopt-0.4.0.jar"
+hash = "96789aca2fa91a370f44a97b37bca1a56a1d5457cf7b4d2b7eae251b3b9f0be9"
 
 [[files]]
 file = "mods/asynclocator.pw.toml"

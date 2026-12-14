@@ -55,7 +55,7 @@ LOCAL_BUILDS = {
         "TYPEOMEGALIB_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-lib-0.9.16.jar")),
     # Measured performance fixes (D-263).
     "ascopt": Path(os.environ.get(
-        "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/ascopt-0.3.3.jar")),
+        "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/ascopt-0.4.0.jar")),
     # Until ModernSpace 0.3.0 is on CurseForge, the GitHub release jar ships in the pack like the two above.
     "modernspace": Path(os.environ.get(
         "MODERNSPACE_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/modernspace-0.3.2.jar")),
