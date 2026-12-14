@@ -63,6 +63,7 @@
     },
     "affectsItems": true,
     "affectsFluids": true,
-    "stackMultipleHatches": true
+    "stackMultipleHatches": true,
+    "energyScalesWithMultiplier": true
   }
 }

@@ -290,7 +290,7 @@ hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
 file = "config/gtna/balance/hatches.json"
-hash = "e025c61a8a7d9b5754f00cde340609ef6d179cfd7522fa4db8fe4850bebf1827"
+hash = "0288adac599ed42ceb56d74fd4b90cd7ec3f43ddb2f09478d7bd77981d074eb6"
 
 [[files]]
 file = "config/gtna/balance/nexus_flux_matrix.json"
