@@ -41,7 +41,7 @@ def install_server(forge: str, work: Path = WORK, java_install: str = JAVA_INSTA
     installer = work / "forge-installer.jar"
     if not installer.exists():
         url = f"https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-{forge}/forge-1.20.1-{forge}-installer.jar"
-        request = urllib.request.Request(url, headers={"User-Agent": "gtia-pack-tool"})
+        request = urllib.request.Request(url, headers={"User-Agent": "typeomega-pack-tool"})
         with urllib.request.urlopen(request, timeout=120) as response, open(installer, "wb") as out:
             shutil.copyfileobj(response, out)
     result = subprocess.run([java_install, "-jar", str(installer), "--installServer"], cwd=work,

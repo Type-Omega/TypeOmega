@@ -13,3 +13,4 @@ __pycache__/
 *.mrpack
 /packwiz
 .direnv
+manifest/registry/parity-result.json
