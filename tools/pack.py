@@ -47,15 +47,15 @@ BUILT_IN = {"forge", "minecraft"}
 
 # Released jars kept in the archive; point TYPEOMEGA_JAR, GTNA_JAR, ... at a fresh build to test it.
 LOCAL_BUILDS = {
-    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/typeomega-0.1.0.jar")),
+    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-d547/typeomega-0.1.0.jar")),
     "gtna": Path(os.environ.get(
-        "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/gtna-0.6.9.jar")),
+        "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/gtna-0.6.12.jar")),
     # Shared library of the org's mods (D-262); TypeOmega Core and GTNA require it.
     "typeomegalib": Path(os.environ.get(
-        "TYPEOMEGALIB_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-09-releases/typeomega-lib-0.9.11.jar")),
+        "TYPEOMEGALIB_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-lib-0.9.15.jar")),
     # Measured performance fixes (D-263).
     "ascopt": Path(os.environ.get(
-        "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-09-releases/ascopt-0.3.2.jar")),
+        "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/ascopt-0.3.3.jar")),
     # Until ModernSpace 0.3.0 is on CurseForge, the GitHub release jar ships in the pack like the two above.
     "modernspace": Path(os.environ.get(
         "MODERNSPACE_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/modernspace-0.3.2.jar")),

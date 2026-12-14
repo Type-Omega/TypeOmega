@@ -719,8 +719,8 @@ hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true
 
 [[files]]
-file = "mods/ascopt-0.3.2.jar"
-hash = "4f71dd19d6391a9ef2aec1d012fdd4052b2da0576bbb8b65f51a3d496b2e8eba"
+file = "mods/ascopt-0.3.3.jar"
+hash = "8cfcb62b2941f847fe4d78da17ddeeda25358e4e8414504c9c67ffef6381e667"
 
 [[files]]
 file = "mods/asynclocator.pw.toml"
@@ -1042,8 +1042,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.11.jar"
-hash = "c369d37fbf5212d3c12c004d89e50cbb6af886af3060ef394c3a2215fd0431f0"
+file = "mods/gtna-0.6.12.jar"
+hash = "2c9c80c9ff627d31cd07adca292d7b4f2fe6d60ce888cac22e850698f3adab85"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1318,8 +1318,8 @@ file = "mods/typeomega-0.1.0.jar"
 hash = "603e86bef8bd5296040d4871a50c4b7458c1cc4183a64909320b1ec96879ea15"
 
 [[files]]
-file = "mods/typeomega-lib-0.9.14.jar"
-hash = "5a4192bd327f1edb0be9a6ecec7bf22ee866b5e2794e39662e8fb080bd19ca92"
+file = "mods/typeomega-lib-0.9.15.jar"
+hash = "fdc3d899558e93f8b5e4f6bf20fc2efe328b13c08e5f28297e58a90008356e6a"
 
 [[files]]
 file = "mods/unilib.pw.toml"

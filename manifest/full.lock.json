@@ -55,6 +55,7 @@
     "extremesoundmuffler",
     "fabricate",
     "factory_blocks",
+    "fancymenu",
     "fastbench",
     "fastfurnace",
     "fastleafdecay",
@@ -90,11 +91,13 @@
     "infiniverse",
     "jade",
     "jadeaddons",
+    "konkrete",
     "kotlinforforge",
     "krypton",
     "ldlib",
     "leanobject",
     "littletiles",
+    "melody",
     "meplacementtool",
     "merequester",
     "mobtimizations",
@@ -154,7 +157,10 @@
     "avaritia",
     "extendedae_plus",
     "fabricate",
+    "fancymenu",
     "gtmthings",
+    "konkrete",
+    "melody",
     "packmenu",
     "particlerain"
   ],
@@ -273,10 +279,10 @@
     },
     {
       "mod_id": "ascopt",
-      "filename": "ascopt-0.3.2.jar",
-      "sha256": "4f71dd19d6391a9ef2aec1d012fdd4052b2da0576bbb8b65f51a3d496b2e8eba",
+      "filename": "ascopt-0.3.3.jar",
+      "sha256": "8cfcb62b2941f847fe4d78da17ddeeda25358e4e8414504c9c67ffef6381e667",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-09-releases/ascopt-0.3.2.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/ascopt-0.3.3.jar",
       "requires": []
     },
     {
@@ -935,10 +941,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.11.jar",
-      "sha256": "c369d37fbf5212d3c12c004d89e50cbb6af886af3060ef394c3a2215fd0431f0",
+      "filename": "gtna-0.6.12.jar",
+      "sha256": "2c9c80c9ff627d31cd07adca292d7b4f2fe6d60ce888cac22e850698f3adab85",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-12-tipo0/gtna-0.6.11.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/gtna-0.6.12.jar",
       "requires": []
     },
     {
@@ -1465,10 +1471,10 @@
     },
     {
       "mod_id": "typeomegalib",
-      "filename": "typeomega-lib-0.9.14.jar",
-      "sha256": "5a4192bd327f1edb0be9a6ecec7bf22ee866b5e2794e39662e8fb080bd19ca92",
+      "filename": "typeomega-lib-0.9.15.jar",
+      "sha256": "fdc3d899558e93f8b5e4f6bf20fc2efe328b13c08e5f28297e58a90008356e6a",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-13-d545/typeomega-lib-0.9.14.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-lib-0.9.15.jar",
       "requires": []
     },
     {
