@@ -155,7 +155,7 @@ worldgen:
 
     # Make bedrock ore/fluid veins infinite?
     # Default: false
-    infiniteBedrockOresFluids: false
+    infiniteBedrockOresFluids: true
 
     # Generate ores indicators above ore veins
     # Default: true
