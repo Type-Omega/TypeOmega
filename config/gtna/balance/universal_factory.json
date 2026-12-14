@@ -1,3 +1,4 @@
 {
-  "maxThreads": 4
+  "maxThreads": 4,
+  "scalingMode": "SHARED_BUDGET"
 }

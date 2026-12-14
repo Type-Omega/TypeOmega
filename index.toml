@@ -286,7 +286,7 @@ hash = "263fdae5de9d76d5df7440ff71eb16493849195e6df84547dbcc0ae9e51fcce4"
 
 [[files]]
 file = "config/gtna/balance/electric_void_miner.json"
-hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
+hash = "2e3a4defb2eb75b3894504a993e1b37a500edeffb8efeb7d3cb52831107735c6"
 
 [[files]]
 file = "config/gtna/balance/hatches.json"
@@ -298,7 +298,7 @@ hash = "1c6791b9720d0f2c5baf6674ba4bfc1b3a529abf0f656056e696bb375f82c47a"
 
 [[files]]
 file = "config/gtna/balance/universal_factory.json"
-hash = "4182b432accedbcfaeb2f24d44ec1d41ed07566b0e2e4828f3a63fefb9711d44"
+hash = "5b515cebc925f560469aa2062d4b963b9e55573ce34d4e85b0c106aabde5dc60"
 
 [[files]]
 file = "config/gtna/balance/void_fluid_drill.json"
