@@ -941,10 +941,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.12.jar",
-      "sha256": "2c9c80c9ff627d31cd07adca292d7b4f2fe6d60ce888cac22e850698f3adab85",
+      "filename": "gtna-0.6.13.jar",
+      "sha256": "b76a19b6b3ea472b98f3aee4192b802ff9bf00f602f3062d0e1c9e459d0b3f59",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/gtna-0.6.12.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/gtna-0.6.13.jar",
       "requires": []
     },
     {
@@ -1471,10 +1471,10 @@
     },
     {
       "mod_id": "typeomegalib",
-      "filename": "typeomega-lib-0.9.15.jar",
-      "sha256": "fdc3d899558e93f8b5e4f6bf20fc2efe328b13c08e5f28297e58a90008356e6a",
+      "filename": "typeomega-lib-0.9.16.jar",
+      "sha256": "07ff5959601bb5b46fb0498bfad6a559064289ea4363736ebbe437eb2c67625f",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-lib-0.9.15.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-lib-0.9.16.jar",
       "requires": []
     },
     {
