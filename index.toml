@@ -278,7 +278,7 @@ hash = "755f6ce544a914b7c01a5ccfafc2cd4928635317b8af3fc500f5b610a8a5f703"
 
 [[files]]
 file = "config/gtceu.yaml"
-hash = "06df09f3a34a2cfdcf9b632279e6d5267e3a575031a61421721699175fe8b30a"
+hash = "c0a025d5e3ef1e9baf6fc4ecd5f03c6369dad8415f47d06acab953e210fafc2a"
 
 [[files]]
 file = "config/gtna.yaml"
@@ -1307,7 +1307,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "6add7532c79aecec57b33ef0e49eeada4457c50739c1a39227b1889bdb90c841"
+hash = "df61839a3d55271275246a81314549d452e155840133f3b71b64367fb2e5b1f7"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.14.jar"
