@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "README.pt-BR.md"
+hash = "34c81dcbebe66eabc897f0f53489bd543075ebebd821c499af11db997826678e"
+
+[[files]]
+file = "README.zh-CN.md"
+hash = "d03a4b3a3144db8f40cafef1429b127775bf0b0ae98e3e9bed548a2116ea3220"
+
+[[files]]
 file = "config/ModernUI/bootstrap.properties"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
@@ -1315,7 +1323,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "603e86bef8bd5296040d4871a50c4b7458c1cc4183a64909320b1ec96879ea15"
+hash = "95b401ab4eb223901063f02483a235ba3d6f9adb650e893c00f5d68e7f04c721"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.16.jar"
