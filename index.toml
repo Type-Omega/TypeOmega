@@ -293,6 +293,10 @@ file = "config/gtna/balance/hatches.json"
 hash = "0288adac599ed42ceb56d74fd4b90cd7ec3f43ddb2f09478d7bd77981d074eb6"
 
 [[files]]
+file = "config/gtna/balance/machines.json"
+hash = "9dee2dae870b71277f0e1f40c85fc8790e1e1f5f55c40bbeeb1c18178af8227e"
+
+[[files]]
 file = "config/gtna/balance/nexus_flux_matrix.json"
 hash = "1c6791b9720d0f2c5baf6674ba4bfc1b3a529abf0f656056e696bb375f82c47a"
 
