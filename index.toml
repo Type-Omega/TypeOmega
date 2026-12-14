@@ -297,6 +297,10 @@ file = "config/gtna/balance/nexus_flux_matrix.json"
 hash = "1c6791b9720d0f2c5baf6674ba4bfc1b3a529abf0f656056e696bb375f82c47a"
 
 [[files]]
+file = "config/gtna/balance/universal_factory.json"
+hash = "4182b432accedbcfaeb2f24d44ec1d41ed07566b0e2e4828f3a63fefb9711d44"
+
+[[files]]
 file = "config/gtna/balance/void_fluid_drill.json"
 hash = "970c4883780bb2fda1668c0b1fc7b5abb015c0e77e2e76c85751ecae0cf10671"
 
