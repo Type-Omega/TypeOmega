@@ -4,6 +4,8 @@
 
 # Type Omega
 
+**English** · [Português](README.pt-BR.md) · [中文](README.zh-CN.md)
+
 A GregTech modpack for Minecraft 1.20.1 built on **GTCEu Modern**, **[GregTech Nexus Addon (GTNA)](https://github.com/Type-Omega/GregTech-Nexus-Addon)** and **[TypeOmega Core](https://github.com/Type-Omega/TypeOmegaCore)**.
 
 Type Omega is guided GregTech where the factory is the star: Satisfactory-style megafactories, real industrial chemistry and long production lines. You start in Steam, go electric, head to space and keep scaling. Large machines, wireless power and AE2 are part of the main path, not side content. The quest book is the main guide, and it's written with a sense of humour.
