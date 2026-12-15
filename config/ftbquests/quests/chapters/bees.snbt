@@ -126,6 +126,8 @@
 				"{typeomega.quest.6C8989C00FB54110.desc.0}"
 				""
 				"{typeomega.quest.6C8989C00FB54110.desc.2}"
+				""
+				"{typeomega.quest.6C8989C00FB54110.desc.4}"
 			]
 			icon: "typeomega:lv_industrial_apiary"
 			id: "6C8989C00FB54110"

@@ -4736,5 +4736,8 @@
  "Bees start right here in Low Voltage, and every species starts from a wild bee. Leave a few &6Bee Nests&r standing near your base instead of clearing them. See the Bees chapter.": "蜜蜂就从 LV 开始，每个物种都从一只野生蜜蜂起步。在基地附近留下几个&6蜂巢&r，不要清掉。参见蜜蜂章节。",
  "NEI Features": "NEI Features",
  "NEI Features brings the GTNH bookmark panel: bookmark a recipe and it lists &6every intermediate step&r with the amounts, counting what is already in your inventory. &6Shift+C&r crafts the chain, &6V&r pulls the items from nearby chests and &6B&r hides the panel.": "NEI Features 带来 GTNH 的书签面板：收藏一个配方，它会列出&6所有中间步骤&r及数量，并计入背包中已有的物品。&6Shift+C&r 合成整条链，&6V&r 从附近的箱子取出物品，&6B&r 隐藏面板。",
- "Check its keys in Controls; some start unbound if another mod already uses them.": "请在“控制”中查看按键；如果其他模组已占用，部分按键默认未绑定。"
+ "Check its keys in Controls; some start unbound if another mod already uses them.": "请在“控制”中查看按键；如果其他模组已占用，部分按键默认未绑定。",
+ "A wild bee here fills &e4&r &6Glass Bottles&r with honey and gives &e4&r &6Honeycombs&r.": "野生蜜蜂在这里把 &e4&r 个 &6玻璃瓶&r 灌满蜂蜜，并产出 &e4&r 个 &6蜜脾&r。",
+ "Put the caged bee in the bee slot: it is never used up. With &e400 mB&r of water it makes &e4&r combs every &e160&r seconds (one every &e40&r) at the species' own tier, twice as fast for every tier above.": "将装笼的蜜蜂放入蜜蜂槽：它永不消耗。消耗 &e400 mB&r 水，在物种所属等级每 &e160&r 秒产出 &e4&r 个蜂巢（每 &e40&r 秒一个），每高一级速度翻倍。",
+ "The &e4&r slots under it take &6Productivity I-IV&r (+25/50/100/200% combs) and &6Time&r upgrades. Each one raises the energy, so a stack of them needs a bigger apiary.": "下方的 &e4&r 个槽位可放入 &6生产力 I-IV&r（蜂巢 +25/50/100/200%）和 &6时间&r 升级。每个升级都会提高能耗，因此堆叠多个需要更高等级的蜂箱。"
 }

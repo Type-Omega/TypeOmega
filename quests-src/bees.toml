@@ -63,9 +63,11 @@ deps = ["cage"]
 subtitle = "A hive with a power cable."
 task = [{ item = "typeomega:lv_industrial_apiary" }]
 text = """
-The caged bee sits in the input as a catalyst and is never used up. With [num]100 mB[/] of water it makes [num]1[/] comb every [num]40[/] seconds at the species' own tier, twice as fast for every tier above.
+Put the caged bee in the bee slot: it is never used up. With [num]400 mB[/] of water it makes [num]4[/] combs every [num]160[/] seconds (one every [num]40[/]) at the species' own tier, twice as fast for every tier above.
 
-A wild bee here fills a [item]Glass Bottle[/] with honey and gives a [item]Honeycomb[/].
+The [num]4[/] slots under it take [item]Productivity I-IV[/] (+25/50/100/200% combs) and [item]Time[/] upgrades. Each one raises the energy, so a stack of them needs a bigger apiary.
+
+A wild bee here fills [num]4[/] [item]Glass Bottles[/] with honey and gives [num]4[/] [item]Honeycombs[/].
 """
 
 [[quest]]
