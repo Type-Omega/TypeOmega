@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "chemistry"
 	group: "64DEEAE00F8CCCAE"
-	icon: "gtceu:sulfuric_acid_bucket"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/chemistry.png"}
+	}
 	id: "61DC33A760252263"
 	order_index: 20
 	quest_links: [ ]

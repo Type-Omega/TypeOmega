@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "wireless"
 	group: "3FDC799CF6961510"
-	icon: "gtna:nexus_flux_matrix"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/wireless.png"}
+	}
 	id: "487DBCBE771EF57D"
 	order_index: 11
 	quest_links: [ ]

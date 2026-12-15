@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "type0_0_first_fire"
 	group: "390D444A6AEBE3D2"
-	icon: "minecraft:campfire"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/start.png"}
+	}
 	id: "0F8F242648996782"
 	order_index: 2
 	quest_links: [

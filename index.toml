@@ -214,7 +214,7 @@ hash = "a9f675658572868af9210918ab9771f661a696d9ba602c106961db7e67cb9c65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chemistry.snbt"
-hash = "514a162f6c2d0d353aa764d89421a18b0993fe933b6d921a0c8624f826c90454"
+hash = "ec785c81a4e83d37e4e14a039f1e55addec3d74802b0480e429196e30fb22623"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/multiblocks.snbt"
@@ -222,11 +222,11 @@ hash = "1e9cd3c314fb470fe79c8fca26c4fcaeaaedcafcbe38532ff6c6cc480617c8ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/periodic.snbt"
-hash = "d8120682982ada6c64b652555123dee50e96fa16eb58c5324f36b07df5311c1a"
+hash = "8cd0c955721e102b811b4fd629cb6db4da8683b54993575f25edd697d41f71c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_0_first_fire.snbt"
-hash = "dd2084bd557b27f9479465489c34ad491bf2f4fa1d2dc7c0c5802c21f5c0624f"
+hash = "34ef5d8fd75a1570d8301a66bc657a46806799fd6271a9b1a5cc64e6acefa47e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
@@ -266,7 +266,7 @@ hash = "f4a7174ae1c0f35afea8d872289d2d7bfc0891700cfe0d61c66db3bb769a177a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wireless.snbt"
-hash = "57d6a044f0fa28ea603b3019587348e9cad69c9022ec7c08c2d2664b2abe56fa"
+hash = "5141f19b4ca535390aa4f49cfe204d73cb61dd8e8a768e59b4bd90153446c8bd"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -530,35 +530,51 @@ hash = "674095c45bce6c3eb8ae87030154543dcb4673dfd732dbd0cb61f1801d8c168d"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/bees.png"
-hash = "0616763137b0d5592275237069f6a195b273d4ab9a8baa0aa8f45c0db08101f0"
+hash = "d3231ffbcedd8901b570e26e14e8d987fad06c700d369280980bc21afaf00983"
+
+[[files]]
+file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/chemistry.png"
+hash = "fbbd16b609aa532c428f31ca5706983e1a56b76954ee651bc1c589961c1b2c3b"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/ev.png"
-hash = "573d7fa53250489097909d256cdf295bfdfb0b6886b1fcf780baeaaa2a22a479"
+hash = "1c16090a0370eca0e8f2df0c14330775ff38ec4055f13c9d85518bba10dfc31f"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/hv.png"
-hash = "18e8461df72671944906497f03111382a17e8ae3dd627eff7a73074cd9b55eda"
+hash = "f785a14b4712613b567f8f506e19668db8409cc09565c1f279f805131c6cebb2"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/iv.png"
-hash = "76c8f21fb97c2d6aeddcbf7c30f82e7eef3daab9075d43092c31ea5e5dcbc2af"
+hash = "bee01ef5504ff30cb341dea04f1f8138d2a86a91736833d5c290c348a79b19f4"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/luv.png"
-hash = "a03572c2bd1b83867902ef8cc14b8312481c9ebbb22733e54a76d13633c6b7cc"
+hash = "3db530b35a02504a5bd1ac8ded87cd974ac36d0f7edad39c42f6090e2dd144e8"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/lv.png"
-hash = "debdac9bc27c4c0d1e5d400706414dfcf54bc9679dd0cbd0ad35ee5c8a42d1bb"
+hash = "edbfbe3669ab631f8b5c70cd95a502971bc79d04ce70d2f8eea860f4298af9fe"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/mv.png"
-hash = "dda184e302e5d7c68955b6c2a9fc4e990172369e5386e002016f2fd23079eefa"
+hash = "e88ff295fe7f4d93aaf4a6d061c08d02a6b3a42ab6db6163bb2cd9bfabfc9c90"
+
+[[files]]
+file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/periodic.png"
+hash = "164cbe2a587f34c6574685098d053e6e7751b3fc52d1fd2e5fca9dc7065c6366"
+
+[[files]]
+file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/start.png"
+hash = "5e503294ddd6c0be36d2a676d02a137c85da5e645bf44b349aadf09436b20524"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/steam.png"
-hash = "f599a3336a9465f4d6bfb41e0a6d403cabc2873c3c4c35342983466b5e2587cd"
+hash = "e68bfbdd97a2a0b20b78dcdf615a76de7eb6996c515e3a43b6951c74343d89c8"
+
+[[files]]
+file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/icons/wireless.png"
+hash = "48da7f1d33638130cb56a9d2d195bad1e0fd0b24b4da9361b98bd887a87483cc"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/pack.mcmeta"

@@ -44,6 +44,7 @@ order = 0
 
 [[chapter]]
 file = "type0_0_first_fire"
+emblem = "start"
 layout = "fixed"
 background = "#4E4E52"
 texture = "start"
@@ -161,6 +162,7 @@ order = 10
 # D-543: one Chemistry tab for every tier, a guide of optional checkmarks (replaces D-485/D-501 chapters).
 [[chapter]]
 file = "chemistry"
+emblem = "chemistry"
 layout = "fixed"
 background = "#2F5D50"
 texture = "lv"
@@ -170,6 +172,7 @@ group = "chemistry"
 order = 20
 [[chapter]]
 file = "wireless"
+emblem = "wireless"
 layout = "fixed"
 background = "#1D5E61"
 texture = "wireless"
@@ -199,6 +202,7 @@ order = 13
 
 [[chapter]]
 file = "periodic"
+emblem = "periodic"
 background = "#30343B"
 texture = "reference"
 kind = "periodic"      # one quest per element, built from manifest/registry/elements.tsv

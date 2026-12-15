@@ -3,7 +3,11 @@
 	default_quest_shape: "circle"
 	filename: "periodic"
 	group: "148BC844BA1B4853"
-	icon: "gtceu:iron_ingot"
+	icon: {
+		Count: 1b
+		id: "ftbquests:custom_icon"
+		tag: {Icon:"typeomega_quests:textures/quests/icons/periodic.png"}
+	}
 	id: "1F979F7F7515CABC"
 	order_index: 14
 	quest_links: [ ]
