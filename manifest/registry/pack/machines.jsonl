@@ -298,6 +298,7 @@
 {"item":"gtna:wireless_dynamo_hatch_16384a_uhv","tier":9,"multiblock":false,"types":[]}
 {"item":"gtna:lv_wireless_charger","tier":1,"multiblock":false,"types":[]}
 {"item":"gtceu:data_bank","tier":0,"multiblock":true,"types":["gtceu:dummy"]}
+{"item":"typeomega:hv_reaction_furnace","tier":3,"multiblock":false,"types":["typeomega:reaction_furnace"]}
 {"item":"gtna:uev_dehydrator","tier":10,"multiblock":false,"types":["gtna:dehydrator"]}
 {"item":"gtna:wireless_energy_hatch_1a_ev","tier":4,"multiblock":false,"types":[]}
 {"item":"gtceu:lv_item_passthrough_hatch","tier":1,"multiblock":false,"types":[]}
@@ -1103,6 +1104,7 @@
 {"item":"gtceu:uev_mixer","tier":10,"multiblock":false,"types":["gtceu:mixer"]}
 {"item":"typeomega:hraemc","tier":0,"multiblock":true,"types":["gtceu:dummy"]}
 {"item":"gtna:steam_elevator_beacon_module_iii","tier":3,"multiblock":true,"types":["gtceu:dummy"]}
+{"item":"typeomega:mv_mutation_chamber","tier":2,"multiblock":false,"types":["typeomega:mutation_chamber"]}
 {"item":"gtna:dyson_sphere_launch_silo","tier":0,"multiblock":true,"types":["gtna:dyson_sphere"]}
 {"item":"gtceu:lv_buffer","tier":1,"multiblock":false,"types":[]}
 {"item":"typeomega:nidavellir","tier":0,"multiblock":true,"types":["gtceu:dummy"]}
@@ -1116,6 +1118,7 @@
 {"item":"gtna:wireless_energy_hatch_256a_uev","tier":10,"multiblock":false,"types":[]}
 {"item":"gtna:wireless_dynamo_hatch_256a_max","tier":14,"multiblock":false,"types":[]}
 {"item":"gtceu:zpm_circuit_assembler","tier":7,"multiblock":false,"types":["gtceu:circuit_assembler"]}
+{"item":"typeomega:iv_reaction_furnace","tier":5,"multiblock":false,"types":["typeomega:reaction_furnace"]}
 {"item":"gtna:wireless_energy_hatch_256a_luv","tier":6,"multiblock":false,"types":[]}
 {"item":"gtceu:uiv_ore_washer","tier":11,"multiblock":false,"types":["gtceu:ore_washer"]}
 {"item":"gtceu:luv_1024a_laser_source_hatch","tier":6,"multiblock":false,"types":[]}
@@ -1196,6 +1199,7 @@
 {"item":"gtceu:uiv_compressor","tier":11,"multiblock":false,"types":["gtceu:compressor"]}
 {"item":"gtceu:uev_output_hatch_9x","tier":10,"multiblock":false,"types":[]}
 {"item":"gtna:overclock_hatch_uhv","tier":9,"multiblock":false,"types":[]}
+{"item":"typeomega:lv_industrial_apiary","tier":1,"multiblock":false,"types":["typeomega:industrial_apiary"]}
 {"item":"gtna:wireless_energy_hatch_256a_uv","tier":8,"multiblock":false,"types":[]}
 {"item":"gtna:wireless_dynamo_hatch_65536a_ev","tier":4,"multiblock":false,"types":[]}
 {"item":"gtna:advanced_fusion_reactor","tier":0,"multiblock":true,"types":["gtceu:fusion_reactor"]}
@@ -1299,6 +1303,7 @@
 {"item":"gtceu:uev_scanner","tier":10,"multiblock":false,"types":["gtceu:scanner"]}
 {"item":"gtna:wireless_energy_hatch_4a_lv","tier":1,"multiblock":false,"types":[]}
 {"item":"gtna:wireless_dynamo_hatch_16a_lv","tier":1,"multiblock":false,"types":[]}
+{"item":"typeomega:ev_reaction_furnace","tier":4,"multiblock":false,"types":["typeomega:reaction_furnace"]}
 {"item":"gtna:accelerate_hatch_ev","tier":4,"multiblock":false,"types":[]}
 {"item":"gtceu:uhv_rock_crusher","tier":9,"multiblock":false,"types":["gtceu:rock_breaker"]}
 {"item":"gtceu:lv_fluid_solidifier","tier":1,"multiblock":false,"types":["gtceu:fluid_solidifier"]}
@@ -1562,6 +1567,7 @@
 {"item":"gtceu:ev_item_passthrough_hatch","tier":4,"multiblock":false,"types":[]}
 {"item":"gtceu:ev_chemical_bath","tier":4,"multiblock":false,"types":["gtceu:chemical_bath"]}
 {"item":"gtceu:uhv_fluid_heater","tier":9,"multiblock":false,"types":["gtceu:fluid_heater"]}
+{"item":"typeomega:mv_industrial_apiary","tier":2,"multiblock":false,"types":["typeomega:industrial_apiary"]}
 {"item":"gtna:output_boost_hatch_uhv","tier":9,"multiblock":false,"types":[]}
 {"item":"gtceu:opv_chemical_bath","tier":13,"multiblock":false,"types":["gtceu:chemical_bath"]}
 {"item":"gtceu:uhv_battery_buffer_8x","tier":9,"multiblock":false,"types":[]}
@@ -1703,6 +1709,7 @@
 {"item":"gtceu:uhv_256a_laser_source_hatch","tier":9,"multiblock":false,"types":[]}
 {"item":"gtceu:luv_electrolyzer","tier":6,"multiblock":false,"types":["gtceu:electrolyzer"]}
 {"item":"gtceu:iv_output_hatch","tier":5,"multiblock":false,"types":[]}
+{"item":"typeomega:lv_mutation_chamber","tier":1,"multiblock":false,"types":["typeomega:mutation_chamber"]}
 {"item":"gtna:wireless_dynamo_hatch_64a_mv","tier":2,"multiblock":false,"types":[]}
 {"item":"gtceu:zpm_256a_laser_source_hatch","tier":7,"multiblock":false,"types":[]}
 {"item":"gtceu:uxv_energy_output_hatch_4a","tier":12,"multiblock":false,"types":[]}
@@ -1839,6 +1846,7 @@
 {"item":"gtceu:uxv_energy_input_hatch_4a","tier":12,"multiblock":false,"types":[]}
 {"item":"gtceu:hp_steam_forge_hammer","tier":1,"multiblock":false,"types":["gtceu:forge_hammer"]}
 {"item":"gtna:wireless_dynamo_hatch_64a_uv","tier":8,"multiblock":false,"types":[]}
+{"item":"typeomega:mv_reaction_furnace","tier":2,"multiblock":false,"types":["typeomega:reaction_furnace"]}
 {"item":"gtceu:uhv_diode","tier":9,"multiblock":false,"types":[]}
 {"item":"gtceu:uhv_transformer_2a","tier":9,"multiblock":false,"types":[]}
 {"item":"gtna:infinite_input_bus_hv","tier":3,"multiblock":false,"types":[]}
@@ -1865,6 +1873,7 @@
 {"item":"gtceu:uev_16a_energy_converter","tier":10,"multiblock":false,"types":[]}
 {"item":"gtna:large_steam_extruder","tier":0,"multiblock":true,"types":["gtceu:extruder"]}
 {"item":"typeomega:iv_mutation_chamber","tier":5,"multiblock":false,"types":["typeomega:mutation_chamber"]}
+{"item":"typeomega:lv_reaction_furnace","tier":1,"multiblock":false,"types":["typeomega:reaction_furnace"]}
 {"item":"gtceu:uiv_brewery","tier":11,"multiblock":false,"types":["gtceu:brewery"]}
 {"item":"gtceu:uv_4a_energy_converter","tier":8,"multiblock":false,"types":[]}
 {"item":"gtceu:opv_energy_output_hatch","tier":13,"multiblock":false,"types":[]}

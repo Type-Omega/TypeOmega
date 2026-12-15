@@ -14,7 +14,7 @@
 	quests: [
 		{
 			dependencies: [
-				"3A61F8B357B47A39"
+				"6C4C8852EB3DF733"
 			]
 			description: [
 				"{typeomega.quest.534EA0EFEFEF196A.desc.0}"
@@ -38,7 +38,7 @@
 			]
 			title: "{typeomega.quest.534EA0EFEFEF196A.title}"
 			x: 0.0d
-			y: -3.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -65,7 +65,7 @@
 			]
 			title: "{typeomega.quest.41BEC28E3DE99535.title}"
 			x: 2.5d
-			y: -4.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -116,96 +116,18 @@
 			]
 			title: "{typeomega.quest.57A6FBE224B5D911.title}"
 			x: 7.5d
-			y: -3.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
-				"534EA0EFEFEF196A"
-			]
-			description: [
-				"{typeomega.quest.6F7F5C13A95B1F72.desc.0}"
-			]
-			icon: "gtceu:lv_brewery"
-			id: "6F7F5C13A95B1F72"
-			rewards: [ ]
-			shape: "square"
-			size: 1.0d
-			subtitle: "{typeomega.quest.6F7F5C13A95B1F72.subtitle}"
-			tasks: [
-				{
-					id: "7F6EADF0141E9B98"
-					type: "item"
-					item: "gtceu:lv_brewery"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.6F7F5C13A95B1F72.title}"
-			x: 2.5d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"6F7F5C13A95B1F72"
-			]
-			description: [
-				"{typeomega.quest.2C61BAEEE679316E.desc.0}"
-			]
-			icon: "gtceu:biomass_bucket"
-			id: "2C61BAEEE679316E"
-			rewards: [ ]
-			shape: "square"
-			size: 1.0d
-			subtitle: "{typeomega.quest.2C61BAEEE679316E.subtitle}"
-			tasks: [
-				{
-					id: "0C11431BAD1A1D77"
-					type: "item"
-					item: "gtceu:biomass_bucket"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-			]
-			title: "{typeomega.quest.2C61BAEEE679316E.title}"
-			x: 5.0d
-			y: -4.5d
-		}
-		{
-			dependencies: [
-				"219D196510C59DB9"
-			]
-			description: [
-				"{typeomega.quest.7B40B3F427F9CA07.desc.0}"
-				""
-				"{typeomega.quest.7B40B3F427F9CA07.desc.2}"
-			]
-			icon: "minecraft:iron_block"
-			id: "7B40B3F427F9CA07"
-			rewards: [ ]
-			shape: "gear"
-			size: 2.25d
-			subtitle: "{typeomega.quest.7B40B3F427F9CA07.subtitle}"
-			tasks: [
-				{
-					id: "70D817AD99FF6EA4"
-					type: "checkmark"
-					title: "{typeomega.quest.7B40B3F427F9CA07.task.70D817AD99FF6EA4}"
-				}
-			]
-			title: "{typeomega.quest.7B40B3F427F9CA07.title}"
-			x: 7.5d
-			y: 1.0d
-		}
-		{
-			dependencies: [
-				"58B69F32DECBAC26"
+				"41BEC28E3DE99535"
 			]
 			description: [
 				"{typeomega.quest.6C8989C00FB54110.desc.0}"
+				""
+				"{typeomega.quest.6C8989C00FB54110.desc.2}"
 			]
-			icon: "typeomega:hv_industrial_apiary"
+			icon: "typeomega:lv_industrial_apiary"
 			id: "6C8989C00FB54110"
 			rewards: [ ]
 			shape: "hexagon"
@@ -215,20 +137,102 @@
 				{
 					id: "5031EE08DFA530F4"
 					type: "item"
-					item: "typeomega:hv_industrial_apiary"
+					item: "typeomega:lv_industrial_apiary"
 					count: 1L
 					consume_items: false
 					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.6C8989C00FB54110.title}"
-			x: 2.5d
-			y: 0.0d
+			x: 5.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
-				"7B40B3F427F9CA07"
+				"57A6FBE224B5D911"
+			]
+			description: [
+				"{typeomega.quest.0283F4777ECE4253.desc.0}"
+			]
+			icon: "productivebees:honey_treat"
+			id: "0283F4777ECE4253"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.0283F4777ECE4253.subtitle}"
+			tasks: [
+				{
+					id: "5FADA0BEC2686E2A"
+					type: "item"
+					item: "productivebees:honey_treat"
+					count: 4L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.0283F4777ECE4253.title}"
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
 				"6C8989C00FB54110"
+				"11B1D953F675D865"
+			]
+			description: [
+				"{typeomega.quest.6FEFBE79DB5DC4C4.desc.0}"
+				""
+				"{typeomega.quest.6FEFBE79DB5DC4C4.desc.2}"
+			]
+			icon: "minecraft:clay"
+			id: "6FEFBE79DB5DC4C4"
+			rewards: [ ]
+			shape: "gear"
+			size: 2.25d
+			subtitle: "{typeomega.quest.6FEFBE79DB5DC4C4.subtitle}"
+			tasks: [
+				{
+					id: "5C152F1D0D889A67"
+					type: "checkmark"
+					title: "{typeomega.quest.6FEFBE79DB5DC4C4.task.5C152F1D0D889A67}"
+				}
+			]
+			title: "{typeomega.quest.6FEFBE79DB5DC4C4.title}"
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"6FEFBE79DB5DC4C4"
+			]
+			description: [
+				"{typeomega.quest.4D5FE0F95AD07F5E.desc.0}"
+				""
+				"{typeomega.quest.4D5FE0F95AD07F5E.desc.2}"
+			]
+			icon: "typeomega:lv_mutation_chamber"
+			id: "4D5FE0F95AD07F5E"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.75d
+			subtitle: "{typeomega.quest.4D5FE0F95AD07F5E.subtitle}"
+			tasks: [
+				{
+					id: "136880B9674E73A3"
+					type: "item"
+					item: "typeomega:lv_mutation_chamber"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.4D5FE0F95AD07F5E.title}"
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"4D5FE0F95AD07F5E"
 			]
 			description: [
 				"{typeomega.quest.1D7DEEAD4BE44447.desc.0}"
@@ -262,7 +266,7 @@
 				}
 			]
 			title: "{typeomega.quest.1D7DEEAD4BE44447.title}"
-			x: 10.0d
+			x: 12.5d
 			y: -0.5d
 		}
 		{
@@ -271,8 +275,10 @@
 			]
 			description: [
 				"{typeomega.quest.1136E33E3FD99DE1.desc.0}"
+				""
+				"{typeomega.quest.1136E33E3FD99DE1.desc.2}"
 			]
-			icon: "gtceu:small_iron_dust"
+			icon: "gtceu:copper_dust"
 			id: "1136E33E3FD99DE1"
 			optional: true
 			rewards: [ ]
@@ -287,19 +293,20 @@
 				}
 			]
 			title: "{typeomega.quest.1136E33E3FD99DE1.title}"
-			x: 10.0d
-			y: 1.5d
+			x: 12.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
 				"1D7DEEAD4BE44447"
+				"59557BA3E17B5A83"
 			]
 			description: [
 				"{typeomega.quest.21AD28D820DFECB8.desc.0}"
 				""
 				"{typeomega.quest.21AD28D820DFECB8.desc.2}"
 			]
-			icon: "gtceu:purified_iron_ore"
+			icon: "gtceu:purified_copper_ore"
 			id: "21AD28D820DFECB8"
 			rewards: [ ]
 			shape: "gear"
@@ -309,82 +316,350 @@
 				{
 					id: "2B81957D06B8B51F"
 					type: "item"
-					item: "gtceu:purified_iron_ore"
+					item: "gtceu:purified_copper_ore"
 					count: 4L
 					consume_items: false
 					match_nbt: false
 				}
 			]
 			title: "{typeomega.quest.21AD28D820DFECB8.title}"
-			x: 12.5d
-			y: -0.5d
+			x: 15.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
-				"57A6FBE224B5D911"
+				"21AD28D820DFECB8"
 			]
 			description: [
-				"{typeomega.quest.0283F4777ECE4253.desc.0}"
+				"{typeomega.quest.4790D813C056FF96.desc.0}"
+				""
+				"{typeomega.quest.4790D813C056FF96.desc.2}"
 			]
-			icon: "productivebees:honey_treat"
-			id: "0283F4777ECE4253"
+			icon: "gtceu:diluted_hydrochloric_acid_bucket"
+			id: "4790D813C056FF96"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.4790D813C056FF96.subtitle}"
+			tasks: [
+				{
+					id: "54254855C400A796"
+					type: "checkmark"
+					title: "{typeomega.quest.4790D813C056FF96.task.54254855C400A796}"
+				}
+			]
+			title: "{typeomega.quest.4790D813C056FF96.title}"
+			x: 17.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1D7DEEAD4BE44447"
+			]
+			description: [
+				"{typeomega.quest.573571971D99A31B.desc.0}"
+				""
+				"{typeomega.quest.573571971D99A31B.desc.2}"
+			]
+			icon: "minecraft:iron_block"
+			id: "573571971D99A31B"
 			rewards: [ ]
 			shape: "square"
 			size: 1.0d
-			subtitle: "{typeomega.quest.0283F4777ECE4253.subtitle}"
+			subtitle: "{typeomega.quest.573571971D99A31B.subtitle}"
 			tasks: [
 				{
-					id: "5FADA0BEC2686E2A"
+					id: "25DCCCFFCC3A6091"
+					type: "checkmark"
+					title: "{typeomega.quest.573571971D99A31B.task.25DCCCFFCC3A6091}"
+				}
+			]
+			title: "{typeomega.quest.573571971D99A31B.title}"
+			x: 15.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"573571971D99A31B"
+			]
+			description: [
+				"{typeomega.quest.42AA16528190DF42.desc.0}"
+			]
+			icon: "gtceu:sticky_resin"
+			id: "42AA16528190DF42"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.42AA16528190DF42.subtitle}"
+			tasks: [
+				{
+					id: "60426B0B95A0297A"
 					type: "item"
-					item: "productivebees:honey_treat"
-					count: 4L
+					item: "gtceu:sticky_resin"
+					count: 8L
 					consume_items: false
 					match_nbt: false
 				}
 			]
-			title: "{typeomega.quest.0283F4777ECE4253.title}"
-			x: 9.0d
-			y: -3.5d
+			title: "{typeomega.quest.42AA16528190DF42.title}"
+			x: 15.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
-				"6C8989C00FB54110"
+				"573571971D99A31B"
 			]
 			description: [
-				"{typeomega.quest.4D5FE0F95AD07F5E.desc.0}"
-				""
-				"{typeomega.quest.4D5FE0F95AD07F5E.desc.2}"
+				"{typeomega.quest.605F4673AF1C8532.desc.0}"
 			]
-			icon: "typeomega:hv_mutation_chamber"
-			id: "4D5FE0F95AD07F5E"
+			icon: "gtceu:steel_dust"
+			id: "605F4673AF1C8532"
+			optional: true
 			rewards: [ ]
-			shape: "hexagon"
-			size: 1.75d
-			subtitle: "{typeomega.quest.4D5FE0F95AD07F5E.subtitle}"
+			shape: "pentagon"
+			size: 1.25d
+			subtitle: "{typeomega.quest.605F4673AF1C8532.subtitle}"
 			tasks: [
 				{
-					id: "136880B9674E73A3"
+					id: "163C094A083AE4D7"
+					type: "checkmark"
+					title: "{typeomega.quest.605F4673AF1C8532.task.163C094A083AE4D7}"
+				}
+			]
+			title: "{typeomega.quest.605F4673AF1C8532.title}"
+			x: 17.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"3B6C47EB4C94904E"
+			]
+			description: [
+				"{typeomega.quest.0CDCC4FA08FEFCE3.desc.0}"
+			]
+			icon: "typeomega:mv_industrial_apiary"
+			id: "0CDCC4FA08FEFCE3"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "{typeomega.quest.0CDCC4FA08FEFCE3.subtitle}"
+			tasks: [
+				{
+					id: "1A95B5A794FD5FCD"
 					type: "item"
-					item: "typeomega:hv_mutation_chamber"
+					item: "typeomega:mv_industrial_apiary"
 					count: 1L
 					consume_items: false
 					match_nbt: false
 				}
 			]
-			title: "{typeomega.quest.4D5FE0F95AD07F5E.title}"
-			x: 5.0d
-			y: 1.0d
+			title: "{typeomega.quest.0CDCC4FA08FEFCE3.title}"
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
-				"4D5FE0F95AD07F5E"
+				"0CDCC4FA08FEFCE3"
+			]
+			description: [
+				"{typeomega.quest.6BE78B92C43109E3.desc.0}"
+				""
+				"{typeomega.quest.6BE78B92C43109E3.desc.2}"
+				""
+				"{typeomega.quest.6BE78B92C43109E3.desc.4}"
+			]
+			icon: "gtceu:purified_gold_ore"
+			id: "6BE78B92C43109E3"
+			rewards: [ ]
+			shape: "gear"
+			size: 2.25d
+			subtitle: "{typeomega.quest.6BE78B92C43109E3.subtitle}"
+			tasks: [
+				{
+					id: "49BA61D904DE14C7"
+					type: "item"
+					item: "gtceu:purified_gold_ore"
+					count: 4L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.6BE78B92C43109E3.title}"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"6BE78B92C43109E3"
+			]
+			description: [
+				"{typeomega.quest.07E94C887DC61579.desc.0}"
+			]
+			icon: "gtceu:salt_dust"
+			id: "07E94C887DC61579"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.07E94C887DC61579.subtitle}"
+			tasks: [
+				{
+					id: "53A533E45AC108D4"
+					type: "item"
+					item: "gtceu:salt_dust"
+					count: 16L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.07E94C887DC61579.title}"
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"0CDCC4FA08FEFCE3"
+			]
+			description: [
+				"{typeomega.quest.31DD6AE311206BCD.desc.0}"
+				""
+				"{typeomega.quest.31DD6AE311206BCD.desc.2}"
+			]
+			icon: "minecraft:netherrack"
+			id: "31DD6AE311206BCD"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.31DD6AE311206BCD.subtitle}"
+			tasks: [
+				{
+					id: "01FBCAFC986E13DB"
+					type: "checkmark"
+					title: "{typeomega.quest.31DD6AE311206BCD.task.01FBCAFC986E13DB}"
+				}
+			]
+			title: "{typeomega.quest.31DD6AE311206BCD.title}"
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"0CDCC4FA08FEFCE3"
+			]
+			description: [
+				"{typeomega.quest.2471C75583ED4404.desc.0}"
+			]
+			icon: "gtceu:oil_bucket"
+			id: "2471C75583ED4404"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.2471C75583ED4404.subtitle}"
+			tasks: [
+				{
+					id: "6DF594A0B6281CC9"
+					type: "item"
+					item: "gtceu:oil_bucket"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.2471C75583ED4404.title}"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"6BE78B92C43109E3"
+			]
+			description: [
+				"{typeomega.quest.72953B603A2FA2B2.desc.0}"
+				""
+				"{typeomega.quest.72953B603A2FA2B2.desc.2}"
+			]
+			icon: "minecraft:diamond"
+			id: "72953B603A2FA2B2"
+			rewards: [ ]
+			shape: "square"
+			size: 1.0d
+			subtitle: "{typeomega.quest.72953B603A2FA2B2.subtitle}"
+			tasks: [
+				{
+					id: "120F346FA36B41D9"
+					type: "checkmark"
+					title: "{typeomega.quest.72953B603A2FA2B2.task.120F346FA36B41D9}"
+				}
+			]
+			title: "{typeomega.quest.72953B603A2FA2B2.title}"
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"6BE78B92C43109E3"
+				"40A07F7EAA8622EA"
+			]
+			description: [
+				"{typeomega.quest.367F3B42F20A7571.desc.0}"
+				""
+				"{typeomega.quest.367F3B42F20A7571.desc.2}"
+			]
+			icon: "gtceu:purified_chromite_ore"
+			id: "367F3B42F20A7571"
+			rewards: [ ]
+			shape: "hexagon"
+			size: 1.75d
+			subtitle: "{typeomega.quest.367F3B42F20A7571.subtitle}"
+			tasks: [
+				{
+					id: "3DB78BE6AECB535B"
+					type: "item"
+					item: "gtceu:purified_chromite_ore"
+					count: 4L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			title: "{typeomega.quest.367F3B42F20A7571.title}"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"367F3B42F20A7571"
+			]
+			description: [
+				"{typeomega.quest.51D8AAB6238D516E.desc.0}"
+			]
+			icon: "gtceu:stainless_steel_dust"
+			id: "51D8AAB6238D516E"
+			optional: true
+			rewards: [ ]
+			shape: "pentagon"
+			size: 1.25d
+			subtitle: "{typeomega.quest.51D8AAB6238D516E.subtitle}"
+			tasks: [
+				{
+					id: "5BEA0DB9AEA625CB"
+					type: "checkmark"
+					title: "{typeomega.quest.51D8AAB6238D516E.task.5BEA0DB9AEA625CB}"
+				}
+			]
+			title: "{typeomega.quest.51D8AAB6238D516E.title}"
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"367F3B42F20A7571"
 			]
 			description: [
 				"{typeomega.quest.3D8102E26BB79B9D.desc.0}"
 				""
 				"{typeomega.quest.3D8102E26BB79B9D.desc.2}"
 			]
-			icon: "productivebees:bee_cage"
+			icon: "gtceu:bacteria_bucket"
 			id: "3D8102E26BB79B9D"
 			optional: true
 			rewards: [ ]
@@ -399,8 +674,8 @@
 				}
 			]
 			title: "{typeomega.quest.3D8102E26BB79B9D.title}"
-			x: 5.0d
-			y: 3.0d
+			x: 10.0d
+			y: 2.5d
 		}
 	]
 	title: "{typeomega.quest.chapter.6E798AA6D038ED8A}"
@@ -411,14 +686,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 78.125d
+			height: 82.5d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/bees.png"
 			order: -100
 			rotation: 0.0d
-			width: 78.125d
-			x: 4.5625d
-			y: -2.9375d
+			width: 82.5d
+			x: 6.75d
+			y: -1.25d
 		}
 		{
 			alpha: 255
@@ -433,7 +708,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: -1.0d
-			y: -7.5d
+			y: -6.0d
 		}
 	]
 }

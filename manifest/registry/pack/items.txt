@@ -16864,6 +16864,7 @@ typeomega:equatorial_shipyard
 typeomega:ev_entangled_miner
 typeomega:ev_industrial_apiary
 typeomega:ev_mutation_chamber
+typeomega:ev_reaction_furnace
 typeomega:fairy_wing
 typeomega:forge_cobalt_plate
 typeomega:fragment_collector
@@ -16879,9 +16880,11 @@ typeomega:hraemc
 typeomega:hv_entangled_miner
 typeomega:hv_industrial_apiary
 typeomega:hv_mutation_chamber
+typeomega:hv_reaction_furnace
 typeomega:iv_entangled_miner
 typeomega:iv_industrial_apiary
 typeomega:iv_mutation_chamber
+typeomega:iv_reaction_furnace
 typeomega:kardashev_meter
 typeomega:kugelblitz
 typeomega:large_fragment_collector
@@ -16897,8 +16900,11 @@ typeomega:luv_mutation_chamber
 typeomega:lv_electromagnetic_hull
 typeomega:lv_entangled_miner
 typeomega:lv_fluid_hull
+typeomega:lv_industrial_apiary
 typeomega:lv_mechanical_hull
+typeomega:lv_mutation_chamber
 typeomega:lv_precision_hull
+typeomega:lv_reaction_furnace
 typeomega:lv_thermal_hull
 typeomega:mars_probe
 typeomega:mars_survey_data
@@ -16913,6 +16919,9 @@ typeomega:mechanical_wing
 typeomega:mission_control_casing
 typeomega:mixing_plus
 typeomega:mv_entangled_miner
+typeomega:mv_industrial_apiary
+typeomega:mv_mutation_chamber
+typeomega:mv_reaction_furnace
 typeomega:nanite_disassembler
 typeomega:national_dispatch_center
 typeomega:neutron_shield_casing
@@ -17044,6 +17053,10 @@ typeomega:small_sodium_borohydride_dust
 typeomega:small_sodium_hydride_dust
 typeomega:small_sodium_methoxide_dust
 typeomega:small_sodium_tetrafluoroborate_dust
+typeomega:small_spent_alumina_catalyst_dust
+typeomega:small_spent_cobalt_catalyst_dust
+typeomega:small_spent_platinum_catalyst_dust
+typeomega:small_spent_vanadium_catalyst_dust
 typeomega:small_tungsten_trioxide_dust
 typeomega:small_vanadium_pentoxide_dust
 typeomega:sodium_aluminate_bucket
@@ -17056,6 +17069,10 @@ typeomega:speed_card_ii
 typeomega:speed_card_iii
 typeomega:speed_card_iv
 typeomega:speed_card_v
+typeomega:spent_alumina_catalyst_dust
+typeomega:spent_cobalt_catalyst_dust
+typeomega:spent_platinum_catalyst_dust
+typeomega:spent_vanadium_catalyst_dust
 typeomega:star_lifter
 typeomega:steel_wing
 typeomega:stellar_chamber
@@ -17093,6 +17110,10 @@ typeomega:tiny_sodium_borohydride_dust
 typeomega:tiny_sodium_hydride_dust
 typeomega:tiny_sodium_methoxide_dust
 typeomega:tiny_sodium_tetrafluoroborate_dust
+typeomega:tiny_spent_alumina_catalyst_dust
+typeomega:tiny_spent_cobalt_catalyst_dust
+typeomega:tiny_spent_platinum_catalyst_dust
+typeomega:tiny_spent_vanadium_catalyst_dust
 typeomega:tiny_tungsten_trioxide_dust
 typeomega:tiny_vanadium_pentoxide_dust
 typeomega:tokamak_hv

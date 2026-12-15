@@ -177,7 +177,7 @@ Made in the Chemical Reactor from Raw Rubber Dust and Sulfur Dust.
 key = "biomassa"
 title = "Biomass"
 role = "optional"
-deps = ["bees:brewery"]
+deps = ["type0_2_electricity:fermentador"]
 subtitle = "0.5"
 icon = "gtceu:biomass_bucket"
 x = 27.5

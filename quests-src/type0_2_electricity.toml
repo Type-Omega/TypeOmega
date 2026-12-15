@@ -492,7 +492,7 @@ shape = "circle"
 size = 1.0
 task = [{ checkmark = "I know where a nest is" }]
 text = """
-Metal bees start in High Voltage, and every one of them starts from a wild bee. Leave a few [item]Bee Nests[/] standing near your base instead of clearing them. See the Bees chapter.
+Bees start right here in Low Voltage, and every species starts from a wild bee. Leave a few [item]Bee Nests[/] standing near your base instead of clearing them. See the Bees chapter.
 """
 
 [[quest]]

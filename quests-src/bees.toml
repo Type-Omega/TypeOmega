@@ -1,4 +1,6 @@
-# Bees (D-259, D-268, D-272, D-273): Productive Bees through GregTech machines, from High Voltage on.
+# Bees (D-554, D-268, D-272): Productive Bees through GregTech machines, from Low Voltage on.
+# Three trails grow from the entry: the path (cage, apiary, chamber), the resources (combs and species) and the bees'
+# own chemistry (the acid ladder: HCl, sulfuric, hydrofluoric, bioleaching).
 # Positions come from the layered layout (book.toml: layout = "layered").
 
 [chapter]
@@ -6,14 +8,14 @@ title = "Bees"
 icon = "productivebees:bee_cage"
 
 [entry]
-subtitle = "Systems: metal that buzzes."
-requires = ["type0_6_power_grid:entry"]
+subtitle = "Systems: ore that buzzes."
+requires = ["type0_2_electricity:entry"]
 text = """
-No hives grow in the wild here and no bee works for free. A bee goes into a cage, the cage goes into a machine, and the machine makes combs that turn into ore.
+No hives grow in the wild here and no bee works for free. A bee goes into a cage, the cage goes into a machine, and the machine makes combs.
 
-Bees are worth it for the metals you do not have near your base, such as silver, nickel or lead: a cage replaces a long trip.
+Bees start in Low Voltage, slow and expensive: one comb every [num]40[/] seconds. A bigger apiary runs the same bee twice as fast per tier. They never replace mining; they bring the metals you do not have near your base, and resources that never run out.
 
-Everything in this chapter runs on High Voltage. The rarer species wait for Extreme Voltage.
+Every comb opens one of three ways: a [item]Centrifuge[/] (a chance at a dust), a [item]Chemical Reactor[/] with acid (four combs, four purified ores) or an [item]Extractor[/] (fluids).
 """
 
 [[quest]]
@@ -37,7 +39,7 @@ deps = ["cage"]
 subtitle = "The vanilla kind will do."
 task = [{ checkmark = "I caught a bee" }]
 text = """
-Ordinary bees still live in [item]Bee Nests[/] on oak and birch trees near flowers. Catch one: every metal species starts from a wild bee.
+Ordinary bees still live in [item]Bee Nests[/] on oak and birch trees near flowers. Catch a few: every species starts from a wild bee, and each new one uses one up.
 """
 
 [[quest]]
@@ -49,95 +51,21 @@ deps = ["wild_bee"]
 subtitle = "From the same nests."
 task = [{ item = "minecraft:honey_bottle" }]
 text = """
-A glass bottle on a full nest. Calm the bees with a campfire under it first.
-"""
-
-[[quest]]
-key = "brewery"
-title = "LV Brewery"
-role = "side"
-icon = "gtceu:lv_brewery"
-deps = ["entry", "type0_2_electricity:fermentador"]
-subtitle = "The bee kitchen."
-task = [{ item = "gtceu:lv_brewery" }]
-text = """
-Plants and [num]20 mB[/] of water become [item]Biomass[/]: potatoes, beetroot, cactus, mushrooms.
-"""
-
-[[quest]]
-key = "biomass"
-title = "Biomass for Bees"
-role = "side"
-icon = "gtceu:biomass_bucket"
-deps = ["brewery"]
-subtitle = "Breakfast."
-task = [{ fluid = "gtceu:biomass", amount = 1000 }]
-text = """
-[num]1,000 mB[/] of [item]Biomass[/] per new bee, from the LV Brewery.
-"""
-
-[[quest]]
-key = "metal_bee"
-title = "Metal Bee"
-role = "milestone"
-icon = "minecraft:iron_block"
-deps = ["wild_bee", "biomass", "type0_6_power_grid:reator_hv"]
-subtitle = "Four blocks of metal and a lot of biomass."
-task = [{ checkmark = "I bred a metal bee" }]
-text = """
-In an HV [item]Chemical Reactor[/]: a caged wild bee, [num]4[/] blocks of the metal and [num]1,000 mB[/] of Biomass give a caged metal bee.
-
-Species: [item]Iron[/], [item]Copper[/], [item]Tin[/], [item]Lead[/], [item]Silver[/], [item]Nickel[/], [item]Zinc[/], [item]Gold[/] and [item]Aluminium[/].
+A glass bottle on a full nest. Calm the bees with a campfire under it first. Later the apiary fills bottles for you.
 """
 
 [[quest]]
 key = "apiary"
 title = "Industrial Apiary"
 role = "gate"
-icon = "typeomega:hv_industrial_apiary"
-deps = ["entry", "type0_6_power_grid:turbina_gas", "type0_6_power_grid:emissor_sensor"]
+icon = "typeomega:lv_industrial_apiary"
+deps = ["cage"]
 subtitle = "A hive with a power cable."
-task = [{ item = "typeomega:hv_industrial_apiary" }]
+task = [{ item = "typeomega:lv_industrial_apiary" }]
 text = """
-The caged bee sits in the input as a catalyst and is never used up. With [num]100 mB[/] of water it makes [num]2[/] combs every [num]20[/] seconds at HV, faster with overclocks.
-"""
+The caged bee sits in the input as a catalyst and is never used up. With [num]100 mB[/] of water it makes [num]1[/] comb every [num]40[/] seconds at the species' own tier, twice as fast for every tier above.
 
-[[quest]]
-key = "comb"
-title = "Metal Comb"
-role = "spine"
-icon = "productivebees:configurable_honeycomb"
-deps = ["metal_bee", "apiary"]
-subtitle = "Ore that grew."
-task = [{ item = "productivebees:configurable_honeycomb", count = 8 }]
-reward = [{ item = "productivebees:bee_cage" }, { item = "productivebees:honey_treat", count = 4 }]
-text = """
-Each species makes its own comb. Two ways to open it, one of them much better.
-"""
-
-[[quest]]
-key = "comb_dust"
-title = "The Lazy Way"
-role = "hint"
-icon = "gtceu:small_iron_dust"
-deps = ["comb"]
-subtitle = "Centrifuge: one small pile."
-text = """
-A [item]Centrifuge[/] turns a comb into a single [item]Small Dust[/]. It works, and it wastes three quarters of the comb.
-"""
-
-[[quest]]
-key = "comb_ore"
-title = "Comb Leaching"
-role = "milestone"
-icon = "gtceu:purified_iron_ore"
-deps = ["comb", "type0_2_electricity:ponte_cloro"]
-subtitle = "Four combs, four purified ores."
-task = [{ item = "gtceu:purified_iron_ore", count = 4 }]
-text = """
-[num]4[/] combs and [num]384 mB[/] of [item]Hydrochloric Acid[/] in the Chemical Reactor give [num]4[/] [item]Purified Ore[/] of the metal, straight into your ore line with all its byproducts. This is how GTNH bees pay for themselves.
-
-[note]Zinc has no ore of its own in GregTech, so zinc combs leach into Purified Sphalerite, with gallium and cadmium as byproducts.[/]
+A wild bee here fills a [item]Glass Bottle[/] with honey and gives a [item]Honeycomb[/].
 """
 
 [[quest]]
@@ -145,36 +73,246 @@ key = "treat"
 title = "Honey Treat"
 role = "side"
 icon = "productivebees:honey_treat"
-deps = ["honey", "type0_6_power_grid:versoes_hv"]
+deps = ["honey", "type0_2_electricity:misturador"]
 subtitle = "Bribes for the Mutation Chamber."
 task = [{ item = "productivebees:honey_treat", count = 4 }]
 text = """
-A [item]Honey Bottle[/], two [item]Wheat[/] and [item]Sugar[/] in the Mixer give [num]4[/] treats and the bottle back.
+A [item]Honey Bottle[/], two [item]Wheat[/] and [item]Sugar[/] in the Mixer give [num]4[/] treats.
+"""
+
+[[quest]]
+key = "root_bees"
+title = "Clay and Stone"
+role = "milestone"
+icon = "minecraft:clay"
+deps = ["wild_bee", "apiary", "type0_2_electricity:reator"]
+subtitle = "The two roots of every tree."
+task = [{ checkmark = "I bred a Clay Bee and a Stone Bee" }]
+text = """
+In the LV [item]Chemical Reactor[/]: a caged wild bee, [num]4[/] [item]Clay[/] or [num]4[/] [item]Stone[/] and [num]500 mB[/] of [item]Seed Oil[/] give a caged Clay Bee or Stone Bee.
+
+They make no metal. They are the parents of almost everything else.
 """
 
 [[quest]]
 key = "mutation"
 title = "Mutation Chamber"
 role = "gate"
-icon = "typeomega:hv_mutation_chamber"
-deps = ["apiary", "treat", "type0_6_power_grid:emissor_sensor"]
+icon = "typeomega:lv_mutation_chamber"
+deps = ["root_bees", "treat"]
 subtitle = "No luck, only recipes."
-task = [{ item = "typeomega:hv_mutation_chamber" }]
+task = [{ item = "typeomega:lv_mutation_chamber" }]
 text = """
-Two caged parents (kept), a caged wild bee, [num]4[/] Honey Treats and [num]2[/] blocks of the metal give the new species every time. No random rolls.
+Two caged parents (kept), a caged wild bee, [num]4[/] Honey Treats and what the species is made of ([num]2[/] blocks of a metal, logs, netherrack...) give the new species every time. No random rolls.
 
-[note]The chamber is HV; the species it makes need Extreme Voltage power.[/]
+The chamber has to be at least the species' tier.
+"""
+
+[[quest]]
+key = "comb"
+title = "Copper Comb"
+role = "spine"
+icon = "productivebees:configurable_honeycomb"
+deps = ["mutation"]
+subtitle = "Clay + Stone + 2 copper blocks."
+task = [{ item = "productivebees:configurable_honeycomb", count = 8 }]
+reward = [{ item = "productivebees:bee_cage" }, { item = "productivebees:honey_treat", count = 4 }]
+text = """
+The first metal bee: [item]Copper[/] = Clay + Stone, with [num]2[/] copper blocks. Each species makes its own comb, and each comb has its own way out.
+"""
+
+[[quest]]
+key = "comb_dust"
+title = "The Lazy Way"
+role = "hint"
+icon = "gtceu:copper_dust"
+deps = ["comb", "type0_2_electricity:centrifuga"]
+subtitle = "Centrifuge: a chance at one dust."
+text = """
+A [item]Centrifuge[/] spins a comb into one dust, sometimes, plus [item]Wax[/] now and then: copper [num]70%[/], tin [num]60%[/], lead [num]45%[/], iron only [num]30%[/].
+
+It works on day one. The reactor is better.
+"""
+
+[[quest]]
+key = "comb_ore"
+title = "Comb Leaching"
+role = "milestone"
+icon = "gtceu:purified_copper_ore"
+deps = ["comb", "type0_2_electricity:ponte_cloro"]
+subtitle = "Four combs, four purified ores."
+task = [{ item = "gtceu:purified_copper_ore", count = 4 }]
+text = """
+[num]4[/] combs and [num]384 mB[/] of [item]Hydrochloric Acid[/] in the Chemical Reactor give [num]4[/] [item]Purified Ore[/], straight into your ore line with all its byproducts. The acid comes back as [num]384 mB[/] of [item]Diluted Hydrochloric Acid[/].
+
+Every Low Voltage comb with an ore leaches this way.
+"""
+
+[[quest]]
+key = "acid_cycle"
+title = "Close the Loop"
+role = "optional"
+icon = "gtceu:diluted_hydrochloric_acid_bucket"
+deps = ["comb_ore", "type0_4_medium_voltage:entry"]
+subtitle = "Half the acid, forever."
+task = [{ checkmark = "I distilled diluted acid back" }]
+text = """
+An MV [item]Distillery[/] turns [num]2,000 mB[/] of Diluted Hydrochloric Acid into [num]1,000 mB[/] of acid and water. Close the loop and the bees drink half as much.
+
+[tip]Optional: the open route always works.[/]
+"""
+
+[[quest]]
+key = "lv_species"
+title = "Low Voltage Species"
+role = "side"
+icon = "minecraft:iron_block"
+deps = ["comb"]
+subtitle = "Two blocks each, two parents each."
+task = [{ checkmark = "I bred another Low Voltage species" }]
+text = """
+[item]Tin[/] = Clay + Copper · [item]Iron[/] = Copper + Tin · [item]Lead[/] = Coal + Copper · [item]Coal[/] = Clay + Stone · [item]Sulfur[/] = Coal + Stone · [item]Redstone[/] = Iron + Stone.
+
+Redstone combs only open in the reactor; sulfur and coal combs open both ways.
+"""
+
+[[quest]]
+key = "sticky_resin"
+title = "Sticky Resin Bee"
+role = "side"
+icon = "gtceu:sticky_resin"
+deps = ["lv_species"]
+subtitle = "Rubber without a tree farm."
+task = [{ item = "gtceu:sticky_resin", count = 8 }]
+text = """
+Clay + Coal with [num]4[/] [item]Rubber Logs[/]. Its comb has no ore: the centrifuge gives [item]Sticky Resin[/] [num]50%[/] and a [item]Plant Ball[/] [num]15%[/].
+"""
+
+[[quest]]
+key = "steel_bee"
+title = "Centrifuge Only"
+role = "hint"
+icon = "gtceu:steel_dust"
+deps = ["lv_species"]
+subtitle = "No ore, no reactor."
+text = """
+[item]Steel[/] = Iron + Coal. Steel has no ore, so its comb only spins: [num]40%[/] steel dust. Every alloy bee works like this.
+"""
+
+[[quest]]
+key = "mv_apiary"
+title = "Twice as Fast"
+role = "spine"
+icon = "typeomega:mv_industrial_apiary"
+deps = ["comb", "type0_4_medium_voltage:bomba_mv", "type0_5_end_of_mv:sensor_mv"]
+subtitle = "The same bee, more combs."
+task = [{ item = "typeomega:mv_industrial_apiary" }]
+text = """
+A Low Voltage bee in the MV apiary makes [num]180[/] combs an hour instead of [num]90[/]. Medium Voltage species need at least this apiary.
+"""
+
+[[quest]]
+key = "mv_metals"
+title = "Sulfuric Leaching"
+role = "milestone"
+icon = "gtceu:purified_gold_ore"
+deps = ["mv_apiary", "type0_4_medium_voltage:reator_mv", "chemistry:acido_sulfurico"]
+subtitle = "The real way to leach copper, zinc and nickel."
+task = [{ item = "gtceu:purified_gold_ore", count = 4 }]
+text = """
+Medium Voltage combs leach in [num]768 mB[/] of [item]Sulfuric Acid[/] per [num]4[/] combs, and the acid comes back diluted for the Distillery.
+
+[item]Nickel[/] = Iron + Copper · [item]Zinc[/] = Iron + Tin (purified Sphalerite) · [item]Silver[/] = Lead + Tin · [item]Gold[/] = Lead + Copper · [item]Aluminium[/] = Nickel + Zinc.
+
+Nickel, zinc, gold and aluminium combs only open in the reactor.
+"""
+
+[[quest]]
+key = "salty"
+title = "Salty Bee"
+role = "side"
+icon = "gtceu:salt_dust"
+deps = ["mv_metals"]
+subtitle = "The bees pay for their own acid."
+task = [{ item = "gtceu:salt_dust", count = 16 }]
+text = """
+Clay + Aluminium with [num]16[/] [item]Salt[/]. Each comb spins into salt, rock salt and a little saltpeter. Salt becomes chlorine, chlorine becomes the hydrochloric acid that opens the Low Voltage combs.
+"""
+
+[[quest]]
+key = "nether"
+title = "The Nether at Home"
+role = "side"
+icon = "minecraft:netherrack"
+deps = ["mv_apiary"]
+subtitle = "Netherrack, soul sand and lava."
+task = [{ checkmark = "I bred a Nether bee" }]
+text = """
+[item]Netherrack[/] = Stone + Coal · [item]Soul Sand[/] = Netherrack + Clay · [item]Magmatic[/] = Netherrack + Coal.
+
+Their combs give a block each, or [num]100 mB[/] of [item]Lava[/] in the Extractor. Slower than a trip to the Nether, and they never run out.
+"""
+
+[[quest]]
+key = "oily"
+title = "Oily Bee"
+role = "side"
+icon = "gtceu:oil_bucket"
+deps = ["mv_apiary", "sticky_resin"]
+subtitle = "Oil without a drilling rig."
+task = [{ fluid = "gtceu:oil", amount = 1000 }]
+text = """
+Coal + Sticky Resin with [num]8[/] [item]Oilsands Dust[/]. The Extractor squeezes [num]200 mB[/] of [item]Oil[/] from a comb; leaching gives purified oilsands, worth more oil.
+"""
+
+[[quest]]
+key = "gems"
+title = "Gem Bees"
+role = "side"
+icon = "minecraft:diamond"
+deps = ["mv_metals"]
+subtitle = "Lapis, diamond, glowstone, fluix."
+task = [{ checkmark = "I bred a gem bee" }]
+text = """
+[item]Lapis[/] = Redstone + Stone · [item]Diamond[/] = Coal + Lapis · [item]Glowing[/] = Redstone + Gold · [item]Fluix[/] = Redstone + Lapis.
+
+Fluix has no ore: its comb only spins, [num]25%[/] fluix dust.
+"""
+
+[[quest]]
+key = "hv_species"
+title = "Hydrofluoric Leaching"
+role = "gate"
+icon = "gtceu:purified_chromite_ore"
+deps = ["mv_metals", "type0_6_power_grid:reator_hv"]
+subtitle = "Silicates and oxides need the strong acid."
+task = [{ item = "gtceu:purified_chromite_ore", count = 4 }]
+text = """
+High Voltage combs leach in [num]1,152 mB[/] of [item]Hydrofluoric Acid[/] per [num]4[/] combs, and none of it comes back.
+
+[item]Ruby[/] = Redstone + Diamond · [item]Sapphire[/] = Lapis + Diamond · [item]Emerald[/] = Diamond + Aluminium · [item]Chromite[/] = Aluminium + Ruby · [item]Pyrolusite[/] = Aluminium + Iron.
+"""
+
+[[quest]]
+key = "stainless"
+title = "Stainless Steel Bee"
+role = "hint"
+icon = "gtceu:stainless_steel_dust"
+deps = ["hv_species", "steel_bee"]
+subtitle = "Centrifuge only, half the time."
+text = """
+Chromite + Steel with [num]2[/] stainless steel blocks. No ore, so only the centrifuge: [num]50%[/] stainless steel dust.
 """
 
 [[quest]]
 key = "ev_species"
-title = "Species of Extreme Voltage"
+title = "Bioleaching"
 role = "hint"
-icon = "productivebees:bee_cage"
-deps = ["mutation"]
-subtitle = "Five more, one tier later."
+icon = "gtceu:bacteria_bucket"
+deps = ["hv_species"]
+subtitle = "Bacteria that eat ore."
 text = """
-[item]Titanium[/] = Iron + Aluminium · [item]Tungsten[/] = Titanium + Tin · [item]Molybdenum[/] = Copper + Lead · [item]Redstone[/] = Copper + Gold · [item]Lapis[/] = Aluminium + Silver.
+Extreme Voltage combs leach in [num]1,000 mB[/] of [item]Diluted Sulfuric Acid[/] (what the MV reactor gave back) with [num]100 mB[/] of [item]Bacteria[/], and [num]90 mB[/] of the bacteria come back.
 
-Their chamber run, their apiary and their combs all need EV power.
+[item]Titanium[/] = Iron + Aluminium (purified Ilmenite) · [item]Tungsten[/] = Titanium + Tin (purified Tungstate) · [item]Molybdenum[/] = Copper + Lead.
 """
