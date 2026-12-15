@@ -173,16 +173,16 @@ In a recipe, the [item]+[/] button fills the crafting grid from your inventory. 
 key = "chain"
 chapter = "welcome"
 role = "hint"
-title = "Crafting Chain"
+title = "NEI Features"
 icon = "minecraft:crafting_table"
 x = -5.5
 y = 1
 deps = ["new:emi"]
 subtitle = "Every step of a recipe at once."
 text = """
-Crafting Chain crafts an item [item]and every intermediate step[/] with one key, from what is in your inventory and the chests next to a Crafting Station. When something is missing it says exactly what.
+NEI Features brings the GTNH bookmark panel: bookmark a recipe and it lists [item]every intermediate step[/] with the amounts, counting what is already in your inventory. [item]Shift+C[/] crafts the chain, [item]V[/] pulls the items from nearby chests and [item]B[/] hides the panel.
 
-Check its key in Controls; it starts unbound if another mod already uses it.
+Check its keys in Controls; some start unbound if another mod already uses them.
 """
 
 [[new_quest]]

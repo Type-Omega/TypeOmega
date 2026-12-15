@@ -31,7 +31,6 @@
     "constructionwand",
     "controlling",
     "coroutil",
-    "craftingchain",
     "craftingtweaks",
     "craftpresence",
     "creativecore",
@@ -91,6 +90,7 @@
     "infiniverse",
     "jade",
     "jadeaddons",
+    "jei",
     "konkrete",
     "kotlinforforge",
     "krypton",
@@ -111,6 +111,7 @@
     "mousetweaks",
     "nanhealthfixer",
     "naturescompass",
+    "neiaddon",
     "no_telemetry",
     "nolijium",
     "oculus",
@@ -155,6 +156,7 @@
   ],
   "excluded": [
     "avaritia",
+    "craftingchain",
     "extendedae_plus",
     "fabricate",
     "fancymenu",
@@ -440,14 +442,6 @@
       "source": "curseforge",
       "project_id": 237749,
       "file_id": 5096038,
-      "requires": []
-    },
-    {
-      "mod_id": "craftingchain",
-      "filename": "craftingchain-0.3.0.jar",
-      "sha256": "6c6d121c233031174479e65ba327d69012688b842bba6a4e8ef3714f11dba522",
-      "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-08-releases/craftingchain-0.3.0.jar",
       "requires": []
     },
     {
@@ -1004,6 +998,15 @@
       ]
     },
     {
+      "mod_id": "jei",
+      "filename": "jei-1.20.1-forge-15.59.0.212.jar",
+      "sha256": "0f39187f57cadd7b27a4511038628e212b53a1b184edf53121614418ed6a7442",
+      "source": "curseforge",
+      "project_id": 238222,
+      "file_id": 8895264,
+      "requires": []
+    },
+    {
       "mod_id": "kotlinforforge",
       "filename": "kotlinforforge-4.13.0-all.jar",
       "sha256": "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e",
@@ -1175,6 +1178,17 @@
       "project_id": 252848,
       "file_id": 7892948,
       "requires": []
+    },
+    {
+      "mod_id": "neiaddon",
+      "filename": "neiaddon-forge-1.20.1-1.4.2.jar",
+      "sha256": "75de7e32a48bcde63737e3d4aa30477e135825c0888ec4fca918d696c8a76afe",
+      "source": "curseforge",
+      "project_id": 1759425,
+      "file_id": 10281488,
+      "requires": [
+        "jei"
+      ]
     },
     {
       "mod_id": "no_telemetry",
@@ -1464,9 +1478,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "6ff37aec0090201962cda38f09d3c4854a55e1e4477c693929ee7d83b89dd2c4",
+      "sha256": "ce659f49f2eb66d510d4327e2bd8df59683d8d6a3540583ea13c1d0c26aca938",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-15-bees/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-15-hud/typeomega-0.1.0.jar",
       "requires": []
     },
     {

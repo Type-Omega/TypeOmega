@@ -6,7 +6,7 @@ Type Omega's own mods:
 
 - **TypeOmega Core** (`typeomega`): LGPL-3.0.
 - **GregTech Nexus Addon** (`gtna`): see https://github.com/Type-Omega/GregTech-Nexus-Addon.
-- **ModernSpace** (`modernspace`), **ModernManipulator** (`modern_manipulator`) and **Crafting Chain** (`craftingchain`): by the same author, see https://github.com/Raishxn/ModernSpace, https://github.com/Raishxn/ModernManipulator and https://github.com/Raishxn/CraftingChain.
+- **ModernSpace** (`modernspace`) and **ModernManipulator** (`modern_manipulator`): by the same author, see https://github.com/Raishxn/ModernSpace and https://github.com/Raishxn/ModernManipulator.
 
 No quest text, texture or config was copied from other modpacks (GTO, GTL, GTNH, Monifactory, ForgeBorn). They were only used as layout and design references.
 
@@ -41,7 +41,6 @@ No quest text, texture or config was copied from other modpacks (GTO, GTL, GTNH,
 | `constructionwand` | constructionwand-1.20.1-2.15.8.jar | [CurseForge](https://www.curseforge.com/projects/1382688) |
 | `controlling` | Controlling-forge-1.20.1-12.0.2.jar | [CurseForge](https://www.curseforge.com/projects/250398) |
 | `coroutil` | coroutil-forge-1.20.1-1.3.7.jar | [CurseForge](https://www.curseforge.com/projects/237749) |
-| `craftingchain` | craftingchain-0.2.0.jar | [GitHub](https://github.com/Raishxn/CraftingChain/releases/tag/v0.1.0) (shipped in the pack until it is on CurseForge) |
 | `craftingtweaks` | craftingtweaks-forge-1.20.1-18.2.9.jar | [CurseForge](https://www.curseforge.com/projects/233071) |
 | `craftpresence` | CraftPresence-2.7.1+1.20.1-forge.jar | [CurseForge](https://www.curseforge.com/projects/297038) |
 | `creativecore` | CreativeCore_FORGE_v2.12.40_mc1.20.1.jar | [CurseForge](https://www.curseforge.com/projects/257814) |
@@ -91,7 +90,9 @@ No quest text, texture or config was copied from other modpacks (GTO, GTL, GTNH,
 | `gnetum` | gnetum-2.5.0+1.20.1-forge.jar | [CurseForge](https://www.curseforge.com/projects/1220460) |
 | `gpumemleakfix` | gpumemleakfix-1.20.1-1.8.jar | [CurseForge](https://www.curseforge.com/projects/882495) |
 | `gtceu` | gtceu-1.20.1-7.5.3.jar | [CurseForge](https://www.curseforge.com/projects/890405) |
+| `jei` | jei-1.20.1-forge-15.59.0.212.jar | [CurseForge](https://www.curseforge.com/projects/238222) |
 | `moldraw` | gtmoldraw-3.4.0.jar | [CurseForge](https://www.curseforge.com/projects/1348330) |
+| `neiaddon` | neiaddon-forge-1.20.1-1.4.2.jar | [CurseForge](https://www.curseforge.com/projects/1759425) |
 | `trofers` | trofers-forge-5.0.2.jar | [CurseForge](https://www.curseforge.com/projects/482265) |
 | `typeomega` | typeomega-0.1.0.jar | local build |
 | `gtna` | gtna-0.5.5.jar | [GitHub](https://github.com/Type-Omega/GregTech-Nexus-Addon/releases/tag/v0.5.5) |

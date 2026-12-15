@@ -9,3 +9,4 @@ extendedae_plus # ExtendedAE Plus: the core's pattern auto-upload in the wireles
 fancymenu  # removed: the title menu is native and 3D now
 konkrete  # FancyMenu dependency
 melody  # FancyMenu dependency
+craftingchain   # Crafting Chain: replaced by NEI Features for JEI, GTNH NEI bookmarks and chains (D-555)

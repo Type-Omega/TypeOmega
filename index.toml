@@ -426,15 +426,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "b7e2c6820e29dd4a3751dc9d6d257154fdbfaea33af58cc12476216db0b0a11a"
+hash = "5d0be6b9d7326dda31fa3792afda93eb15a417b7e75b63f118932a5480197606"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "ac65b15c34b06c5fcbaa4d27fc325ef254f023a87082f9e127fb0f422c1868db"
+hash = "0c45334ecb8aa032204e5a600f275dbeff0ee51c748d4e5241e79f38482e24a9"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "33d7d856fd391eacbf48b6d14554dc3e4a8b277389fbb0071ee467b6e6206ec3"
+hash = "5f9f09ae40e320501fecce202b1555742b54587fe4dda0c1051bf49a5305230e"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -806,10 +806,6 @@ hash = "9f2bb57e05bad305f03c25c275c6d11e952835a41b2da68dba10a0bd1f3f6261"
 metafile = true
 
 [[files]]
-file = "mods/craftingchain-0.3.0.jar"
-hash = "6c6d121c233031174479e65ba327d69012688b842bba6a4e8ef3714f11dba522"
-
-[[files]]
 file = "mods/craftingtweaks.pw.toml"
 hash = "91bcce6c7d33ab3bd15217c4fd84aa04ddfaf929dda1219f351d27aeeb3ecc91"
 metafile = true
@@ -1084,6 +1080,11 @@ hash = "cf44b30f0e6641d1254dd551791adc6e27cdcb01a388e06a6f5f8299fa1cbdb5"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "820c38580c3b004dda2ff28ef849ff4fc53518bb3fc964b1d3716e4bec8b53f5"
+metafile = true
+
+[[files]]
 file = "mods/kotlinforforge.pw.toml"
 hash = "2c9d4b14a7cb0dd1dc4bfe4c9ea3b6c4f4cfcbe8ae3fb587a77438416727ada8"
 metafile = true
@@ -1170,6 +1171,11 @@ metafile = true
 [[files]]
 file = "mods/naturescompass.pw.toml"
 hash = "937c7ae4c8274ee0717546a2ca736099b1640a178b8f06027f62ca310517e413"
+metafile = true
+
+[[files]]
+file = "mods/neiaddon.pw.toml"
+hash = "3c1321dc0911ca6b6f8c7057a6aa6f4d0ed256855ccbc51601577c56bf4087ad"
 metafile = true
 
 [[files]]
@@ -1323,7 +1329,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "6ff37aec0090201962cda38f09d3c4854a55e1e4477c693929ee7d83b89dd2c4"
+hash = "ce659f49f2eb66d510d4327e2bd8df59683d8d6a3540583ea13c1d0c26aca938"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.16.jar"

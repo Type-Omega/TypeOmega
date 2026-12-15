@@ -4733,5 +4733,8 @@
  "Twice as Fast": "快一倍",
  "Two blocks each, two parents each.": "各两个方块，各两只亲本。",
  "Two caged parents (kept), a caged wild bee, &e4&r Honey Treats and what the species is made of (&e2&r blocks of a metal, logs, netherrack...) give the new species every time. No random rolls.": "两只笼中亲本（保留）、一只笼中野生蜜蜂、&e4&r 个蜂蜜零食和该物种的原料（&e2&r 个金属块、原木、下界岩……）每次都能得到新物种。没有随机。",
- "Bees start right here in Low Voltage, and every species starts from a wild bee. Leave a few &6Bee Nests&r standing near your base instead of clearing them. See the Bees chapter.": "蜜蜂就从 LV 开始，每个物种都从一只野生蜜蜂起步。在基地附近留下几个&6蜂巢&r，不要清掉。参见蜜蜂章节。"
+ "Bees start right here in Low Voltage, and every species starts from a wild bee. Leave a few &6Bee Nests&r standing near your base instead of clearing them. See the Bees chapter.": "蜜蜂就从 LV 开始，每个物种都从一只野生蜜蜂起步。在基地附近留下几个&6蜂巢&r，不要清掉。参见蜜蜂章节。",
+ "NEI Features": "NEI Features",
+ "NEI Features brings the GTNH bookmark panel: bookmark a recipe and it lists &6every intermediate step&r with the amounts, counting what is already in your inventory. &6Shift+C&r crafts the chain, &6V&r pulls the items from nearby chests and &6B&r hides the panel.": "NEI Features 带来 GTNH 的书签面板：收藏一个配方，它会列出&6所有中间步骤&r及数量，并计入背包中已有的物品。&6Shift+C&r 合成整条链，&6V&r 从附近的箱子取出物品，&6B&r 隐藏面板。",
+ "Check its keys in Controls; some start unbound if another mod already uses them.": "请在“控制”中查看按键；如果其他模组已占用，部分按键默认未绑定。"
 }

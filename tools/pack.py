@@ -47,7 +47,7 @@ BUILT_IN = {"forge", "minecraft"}
 
 # Released jars kept in the archive; point TYPEOMEGA_JAR, GTNA_JAR, ... at a fresh build to test it.
 LOCAL_BUILDS = {
-    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-0.1.0.jar")),
+    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-15-hud/typeomega-0.1.0.jar")),
     "gtna": Path(os.environ.get(
         "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/gtna-0.6.14.jar")),
     # Shared library of the org's mods (D-262); TypeOmega Core and GTNA require it.
@@ -63,10 +63,6 @@ LOCAL_BUILDS = {
     "productivebees": Path(os.environ.get(
         "PRODUCTIVEBEES_JAR",
         ROOT.parent / "GTIA-arquivo/jar-backups/2026-10-16-productivebees-12.6.0/productivebees-1.20.1-12.6.0.jar")),
-    # Crafting Chain replaces Fabricate (D-257); shipped in the pack until it is on CurseForge.
-    "craftingchain": Path(os.environ.get(
-        "CRAFTINGCHAIN_JAR",
-        ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-08-releases/craftingchain-0.3.0.jar")),
     # The org's planner (PlanOmega) and Better Quest Popup, shipped as release jars.
     "planomega": Path(os.environ.get(
         "PLANOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/planomega-0.1.5.jar")),
