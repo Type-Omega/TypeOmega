@@ -61,6 +61,9 @@ def cmd_curseforge(out: Path, version: str | None) -> Path:
     target = out / f"{slug(info['name'])}-{info['version']}.zip"
     subprocess.run([packwiz(), "curseforge", "export", "-o", str(target)], cwd=work, check=True,
                    stdout=subprocess.DEVNULL)
+    # Prism takes the instance icon from icon.png at the zip root; without it the import gets the generic icon.
+    with zipfile.ZipFile(target, "a") as z:
+        z.writestr(zipfile.ZipInfo("icon.png", (1980, 1, 1, 0, 0, 0)), (PACK / "docs" / "assets" / "icon.png").read_bytes())
     shutil.rmtree(work)
     return target
 
