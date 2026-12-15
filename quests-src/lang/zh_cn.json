@@ -4651,5 +4651,11 @@
  "&6Prove it:&r finish one D-T cycle with the Dynamo Hatches in place. The Tokamak marks your team and the quest completes for every member, even one who logs in later.": "&6证明：&r在装好动力仓的情况下完成一个 D-T 周期。托卡马克会标记你的队伍，所有成员都会完成此任务，之后登录的成员也一样。",
  "Pulsating Alloy rods replace the brass and electrum rods of the LV and MV &eEmitters&r and &eSensors&r (D-537): no emitter, no Laser Engraver. Smelt iron with an ender pearl in the LV Alloy Smelter (from Electric Versions), or use redstone for a slower mob-free route.": "脉冲合金杆取代 LV 与 MV &e发射器&r和&e传感器&r中的黄铜杆与琥珀金杆（D-537）：没有发射器就没有激光蚀刻机。在 LV 合金炉（来自电力版本）中用铁和末影珍珠熔炼，或用红石走较慢但无需刷怪的路线。",
  "Done": "完成",
- "Every chemical of the pack in one tab, used as a map rather than a checklist. The Type 0 lines run from top to bottom, and the extra chemicals of each line sit to their right; the last rows hold the ones that belong to no line. Nothing here is required: each quest says where and from what the chemical is made, and opens with the chapter that brings its machine. Tick it when you have made it.": "整合包的所有化学品都在这一页，当作地图而不是任务清单。0 型的各条产线从上往下排列，每条产线额外的化学品放在它的右边；最后几行是不属于任何产线的化学品。这里没有必做内容：每个任务都说明该化学品在哪里、用什么制造，并随带来其机器的章节一起开放。做出来之后勾选即可。"
+ "Every chemical of the pack in one tab, used as a map rather than a checklist. The Type 0 lines run from top to bottom, and the extra chemicals of each line sit to their right; the last rows hold the ones that belong to no line. Nothing here is required: each quest says where and from what the chemical is made, and opens with the chapter that brings its machine. Tick it when you have made it.": "整合包的所有化学品都在这一页，当作地图而不是任务清单。0 型的各条产线从上往下排列，每条产线额外的化学品放在它的右边；最后几行是不属于任何产线的化学品。这里没有必做内容：每个任务都说明该化学品在哪里、用什么制造，并随带来其机器的章节一起开放。做出来之后勾选即可。",
+ "&o&7Zinc has no ore of its own in GregTech, so zinc combs leach into Purified Sphalerite, with gallium and cadmium as byproducts.&r": "&o&7锌在 GregTech 中没有自己的矿石，因此锌蜂巢浸出为洗净闪锌矿，副产物为镓和镉。&r",
+ "A Bee Nest": "一个蜂巢",
+ "Bees are worth it for the metals you do not have near your base, such as silver, nickel or lead: a cage replaces a long trip.": "蜜蜂适合用来获取你基地附近没有的金属，例如银、镍或铅：一个蜂笼胜过一趟远行。",
+ "I know where a nest is": "我知道哪里有蜂巢",
+ "Metal bees start in High Voltage, and every one of them starts from a wild bee. Leave a few &6Bee Nests&r standing near your base instead of clearing them. See the Bees chapter.": "金属蜜蜂从高压阶段开始，而且每一只都来自野生蜜蜂。别清掉基地附近的&6蜂巢&r，留几个下来。参见“蜜蜂”章节。",
+ "Remember where it is.": "记住它的位置。"
 }

@@ -11,6 +11,8 @@ requires = ["type0_6_power_grid:entry"]
 text = """
 No hives grow in the wild here and no bee works for free. A bee goes into a cage, the cage goes into a machine, and the machine makes combs that turn into ore.
 
+Bees are worth it for the metals you do not have near your base, such as silver, nickel or lead: a cage replaces a long trip.
+
 Everything in this chapter runs on High Voltage. The rarer species wait for Extreme Voltage.
 """
 
@@ -43,7 +45,7 @@ key = "honey"
 title = "Honey Bottle"
 role = "detail"
 icon = "minecraft:honey_bottle"
-deps = ["entry"]
+deps = ["wild_bee"]
 subtitle = "From the same nests."
 task = [{ item = "minecraft:honey_bottle" }]
 text = """
@@ -108,6 +110,7 @@ icon = "productivebees:configurable_honeycomb"
 deps = ["metal_bee", "apiary"]
 subtitle = "Ore that grew."
 task = [{ item = "productivebees:configurable_honeycomb", count = 8 }]
+reward = [{ item = "productivebees:bee_cage" }, { item = "productivebees:honey_treat", count = 4 }]
 text = """
 Each species makes its own comb. Two ways to open it, one of them much better.
 """
@@ -134,7 +137,7 @@ task = [{ item = "gtceu:purified_iron_ore", count = 4 }]
 text = """
 [num]4[/] combs and [num]384 mB[/] of [item]Hydrochloric Acid[/] in the Chemical Reactor give [num]4[/] [item]Purified Ore[/] of the metal, straight into your ore line with all its byproducts. This is how GTNH bees pay for themselves.
 
-[note]Zinc has no ore in GregTech, so zinc combs only go through the Centrifuge.[/]
+[note]Zinc has no ore of its own in GregTech, so zinc combs leach into Purified Sphalerite, with gallium and cadmium as byproducts.[/]
 """
 
 [[quest]]

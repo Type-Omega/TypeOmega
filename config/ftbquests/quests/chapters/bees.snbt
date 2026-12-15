@@ -20,6 +20,8 @@
 				"{typeomega.quest.534EA0EFEFEF196A.desc.0}"
 				""
 				"{typeomega.quest.534EA0EFEFEF196A.desc.2}"
+				""
+				"{typeomega.quest.534EA0EFEFEF196A.desc.4}"
 			]
 			icon: "productivebees:bee_cage"
 			id: "534EA0EFEFEF196A"
@@ -36,7 +38,7 @@
 			]
 			title: "{typeomega.quest.534EA0EFEFEF196A.title}"
 			x: 0.0d
-			y: -7.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -63,7 +65,7 @@
 			]
 			title: "{typeomega.quest.41BEC28E3DE99535.title}"
 			x: 2.5d
-			y: -9.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -87,11 +89,11 @@
 			]
 			title: "{typeomega.quest.219D196510C59DB9.title}"
 			x: 5.0d
-			y: -9.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
-				"534EA0EFEFEF196A"
+				"219D196510C59DB9"
 			]
 			description: [
 				"{typeomega.quest.57A6FBE224B5D911.desc.0}"
@@ -113,8 +115,8 @@
 				}
 			]
 			title: "{typeomega.quest.57A6FBE224B5D911.title}"
-			x: 2.5d
-			y: -7.5d
+			x: 7.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -141,7 +143,7 @@
 			]
 			title: "{typeomega.quest.6F7F5C13A95B1F72.title}"
 			x: 2.5d
-			y: -5.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -167,8 +169,8 @@
 				}
 			]
 			title: "{typeomega.quest.2C61BAEEE679316E.title}"
-			x: 4.0d
-			y: -5.5d
+			x: 5.0d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -194,7 +196,7 @@
 			]
 			title: "{typeomega.quest.7B40B3F427F9CA07.title}"
 			x: 7.5d
-			y: -9.5d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -221,10 +223,11 @@
 			]
 			title: "{typeomega.quest.6C8989C00FB54110.title}"
 			x: 2.5d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
+				"7B40B3F427F9CA07"
 				"6C8989C00FB54110"
 			]
 			description: [
@@ -232,7 +235,19 @@
 			]
 			icon: "productivebees:configurable_honeycomb"
 			id: "1D7DEEAD4BE44447"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5F2C7B51EA072FD0"
+					item: "productivebees:bee_cage"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "021882240723A7C6"
+					item: "productivebees:honey_treat"
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 1.25d
 			subtitle: "{typeomega.quest.1D7DEEAD4BE44447.subtitle}"
@@ -247,8 +262,8 @@
 				}
 			]
 			title: "{typeomega.quest.1D7DEEAD4BE44447.title}"
-			x: 5.0d
-			y: 0.5d
+			x: 10.0d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -272,8 +287,8 @@
 				}
 			]
 			title: "{typeomega.quest.1136E33E3FD99DE1.title}"
-			x: 5.0d
-			y: -1.5d
+			x: 10.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -301,8 +316,8 @@
 				}
 			]
 			title: "{typeomega.quest.21AD28D820DFECB8.title}"
-			x: 7.5d
-			y: 0.5d
+			x: 12.5d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -328,8 +343,8 @@
 				}
 			]
 			title: "{typeomega.quest.0283F4777ECE4253.title}"
-			x: 4.0d
-			y: -7.5d
+			x: 9.0d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -358,7 +373,7 @@
 			]
 			title: "{typeomega.quest.4D5FE0F95AD07F5E.title}"
 			x: 5.0d
-			y: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -384,7 +399,7 @@
 				}
 			]
 			title: "{typeomega.quest.3D8102E26BB79B9D.title}"
-			x: 7.0d
+			x: 5.0d
 			y: 3.0d
 		}
 	]
@@ -396,14 +411,14 @@
 			color: 16777215
 			corner: false
 			dev: false
-			height: 77.375d
+			height: 78.125d
 			hover: [ ]
 			image: "typeomega_quests:textures/quests/backgrounds/bees.png"
 			order: -100
 			rotation: 0.0d
-			width: 77.375d
-			x: 1.5625d
-			y: -4.8125d
+			width: 78.125d
+			x: 4.5625d
+			y: -2.9375d
 		}
 		{
 			alpha: 255
@@ -417,8 +432,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: -2.0d
-			y: -11.5d
+			x: -1.0d
+			y: -7.5d
 		}
 	]
 }

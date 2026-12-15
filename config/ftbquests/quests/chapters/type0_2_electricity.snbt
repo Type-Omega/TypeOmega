@@ -853,6 +853,30 @@
 				"395D2A907E599190"
 			]
 			description: [
+				"{typeomega.quest.6DF501F714B9E458.desc.0}"
+			]
+			icon: "minecraft:bee_nest"
+			id: "6DF501F714B9E458"
+			rewards: [ ]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "{typeomega.quest.6DF501F714B9E458.subtitle}"
+			tasks: [
+				{
+					id: "42363CDE1144263A"
+					type: "checkmark"
+					title: "{typeomega.quest.6DF501F714B9E458.task.42363CDE1144263A}"
+				}
+			]
+			title: "{typeomega.quest.6DF501F714B9E458.title}"
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"395D2A907E599190"
+			]
+			description: [
 				"{typeomega.quest.7B17CB0E5D619DA8.desc.0}"
 				""
 				"{typeomega.quest.7B17CB0E5D619DA8.desc.2}"
