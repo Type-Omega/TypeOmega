@@ -38,7 +38,7 @@
 			]
 			title: "{typeomega.quest.534EA0EFEFEF196A.title}"
 			x: 0.0d
-			y: -2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -65,7 +65,7 @@
 			]
 			title: "{typeomega.quest.41BEC28E3DE99535.title}"
 			x: 2.5d
-			y: -2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -89,7 +89,7 @@
 			]
 			title: "{typeomega.quest.219D196510C59DB9.title}"
 			x: 5.0d
-			y: -3.0d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -116,7 +116,7 @@
 			]
 			title: "{typeomega.quest.57A6FBE224B5D911.title}"
 			x: 7.5d
-			y: -3.0d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -147,7 +147,7 @@
 			]
 			title: "{typeomega.quest.6C8989C00FB54110.title}"
 			x: 5.0d
-			y: -1.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -174,7 +174,7 @@
 			]
 			title: "{typeomega.quest.0283F4777ECE4253.title}"
 			x: 9.0d
-			y: -3.0d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -201,7 +201,7 @@
 			]
 			title: "{typeomega.quest.6FEFBE79DB5DC4C4.title}"
 			x: 7.5d
-			y: -0.5d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -230,7 +230,7 @@
 			]
 			title: "{typeomega.quest.4D5FE0F95AD07F5E.title}"
 			x: 10.0d
-			y: -0.5d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -269,7 +269,7 @@
 			]
 			title: "{typeomega.quest.1D7DEEAD4BE44447.title}"
 			x: 12.5d
-			y: -0.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -295,8 +295,8 @@
 				}
 			]
 			title: "{typeomega.quest.1136E33E3FD99DE1.title}"
-			x: 12.5d
-			y: -2.5d
+			x: 15.0d
+			y: -9.5d
 		}
 		{
 			dependencies: [
@@ -326,7 +326,7 @@
 			]
 			title: "{typeomega.quest.21AD28D820DFECB8.title}"
 			x: 15.0d
-			y: -2.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -353,7 +353,7 @@
 			]
 			title: "{typeomega.quest.4790D813C056FF96.title}"
 			x: 17.5d
-			y: -2.0d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -379,7 +379,7 @@
 			]
 			title: "{typeomega.quest.573571971D99A31B.title}"
 			x: 15.0d
-			y: 0.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -405,8 +405,8 @@
 				}
 			]
 			title: "{typeomega.quest.42AA16528190DF42.title}"
-			x: 15.0d
-			y: 2.0d
+			x: 13.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -431,7 +431,7 @@
 			]
 			title: "{typeomega.quest.605F4673AF1C8532.title}"
 			x: 17.0d
-			y: 0.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -458,7 +458,7 @@
 			]
 			title: "{typeomega.quest.0CDCC4FA08FEFCE3.title}"
 			x: 2.5d
-			y: 2.5d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -489,7 +489,7 @@
 			]
 			title: "{typeomega.quest.6BE78B92C43109E3.title}"
 			x: 5.0d
-			y: 2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -515,8 +515,8 @@
 				}
 			]
 			title: "{typeomega.quest.07E94C887DC61579.title}"
-			x: 7.5d
-			y: 5.0d
+			x: 2.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -542,7 +542,7 @@
 			]
 			title: "{typeomega.quest.31DD6AE311206BCD.title}"
 			x: 2.5d
-			y: 4.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -569,7 +569,7 @@
 			]
 			title: "{typeomega.quest.2471C75583ED4404.title}"
 			x: 2.5d
-			y: 0.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -594,8 +594,8 @@
 				}
 			]
 			title: "{typeomega.quest.72953B603A2FA2B2.title}"
-			x: 5.0d
-			y: 5.0d
+			x: 7.5d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -625,7 +625,7 @@
 			]
 			title: "{typeomega.quest.367F3B42F20A7571.title}"
 			x: 7.5d
-			y: 2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -650,7 +650,7 @@
 			]
 			title: "{typeomega.quest.51D8AAB6238D516E.title}"
 			x: 11.0d
-			y: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -677,7 +677,166 @@
 			]
 			title: "{typeomega.quest.3D8102E26BB79B9D.title}"
 			x: 10.0d
-			y: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1136E33E3FD99DE1"
+			]
+			description: [
+				"{typeomega.quest.5509F47AF3D52E9E.desc.0}"
+				""
+				"{typeomega.quest.5509F47AF3D52E9E.desc.2}"
+			]
+			icon: "productivebees:wax"
+			id: "5509F47AF3D52E9E"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.5509F47AF3D52E9E.subtitle}"
+			tasks: [
+				{
+					id: "505B84327AA590DA"
+					type: "checkmark"
+					title: "{typeomega.quest.5509F47AF3D52E9E.task.505B84327AA590DA}"
+				}
+			]
+			title: "{typeomega.quest.5509F47AF3D52E9E.title}"
+			x: 17.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"5509F47AF3D52E9E"
+			]
+			description: [
+				"{typeomega.quest.69D7D56F7A7554CF.desc.0}"
+				""
+				"{typeomega.quest.69D7D56F7A7554CF.desc.2}"
+			]
+			icon: "gtceu:steel_plate"
+			id: "69D7D56F7A7554CF"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.69D7D56F7A7554CF.subtitle}"
+			tasks: [
+				{
+					id: "156C258D624A46EA"
+					type: "checkmark"
+					title: "{typeomega.quest.69D7D56F7A7554CF.task.156C258D624A46EA}"
+				}
+			]
+			title: "{typeomega.quest.69D7D56F7A7554CF.title}"
+			x: 19.0d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"0CDCC4FA08FEFCE3"
+			]
+			description: [
+				"{typeomega.quest.65BB5F1E3A49A0EB.desc.0}"
+				""
+				"{typeomega.quest.65BB5F1E3A49A0EB.desc.2}"
+			]
+			icon: "minecraft:honey_block"
+			id: "65BB5F1E3A49A0EB"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.65BB5F1E3A49A0EB.subtitle}"
+			tasks: [
+				{
+					id: "2A5E644432DEA110"
+					type: "checkmark"
+					title: "{typeomega.quest.65BB5F1E3A49A0EB.task.2A5E644432DEA110}"
+				}
+			]
+			title: "{typeomega.quest.65BB5F1E3A49A0EB.title}"
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"65BB5F1E3A49A0EB"
+			]
+			description: [
+				"{typeomega.quest.3A013B69A818827F.desc.0}"
+			]
+			icon: "typeomega:mv_mutation_chamber"
+			id: "3A013B69A818827F"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.3A013B69A818827F.subtitle}"
+			tasks: [
+				{
+					id: "668E637E392EFABE"
+					type: "checkmark"
+					title: "{typeomega.quest.3A013B69A818827F.task.668E637E392EFABE}"
+				}
+			]
+			title: "{typeomega.quest.3A013B69A818827F.title}"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3D8102E26BB79B9D"
+			]
+			description: [
+				"{typeomega.quest.507C05D569D966B0.desc.0}"
+				""
+				"{typeomega.quest.507C05D569D966B0.desc.2}"
+			]
+			icon: "gtceu:chemical_reactor"
+			id: "507C05D569D966B0"
+			optional: true
+			rewards: [ ]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "{typeomega.quest.507C05D569D966B0.subtitle}"
+			tasks: [
+				{
+					id: "1D54BB90239A4851"
+					type: "checkmark"
+					title: "{typeomega.quest.507C05D569D966B0.task.1D54BB90239A4851}"
+				}
+			]
+			title: "{typeomega.quest.507C05D569D966B0.title}"
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"507C05D569D966B0"
+			]
+			description: [
+				"{typeomega.quest.2535A718162CB2E2.desc.0}"
+				""
+				"{typeomega.quest.2535A718162CB2E2.desc.2}"
+			]
+			icon: "gtceu:titanium_frame"
+			id: "2535A718162CB2E2"
+			rewards: [ ]
+			shape: "gear"
+			size: 2.25d
+			subtitle: "{typeomega.quest.2535A718162CB2E2.subtitle}"
+			tasks: [
+				{
+					id: "505C77643D75BE21"
+					type: "checkmark"
+					title: "{typeomega.quest.2535A718162CB2E2.task.505C77643D75BE21}"
+				}
+			]
+			title: "{typeomega.quest.2535A718162CB2E2.title}"
+			x: 15.0d
+			y: -1.5d
 		}
 	]
 	title: "{typeomega.quest.chapter.6E798AA6D038ED8A}"

@@ -935,10 +935,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.14.jar",
-      "sha256": "11e8276146993ae883a713f270701df8689f5362f1db85641c23b97203737219",
+      "filename": "gtna-0.6.15.jar",
+      "sha256": "253799e4d4484bacfe8d05a922ead193b813b19acdeb6a905eda772c05250f06",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/gtna-0.6.14.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-16-bees-textures/gtna-0.6.15.jar",
       "requires": []
     },
     {
@@ -1478,9 +1478,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "80ae0934ccb0d8e906af30a18f9d1538e6da90f5121817b0bc79f21154d13c51",
+      "sha256": "dabd21e4172e3a8110794559e4614e1943f06a95872e07756f8fe2867e96b3ed",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-15-apiary/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-16-bees-textures/typeomega-0.1.0.jar",
       "requires": []
     },
     {

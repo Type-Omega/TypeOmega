@@ -318,3 +318,85 @@ Extreme Voltage combs leach in [num]1,000 mB[/] of [item]Diluted Sulfuric Acid[/
 
 [item]Titanium[/] = Iron + Aluminium (purified Ilmenite) · [item]Tungsten[/] = Titanium + Tin (purified Tungstate) · [item]Molybdenum[/] = Copper + Lead.
 """
+
+[[quest]]
+key = "wax_use"
+title = "Wax & Byproducts"
+role = "optional"
+icon = "productivebees:wax"
+deps = ["comb_dust"]
+subtitle = "Nothing from the comb goes to waste."
+task = [{ checkmark = "I processed beeswax into oil or glycerol" }]
+text = """
+[item]Beeswax[/] spins out of combs in the Centrifuge. Squeeze it in an [item]Extractor[/] for [item]Oil[/], or react it with [item]Sodium Hydroxide[/] in MV for [item]Glycerol[/].
+
+[item]Honey Bottles[/] also ferment into [item]Biomass[/] in the Brewery.
+"""
+
+[[quest]]
+key = "frames"
+title = "Catalytic Frames"
+role = "optional"
+icon = "gtceu:steel_plate"
+deps = ["wax_use", "apiary"]
+subtitle = "Stackable, AE2-safe, and 90% recoverable."
+task = [{ checkmark = "I crafted a Waxed or Metabolic Bee Frame" }]
+text = """
+Stackable frames sit in the apiary's item input without durability bars. [item]Waxed Bee Frame[/] (LV) adds [num]+25%[/] combs; [item]Metabolic Bee Frame[/] (HV) cuts cycle time by [num]25%[/].
+
+Each cycle has a [num]2%[/] chance to spend one frame, which you can regenerate at [num]90%[/] yield in the [item]Chemical Bath[/].
+"""
+
+[[quest]]
+key = "royal_bee"
+title = "Royal Bee & Honey Solution"
+role = "optional"
+icon = "minecraft:honey_block"
+deps = ["mv_apiary", "sticky_resin"]
+subtitle = "Better nutrients for better yields."
+task = [{ checkmark = "I bred a Royal Bee" }]
+text = """
+[item]Royal[/] = Sticky Resin + Gold with [num]4[/] [item]Honey Blocks[/]. Its comb yields [item]Royal Jelly[/].
+
+Mix Honey Bottles with [item]Distilled Water[/] to make [item]Honey Solution[/]: feeding it into any apiary's fluid tank grants [num]+25%[/] combs and [num]15%[/] faster cycles.
+"""
+
+[[quest]]
+key = "lineage_mk2"
+title = "Lineage & Cloning"
+role = "optional"
+icon = "typeomega:mv_mutation_chamber"
+deps = ["royal_bee", "mutation"]
+subtitle = "No RNG breeding, deterministic upgrades."
+task = [{ checkmark = "I evolved a Mk II bee or cloned a species" }]
+text = """
+In the [item]Mutation Chamber[/], [item]Royal Jelly[/] + [item]Honey Solution[/] evolve any [num]Mk I[/] bee into [num]Mk II[/] ([num]+35%[/] combs). You can also clone any existing bee using a wild bee and Royal Jelly.
+"""
+
+[[quest]]
+key = "biosurfactant"
+title = "Biosurfactant & Assisted Leaching"
+role = "optional"
+icon = "gtceu:chemical_reactor"
+deps = ["ev_species", "lineage_mk2"]
+subtitle = "Circuit 2 cuts acid by 38%."
+task = [{ checkmark = "I used Biosurfactant or Enzymatic Nutrient" }]
+text = """
+Combine [item]Royal Jelly[/], [item]Beeswax[/], and [item]Bacteria[/] to make [item]Apiary Biosurfactant[/].
+
+It unlocks [item]Assisted Leaching[/] in the [item]Chemical Reactor[/] ([num]Circuit 2[/]: [num]-38%[/] acid, [num]-25%[/] time; base leaching stays on [num]Circuit 1[/]), [item]Enzymatic Nutrient[/] ([num]+50%[/] combs, [num]25%[/] faster), [item]Bioactive Frames[/], and [num]Mk III[/] lineage ([num]+75%[/] combs).
+"""
+
+[[quest]]
+key = "apia_core"
+title = "Apia-Core Dome"
+role = "milestone"
+icon = "gtceu:titanium_frame"
+deps = ["biosurfactant"]
+subtitle = "One dome, hundreds of bees, zero TPS lag."
+task = [{ checkmark = "I built the Apia-Core Industrial Dome" }]
+text = """
+The [item]Apia-Core[/] ([num]13×11×13[/] EV+ multiblock) holds [num]1[/] bee per [num]1 A[/] of EV (plus [num]1[/] per [num]4 CWU/t[/] at IV+), capped by its borosilicate glass tier. It runs a fixed [num]200-tick[/] ([num]10 s[/]) deterministic cycle with zero world flowers.
+
+Monocultures run at [num]100%[/]. Diverse colonies gain [num]+5%[/] per unique species (up to [num]+40%[/]) plus [num]+15%[/] output and [num]-15%[/] nutrient when all [num]4[/] eco groups are present. Use a [item]Colony Data Stick[/] to copy setups between domes.
+"""
