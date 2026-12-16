@@ -116,7 +116,7 @@ Measured on the full pack inside a world (4 GB heap, 2 runs each, `tools/client_
 | `quests-src/` | Quest book sources (TOML) and processing-line flowchart data |
 | `manifest/` | `full.lock.json` (mods with CurseForge ids and SHA-256), `client-only.txt`, recipe/item dumps for the quest checker |
 | `tools/` | Build and QA scripts |
-| `kubejs/` | Small data tweaks, not shipped yet (KubeJS isn't in the pack) |
+| (no `kubejs/`) | All content lives in Java (TypeOmega Core, GTNA). KubeJS is not shipped, but nothing blocks it: add it yourself to script the pack |
 | `docs/` | Public docs: tier plans and flowcharts |
 | `.github/` | CI (package + checks), server installer, issue templates |
 

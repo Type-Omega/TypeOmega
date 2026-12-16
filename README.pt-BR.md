@@ -116,7 +116,7 @@ Medido no pack completo dentro de um mundo (4 GB de heap, 2 execuções cada, `t
 | `quests-src/` | Fontes do livro de quests (TOML) e dados dos fluxogramas de linhas de processamento |
 | `manifest/` | `full.lock.json` (mods com IDs do CurseForge e SHA-256), `client-only.txt`, dumps de receitas/itens para o verificador de quests |
 | `tools/` | Scripts de build e QA |
-| `kubejs/` | Pequenos ajustes de dados, ainda não distribuídos (KubeJS não está no pack) |
+| (sem `kubejs/`) | Todo o conteúdo fica em Java (TypeOmega Core, GTNA). O KubeJS não vem no pack, mas nada o bloqueia: instale por conta própria para modificar o pack |
 | `docs/` | Documentação pública: planos de tier e fluxogramas |
 | `.github/` | CI (pacote + verificações), instalador de servidor, templates de issues |
 

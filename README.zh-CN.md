@@ -116,7 +116,7 @@ FTB Backups 2 每 30 分钟将世界保存为压缩包到实例或服务端目�
 | `quests-src/` | 任务书源文件（TOML）与产线流程图数据 |
 | `manifest/` | `full.lock.json`（含 CurseForge ID 与 SHA-256 的模组清单）、`client-only.txt`、供任务校验器使用的配方/物品导出 |
 | `tools/` | 构建与 QA 脚本 |
-| `kubejs/` | 小型数据微调，尚未随包分发（整合包未包含 KubeJS） |
+| （无 `kubejs/`） | 所有内容均在 Java 中（TypeOmega Core、GTNA）。整合包不附带 KubeJS，但不做任何限制：可自行安装以修改整合包 |
 | `docs/` | 公开文档：电压等级规划与流程图 |
 | `.github/` | CI（打包 + 检查）、服务端安装器、Issue 模板 |
 
