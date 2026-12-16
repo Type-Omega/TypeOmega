@@ -493,21 +493,4 @@
 		}
 	]
 	title: "{typeomega.quest.chapter.0215D27F91E7C457}"
-	images: [
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 74.5d
-			hover: [ ]
-			image: "typeomega_quests:textures/quests/backgrounds/welcome.png"
-			order: -100
-			rotation: 0.0d
-			width: 74.5d
-			x: 1.25d
-			y: 0.375d
-		}
-	]
 }

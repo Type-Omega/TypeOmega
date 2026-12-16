@@ -1378,36 +1378,4 @@
 		}
 	]
 	title: "{typeomega.quest.chapter.0C52577E15D3FC51}"
-	images: [
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 81.75d
-			hover: [ ]
-			image: "typeomega_quests:textures/quests/backgrounds/mv.png"
-			order: -100
-			rotation: 0.0d
-			width: 81.75d
-			x: 1.875d
-			y: 1.5d
-		}
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 4.0d
-			hover: [ ]
-			image: "typeomega_quests:textures/quests/banners/mv.png"
-			order: 0
-			rotation: 0.0d
-			width: 7.0d
-			x: -1.0d
-			y: -4.0d
-		}
-	]
 }

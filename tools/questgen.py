@@ -819,7 +819,8 @@ class Book:
             entry_id = (self.qid(file, "entry") if file in self.specs else
                         (self.start_quest("Welcome to Type Omega") if file == "welcome" else
                          ident("quest:start:wood") if file == "start" else None))
-            place_images(out, chapter.get("banner"), entry_id, chapter.get("background"), chapter.get("texture"))
+            # D-pending: author dropped era banners and custom backgrounds; only the tab emblem stays.
+            # place_images(out, chapter.get("banner"), entry_id, chapter.get("background"), chapter.get("texture"))
             if chapter.get("emblem"):
                 # EN: the era emblem (16x16 under textures/quests/icons/) as the chapter icon, through FTB Quests' custom icon item.
                 # PT: o emblema da era (16x16 em textures/quests/icons/) como ícone do capítulo, pelo item de ícone próprio do FTB Quests.

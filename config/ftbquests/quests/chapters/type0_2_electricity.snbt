@@ -2162,36 +2162,4 @@
 		}
 	]
 	title: "{typeomega.quest.chapter.68E3FA8312843E36}"
-	images: [
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 86.0d
-			hover: [ ]
-			image: "typeomega_quests:textures/quests/backgrounds/lv.png"
-			order: -100
-			rotation: 0.0d
-			width: 86.0d
-			x: 0.75d
-			y: 8.5d
-		}
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 2.0d
-			hover: [ ]
-			image: "typeomega_quests:textures/quests/banners/lv.png"
-			order: 0
-			rotation: 0.0d
-			width: 7.0d
-			x: -1.0d
-			y: -3.5d
-		}
-	]
 }

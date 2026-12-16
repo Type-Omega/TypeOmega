@@ -681,36 +681,4 @@
 		}
 	]
 	title: "{typeomega.quest.chapter.6E798AA6D038ED8A}"
-	images: [
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 82.5d
-			hover: [ ]
-			image: "typeomega_quests:textures/quests/backgrounds/bees.png"
-			order: -100
-			rotation: 0.0d
-			width: 82.5d
-			x: 6.75d
-			y: -1.25d
-		}
-		{
-			alpha: 255
-			click: ""
-			color: 16777215
-			corner: false
-			dev: false
-			height: 4.0d
-			hover: [ ]
-			image: "typeomega_quests:textures/quests/banners/bees.png"
-			order: 0
-			rotation: 0.0d
-			width: 7.0d
-			x: -1.0d
-			y: -6.0d
-		}
-	]
 }
