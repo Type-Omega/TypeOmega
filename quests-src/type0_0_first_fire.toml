@@ -146,7 +146,8 @@ x = 0.0
 y = 2.75
 shape = "circle"
 size = 1.5
-task = [{ item = "gtceu:flint_mortar" }]
+task = [{ item = "gtceu:flint_mortar", consume = true }]
+reward = [{ item = "gtceu:flint_mortar", nbt = "{Unbreakable:1b}" }]
 text = """
 Needed for: Wood.
 """
@@ -226,7 +227,8 @@ x = 2.5
 y = 6.75
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:wood_mallet" }]
+task = [{ item = "gtceu:wood_mallet", consume = true }]
+reward = [{ item = "gtceu:wood_mallet", nbt = "{Unbreakable:1b}" }]
 text = """
 Needed for: Paper and Book.
 """
@@ -308,7 +310,7 @@ x = -3.25
 y = 11.75
 shape = "circle"
 size = 1.0
-task = [{ item = "minecraft:copper_ingot" }]
+task = [{ item = "minecraft:copper_ingot" }, { tag = "typeomega:raw_copper_ores" }]
 text = """
 Needed for: Bronze Dust.
 """
@@ -324,7 +326,7 @@ x = -1.25
 y = 11.75
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:tin_ingot" }]
+task = [{ item = "gtceu:tin_ingot" }, { tag = "typeomega:raw_tin_ores" }]
 text = """
 Needed for: Bronze Dust.
 """
@@ -443,8 +445,8 @@ x = 1.25
 y = 13.75
 shape = "circle"
 size = 2.0
-task = [{ item = "gtceu:iron_hammer" }, { item = "gtceu:iron_file" }]
-reward = [{ command = "/typeomega subsidiary give hand_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_hammer" }]
+task = [{ item = "gtceu:iron_hammer", consume = true }, { item = "gtceu:iron_file", consume = true }]
+reward = [{ command = "/typeomega subsidiary give hand_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_hammer" }, { item = "gtceu:iron_hammer", nbt = "{Unbreakable:1b}" }, { item = "gtceu:iron_file", nbt = "{Unbreakable:1b}" }]
 text = """
 Needed for: Bronze Plates, Wrench, Saw, Screwdriver, Wrought Iron and Ring, Screw and Rotor.
 """
@@ -460,8 +462,8 @@ x = 0.0
 y = 16.0
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:iron_wrench" }]
-reward = [{ command = "/typeomega subsidiary give wrench", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_wrench" }]
+task = [{ item = "gtceu:iron_wrench", consume = true }]
+reward = [{ command = "/typeomega subsidiary give wrench", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_wrench" }, { item = "gtceu:iron_wrench", nbt = "{Unbreakable:1b}" }]
 text = """
 Needed for: First Steam Machine.
 """
@@ -477,9 +479,9 @@ x = 1.5
 y = 16.0
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:iron_saw" }]
+task = [{ item = "gtceu:iron_saw", consume = true }]
 hide_dependents = true
-reward = [{ command = "/typeomega subsidiary give saw", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_saw" }]
+reward = [{ command = "/typeomega subsidiary give saw", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_saw" }, { item = "gtceu:iron_saw", nbt = "{Unbreakable:1b}" }]
 text = """
 Needed for: Multiblock Terminal.
 """
@@ -495,8 +497,8 @@ x = 3.0
 y = 16.0
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:iron_screwdriver" }]
-reward = [{ command = "/typeomega subsidiary give screwdriver", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_screwdriver" }]
+task = [{ item = "gtceu:iron_screwdriver", consume = true }]
+reward = [{ command = "/typeomega subsidiary give screwdriver", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_screwdriver" }, { item = "gtceu:iron_screwdriver", nbt = "{Unbreakable:1b}" }]
 text = """
 Needed for: Wire Cutter, Primitive Pump and Primitive Blast Furnace.
 """
@@ -528,8 +530,8 @@ x = 3.0
 y = 17.75
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:iron_wire_cutter" }]
-reward = [{ command = "/typeomega subsidiary give wire_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_wire_cutter" }]
+task = [{ item = "gtceu:iron_wire_cutter", consume = true }]
+reward = [{ command = "/typeomega subsidiary give wire_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_wire_cutter" }, { item = "gtceu:iron_wire_cutter", nbt = "{Unbreakable:1b}" }]
 text = """
 Crafted from Iron Plate, Iron Rod and Iron Screw.
 

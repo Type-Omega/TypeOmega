@@ -4463,6 +4463,7 @@
  "typeomega.quest.79C83BFB96453D45.subtitle": "Find your way back.",
  "typeomega.quest.79C83BFB96453D45.desc.0": "The minimap in the corner and the full map (&6M&r) are Xaero's. Add a waypoint at your base and at every ore vein you find.",
  "typeomega.quest.79C83BFB96453D45.desc.2": "On a server, claim your base with FTB Chunks from the map so nobody breaks it, and force-load the chunks your machines need to keep running.",
+ "typeomega.quest.79C83BFB96453D45.desc.4": "The info HUD (day, time, position) is the pack's own: press &6H&r to move it, resize it and hide lines, or type &6/omegahud scale <width> <height>&r (0.5 to 2).",
  "typeomega.quest.79C83BFB96453D45.task.1C4CD5C77AF99827": "Got it",
  "typeomega.quest.4AB61B15543297E5.title": "Starting Kit",
  "typeomega.quest.4AB61B15543297E5.subtitle": "Starting kit.",

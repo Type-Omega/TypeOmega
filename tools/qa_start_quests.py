@@ -75,8 +75,12 @@ def audit(argv=None):
             ids.append(t["id"])
             assert t["title"] if t["type"] != "item" else True
             if t["type"] == "item":
-                assert t["consume_items"] == "false" and t["match_nbt"] == "false"
-                assert isinstance(t["item"], str) and ":" in t["item"]
+                assert t["match_nbt"] == "false"
+                # D-560: a consumed tool comes back as an unbreakable reward; tag tasks are Item Filters items
+                if t["consume_items"] != "false":
+                    assert any((r.get("item") or {}).get("id") == t["item"] if isinstance(r.get("item"), dict) else r.get("item") == t["item"] for r in q.get("rewards", [])), f"consumed, not returned: {t['item']}"
+                item = t["item"]["id"] if isinstance(t["item"], dict) else t["item"]
+                assert isinstance(item, str) and ":" in item
             else:
                 assert t["type"] == "checkmark"
         ids.extend(r["id"] for r in q.get("rewards", []))

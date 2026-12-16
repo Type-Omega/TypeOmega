@@ -201,6 +201,8 @@ text = """
 The minimap in the corner and the full map ([item]M[/]) are Xaero's. Add a waypoint at your base and at every ore vein you find.
 
 On a server, claim your base with FTB Chunks from the map so nobody breaks it, and force-load the chunks your machines need to keep running.
+
+The info HUD (day, time, position) is the pack's own: press [item]H[/] to move it, resize it and hide lines, or type [item]/omegahud scale <width> <height>[/] (0.5 to 2).
 """
 
 # ------------------------------------------------------------------ Start: new steps
@@ -316,6 +318,8 @@ text = """
 GregTech tools are ingredients: they stay in the crafting grid and lose durability with each use. The [item]Hammer[/] also crushes ores into Crushed Ore, more than one ingot's worth later on.
 
 The [item]Wrench[/] turns and picks up machines, the [item]Screwdriver[/] changes their modes, the [item]Wire Cutter[/] connects cables. GregTech blocks need the right tool to drop.
+
+The [item]Mining Hammer[/] digs 3x3 unless you crouch; the [item]Tool AoE Mode Switch[/] key changes its area, so check it if it only breaks one block.
 """
 
 [[new_quest]]

@@ -327,7 +327,15 @@ class Book:
             out = []
             for i, task in enumerate(task_specs or []):
                 tid = ident(f"task:{file}:{key}:{i}")
-                if "item" in task:
+                if "tag" in task:
+                    # EN: Any item of a tag (Item Filters, as in GTO): "raw copper" means every copper ore, not one.
+                    # PT: Qualquer item de uma tag (Item Filters, como no GTO): "minério de cobre" vale qualquer um.
+                    # ZH: 标签内任意物品（Item Filters，与 GTO 相同）："铜矿"接受任何铜矿而非单一物品。
+                    item = {"Count": Raw("1b"), "id": "itemfilters:tag", "tag": Raw(f'{{value:"{task["tag"]}"}}')}
+                    out.append({"id": tid, "type": "item", "item": item, "count": long(task.get("count", 1)),
+                                "consume_items": snbt.boolean(task.get("consume", False)),
+                                "match_nbt": snbt.boolean(False)})
+                elif "item" in task:
                     out.append({"id": tid, "type": "item", "item": task["item"], "count": long(task.get("count", 1)),
                                 "consume_items": snbt.boolean(task.get("consume", False)),
                                 "match_nbt": snbt.boolean(False)})

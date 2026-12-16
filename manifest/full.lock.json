@@ -561,6 +561,17 @@
       "requires": []
     },
     {
+      "mod_id": "itemfilters",
+      "filename": "item-filters-forge-2001.1.0-build.59.jar",
+      "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49",
+      "source": "curseforge",
+      "project_id": 309674,
+      "file_id": 4838266,
+      "requires": [
+        "architectury"
+      ]
+    },
+    {
       "mod_id": "embeddium_extra",
       "filename": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
       "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da",

@@ -4769,5 +4769,7 @@
  "Zn - 30": "Zn - 30",
  "Zr - 40": "Zr - 40",
  "The pack's Discord, for questions, bug reports and playtesting (click the link below):": "整合包的 Discord，用于提问、报告错误和参与测试（点击下方链接）：",
- "Plan Omega does the math for every line: press P to open its board, hover any recipe in EMI and press Alt+P to add it. It works out how many machines and how much EU/t the line needs before you place a block, and each line here ends with that tip and its flowchart.": "Plan Omega 会替你计算每条产线：按 P 打开规划面板，在 EMI 中悬停任意配方并按 Alt+P 添加。它会在你放下第一个方块之前算出产线需要多少台机器和多少 EU/t，这里的每条产线结尾都有这条提示和流程图。"
+ "Plan Omega does the math for every line: press P to open its board, hover any recipe in EMI and press Alt+P to add it. It works out how many machines and how much EU/t the line needs before you place a block, and each line here ends with that tip and its flowchart.": "Plan Omega 会替你计算每条产线：按 P 打开规划面板，在 EMI 中悬停任意配方并按 Alt+P 添加。它会在你放下第一个方块之前算出产线需要多少台机器和多少 EU/t，这里的每条产线结尾都有这条提示和流程图。",
+ "The info HUD (day, time, position) is the pack's own: press &6H&r to move it, resize it and hide lines, or type &6/omegahud scale <width> <height>&r (0.5 to 2).": "信息 HUD（日期、时间、位置）是整合包自带的：按 &6H&r 移动、缩放和隐藏行，或输入 &6/omegahud scale <宽> <高>&r（0.5 到 2）。",
+ "The &6Mining Hammer&r digs 3x3 unless you crouch; the &6Tool AoE Mode Switch&r key changes its area, so check it if it only breaks one block.": "&6采矿锤&r在不下蹲时挖掘 3x3；&6Tool AoE Mode Switch&r 按键会切换范围，若只破坏一个方块请检查它。"
 }

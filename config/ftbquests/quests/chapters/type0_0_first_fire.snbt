@@ -270,7 +270,17 @@
 			]
 			icon: "gtceu:flint_mortar"
 			id: "210712FDD8480324"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2C1B8D8100679092"
+					item: {
+						Count: 1b
+						id: "gtceu:flint_mortar"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.5d
 			subtitle: "{typeomega.quest.210712FDD8480324.subtitle}"
@@ -280,7 +290,7 @@
 					type: "item"
 					item: "gtceu:flint_mortar"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]
@@ -405,7 +415,17 @@
 			]
 			icon: "gtceu:wood_mallet"
 			id: "40FAEBCAA0C73679"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "0B5EF2283062EF3A"
+					item: {
+						Count: 1b
+						id: "gtceu:wood_mallet"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.40FAEBCAA0C73679.subtitle}"
@@ -415,7 +435,7 @@
 					type: "item"
 					item: "gtceu:wood_mallet"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]
@@ -568,6 +588,18 @@
 					consume_items: false
 					match_nbt: false
 				}
+				{
+					id: "1F22090B931051CD"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {value:"typeomega:raw_copper_ores"}
+					}
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
 			]
 			title: "{typeomega.quest.0C654E177A75EF51.title}"
 			x: -3.25d
@@ -591,6 +623,18 @@
 					id: "05CD7AC6F2353078"
 					type: "item"
 					item: "gtceu:tin_ingot"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "4DF711EFCD2A55D8"
+					type: "item"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {value:"typeomega:raw_tin_ores"}
+					}
 					count: 1L
 					consume_items: false
 					match_nbt: false
@@ -790,6 +834,24 @@
 					type: "command"
 					icon: "gtceu:steel_hammer"
 				}
+				{
+					id: "41294D7B2AC9B55F"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_hammer"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
+				{
+					id: "2F99D01206A8E3A8"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_file"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
 			]
 			shape: "circle"
 			size: 2.0d
@@ -800,7 +862,7 @@
 					type: "item"
 					item: "gtceu:iron_hammer"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 				{
@@ -808,7 +870,7 @@
 					type: "item"
 					item: "gtceu:iron_file"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]
@@ -835,6 +897,15 @@
 					type: "command"
 					icon: "gtceu:steel_wrench"
 				}
+				{
+					id: "21CB2B2497A8B7AE"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_wrench"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
 			]
 			shape: "circle"
 			size: 1.0d
@@ -845,7 +916,7 @@
 					type: "item"
 					item: "gtceu:iron_wrench"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]
@@ -873,6 +944,15 @@
 					type: "command"
 					icon: "gtceu:steel_saw"
 				}
+				{
+					id: "08A4BD842744D86A"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_saw"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
 			]
 			shape: "circle"
 			size: 1.0d
@@ -883,7 +963,7 @@
 					type: "item"
 					item: "gtceu:iron_saw"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]
@@ -910,6 +990,15 @@
 					type: "command"
 					icon: "gtceu:steel_screwdriver"
 				}
+				{
+					id: "12A847B43102BD28"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_screwdriver"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
 			]
 			shape: "circle"
 			size: 1.0d
@@ -920,7 +1009,7 @@
 					type: "item"
 					item: "gtceu:iron_screwdriver"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]
@@ -976,6 +1065,15 @@
 					type: "command"
 					icon: "gtceu:steel_wire_cutter"
 				}
+				{
+					id: "5912EA5D7D9257F5"
+					item: {
+						Count: 1b
+						id: "gtceu:iron_wire_cutter"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
 			]
 			shape: "circle"
 			size: 1.0d
@@ -986,7 +1084,7 @@
 					type: "item"
 					item: "gtceu:iron_wire_cutter"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]

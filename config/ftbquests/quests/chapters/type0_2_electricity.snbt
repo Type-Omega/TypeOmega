@@ -1080,7 +1080,17 @@
 			icon: "gtceu:lv_steel_drill"
 			id: "0C2F4E6CD2A22E76"
 			optional: true
-			rewards: [ ]
+			rewards: [
+				{
+					id: "37713BBED3FA4908"
+					item: {
+						Count: 1b
+						id: "gtceu:lv_steel_drill"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.0C2F4E6CD2A22E76.subtitle}"
@@ -1090,7 +1100,7 @@
 					type: "item"
 					item: "gtceu:lv_steel_drill"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]

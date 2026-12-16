@@ -317,6 +317,8 @@ def quest_content(quest: dict) -> tuple[list[str], list[str]]:
         item = task.get("item")
         if isinstance(item, dict):
             item = item.get("id")
+        if item == "itemfilters:tag":
+            continue  # shortcut: tag tasks are not traced; the quest's other tasks and deps still are
         if kind == "item" and isinstance(item, str):
             tasks += ["i:" + item, "q:" + item]
         elif kind == "fluid" and isinstance(task.get("fluid"), str):

@@ -251,7 +251,35 @@
 			icon: "gtceu:hv_titanium_drill"
 			id: "0B0F6A2D4C76085C"
 			optional: true
-			rewards: [ ]
+			rewards: [
+				{
+					id: "271EDF66D79D7C76"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_titanium_drill"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
+				{
+					id: "1BE888DDAE57E8AE"
+					item: {
+						Count: 1b
+						id: "gtceu:titanium_pickaxe"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
+				{
+					id: "3038235EC873F18F"
+					item: {
+						Count: 1b
+						id: "gtceu:hv_titanium_wrench"
+						tag: {Unbreakable:1b}
+					}
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			subtitle: "{typeomega.quest.0B0F6A2D4C76085C.subtitle}"
@@ -261,7 +289,7 @@
 					type: "item"
 					item: "gtceu:hv_titanium_drill"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 				{
@@ -269,7 +297,7 @@
 					type: "item"
 					item: "gtceu:titanium_pickaxe"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 				{
@@ -277,7 +305,7 @@
 					type: "item"
 					item: "gtceu:hv_titanium_wrench"
 					count: 1L
-					consume_items: false
+					consume_items: true
 					match_nbt: false
 				}
 			]

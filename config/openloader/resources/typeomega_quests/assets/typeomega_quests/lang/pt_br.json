@@ -4463,6 +4463,7 @@
  "typeomega.quest.79C83BFB96453D45.subtitle": "Ache o caminho de volta.",
  "typeomega.quest.79C83BFB96453D45.desc.0": "O minimapa no canto e o mapa completo (&6M&r) são do Xaero. Ponha um waypoint na base e em cada veio de minério que achar.",
  "typeomega.quest.79C83BFB96453D45.desc.2": "Num servidor, proteja a base com o FTB Chunks pelo mapa para ninguém quebrar, e mantenha carregados os chunks que as máquinas precisam para continuar rodando.",
+ "typeomega.quest.79C83BFB96453D45.desc.4": "A HUD de informações (dia, hora, posição) é do próprio pack: aperte &6H&r para mover, redimensionar e esconder linhas, ou digite &6/omegahud scale <largura> <altura>&r (0.5 a 2).",
  "typeomega.quest.79C83BFB96453D45.task.1C4CD5C77AF99827": "Entendi",
  "typeomega.quest.4AB61B15543297E5.title": "Kit Inicial",
  "typeomega.quest.4AB61B15543297E5.subtitle": "Kit inicial.",

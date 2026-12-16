@@ -90,6 +90,7 @@ No quest text, texture or config was copied from other modpacks (GTO, GTL, GTNH,
 | `gnetum` | gnetum-2.5.0+1.20.1-forge.jar | [CurseForge](https://www.curseforge.com/projects/1220460) |
 | `gpumemleakfix` | gpumemleakfix-1.20.1-1.8.jar | [CurseForge](https://www.curseforge.com/projects/882495) |
 | `gtceu` | gtceu-1.20.1-7.5.3.jar | [CurseForge](https://www.curseforge.com/projects/890405) |
+| `itemfilters` | item-filters-forge-2001.1.0-build.59.jar | [CurseForge](https://www.curseforge.com/projects/309674) |
 | `jei` | jei-1.20.1-forge-15.59.0.212.jar | [CurseForge](https://www.curseforge.com/projects/238222) |
 | `moldraw` | gtmoldraw-3.4.0.jar | [CurseForge](https://www.curseforge.com/projects/1348330) |
 | `neiaddon` | neiaddon-forge-1.20.1-1.4.2.jar | [CurseForge](https://www.curseforge.com/projects/1759425) |
