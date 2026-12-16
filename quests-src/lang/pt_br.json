@@ -4406,7 +4406,6 @@
  "The network starts working for you.": "A rede começa a trabalhar para você.",
  "The oil crop.": "A planta do óleo.",
  "The other HV rubber.": "A outra borracha do HV.",
- "The pack's Discord is &6discord.gg/TW5vugknk5&r: questions, bug reports and playtesting.": "O Discord do pack é &6discord.gg/TW5vugknk5&r: dúvidas, bugs e testes.",
  "The part every GTNA &elarge steam machine&r needs. Precision is relative: it was machined by steam.": "A peça que toda &emáquina a vapor grande&r do GTNA pede. Precisão é relativa: foi usinada a vapor.",
  "The part every GTNA large steam machine needs.": "A peça que toda máquina a vapor grande do GTNA pede.",
  "The platinum residue still holds gold and more metals; process it instead of voiding it.": "O resíduo da platina ainda tem ouro e outros metais; processe em vez de descartar.",
@@ -4769,5 +4768,7 @@
  "Zirconium": "Zircônio",
  "Zirconium Oxide Dust": "Pó de Óxido de Zircônio",
  "Zn - 30": "Zn - 30",
- "Zr - 40": "Zr - 40"
+ "Zr - 40": "Zr - 40",
+ "The pack's Discord, for questions, bug reports and playtesting (click the link below):": "O Discord do pack, para dúvidas, bugs e testes (clique no link abaixo):",
+ "Plan Omega does the math for every line: press P to open its board, hover any recipe in EMI and press Alt+P to add it. It works out how many machines and how much EU/t the line needs before you place a block, and each line here ends with that tip and its flowchart.": "O Plan Omega faz as contas de cada linha: aperte P para abrir o quadro, passe o mouse numa receita no EMI e aperte Alt+P para adicioná-la. Ele calcula quantas máquinas e quanto EU/t a linha precisa antes de você colocar um bloco, e cada linha aqui termina com essa dica e o fluxograma."
 }

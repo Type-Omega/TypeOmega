@@ -17,6 +17,8 @@ size = 2.0
 task = [{ checkmark = "Read and continue" }]
 text = """
 Every chemical of the pack in one tab, used as a map rather than a checklist. The Type 0 lines run from top to bottom, and the extra chemicals of each line sit to their right; the last rows hold the ones that belong to no line. Nothing here is required: each quest says where and from what the chemical is made, and opens with the chapter that brings its machine. Tick it when you have made it.
+
+Plan Omega does the math for every line: press P to open its board, hover any recipe in EMI and press Alt+P to add it. It works out how many machines and how much EU/t the line needs before you place a block, and each line here ends with that tip and its flowchart.
 """
 
 [[quest]]

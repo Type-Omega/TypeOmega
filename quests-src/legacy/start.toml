@@ -134,7 +134,9 @@ y = 3
 deps = ["Welcome to Type Omega"]
 subtitle = "Questions, bugs and ideas."
 text = """
-The pack's Discord is [item]discord.gg/TW5vugknk5[/]: questions, bug reports and playtesting.
+The pack's Discord, for questions, bug reports and playtesting (click the link below):
+
+{"text":"https://discord.gg/TW5vugknk5","color":"gold","underlined":true,"clickEvent":{"action":"open_url","value":"https://discord.gg/TW5vugknk5"}}
 
 The developer docs (GitHub: Type-Omega/TypeOmega-Dev-Doc) explain the tiers, the systems and every design decision.
 """

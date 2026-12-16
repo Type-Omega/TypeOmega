@@ -4406,7 +4406,6 @@
  "The network starts working for you.": "网络开始为你工作。",
  "The oil crop.": "油料作物。",
  "The other HV rubber.": "另一种HV橡胶。",
- "The pack's Discord is &6discord.gg/TW5vugknk5&r: questions, bug reports and playtesting.": "整合包的 Discord 是 &6discord.gg/TW5vugknk5&r：提问、报告错误和参与测试。",
  "The part every GTNA &elarge steam machine&r needs. Precision is relative: it was machined by steam.": "所有 GTNA &e大型蒸汽机器&r都需要的部件。精密是相对的：它是用蒸汽加工的。",
  "The part every GTNA large steam machine needs.": "所有 GTNA 大型蒸汽机器都需要的部件。",
  "The platinum residue still holds gold and more metals; process it instead of voiding it.": "铂渣中仍含有金和其他金属；加工它，不要销毁。",
@@ -4768,5 +4767,7 @@
  "Zirconium": "锆",
  "Zirconium Oxide Dust": "二氧化锆粉",
  "Zn - 30": "Zn - 30",
- "Zr - 40": "Zr - 40"
+ "Zr - 40": "Zr - 40",
+ "The pack's Discord, for questions, bug reports and playtesting (click the link below):": "整合包的 Discord，用于提问、报告错误和参与测试（点击下方链接）：",
+ "Plan Omega does the math for every line: press P to open its board, hover any recipe in EMI and press Alt+P to add it. It works out how many machines and how much EU/t the line needs before you place a block, and each line here ends with that tip and its flowchart.": "Plan Omega 会替你计算每条产线：按 P 打开规划面板，在 EMI 中悬停任意配方并按 Alt+P 添加。它会在你放下第一个方块之前算出产线需要多少台机器和多少 EU/t，这里的每条产线结尾都有这条提示和流程图。"
 }

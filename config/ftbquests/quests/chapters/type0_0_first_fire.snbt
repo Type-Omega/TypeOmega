@@ -568,14 +568,6 @@
 					consume_items: false
 					match_nbt: false
 				}
-				{
-					id: "1F22090B931051CD"
-					type: "item"
-					item: "gtceu:raw_chalcopyrite"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
 			]
 			title: "{typeomega.quest.0C654E177A75EF51.title}"
 			x: -3.25d
@@ -599,14 +591,6 @@
 					id: "05CD7AC6F2353078"
 					type: "item"
 					item: "gtceu:tin_ingot"
-					count: 1L
-					consume_items: false
-					match_nbt: false
-				}
-				{
-					id: "4DF711EFCD2A55D8"
-					type: "item"
-					item: "gtceu:raw_cassiterite"
 					count: 1L
 					consume_items: false
 					match_nbt: false

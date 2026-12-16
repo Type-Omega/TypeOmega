@@ -18,6 +18,8 @@
 			]
 			description: [
 				"{typeomega.quest.4FBAC792D6E33075.desc.0}"
+				""
+				"{typeomega.quest.4FBAC792D6E33075.desc.2}"
 			]
 			icon: "gtceu:sulfuric_acid_bucket"
 			id: "4FBAC792D6E33075"

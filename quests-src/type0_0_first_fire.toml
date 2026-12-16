@@ -308,7 +308,7 @@ x = -3.25
 y = 11.75
 shape = "circle"
 size = 1.0
-task = [{ item = "minecraft:copper_ingot" }, { item = "gtceu:raw_chalcopyrite" }]
+task = [{ item = "minecraft:copper_ingot" }]
 text = """
 Needed for: Bronze Dust.
 """
@@ -324,7 +324,7 @@ x = -1.25
 y = 11.75
 shape = "circle"
 size = 1.0
-task = [{ item = "gtceu:tin_ingot" }, { item = "gtceu:raw_cassiterite" }]
+task = [{ item = "gtceu:tin_ingot" }]
 text = """
 Needed for: Bronze Dust.
 """

@@ -296,7 +296,9 @@
 			description: [
 				"{typeomega.quest.4C58C4CD61D5370D.desc.0}"
 				""
-				"{typeomega.quest.4C58C4CD61D5370D.desc.2}"
+				"{\"text\":\"https://discord.gg/TW5vugknk5\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/TW5vugknk5\"}}"
+				""
+				"{typeomega.quest.4C58C4CD61D5370D.desc.4}"
 			]
 			icon: "minecraft:bell"
 			id: "4C58C4CD61D5370D"
