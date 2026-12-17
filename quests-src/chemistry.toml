@@ -4002,3 +4002,123 @@ hide_lines = true
 text = """
 Made in the Large Chemical Reactor (EV) from Sodium Hydroxide Dust, Diethylenetriamine Pentaacetonitrile, Oxygen.
 """
+
+[[quest]]
+key = "opt3_fluorine_silica"
+title = "Fluorine & Optical Silica"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "HV"
+icon = "typeomega:optical_silica_dust"
+x = 48.0
+y = 0.0
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Acid-leach Fluorite with Sulfuric Acid to obtain Hydrofluoric Acid, then cycle SiF4 with a 5% fixed HF loss to produce Optical Silica for AE2 Quartz Glass, 2x Silicon, and Photonic Boards.
+"""
+
+[[quest]]
+key = "opt3_omega_fuels"
+title = "Omega Fuels (CBD-Ω / HOG-Ω / Hypergolic)"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "HV–IV"
+icon = "gtceu:diesel_bucket"
+x = 48.0
+y = 1.5
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Upgrade Diesel with Ethyl Nitrate and Borax into CBD-Ω (HV), Gasoline with Toluene and Nitric Oxide into HOG-Ω (EV, catalyzed by Pt-Re), and Hydrazine + N2O4 into Hypergolic-IV (T3 Rocket).
+"""
+
+[[quest]]
+key = "opt3_lunar_zircon"
+title = "Lunar Zircon: Zircaloy & HfC"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "EV"
+icon = "typeomega:zircaloy_ingot"
+x = 48.0
+y = 3.0
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Separate Lunar Zircon using TBP Solvent (5% fixed loss) into Zirconium Dioxide and Hafnium Dioxide, then smelt Zircaloy for the Cryo-Fissile Reactor and Hafnium Carbide in the EBF.
+"""
+
+[[quest]]
+key = "opt3_martian_rhenium"
+title = "Martian Rhenium & Pt-Re Catalyst"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "EV"
+icon = "typeomega:pt_re_catalyst"
+x = 48.0
+y = 4.5
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Roast Martian Molybdenite with Ammonia in the Reaction Furnace to obtain Ammonium Perrhenate, then smelt Rhenium-Tungstensteel or craft the Pt-Re Reforming Catalyst (90% regeneration).
+"""
+
+[[quest]]
+key = "opt3_venus_ge_sc"
+title = "Venusian SiGe & Al-Sc"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "IV"
+icon = "typeomega:silicon_germanium_ingot"
+x = 48.0
+y = 6.0
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Leach Germanite and Scandite from Venus to smelt Silicon-Germanium (for Exo-SMDs and Photonic Wafers) and Aluminium-Scandium (for Photonic Mainframes and IV+ structures).
+"""
+
+[[quest]]
+key = "opt3_pge_molten_salt"
+title = "Molten-Salt PGE & DMAc PBI"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "EV–IV"
+icon = "gtceu:platinum_dust"
+x = 48.0
+y = 7.5
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Chlorinate Platinum Group Sludge in molten Salt/RockSalt, extract Pt/Pd with TBP (5% loss), fuse the residue with NaOH, and distill Os/Ru tetroxides. Produce Epoxy from Glycerol and PBI in a 5%-loss DMAc loop.
+"""
+
+[[quest]]
+key = "opt3_photonic_circuits"
+title = "Exo-SMD & Photonic Circuits"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "EV–ZPM"
+icon = "typeomega:photonic_processor"
+x = 48.0
+y = 9.0
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Assemble 32x-yield Exo-SMD components using Zircaloy, SiGe, Rhenium, and Al-Sc, then build the Photonic Circuit family (EV Processor to ZPM Mainframe) inside the Cleanroom.
+"""
+
+[[quest]]
+key = "opt3_astralium_aetherium"
+title = "Astralium & Aetherium Quiral"
+role = "optional"
+deps = ["type0_6_power_grid:lcr"]
+subtitle = "IV–LuV"
+icon = "typeomega:astralium_ingot"
+x = 48.0
+y = 10.5
+task = [{ checkmark = "Done" }]
+hide_lines = true
+text = """
+Bridge Type 0 to Type I by synthesizing Astralium from Fluorite, HF, and Diborane over Pt-Re, then combine it with Rare Earth Oxide and POCl3 to form Aetherium Quiral.
+"""

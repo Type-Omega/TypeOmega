@@ -6,7 +6,7 @@
 	shape: "GEAR"
 	parent: "507C05D569D966B0"
 	positionX: 1200
-	positionY: -120
+	positionY: -40
 	position_is_center: true
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"

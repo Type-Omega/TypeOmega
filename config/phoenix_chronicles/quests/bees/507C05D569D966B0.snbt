@@ -6,7 +6,7 @@
 	shape: "DIAMOND"
 	parent: "3D8102E26BB79B9D"
 	positionX: 1000
-	positionY: -120
+	positionY: -40
 	position_is_center: true
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"

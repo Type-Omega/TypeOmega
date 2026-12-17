@@ -205,6 +205,70 @@ file = "config/ftbbackups2.json"
 hash = "7e88163a0edc7f75f7b0d79bc700f262cb80d6bf522f1dc150369069e54805da"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "49177a8acc928a277c2bad5bf9e00e930f478125318e3d41ea83e4b110f52253"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bees.snbt"
+hash = "72e57f238f3a237323fa1b710f0f7753300e49ecd400242c3467d4489fb91df7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chemistry.snbt"
+hash = "1baa8c7d3db7575cb498987e13e003955d30e53b25848df75e1a33602a69520d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/multiblocks.snbt"
+hash = "9de44f7be461526c52d21f7f9fa8fa67d25f3af1f0cf58c7e820ed25d30084e7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/periodic.snbt"
+hash = "aa438fdb76bbb811e5339fe0542da7c1c0dfe375baba202c5cc8e098c50c12c4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_0_first_fire.snbt"
+hash = "781b21a7d9310b05a01a8c61d066fdbda55e7c6321403340fd5a94c2975a22ef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_1_steam_steel.snbt"
+hash = "b6a54c553a15a79f7dc41ea69bcab472d9e2506b8c27474464630c9926c2e6ba"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_2_electricity.snbt"
+hash = "19867cbf03c2f2316ec91cbbdaf1f32f067f219ab8973729a1313fdc6f853409"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_3_blast_furnace.snbt"
+hash = "c1d775cc5f78aca6fa673ff447fccb7ba3bea5f7ac5442ec9d201b7e531976b0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_4_medium_voltage.snbt"
+hash = "e1ab9abb73bb41f704e4ff758c1028d514075d9a8dbb75605b725da34935809e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_5_end_of_mv.snbt"
+hash = "f34600c21c7a0d0078bbd9eb94b5465740a5bb0f412562cc9dad8c33c416ef47"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_6_power_grid.snbt"
+hash = "f93a2015a5d239a93ef2f5b48f208fb26eb009e6bab282cc4e5b27868ba2dde2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_7_moon.snbt"
+hash = "2275ef279fe13cdfdbe59f26e1e0366c7d3a9f4d70d7ab8dc1478972072fab0b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/type0_8_fusion.snbt"
+hash = "6c39c0afe52da6155994c21201a9b33d211f3c74c13dfb8fc335ea52daf4bdb7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/welcome.snbt"
+hash = "22612c6dfa691007c785979520ad0b37eac53b1522e8205e59a943d71f198e85"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wireless.snbt"
+hash = "d348eb3a860bfa67903b40f6ccba73282af9c3c35ac08f3fe605d34a8620b2bd"
+
+[[files]]
 file = "config/ftbxmodcompat.snbt"
 hash = "2291ae4641c92dbc9b811fef4b309170d70e468101476c2c0b8db62c651ba5b4"
 
@@ -358,15 +422,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "260323e4409674c65c6416c76d3852b948ead2ce0e26142a900b8cc936d596cd"
+hash = "b877a703738a57cdadb2ba3be61e57d0a3b7b8cfe24406de7e166423fc0730f7"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "4b308b1d4f77053d481373840f69b64c565e84856c26bc99e3e8483495098bb1"
+hash = "7db9cb1efa30ac35e7ad7930c87403dbc1ca5e5099cb002d60432678d49ccecf"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "239f2bdc7075eaaf1c2374a1956b4ff3d74a04aed419b6ccf81c33d6e45fd466"
+hash = "4d1fe301a2d0b4130eb70e5f476a90fb0f911cbc1290a26630f7a5c61e7eedd8"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -553,12 +617,20 @@ file = "config/phoenix_chronicles/quests/bees/1136E33E3FD99DE1.snbt"
 hash = "226587aed9816828db512794b22ed4d22219f908742f2c0247a77e1540c1542a"
 
 [[files]]
+file = "config/phoenix_chronicles/quests/bees/1685811444ED85F7.snbt"
+hash = "20b22907e054137c8aebbb18c519aea28f2293a518a9dfd48271ff6bcc8e07ab"
+
+[[files]]
 file = "config/phoenix_chronicles/quests/bees/1D7DEEAD4BE44447.snbt"
 hash = "9761c4c3f7c46b2149e906b9166988529df36fb07e80518bd309c791e37b9bd9"
 
 [[files]]
+file = "config/phoenix_chronicles/quests/bees/1DF436E3EBD604C7.snbt"
+hash = "c700a43e912c514cfb51362f451ca402c1df8d2567cdf17b55a0e5a6ab940200"
+
+[[files]]
 file = "config/phoenix_chronicles/quests/bees/219D196510C59DB9.snbt"
-hash = "c88288406a825d4de769e4b66506ebfe94d934a8ee69d831549fbb767d92836e"
+hash = "ec8b0e6cb419fee184516db639ddfd6ed2851ad772cf40ff11e170ee3f9e4e3d"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/21AD28D820DFECB8.snbt"
@@ -570,7 +642,7 @@ hash = "80f101566d0a0e9d2771c8a880cf491621a3045d3ee79870d2499d534b5fdeb2"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/2535A718162CB2E2.snbt"
-hash = "d72f709e2747f98644894ee2118ab937e0a72c6b5414d2a80ccf2cf426b71ace"
+hash = "305e221888a7588ddf7713cfc0df2b2cc64b1184d9a6f3d0e0672bd3e9e94f10"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/31DD6AE311206BCD.snbt"
@@ -582,11 +654,11 @@ hash = "9da4b7ef16c2e11d21594c289e9028a154990480eb4c00eafb0cdc1e1e991100"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/3A013B69A818827F.snbt"
-hash = "c8327b5d7d2c223144f7ebdbb20ba2b26b2b5af7547bea76ddc93b06583dcaef"
+hash = "3677788e5e1d48582deda3e7e753f24b8feab57f703c45bddc37cdbf145982cf"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/3D8102E26BB79B9D.snbt"
-hash = "439d3d6df56262d85803d1fd78a64c3bc7ee487ef16ff0d5c206c2dbed9e25cc"
+hash = "5dab104583c65f2f672c019519a2b5c5c8ff16cf8214dc31e42c8f114ee1aab2"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/41BEC28E3DE99535.snbt"
@@ -594,7 +666,7 @@ hash = "cac5c356ccd9ef5a5933dd754b3f70d409a4b463e366589ec54381dfb9dc1677"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/42AA16528190DF42.snbt"
-hash = "ce0b488a347b41e70a13882acca16f945ec78c2bab44a0b6d3545920f97d3965"
+hash = "b1358ba0f2eb9c4bd9ba9a6b673c28548d289704f8dffcc67fde68b78c5b1659"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/4790D813C056FF96.snbt"
@@ -606,11 +678,11 @@ hash = "78e9a4f5cb8370da8b008bef7d3cd60036c1102fc439bece3a1c491e1a3f55ef"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/507C05D569D966B0.snbt"
-hash = "4e2fe7d3d051952ac8c368c3ff3411c495e18ec9b0b0a31e77dfc198f8672eda"
+hash = "43d73e4010aabcb414810211d20476e7b6076528363623883d77343e98125312"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/51D8AAB6238D516E.snbt"
-hash = "df7ed35b3d5925d78c391035aab52ce918d0500b90d0b9194e3d171da52f7765"
+hash = "4a87131176f1b680ac450160ca9c1c52e81f197c96492cf7619f969a9fbbec8f"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/534EA0EFEFEF196A.snbt"
@@ -622,7 +694,7 @@ hash = "e0e06248844ac549953a73ec02b74374d5857d0b0f5ee04720cee90f3294d72b"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/573571971D99A31B.snbt"
-hash = "f9e026184693b918a13abaeed579b57da9b2a7f3ab9258405d9bea6b1387567c"
+hash = "aecc689eceee5b45790408435f3babf5de1c461f6b99fe09c9c748d0d3d8bb38"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/57A6FBE224B5D911.snbt"
@@ -630,11 +702,11 @@ hash = "0e3370364cf5577e4309722febf7cd912769ee3bb6928373ebfc38c7cb630b8a"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/605F4673AF1C8532.snbt"
-hash = "903ccba48978a1b8cb21664d3b82ed65c65f4919abcbeaf88b3591336b466211"
+hash = "ad369e8ff9fafa6116b607a76c98af525448409f83b376f374b49241e8594045"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/65BB5F1E3A49A0EB.snbt"
-hash = "38ed72378a7627ae93ea16e03b3ce13ac7588fa802a69d269b21eee8b6a076c5"
+hash = "be7114bb618e98101ca9e2e13d541d099ced833f4eedc8a360f33ef880c736ef"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/bees/69D7D56F7A7554CF.snbt"
@@ -789,6 +861,10 @@ file = "config/phoenix_chronicles/quests/chemistry/11EB42D9DEB62037.snbt"
 hash = "25ad44742981bd76b1da4a1e92f229555c5fd3ff2395e9b4f81006e4ce8420bf"
 
 [[files]]
+file = "config/phoenix_chronicles/quests/chemistry/124B0EE9B859D94C.snbt"
+hash = "4a81dc64a428edc2c96ee9e2b54a67d9d4e1849d7aec2432293e296ce17e6206"
+
+[[files]]
 file = "config/phoenix_chronicles/quests/chemistry/1261D5DC9D8FF80A.snbt"
 hash = "fe294243c99d99b3269c04f1664eec7686381552794cf681c4f10a20e3fa9d20"
 
@@ -843,6 +919,14 @@ hash = "7bc2df8942a81953098792690b9be4e72ae4d20608d24fb5024f67d5171965a7"
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/174757CF7C22E607.snbt"
 hash = "1d0cf57121af0b296325906d042d66113693e8fcf807e781020fb1c0246dd8ec"
+
+[[files]]
+file = "config/phoenix_chronicles/quests/chemistry/1747EF00733DBC40.snbt"
+hash = "3c403a5c2bcecf570bc31806e85e1a0db6be9980148102428effcf2c0ab1b030"
+
+[[files]]
+file = "config/phoenix_chronicles/quests/chemistry/17BFB47D4F82AD47.snbt"
+hash = "f1e9b8927b6cf611a5bf609c8f9c0120323d408f389a7692b1f40b70a88af4f3"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/17CF6A78511D3700.snbt"
@@ -955,6 +1039,10 @@ hash = "89f6ccfce70794cc1b3b13f805183ccdc017ab3b7da526a868958d644dc502dd"
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/231114E009176FEA.snbt"
 hash = "51da18169fc0f5fa5052dc8d398a59caeffccc146888928bcfba6e1ddb70ed58"
+
+[[files]]
+file = "config/phoenix_chronicles/quests/chemistry/232FAFFCF7C9C83E.snbt"
+hash = "6208ed7ecd6d15974658664139f565ade5cc04ff4509ac2c06861941e47f77f4"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/23C7C8B90E03D6FB.snbt"
@@ -1297,6 +1385,10 @@ file = "config/phoenix_chronicles/quests/chemistry/481CE16D1F1D243D.snbt"
 hash = "fa8f606e214dcf8c9eeafae385f521a196d63602f509f8d17bdc5f7d213609e7"
 
 [[files]]
+file = "config/phoenix_chronicles/quests/chemistry/4A84E1C516D49991.snbt"
+hash = "8b97f4d81bbd7101272f8dc89efae51db706e1c6231eff0f86c49eacc3612b14"
+
+[[files]]
 file = "config/phoenix_chronicles/quests/chemistry/4AED0A87429B623E.snbt"
 hash = "dadf9ad18db4ff7cdeaba181cc35a703e1391ec3702eb8e08519628c516e4470"
 
@@ -1329,6 +1421,10 @@ file = "config/phoenix_chronicles/quests/chemistry/4CA30448C0806979.snbt"
 hash = "33d82ffa455673a9992e7f09f7f078f6ac29977e930070ad9796ae45bb912869"
 
 [[files]]
+file = "config/phoenix_chronicles/quests/chemistry/4CAB0D41BBC8A07A.snbt"
+hash = "70ac5a3bb096962650d485821ae0adadad6fb1647b0eedbcff47682c2561cfb5"
+
+[[files]]
 file = "config/phoenix_chronicles/quests/chemistry/4CAD700F7968B59A.snbt"
 hash = "9ea2be850fa5d0ed44ff74f251cb69629ec8d07fea11cf388ad3f3baa74ec63e"
 
@@ -1347,6 +1443,10 @@ hash = "2fa633c8074da85173199d689931b96e51e29deba60b734bd232e1219105b378"
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/4DDAFB0091458EC9.snbt"
 hash = "c8ad5d3b0557eff35773bce1fdb1ce016afc03718bd939b87716f4450eda4a2a"
+
+[[files]]
+file = "config/phoenix_chronicles/quests/chemistry/4E1317BD4705C606.snbt"
+hash = "e9c0081d21d29b1063727bfe7f3be248a02b9c27dd0cd48f0a534f119c0d1d2f"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/4E7E9528CBF86EBC.snbt"
@@ -1571,6 +1671,10 @@ hash = "df9a86a2cbe87a8e43809fb03e04c291a1f90f9862af27047e8ba9fd5720ffe3"
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/6A54D97B2B3A56C3.snbt"
 hash = "8635eb06b5e1b88470c516e015dc0f6e69e4a6c5bfc03e7de25ad96868b94d38"
+
+[[files]]
+file = "config/phoenix_chronicles/quests/chemistry/6BF81481C7A135B3.snbt"
+hash = "bc7b41030820e000153bd1f9a7383724f7070c6f6f319f76d50915f855bc63ca"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/chemistry/6C0E51F0D90272DC.snbt"
@@ -2075,6 +2179,10 @@ hash = "07e770b62718ca18dadede76d13868c6007d422266630fa8f5aef29722e660ee"
 [[files]]
 file = "config/phoenix_chronicles/quests/multiblocks/26B1FDD75A08CAA8.snbt"
 hash = "90ba7a17be949511adb84c0ba6cd6a192bde7de83c3faa15a6760f52845adb58"
+
+[[files]]
+file = "config/phoenix_chronicles/quests/multiblocks/27944018FF50C4E4.snbt"
+hash = "41e40e83ce51cafc87128784bfab0df7dbe9f8f257422672b1698ccd8d216963"
 
 [[files]]
 file = "config/phoenix_chronicles/quests/multiblocks/27B040A201F474CA.snbt"
@@ -6494,7 +6602,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "80ae0934ccb0d8e906af30a18f9d1538e6da90f5121817b0bc79f21154d13c51"
+hash = "5a04c514237fe5d85f93c97353cbad22102bbf701fa913fc7dd5f8ee9d4cf184"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.16.jar"

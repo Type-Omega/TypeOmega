@@ -400,3 +400,27 @@ The [item]Apia-Core[/] ([num]13×11×13[/] EV+ multiblock) holds [num]1[/] bee p
 
 Monocultures run at [num]100%[/]. Diverse colonies gain [num]+5%[/] per unique species (up to [num]+40%[/]) plus [num]+15%[/] output and [num]-15%[/] nutrient when all [num]4[/] eco groups are present. Use a [item]Colony Data Stick[/] to copy setups between domes.
 """
+
+[[quest]]
+key = "hv_ev_exo_bees"
+title = "HV–EV Exo-Bees"
+role = "optional"
+icon = "typeomega:lunar_zircon_dust"
+deps = ["apia_core"]
+subtitle = "Fluorite, Borax, Spodumene & Planetary Bees."
+task = [{ checkmark = "I bred the HV-EV Exo-Bees" }]
+text = """
+Expand your colony with HV mineral bees ([item]Fluorite[/], [item]Borax[/], [item]Spodumene[/]) and EV planetary Exo-Bees ([item]Lunar Zircon[/], [item]Martian Rhenium[/], [item]Monazite Rare[/], and [item]Radon Exo[/]).
+"""
+
+[[quest]]
+key = "iv_cleanroom_bees"
+title = "IV Cleanroom Bees"
+role = "optional"
+icon = "typeomega:venus_survey_data"
+deps = ["hv_ev_exo_bees"]
+subtitle = "Sludge, Venusian Germanium & Bio-Polymer."
+task = [{ checkmark = "I unlocked IV Cleanroom Bees" }]
+text = """
+IV bees never skip the chemical plant: [item]Platinum Sludge[/] outputs [item]Platinum Group Sludge[/], [item]Venusian Germanium[/] requires [item]Venus Survey Data[/], and [item]Bio-Polymer[/] feeds organic resin chains.
+"""

@@ -1518,3 +1518,12 @@ item = "gtna:space_probe_surface_reception"
 tier = "uhv"
 family = "space"
 text = []
+
+[[multiblock]]
+item = "typeomega:cryo_fissile_reactor"
+tier = "ev"
+family = "power"
+text = [
+    "9x11x9 Monumental Cherenkov Tower (EV-IV) using stackable NaK and Helium-4 Coolant Cells regenerated 100% in the Vacuum Freezer.",
+    "Irradiate Lithium-6, Bismuth, and Plutonium-239 targets to breed Tritium, Helium-3, Polonium-210, and Americium-241, then reprocess depleted rods via PUREX (5% TBP loss)."
+]

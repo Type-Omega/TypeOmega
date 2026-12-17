@@ -5,8 +5,8 @@
 	chapter: "BEES"
 	shape: "SQUARE"
 	parent: "573571971D99A31B"
-	positionX: 1040
-	positionY: -320
+	positionX: 1200
+	positionY: -240
 	position_is_center: true
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"

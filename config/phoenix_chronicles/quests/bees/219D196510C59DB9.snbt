@@ -6,7 +6,7 @@
 	shape: "SQUARE"
 	parent: "41BEC28E3DE99535"
 	positionX: 400
-	positionY: -600
+	positionY: -560
 	position_is_center: true
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"

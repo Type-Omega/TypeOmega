@@ -1,0 +1,30 @@
+{
+	id: "4CAB0D41BBC8A07A"
+	title: "{typeomega.quest.4CAB0D41BBC8A07A.title}"
+	description: "{typeomega.quest.4CAB0D41BBC8A07A.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5477184F53F22640"
+	positionX: 3840
+	positionY: 120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4CAB0D41BBC8A07A.subtitle}"
+	optional: true
+	icon_item: "gtceu:diesel_bucket"
+	prerequisites: [
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3FA0905552F12145"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

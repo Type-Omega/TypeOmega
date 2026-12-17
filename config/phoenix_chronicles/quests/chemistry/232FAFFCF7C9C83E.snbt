@@ -1,0 +1,30 @@
+{
+	id: "232FAFFCF7C9C83E"
+	title: "{typeomega.quest.232FAFFCF7C9C83E.title}"
+	description: "{typeomega.quest.232FAFFCF7C9C83E.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5477184F53F22640"
+	positionX: 3840
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.232FAFFCF7C9C83E.subtitle}"
+	optional: true
+	icon_item: "typeomega:optical_silica_dust"
+	prerequisites: [
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6E88C880ECD373F3"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

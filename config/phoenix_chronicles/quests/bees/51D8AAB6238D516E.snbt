@@ -6,7 +6,7 @@
 	shape: "PENTAGON"
 	parent: "367F3B42F20A7571"
 	positionX: 880
-	positionY: 0
+	positionY: -240
 	position_is_center: true
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"

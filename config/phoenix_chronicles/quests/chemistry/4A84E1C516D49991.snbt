@@ -1,0 +1,30 @@
+{
+	id: "4A84E1C516D49991"
+	title: "{typeomega.quest.4A84E1C516D49991.title}"
+	description: "{typeomega.quest.4A84E1C516D49991.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5477184F53F22640"
+	positionX: 3840
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4A84E1C516D49991.subtitle}"
+	optional: true
+	icon_item: "typeomega:photonic_processor"
+	prerequisites: [
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2723FE717F08AF3F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

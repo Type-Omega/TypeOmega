@@ -1,0 +1,30 @@
+{
+	id: "1DF436E3EBD604C7"
+	title: "{typeomega.quest.1DF436E3EBD604C7.title}"
+	description: "{typeomega.quest.1DF436E3EBD604C7.desc.0}"
+	chapter: "BEES"
+	shape: "DIAMOND"
+	parent: "1685811444ED85F7"
+	positionX: 1520
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1DF436E3EBD604C7.subtitle}"
+	optional: true
+	icon_item: "typeomega:venus_survey_data"
+	prerequisites: [
+		{
+			id: "1685811444ED85F7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2F8E7A3ED903F2B2"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}
