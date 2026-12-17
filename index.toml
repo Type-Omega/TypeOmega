@@ -54,11 +54,11 @@ hash = "ed68f0c0b35f9ebbb3d3f93a4913e314b04bfdeab480fc7683bd6ae392cd2e0e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "a0260a13abd1769a866a223cc53a37440d73d72b6847929ad3c61211947ff252"
+hash = "4379badbdcd93c2c8594efc8301a938945412d42465c4b0765299afa468c18e5"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
-hash = "ee0bd5bafefccd005a17e3b30e62ada945e1d1aa13e938e163c5f53ebfd1eb01"
+hash = "c171a9c7c322d607f404cdb6252b913e0fe91c526f2f3c3d1010c190ae6b4ada"
 
 [[files]]
 file = "config/badoptimizations.txt"
@@ -118,7 +118,7 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+hash = "51166b9251498023bec4fe2085140a32e4c6ac7a21b042a603a04f79a9d3e403"
 
 [[files]]
 file = "config/emi.css"
@@ -182,7 +182,7 @@ hash = "e3ca99e0f233e3bcf8b6762a85b1139f716bf96644318fe9cb022c270461b287"
 
 [[files]]
 file = "config/flerovium.json"
-hash = "5ff7773ef2512720f2ab358487c56c3ae87dbb92c3f492196d05df35d787e217"
+hash = "e54fbdc24af20785e217ebe3a65cf07946c111ee1dbc2b8c7bf2b19a2102ac56"
 
 [[files]]
 file = "config/fml.toml"
@@ -6011,8 +6011,8 @@ hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true
 
 [[files]]
-file = "mods/ascopt-0.4.0.jar"
-hash = "96789aca2fa91a370f44a97b37bca1a56a1d5457cf7b4d2b7eae251b3b9f0be9"
+file = "mods/ascopt-0.4.1.jar"
+hash = "4279d50944a43651cee3423cc2a63807af5cfd66b1589a631764d51eed379000"
 
 [[files]]
 file = "mods/asynclocator.pw.toml"
@@ -6325,8 +6325,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.15.jar"
-hash = "253799e4d4484bacfe8d05a922ead193b813b19acdeb6a905eda772c05250f06"
+file = "mods/gtna-0.6.17.jar"
+hash = "6a9840f3aa851ea1d4ff2c808174d79217460ec93c4952bb6b22101471063be8"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -6487,8 +6487,8 @@ hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
 metafile = true
 
 [[files]]
-file = "mods/planomega-0.1.5.jar"
-hash = "f25d26a2323b5864a407b7564c2a2fa232584f2eb20767f5fb86a251c444ca4d"
+file = "mods/planomega-0.1.6.jar"
+hash = "1146f855959bb7e26a92c08ca4cc415e99df3be09d4466e9f971cdab8698c5e8"
 
 [[files]]
 file = "mods/polyeng.pw.toml"
@@ -6602,7 +6602,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "5a04c514237fe5d85f93c97353cbad22102bbf701fa913fc7dd5f8ee9d4cf184"
+hash = "9a3b87cb45c738332254e60bae4d5375c864a86ef1450ecb32a769ee536f3cf9"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.16.jar"

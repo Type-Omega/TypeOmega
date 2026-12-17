@@ -289,10 +289,10 @@
     },
     {
       "mod_id": "ascopt",
-      "filename": "ascopt-0.4.0.jar",
-      "sha256": "96789aca2fa91a370f44a97b37bca1a56a1d5457cf7b4d2b7eae251b3b9f0be9",
+      "filename": "ascopt-0.4.1.jar",
+      "sha256": "4279d50944a43651cee3423cc2a63807af5cfd66b1589a631764d51eed379000",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/ascopt-0.4.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-d566-releases/ascopt-0.4.1.jar",
       "requires": []
     },
     {
@@ -921,10 +921,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.15.jar",
-      "sha256": "253799e4d4484bacfe8d05a922ead193b813b19acdeb6a905eda772c05250f06",
+      "filename": "gtna-0.6.17.jar",
+      "sha256": "6a9840f3aa851ea1d4ff2c808174d79217460ec93c4952bb6b22101471063be8",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-16-bees-textures/gtna-0.6.15.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-d566-releases/gtna-0.6.17.jar",
       "requires": []
     },
     {
@@ -1229,10 +1229,10 @@
     },
     {
       "mod_id": "planomega",
-      "filename": "planomega-0.1.5.jar",
-      "sha256": "f25d26a2323b5864a407b7564c2a2fa232584f2eb20767f5fb86a251c444ca4d",
+      "filename": "planomega-0.1.6.jar",
+      "sha256": "1146f855959bb7e26a92c08ca4cc415e99df3be09d4466e9f971cdab8698c5e8",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-10-releases/planomega-0.1.5.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-d566-releases/planomega-0.1.6.jar",
       "requires": []
     },
     {
@@ -1450,9 +1450,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "5a04c514237fe5d85f93c97353cbad22102bbf701fa913fc7dd5f8ee9d4cf184",
+      "sha256": "9a3b87cb45c738332254e60bae4d5375c864a86ef1450ecb32a769ee536f3cf9",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-option3/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-d566-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {
