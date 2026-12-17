@@ -126,11 +126,11 @@ restrictedItems:
   allowInfinityCovers: true
 
   # En: Allow output boost parts.
-  allowOutputBoostParts: true
+  allowOutputBoostParts: false
 
   # En: Output boost parts are ordinary items: recipes and creative tab in every difficulty,
   # even when the other restricted items stay off.
-  outputBoostPartsAlwaysAvailable: true
+  outputBoostPartsAlwaysAvailable: false
 
   # En: Allow infinite input parts.
   allowInfiniteInputParts: true
