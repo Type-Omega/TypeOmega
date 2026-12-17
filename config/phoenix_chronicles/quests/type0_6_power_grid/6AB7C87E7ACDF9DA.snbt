@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:50BDC891B360A5AF"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_energy_output_hatch"
+			type: "item_check"
+			item_id: "gtceu:hv_energy_output_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

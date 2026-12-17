@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2DE0701017A5729B"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_electric_piston"
+			type: "item_check"
+			item_id: "gtceu:mv_electric_piston"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

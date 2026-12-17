@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:4570DFCE470D14A7"
 			optional: false
-			type: "item"
-			item: "gtna:particle_stream_matrix_filling_machine"
+			type: "item_check"
+			item_id: "gtna:particle_stream_matrix_filling_machine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

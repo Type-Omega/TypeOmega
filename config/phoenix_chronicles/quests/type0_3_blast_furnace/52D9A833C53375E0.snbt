@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:1BF5963E218E25E2"
 			optional: false
-			type: "item"
-			item: "gtceu:cupronickel_double_wire"
+			type: "item_check"
+			item_id: "gtceu:cupronickel_double_wire"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

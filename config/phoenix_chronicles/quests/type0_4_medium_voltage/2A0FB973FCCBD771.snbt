@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:1029343980C62C4F"
 			optional: false
-			type: "item"
-			item: "ae2:pattern_provider"
+			type: "item_check"
+			item_id: "ae2:pattern_provider"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:0F718DECE5ED5156"
 			optional: false
-			type: "item"
-			item: "ae2:molecular_assembler"
+			type: "item_check"
+			item_id: "ae2:molecular_assembler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

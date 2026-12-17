@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:4240F28C2F3F8B76"
 			optional: false
-			type: "item"
-			item: "gtceu:iodine_dust"
+			type: "item_check"
+			item_id: "gtceu:iodine_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

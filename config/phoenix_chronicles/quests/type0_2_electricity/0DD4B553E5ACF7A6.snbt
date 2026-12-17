@@ -27,34 +27,38 @@
 		{
 			task_id: "typeomega:1537C4A0EAD05EEE"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_bender"
+			type: "item_check"
+			item_id: "gtceu:lv_bender"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:5EA1A8E1FD0A37A9"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_lathe"
+			type: "item_check"
+			item_id: "gtceu:lv_lathe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:6C3E906D1453DBC4"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_extruder"
+			type: "item_check"
+			item_id: "gtceu:lv_extruder"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:02C70F82A17FC9E1"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_forming_press"
+			type: "item_check"
+			item_id: "gtceu:lv_forming_press"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:7C316CD2E1CA7956"
 			optional: false
-			type: "item"
-			item: "gtna:steam_cobbler"
+			type: "item_check"
+			item_id: "gtna:steam_cobbler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:bronze_ingot"
+			item_id: "gtceu:bronze_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

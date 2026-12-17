@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:6CBA3C754D2BF2B5"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_sodium_battery"
+			type: "item_check"
+			item_id: "gtceu:lv_sodium_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

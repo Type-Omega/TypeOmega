@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:26444F7EF4BD52DD"
 			optional: false
-			type: "item"
-			item: "gtna:thermal_power_pump"
+			type: "item_check"
+			item_id: "gtna:thermal_power_pump"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:bronze_ingot"
+			item_id: "gtceu:bronze_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

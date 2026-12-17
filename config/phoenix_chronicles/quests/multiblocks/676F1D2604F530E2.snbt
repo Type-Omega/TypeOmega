@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:651D72934A3A27D7"
 			optional: false
-			type: "item"
-			item: "gtna:phase_change_cube"
+			type: "item_check"
+			item_id: "gtna:phase_change_cube"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

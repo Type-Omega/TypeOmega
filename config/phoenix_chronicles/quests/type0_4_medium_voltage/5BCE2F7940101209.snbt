@@ -31,18 +31,20 @@
 		{
 			task_id: "typeomega:2D02BD527030BD10"
 			optional: false
-			type: "item"
-			item: "gtceu:ulpic_wafer"
+			type: "item_check"
+			item_id: "gtceu:ulpic_wafer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1CB8752F60C54957"
 			optional: false
-			type: "item"
-			item: "gtceu:ulpic_chip"
+			type: "item_check"
+			item_id: "gtceu:ulpic_chip"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

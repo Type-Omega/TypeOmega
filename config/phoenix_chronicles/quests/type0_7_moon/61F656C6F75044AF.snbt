@@ -23,26 +23,29 @@
 		{
 			task_id: "typeomega:65AE7D2C79B77CEB"
 			optional: false
-			type: "item"
-			item: "gtceu:moon_stone_neodymium_ore"
+			type: "item_check"
+			item_id: "gtceu:moon_stone_neodymium_ore"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:3BD87394C0E46EC7"
 			optional: false
-			type: "item"
-			item: "gtceu:moon_stone_bastnasite_ore"
+			type: "item_check"
+			item_id: "gtceu:moon_stone_bastnasite_ore"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:69DCF43264E1FE6D"
 			optional: false
-			type: "item"
-			item: "gtceu:raw_neodymium"
+			type: "item_check"
+			item_id: "gtceu:raw_neodymium"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

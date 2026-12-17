@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:3AF4E26D512EBED8"
 			optional: false
-			type: "item"
-			item: "gtna:compound_extreme_cooling_unit"
+			type: "item_check"
+			item_id: "gtna:compound_extreme_cooling_unit"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

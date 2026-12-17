@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2E3D2CD0C606C98C"
 			optional: false
-			type: "item"
-			item: "typeomega:sodium_tungstate_bucket"
+			type: "item_check"
+			item_id: "typeomega:sodium_tungstate_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

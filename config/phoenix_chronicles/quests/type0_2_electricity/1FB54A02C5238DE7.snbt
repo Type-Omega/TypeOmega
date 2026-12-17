@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7A1130F0AFF67027"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_centrifuge"
+			type: "item_check"
+			item_id: "gtceu:lv_centrifuge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

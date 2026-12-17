@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:400E534B5A769597"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_cutter"
+			type: "item_check"
+			item_id: "gtceu:hv_cutter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

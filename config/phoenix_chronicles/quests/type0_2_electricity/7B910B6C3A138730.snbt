@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:1E95E664DDCC31AE"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_sifter"
+			type: "item_check"
+			item_id: "gtna:large_steam_sifter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

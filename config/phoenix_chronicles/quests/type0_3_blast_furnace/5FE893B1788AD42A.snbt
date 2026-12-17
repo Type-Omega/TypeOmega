@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:5DEBB237A8E252A7"
 			optional: false
-			type: "item"
-			item: "gtceu:invar_plate"
+			type: "item_check"
+			item_id: "gtceu:invar_plate"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:54ECB8CA7CA47C3C"
 			optional: false
-			type: "item"
-			item: "gtceu:invar_frame"
+			type: "item_check"
+			item_id: "gtceu:invar_frame"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

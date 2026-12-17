@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6976FA7A46B6A34D"
 			optional: false
-			type: "item"
-			item: "gtceu:coke_oven_bricks"
+			type: "item_check"
+			item_id: "gtceu:coke_oven_bricks"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

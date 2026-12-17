@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:73FD8EE5C9B0035B"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_fermenter"
+			type: "item_check"
+			item_id: "gtceu:lv_fermenter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

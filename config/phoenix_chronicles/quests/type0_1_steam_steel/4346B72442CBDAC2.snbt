@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2B9C0E021EA3F488"
 			optional: false
-			type: "item"
-			item: "gtceu:fireclay_dust"
+			type: "item_check"
+			item_id: "gtceu:fireclay_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

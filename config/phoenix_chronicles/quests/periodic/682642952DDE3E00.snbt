@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:63A4F316BF78B107"
 			optional: false
-			type: "item"
-			item: "gtceu:aluminium_ingot"
+			type: "item_check"
+			item_id: "gtceu:aluminium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

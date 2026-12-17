@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:70F58C22CEDE25F8"
 			optional: false
-			type: "item"
-			item: "gtceu:red_steel_ingot"
+			type: "item_check"
+			item_id: "gtceu:red_steel_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:25B47E5E4EC57AFF"
 			optional: false
-			type: "item"
-			item: "gtceu:red_steel_buzz_saw_blade"
+			type: "item_check"
+			item_id: "gtceu:red_steel_buzz_saw_blade"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:0230005CD4B74F38"
 			optional: false
-			type: "item"
-			item: "gtceu:high_performance_computation_array"
+			type: "item_check"
+			item_id: "gtceu:high_performance_computation_array"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:naquadah_alloy_ingot"
+			item_id: "gtceu:naquadah_alloy_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:3286E43A0764B820"
 			optional: false
-			type: "item"
-			item: "gtna:dimensionally_transcendent_plasma_forge"
+			type: "item_check"
+			item_id: "gtna:dimensionally_transcendent_plasma_forge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

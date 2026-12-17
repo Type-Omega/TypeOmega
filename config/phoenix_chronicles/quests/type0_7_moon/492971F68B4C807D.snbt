@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:0B880F8B37639513"
 			optional: false
-			type: "item"
-			item: "gtceu:gray_glass_lens"
+			type: "item_check"
+			item_id: "gtceu:gray_glass_lens"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1A727CA26CA27F32"
 			optional: false
-			type: "item"
-			item: "gtceu:pink_glass_lens"
+			type: "item_check"
+			item_id: "gtceu:pink_glass_lens"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

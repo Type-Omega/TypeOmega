@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:0EF422B655C9EB6B"
 			optional: false
-			type: "item"
-			item: "typeomega:diborane_bucket"
+			type: "item_check"
+			item_id: "typeomega:diborane_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

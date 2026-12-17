@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:0C63DE22C84D577C"
 			optional: false
-			type: "item"
-			item: "typeomega:large_furnace"
+			type: "item_check"
+			item_id: "typeomega:large_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

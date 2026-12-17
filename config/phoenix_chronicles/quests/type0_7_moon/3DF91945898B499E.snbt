@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:37541349A0558297"
 			optional: false
-			type: "item"
-			item: "ad_astra:raw_desh"
+			type: "item_check"
+			item_id: "ad_astra:raw_desh"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:0B3DC57F4654DB24"
 			optional: false
-			type: "item"
-			item: "ad_astra:desh_ingot"
+			type: "item_check"
+			item_id: "ad_astra:desh_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

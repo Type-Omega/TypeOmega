@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:2631699D50917EAC"
 			optional: false
-			type: "item"
-			item: "modern_manipulator:mm_uplink"
+			type: "item_check"
+			item_id: "modern_manipulator:mm_uplink"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:darmstadtium_ingot"
+			item_id: "gtceu:darmstadtium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

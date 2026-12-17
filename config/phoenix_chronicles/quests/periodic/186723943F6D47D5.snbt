@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:1FA104F10E61D226"
 			optional: false
-			type: "item"
-			item: "gtceu:nitrogen_bucket"
+			type: "item_check"
+			item_id: "gtceu:nitrogen_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

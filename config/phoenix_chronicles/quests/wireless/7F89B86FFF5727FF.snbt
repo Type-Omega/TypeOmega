@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.7F89B86FFF5727FF.subtitle}"
 	icon_item: "gtna:nexus_flux_matrix"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:699B614D01B79641"
 			optional: false
-			type: "item"
-			item: "gtna:nexus_flux_matrix"
+			type: "item_check"
+			item_id: "gtna:nexus_flux_matrix"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

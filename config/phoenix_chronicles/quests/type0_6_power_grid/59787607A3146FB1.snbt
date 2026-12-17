@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:42110211CAC65D93"
 			optional: false
-			type: "item"
-			item: "minecraft:ender_eye"
+			type: "item_check"
+			item_id: "minecraft:ender_eye"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

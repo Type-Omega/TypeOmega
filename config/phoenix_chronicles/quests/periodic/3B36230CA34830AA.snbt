@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:3ED846D4F8A4A53E"
 			optional: false
-			type: "item"
-			item: "gtceu:darmstadtium_ingot"
+			type: "item_check"
+			item_id: "gtceu:darmstadtium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

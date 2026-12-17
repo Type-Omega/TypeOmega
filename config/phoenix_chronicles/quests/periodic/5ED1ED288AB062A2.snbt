@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:51CFFC982A1B57DE"
 			optional: false
-			type: "item"
-			item: "gtceu:palladium_ingot"
+			type: "item_check"
+			item_id: "gtceu:palladium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.2B6173DF6A342CF8.subtitle}"
 	icon_item: "typeomega:crafting_station"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:50366AA80439932C"
 			optional: false
-			type: "item"
-			item: "typeomega:crafting_station"
+			type: "item_check"
+			item_id: "typeomega:crafting_station"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

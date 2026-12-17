@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:5DA6A6D357D2441B"
 			optional: false
-			type: "item"
-			item: "gtna:infernal_coke_oven"
+			type: "item_check"
+			item_id: "gtna:infernal_coke_oven"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:steel_ingot"
+			item_id: "gtceu:steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:69F0125FB909137F"
 			optional: false
-			type: "item"
-			item: "gtna:analysis_and_research_center"
+			type: "item_check"
+			item_id: "gtna:analysis_and_research_center"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:darmstadtium_ingot"
+			item_id: "gtceu:darmstadtium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7A737A2AD938DC64"
 			optional: false
-			type: "item"
-			item: "ae2:charger"
+			type: "item_check"
+			item_id: "ae2:charger"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

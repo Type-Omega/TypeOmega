@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:1B795EAB6F9627B1"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_transformer_1a"
+			type: "item_check"
+			item_id: "gtceu:hv_transformer_1a"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

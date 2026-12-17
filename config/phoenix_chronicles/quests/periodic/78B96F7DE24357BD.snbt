@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:483F07DF76A34CDD"
 			optional: false
-			type: "item"
-			item: "gtceu:hydrogen_bucket"
+			type: "item_check"
+			item_id: "gtceu:hydrogen_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

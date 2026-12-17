@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:36B49A0927A68CE8"
 			optional: false
-			type: "item"
-			item: "gtceu:chlorine_bucket"
+			type: "item_check"
+			item_id: "gtceu:chlorine_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

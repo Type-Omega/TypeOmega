@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:17313AC3C1017914"
 			optional: false
-			type: "item"
-			item: "gtceu:lp_steam_macerator"
+			type: "item_check"
+			item_id: "gtceu:lp_steam_macerator"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

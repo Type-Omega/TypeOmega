@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:14E93053439C634B"
 			optional: false
-			type: "item"
-			item: "gtceu:dimethylamine_bucket"
+			type: "item_check"
+			item_id: "gtceu:dimethylamine_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

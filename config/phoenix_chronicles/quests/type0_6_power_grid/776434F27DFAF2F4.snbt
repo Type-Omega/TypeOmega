@@ -27,18 +27,20 @@
 		{
 			task_id: "typeomega:1B685588AB163A6E"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_lithium_battery"
+			type: "item_check"
+			item_id: "gtceu:hv_lithium_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:06756B3678A993BB"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_battery_buffer_4x"
+			type: "item_check"
+			item_id: "gtceu:hv_battery_buffer_4x"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

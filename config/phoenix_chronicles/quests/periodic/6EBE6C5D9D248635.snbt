@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:30301523DA687810"
 			optional: false
-			type: "item"
-			item: "gtceu:zirconium_dust"
+			type: "item_check"
+			item_id: "gtceu:zirconium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

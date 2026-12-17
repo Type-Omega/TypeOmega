@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:4EA281DBBB764A88"
 			optional: false
-			type: "item"
-			item: "typeomega:crude_aluminium_ingot"
+			type: "item_check"
+			item_id: "typeomega:crude_aluminium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:65C49E7684DCCCD4"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_laser_engraver"
+			type: "item_check"
+			item_id: "gtceu:mv_laser_engraver"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

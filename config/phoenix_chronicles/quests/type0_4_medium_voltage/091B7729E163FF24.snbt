@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.091B7729E163FF24.subtitle}"
 	icon_item: "gtceu:kanthal_coil_block"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:3A9968B28875CD6A"
 			optional: false
-			type: "item"
-			item: "gtceu:kanthal_coil_block"
+			type: "item_check"
+			item_id: "gtceu:kanthal_coil_block"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

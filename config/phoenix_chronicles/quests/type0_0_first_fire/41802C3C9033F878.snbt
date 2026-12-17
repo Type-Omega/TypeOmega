@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:4F34AB269F60CCD5"
 			optional: false
-			type: "item"
-			item: "minecraft:book"
+			type: "item_check"
+			item_id: "minecraft:book"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:19B04638F8C60FFC"
 			optional: false
-			type: "item"
-			item: "minecraft:paper"
+			type: "item_check"
+			item_id: "minecraft:paper"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

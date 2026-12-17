@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:6CE0FC598F44EA97"
 			optional: false
-			type: "item"
-			item: "gtceu:nickel_ingot"
+			type: "item_check"
+			item_id: "gtceu:nickel_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

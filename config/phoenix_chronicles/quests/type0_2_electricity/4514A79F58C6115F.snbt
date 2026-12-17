@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:3B84802096A32A36"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_battery_buffer_4x"
+			type: "item_check"
+			item_id: "gtceu:lv_battery_buffer_4x"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:0CB33300F543A7DE"
 			optional: false
-			type: "item"
-			item: "gtceu:calcium_dust"
+			type: "item_check"
+			item_id: "gtceu:calcium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

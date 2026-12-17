@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:5FADA0BEC2686E2A"
 			optional: false
-			type: "item"
-			item: "productivebees:honey_treat"
+			type: "item_check"
+			item_id: "productivebees:honey_treat"
 			count: 4
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7E8E354849A43B09"
 			optional: false
-			type: "item"
-			item: "gtna:component_assembly_casing_lv"
+			type: "item_check"
+			item_id: "gtna:component_assembly_casing_lv"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

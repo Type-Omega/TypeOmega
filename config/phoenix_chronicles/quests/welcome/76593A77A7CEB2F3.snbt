@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.76593A77A7CEB2F3.subtitle}"
 	icon_item: "minecraft:oak_sapling"
 	prerequisites: [

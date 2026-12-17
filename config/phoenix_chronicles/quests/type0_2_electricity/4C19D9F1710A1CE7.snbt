@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:4E2B97AAEA208DE9"
 			optional: false
-			type: "item"
-			item: "typeomega:lv_thermal_hull"
+			type: "item_check"
+			item_id: "typeomega:lv_thermal_hull"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

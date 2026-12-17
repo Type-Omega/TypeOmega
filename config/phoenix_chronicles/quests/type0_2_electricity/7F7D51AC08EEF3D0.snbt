@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2AF9AE4C06E217E7"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_electric_pump"
+			type: "item_check"
+			item_id: "gtceu:lv_electric_pump"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

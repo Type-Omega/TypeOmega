@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6C60DB2CEEF1FE39"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_muffler_hatch"
+			type: "item_check"
+			item_id: "gtceu:lv_muffler_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

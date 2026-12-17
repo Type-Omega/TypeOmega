@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1E5A7FFE981D110B.subtitle}"
 	icon_item: "gtceu:lv_machine_hull"
 	prerequisites: [
@@ -27,23 +28,26 @@
 		{
 			task_id: "typeomega:7690875856E39152"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_machine_hull"
+			type: "item_check"
+			item_id: "gtceu:lv_machine_hull"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtna:echoite_vajra"
+			item_id: "gtna:echoite_vajra"
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "trofers:large_plate"
+			item_id: "trofers:large_plate"
 			nbt: {BlockEntityTag:{Trophy:"typeomega:steam_age"}}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

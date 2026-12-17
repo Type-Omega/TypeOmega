@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:7A9208D5AEA48A25"
 			optional: false
-			type: "item"
-			item: "gtceu:diode"
+			type: "item_check"
+			item_id: "gtceu:diode"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

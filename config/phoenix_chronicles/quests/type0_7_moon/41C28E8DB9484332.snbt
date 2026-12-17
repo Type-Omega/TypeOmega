@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.41C28E8DB9484332.subtitle}"
 	icon_item: "gtceu:rocket_fuel_bucket"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:36F92F3C5E16E100"
 			optional: false
-			type: "item"
-			item: "gtceu:rocket_fuel_bucket"
+			type: "item_check"
+			item_id: "gtceu:rocket_fuel_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

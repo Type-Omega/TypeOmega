@@ -35,10 +35,11 @@
 		{
 			task_id: "typeomega:194A35483BC4FAFF"
 			optional: false
-			type: "item"
-			item: "gtceu:micro_processor"
+			type: "item_check"
+			item_id: "gtceu:micro_processor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

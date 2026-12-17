@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:498C513CAACAC5B0"
 			optional: false
-			type: "item"
-			item: "gtceu:large_arc_smelter"
+			type: "item_check"
+			item_id: "gtceu:large_arc_smelter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:tungsten_steel_ingot"
+			item_id: "gtceu:tungsten_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

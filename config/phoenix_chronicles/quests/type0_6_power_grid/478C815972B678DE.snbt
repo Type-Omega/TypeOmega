@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:77454C7EEE131427"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_steam_turbine"
+			type: "item_check"
+			item_id: "gtceu:hv_steam_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.0FD19E08FEFEAFB6.subtitle}"
 	icon_item: "gtceu:lp_steam_alloy_smelter"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:2F5131FBECE11B4C"
 			optional: false
-			type: "item"
-			item: "gtceu:lp_steam_alloy_smelter"
+			type: "item_check"
+			item_id: "gtceu:lp_steam_alloy_smelter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

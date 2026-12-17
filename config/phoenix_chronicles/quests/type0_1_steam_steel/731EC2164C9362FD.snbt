@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:0BF0467BF2320965"
 			optional: false
-			type: "item"
-			item: "gtceu:sticky_resin"
+			type: "item_check"
+			item_id: "gtceu:sticky_resin"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

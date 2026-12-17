@@ -27,18 +27,20 @@
 		{
 			task_id: "typeomega:2B89842847545838"
 			optional: false
-			type: "item"
-			item: "ae2:formation_core"
+			type: "item_check"
+			item_id: "ae2:formation_core"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:46399AA26A778AF7"
 			optional: false
-			type: "item"
-			item: "ae2:annihilation_core"
+			type: "item_check"
+			item_id: "ae2:annihilation_core"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

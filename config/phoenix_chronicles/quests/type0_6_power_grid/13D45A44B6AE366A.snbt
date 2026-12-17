@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.13D45A44B6AE366A.subtitle}"
 	icon_item: "gtceu:micro_processor_assembly"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:486D0CB005D7E601"
 			optional: false
-			type: "item"
-			item: "gtceu:micro_processor_assembly"
+			type: "item_check"
+			item_id: "gtceu:micro_processor_assembly"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

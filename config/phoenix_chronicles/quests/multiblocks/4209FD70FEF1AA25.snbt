@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.4209FD70FEF1AA25.subtitle}"
 	icon_item: "gtceu:lp_steam_solid_boiler"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:14057529E8AC39EF"
 			optional: false
-			type: "item"
-			item: "gtceu:bronze_ingot"
+			type: "item_check"
+			item_id: "gtceu:bronze_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

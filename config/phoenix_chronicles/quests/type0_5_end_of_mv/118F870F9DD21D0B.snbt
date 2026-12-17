@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:5A5FDA120B9AACAF"
 			optional: false
-			type: "item"
-			item: "gtceu:emerald_lens"
+			type: "item_check"
+			item_id: "gtceu:emerald_lens"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

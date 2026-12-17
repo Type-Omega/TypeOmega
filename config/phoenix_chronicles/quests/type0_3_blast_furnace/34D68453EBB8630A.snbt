@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:15A304BB705BA486"
 			optional: false
-			type: "item"
-			item: "gtceu:annealed_copper_ingot"
+			type: "item_check"
+			item_id: "gtceu:annealed_copper_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

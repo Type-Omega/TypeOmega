@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:50C4537C3BC8A46E"
 			optional: false
-			type: "item"
-			item: "gtceu:iv_large_miner"
+			type: "item_check"
+			item_id: "gtceu:iv_large_miner"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:tungsten_steel_ingot"
+			item_id: "gtceu:tungsten_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:005913A5339C0B27"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_chemical_reactor"
+			type: "item_check"
+			item_id: "gtceu:mv_chemical_reactor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:09872E5D3A32240D"
 			optional: false
-			type: "item"
-			item: "ad_astra:desh_plate"
+			type: "item_check"
+			item_id: "ad_astra:desh_plate"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

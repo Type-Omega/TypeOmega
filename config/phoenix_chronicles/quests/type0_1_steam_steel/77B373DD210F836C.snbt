@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.77B373DD210F836C.subtitle}"
 	icon_item: "gtceu:lp_steam_forge_hammer"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:3155FEF83B2784B4"
 			optional: false
-			type: "item"
-			item: "gtceu:lp_steam_forge_hammer"
+			type: "item_check"
+			item_id: "gtceu:lp_steam_forge_hammer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

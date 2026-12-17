@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.24136ECEAC1270D2.subtitle}"
 	icon_item: "typeomega:ore_processing_plant"
 	prerequisites: [
@@ -35,10 +36,11 @@
 		{
 			task_id: "typeomega:440415A750956127"
 			optional: false
-			type: "item"
-			item: "typeomega:ore_processing_plant"
+			type: "item_check"
+			item_id: "typeomega:ore_processing_plant"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

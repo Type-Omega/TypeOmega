@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.765A32A74435676D.subtitle}"
 	icon_item: "ad_astra:space_suit"
 	prerequisites: [
@@ -27,34 +28,38 @@
 		{
 			task_id: "typeomega:5618038465BC9805"
 			optional: false
-			type: "item"
-			item: "ad_astra:space_helmet"
+			type: "item_check"
+			item_id: "ad_astra:space_helmet"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:00FE5B460BD426B8"
 			optional: false
-			type: "item"
-			item: "ad_astra:space_suit"
+			type: "item_check"
+			item_id: "ad_astra:space_suit"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:5689EF9F49E16C24"
 			optional: false
-			type: "item"
-			item: "ad_astra:space_pants"
+			type: "item_check"
+			item_id: "ad_astra:space_pants"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:3B25747ED97DE7F0"
 			optional: false
-			type: "item"
-			item: "ad_astra:space_boots"
+			type: "item_check"
+			item_id: "ad_astra:space_boots"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

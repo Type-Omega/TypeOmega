@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:73BD1B7158EAC5E0"
 			optional: false
-			type: "item"
-			item: "gtceu:lutetium_dust"
+			type: "item_check"
+			item_id: "gtceu:lutetium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

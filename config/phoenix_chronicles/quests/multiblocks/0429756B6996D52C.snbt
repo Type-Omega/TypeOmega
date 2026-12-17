@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:116398ED20B9E7D4"
 			optional: false
-			type: "item"
-			item: "gtceu:large_packer"
+			type: "item_check"
+			item_id: "gtceu:large_packer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:titanium_ingot"
+			item_id: "gtceu:titanium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

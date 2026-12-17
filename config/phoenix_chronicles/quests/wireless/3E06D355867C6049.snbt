@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:527C1CF93B71566A"
 			optional: false
-			type: "item"
-			item: "typeomega:grid_transponder"
+			type: "item_check"
+			item_id: "typeomega:grid_transponder"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

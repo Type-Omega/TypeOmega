@@ -27,18 +27,20 @@
 		{
 			task_id: "typeomega:7BB4C8CF535AA192"
 			optional: false
-			type: "item"
-			item: "ae2:crafting_unit"
+			type: "item_check"
+			item_id: "ae2:crafting_unit"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:488EDD4DEC2A2FC7"
 			optional: false
-			type: "item"
-			item: "ae2:1k_crafting_storage"
+			type: "item_check"
+			item_id: "ae2:1k_crafting_storage"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

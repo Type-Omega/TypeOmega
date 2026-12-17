@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:59FAAA35C2292D0A"
 			optional: false
-			type: "item"
-			item: "gtna:mega_ultimate_battery"
+			type: "item_check"
+			item_id: "gtna:mega_ultimate_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

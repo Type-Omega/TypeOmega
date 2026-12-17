@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:0515473E6D23BF28"
 			optional: false
-			type: "item"
-			item: "gtceu:monochloramine_bucket"
+			type: "item_check"
+			item_id: "gtceu:monochloramine_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

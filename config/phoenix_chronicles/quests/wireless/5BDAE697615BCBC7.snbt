@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.5BDAE697615BCBC7.subtitle}"
 	icon_item: "gtna:nexus_linker"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:085339B0B09282AA"
 			optional: false
-			type: "item"
-			item: "gtna:nexus_linker"
+			type: "item_check"
+			item_id: "gtna:nexus_linker"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

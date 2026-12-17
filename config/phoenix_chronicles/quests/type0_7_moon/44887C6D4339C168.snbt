@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:5734860731459BCF"
 			optional: false
-			type: "item"
-			item: "gtceu:data_stick"
+			type: "item_check"
+			item_id: "gtceu:data_stick"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

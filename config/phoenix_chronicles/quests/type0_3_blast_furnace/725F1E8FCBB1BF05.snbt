@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:62E5FD3E89A61928"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_arc_furnace"
+			type: "item_check"
+			item_id: "gtceu:lv_arc_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

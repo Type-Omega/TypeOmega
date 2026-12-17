@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:322BFFE670175D7E"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_canner"
+			type: "item_check"
+			item_id: "gtceu:lv_canner"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

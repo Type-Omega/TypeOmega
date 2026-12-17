@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:0DD96AC9FB792520"
 			optional: false
-			type: "item"
-			item: "gtceu:lanthanum_dust"
+			type: "item_check"
+			item_id: "gtceu:lanthanum_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

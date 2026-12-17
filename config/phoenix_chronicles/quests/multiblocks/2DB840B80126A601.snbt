@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:190A71AADB67EB35"
 			optional: false
-			type: "item"
-			item: "gtna:godforge_smelting_module"
+			type: "item_check"
+			item_id: "gtna:godforge_smelting_module"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

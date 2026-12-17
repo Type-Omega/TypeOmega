@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:1C41FFB7E6B5C474"
 			optional: false
-			type: "item"
-			item: "gtna:large_incubator"
+			type: "item_check"
+			item_id: "gtna:large_incubator"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:naquadah_alloy_ingot"
+			item_id: "gtceu:naquadah_alloy_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

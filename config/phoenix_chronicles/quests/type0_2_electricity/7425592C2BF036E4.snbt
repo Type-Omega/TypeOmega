@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:75D7A98E3EEE36ED"
 			optional: false
-			type: "item"
-			item: "gtceu:brass_ingot"
+			type: "item_check"
+			item_id: "gtceu:brass_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:07D3272A9C26A5BF"
 			optional: false
-			type: "item"
-			item: "gtna:large_cracker"
+			type: "item_check"
+			item_id: "gtna:large_cracker"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:darmstadtium_ingot"
+			item_id: "gtceu:darmstadtium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

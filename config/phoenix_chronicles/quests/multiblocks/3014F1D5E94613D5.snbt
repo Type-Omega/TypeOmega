@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:4CD0D58B1B8BED4A"
 			optional: false
-			type: "item"
-			item: "gtna:component_assembly_line"
+			type: "item_check"
+			item_id: "gtna:component_assembly_line"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

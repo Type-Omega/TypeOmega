@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:425B47DDCE20B32C"
 			optional: false
-			type: "item"
-			item: "gtna:compact_hyper_pressure_reactor"
+			type: "item_check"
+			item_id: "gtna:compact_hyper_pressure_reactor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:titanium_ingot"
+			item_id: "gtceu:titanium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

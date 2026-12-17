@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:5B7B7F2E8E5D685F"
 			optional: false
-			type: "item"
-			item: "gtna:nano_forge"
+			type: "item_check"
+			item_id: "gtna:nano_forge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:darmstadtium_ingot"
+			item_id: "gtceu:darmstadtium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

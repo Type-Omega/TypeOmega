@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.0E52A4BF27ACBCB3.subtitle}"
 	icon_item: "gtceu:good_electronic_circuit"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:02359A75753D8071"
 			optional: false
-			type: "item"
-			item: "gtceu:good_electronic_circuit"
+			type: "item_check"
+			item_id: "gtceu:good_electronic_circuit"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

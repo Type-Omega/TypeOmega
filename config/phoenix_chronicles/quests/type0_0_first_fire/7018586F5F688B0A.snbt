@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.7018586F5F688B0A.subtitle}"
 	icon_item: "gtceu:bronze_plate"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:2E3D669A154E5F0A"
 			optional: false
-			type: "item"
-			item: "gtceu:bronze_plate"
+			type: "item_check"
+			item_id: "gtceu:bronze_plate"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

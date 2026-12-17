@@ -32,10 +32,11 @@
 		{
 			task_id: "typeomega:1495FCC7474F6526"
 			optional: false
-			type: "item"
-			item: "typeomega:mixing_plus"
+			type: "item_check"
+			item_id: "typeomega:mixing_plus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

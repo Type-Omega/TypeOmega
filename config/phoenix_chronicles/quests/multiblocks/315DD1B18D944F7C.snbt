@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:4F8E2AD33CA74B0B"
 			optional: false
-			type: "item"
-			item: "gtna:desulfurizer"
+			type: "item_check"
+			item_id: "gtna:desulfurizer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:titanium_ingot"
+			item_id: "gtceu:titanium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

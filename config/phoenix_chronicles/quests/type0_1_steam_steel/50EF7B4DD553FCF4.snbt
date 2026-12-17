@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:20D8638B1F978629"
 			optional: false
-			type: "item"
-			item: "minecraft:piston"
+			type: "item_check"
+			item_id: "minecraft:piston"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

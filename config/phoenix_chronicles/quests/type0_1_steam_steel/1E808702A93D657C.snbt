@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:64FC3C6A75B10142"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_mixer"
+			type: "item_check"
+			item_id: "gtna:large_steam_mixer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

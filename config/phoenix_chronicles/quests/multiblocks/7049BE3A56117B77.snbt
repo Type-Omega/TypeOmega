@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:0D84B488C56FAF79"
 			optional: false
-			type: "item"
-			item: "gtceu:charcoal_pile_igniter"
+			type: "item_check"
+			item_id: "gtceu:charcoal_pile_igniter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:bronze_ingot"
+			item_id: "gtceu:bronze_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.203B3D513E0C8E95.subtitle}"
 	icon_item: "gtceu:steam_oven"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:33405EBCB36F94F3"
 			optional: false
-			type: "item"
-			item: "gtceu:steam_oven"
+			type: "item_check"
+			item_id: "gtceu:steam_oven"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

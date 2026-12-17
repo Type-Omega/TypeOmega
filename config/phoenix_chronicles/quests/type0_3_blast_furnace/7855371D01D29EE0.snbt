@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:3323929766324FCF"
 			optional: false
-			type: "item"
-			item: "gtceu:silver_foil"
+			type: "item_check"
+			item_id: "gtceu:silver_foil"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

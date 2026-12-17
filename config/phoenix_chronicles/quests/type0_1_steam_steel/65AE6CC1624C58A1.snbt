@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.65AE6CC1624C58A1.subtitle}"
 	icon_item: "gtna:leap_forward_one_blast_furnace"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:51D595BE55D9BD7E"
 			optional: false
-			type: "item"
-			item: "gtna:leap_forward_one_blast_furnace"
+			type: "item_check"
+			item_id: "gtna:leap_forward_one_blast_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.662D2472E615B12A.subtitle}"
 	icon_item: "ad_astra:tier_2_rocket"
 	prerequisites: [
@@ -35,32 +36,37 @@
 		{
 			task_id: "typeomega:45A8CE40A811A221"
 			optional: false
-			type: "item"
-			item: "ad_astra:tier_2_rocket"
+			type: "item_check"
+			item_id: "ad_astra:tier_2_rocket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "ad_astra:netherite_space_helmet"
+			item_id: "ad_astra:netherite_space_helmet"
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "ad_astra:netherite_space_suit"
+			item_id: "ad_astra:netherite_space_suit"
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "ad_astra:netherite_space_pants"
+			item_id: "ad_astra:netherite_space_pants"
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "ad_astra:netherite_space_boots"
+			item_id: "ad_astra:netherite_space_boots"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

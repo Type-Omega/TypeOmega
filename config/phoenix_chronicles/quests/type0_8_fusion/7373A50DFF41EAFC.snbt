@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:021B17B345158CBE"
 			optional: false
-			type: "item"
-			item: "gtceu:aqua_regia_bucket"
+			type: "item_check"
+			item_id: "gtceu:aqua_regia_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

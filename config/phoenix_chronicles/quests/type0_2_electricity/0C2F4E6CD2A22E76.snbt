@@ -24,18 +24,20 @@
 		{
 			task_id: "typeomega:1C6E3D09A43369B0"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_steel_drill"
+			type: "item_check"
+			item_id: "gtceu:lv_steel_drill"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:lv_steel_drill"
+			item_id: "gtceu:lv_steel_drill"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

@@ -17,10 +17,11 @@
 		{
 			task_id: "typeomega:3B8E22AEC411B1A6"
 			optional: false
-			type: "item"
-			item: "minecraft:glass"
+			type: "item_check"
+			item_id: "minecraft:glass"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

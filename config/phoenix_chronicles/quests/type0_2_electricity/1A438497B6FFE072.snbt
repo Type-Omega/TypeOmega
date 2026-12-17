@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:01A3E61C223FABF4"
 			optional: false
-			type: "item"
-			item: "ae2:logic_processor_press"
+			type: "item_check"
+			item_id: "ae2:logic_processor_press"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:3849FABF7E74056F"
 			optional: false
-			type: "item"
-			item: "ae2:silicon_press"
+			type: "item_check"
+			item_id: "ae2:silicon_press"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

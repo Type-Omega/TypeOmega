@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:712DB036DBC875A7"
 			optional: false
-			type: "item"
-			item: "gtna:output_boost_steam_output_bus"
+			type: "item_check"
+			item_id: "gtna:output_boost_steam_output_bus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:6C51137D9DAA0BB5"
 			optional: false
-			type: "item"
-			item: "gtceu:vanadium_steel_ingot"
+			type: "item_check"
+			item_id: "gtceu:vanadium_steel_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

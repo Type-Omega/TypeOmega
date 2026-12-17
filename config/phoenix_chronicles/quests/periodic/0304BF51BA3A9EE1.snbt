@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:04D992F55037DAFC"
 			optional: false
-			type: "item"
-			item: "gtceu:rhodium_ingot"
+			type: "item_check"
+			item_id: "gtceu:rhodium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

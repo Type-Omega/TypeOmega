@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:43AE31E5D339800E"
 			optional: false
-			type: "item"
-			item: "gtceu:tantalum_ingot"
+			type: "item_check"
+			item_id: "gtceu:tantalum_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

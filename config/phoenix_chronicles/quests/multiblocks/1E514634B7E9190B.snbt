@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:68A7AD75C4DF9F4A"
 			optional: false
-			type: "item"
-			item: "gtna:space_elevator"
+			type: "item_check"
+			item_id: "gtna:space_elevator"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

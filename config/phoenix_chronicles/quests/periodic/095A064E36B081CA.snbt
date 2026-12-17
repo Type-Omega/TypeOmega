@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:7CCD9BBA9F8E09D3"
 			optional: false
-			type: "item"
-			item: "gtceu:tellurium_dust"
+			type: "item_check"
+			item_id: "gtceu:tellurium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

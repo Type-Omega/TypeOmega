@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.2A25DDDA023785A9.subtitle}"
 	icon_item: "gtceu:cleanroom"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:62C264A15CC3572B"
 			optional: false
-			type: "item"
-			item: "gtceu:cleanroom"
+			type: "item_check"
+			item_id: "gtceu:cleanroom"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

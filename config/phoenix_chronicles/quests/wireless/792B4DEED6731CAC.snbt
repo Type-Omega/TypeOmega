@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:45D35609FD90CEB2"
 			optional: false
-			type: "item"
-			item: "gtna:nexus_capacitor_uxv"
+			type: "item_check"
+			item_id: "gtna:nexus_capacitor_uxv"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

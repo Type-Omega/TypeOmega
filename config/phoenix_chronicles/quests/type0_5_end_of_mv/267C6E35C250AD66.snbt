@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:33A9279046C3A618"
 			optional: false
-			type: "item"
-			item: "gtceu:frostproof_machine_casing"
+			type: "item_check"
+			item_id: "gtceu:frostproof_machine_casing"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

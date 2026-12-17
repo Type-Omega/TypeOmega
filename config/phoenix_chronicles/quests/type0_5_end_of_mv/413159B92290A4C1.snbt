@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:5B9C9B23C5A5E299"
 			optional: false
-			type: "item"
-			item: "gtceu:diamond_lens"
+			type: "item_check"
+			item_id: "gtceu:diamond_lens"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

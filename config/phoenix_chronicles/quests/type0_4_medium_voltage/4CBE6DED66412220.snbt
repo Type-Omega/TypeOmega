@@ -24,26 +24,29 @@
 		{
 			task_id: "typeomega:0CE88F3E8CDE0A75"
 			optional: false
-			type: "item"
-			item: "ae2:interface"
+			type: "item_check"
+			item_id: "ae2:interface"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:4424B19137A2EA93"
 			optional: false
-			type: "item"
-			item: "ae2:import_bus"
+			type: "item_check"
+			item_id: "ae2:import_bus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:6686364CE625AE13"
 			optional: false
-			type: "item"
-			item: "ae2:export_bus"
+			type: "item_check"
+			item_id: "ae2:export_bus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

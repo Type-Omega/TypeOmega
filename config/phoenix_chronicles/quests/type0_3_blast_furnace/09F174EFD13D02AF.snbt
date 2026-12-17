@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:25694048E2CEB843"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_distillery"
+			type: "item_check"
+			item_id: "gtceu:lv_distillery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

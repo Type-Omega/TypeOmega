@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:533B9B4C9A9D55AB"
 			optional: false
-			type: "item"
-			item: "gtceu:pyrolyse_oven"
+			type: "item_check"
+			item_id: "gtceu:pyrolyse_oven"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

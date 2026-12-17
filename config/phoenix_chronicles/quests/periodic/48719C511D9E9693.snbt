@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:247BC4BDC96139D2"
 			optional: false
-			type: "item"
-			item: "gtceu:uranium_ingot"
+			type: "item_check"
+			item_id: "gtceu:uranium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

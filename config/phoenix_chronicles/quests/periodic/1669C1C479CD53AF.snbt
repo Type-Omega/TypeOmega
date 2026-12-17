@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:741B17EB7DAD42D9"
 			optional: false
-			type: "item"
-			item: "gtceu:helium_bucket"
+			type: "item_check"
+			item_id: "gtceu:helium_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

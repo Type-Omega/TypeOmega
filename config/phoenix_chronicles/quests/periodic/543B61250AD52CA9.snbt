@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:28E1CD8DE333F2CB"
 			optional: false
-			type: "item"
-			item: "gtceu:fluorine_bucket"
+			type: "item_check"
+			item_id: "gtceu:fluorine_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

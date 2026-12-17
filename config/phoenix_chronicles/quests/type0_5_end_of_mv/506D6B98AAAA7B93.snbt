@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:0A04D6F1DC08A8A9"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_machine_casing"
+			type: "item_check"
+			item_id: "gtceu:hv_machine_casing"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

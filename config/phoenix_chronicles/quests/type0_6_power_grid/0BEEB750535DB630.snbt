@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:4792CDFE283549AD"
 			optional: false
-			type: "item"
-			item: "gtceu:lpic_chip"
+			type: "item_check"
+			item_id: "gtceu:lpic_chip"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

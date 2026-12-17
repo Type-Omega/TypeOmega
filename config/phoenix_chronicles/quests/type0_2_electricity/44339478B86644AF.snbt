@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:300D0EE69D76270C"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_combustion"
+			type: "item_check"
+			item_id: "gtceu:lv_combustion"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

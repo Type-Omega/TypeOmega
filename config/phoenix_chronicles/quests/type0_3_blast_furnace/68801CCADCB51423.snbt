@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:36E21CDE601C4EB6"
 			optional: false
-			type: "item"
-			item: "gtceu:fine_annealed_copper_wire"
+			type: "item_check"
+			item_id: "gtceu:fine_annealed_copper_wire"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:7DB70B062A1F7523"
 			optional: false
-			type: "item"
-			item: "gtceu:network_switch"
+			type: "item_check"
+			item_id: "gtceu:network_switch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:darmstadtium_ingot"
+			item_id: "gtceu:darmstadtium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

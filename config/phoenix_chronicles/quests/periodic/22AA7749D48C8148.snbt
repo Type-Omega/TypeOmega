@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:52F2B6DACAA92B8C"
 			optional: false
-			type: "item"
-			item: "gtceu:americium_ingot"
+			type: "item_check"
+			item_id: "gtceu:americium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

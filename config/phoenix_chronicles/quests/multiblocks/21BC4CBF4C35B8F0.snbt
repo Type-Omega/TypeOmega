@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:1DC7819B879494B6"
 			optional: false
-			type: "item"
-			item: "gtna:antimatter_collider_ring"
+			type: "item_check"
+			item_id: "gtna:antimatter_collider_ring"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

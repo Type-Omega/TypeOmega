@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:68AED366159E95E0"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_storage_tank"
+			type: "item_check"
+			item_id: "gtna:large_steam_storage_tank"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:steel_ingot"
+			item_id: "gtceu:steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

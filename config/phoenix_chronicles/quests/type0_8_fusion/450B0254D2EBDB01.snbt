@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:3B78011F17A597F5"
 			optional: false
-			type: "item"
-			item: "gtceu:nano_processor_computer"
+			type: "item_check"
+			item_id: "gtceu:nano_processor_computer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

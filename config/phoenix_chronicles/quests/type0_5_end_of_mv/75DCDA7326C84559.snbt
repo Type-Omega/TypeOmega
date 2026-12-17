@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:158F48E5F6F2E341"
 			optional: false
-			type: "item"
-			item: "gtceu:tempered_glass"
+			type: "item_check"
+			item_id: "gtceu:tempered_glass"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

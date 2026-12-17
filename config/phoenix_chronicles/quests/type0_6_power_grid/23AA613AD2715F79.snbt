@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:21371DA4752A55B3"
 			optional: false
-			type: "item"
-			item: "gtceu:lubricant_bucket"
+			type: "item_check"
+			item_id: "gtceu:lubricant_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

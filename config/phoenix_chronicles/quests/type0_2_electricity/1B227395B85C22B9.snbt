@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7E7988FC9DA92C15"
 			optional: false
-			type: "item"
-			item: "ae2:terminal"
+			type: "item_check"
+			item_id: "ae2:terminal"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

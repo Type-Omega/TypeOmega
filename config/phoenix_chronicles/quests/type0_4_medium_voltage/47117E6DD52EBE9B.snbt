@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:2C7011715CD19028"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_gas_turbine"
+			type: "item_check"
+			item_id: "gtceu:mv_gas_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

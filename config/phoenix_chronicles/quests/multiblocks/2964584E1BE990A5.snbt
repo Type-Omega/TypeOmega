@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:0F5CE62E95E8369F"
 			optional: false
-			type: "item"
-			item: "gtna:void_fluid_drilling_rig"
+			type: "item_check"
+			item_id: "gtna:void_fluid_drilling_rig"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:titanium_ingot"
+			item_id: "gtceu:titanium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

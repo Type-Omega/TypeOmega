@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:15A18FF2BA08CA46"
 			optional: false
-			type: "item"
-			item: "gtceu:chromium_dust"
+			type: "item_check"
+			item_id: "gtceu:chromium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

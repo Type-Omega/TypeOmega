@@ -32,10 +32,11 @@
 		{
 			task_id: "typeomega:1138444FB07027F1"
 			optional: false
-			type: "item"
-			item: "ae2:item_storage_cell_4k"
+			type: "item_check"
+			item_id: "ae2:item_storage_cell_4k"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

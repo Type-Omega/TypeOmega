@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:15DFC497A885B74D"
 			optional: false
-			type: "item"
-			item: "gtceu:nitric_acid_bucket"
+			type: "item_check"
+			item_id: "gtceu:nitric_acid_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

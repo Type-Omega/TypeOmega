@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.79E4712146E67EC8.subtitle}"
 	icon_item: "typeomega:tokamak_hv"
 	prerequisites: [
@@ -51,10 +52,11 @@
 		{
 			task_id: "typeomega:667D30374B90EC1F"
 			optional: false
-			type: "item"
-			item: "typeomega:tokamak_hv"
+			type: "item_check"
+			item_id: "typeomega:tokamak_hv"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

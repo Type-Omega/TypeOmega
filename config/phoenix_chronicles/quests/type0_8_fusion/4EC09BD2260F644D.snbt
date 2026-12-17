@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:26DC40EB231BEB76"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_polarizer"
+			type: "item_check"
+			item_id: "gtceu:hv_polarizer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.2D7253EF0029E88F.subtitle}"
 	icon_item: "gtceu:primitive_pump"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:52D79664A6704E01"
 			optional: false
-			type: "item"
-			item: "gtceu:primitive_pump"
+			type: "item_check"
+			item_id: "gtceu:primitive_pump"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -24,46 +24,52 @@
 		{
 			task_id: "typeomega:674DF3D4EC78267D"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_titanium_drill"
+			type: "item_check"
+			item_id: "gtceu:hv_titanium_drill"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:6624F225B6163FB8"
 			optional: false
-			type: "item"
-			item: "gtceu:titanium_pickaxe"
+			type: "item_check"
+			item_id: "gtceu:titanium_pickaxe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:38CD63A9F80C6C9E"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_titanium_wrench"
+			type: "item_check"
+			item_id: "gtceu:hv_titanium_wrench"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:hv_titanium_drill"
+			item_id: "gtceu:hv_titanium_drill"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "gtceu:titanium_pickaxe"
+			item_id: "gtceu:titanium_pickaxe"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "gtceu:hv_titanium_wrench"
+			item_id: "gtceu:hv_titanium_wrench"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

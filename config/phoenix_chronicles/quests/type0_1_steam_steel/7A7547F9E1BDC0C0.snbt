@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.7A7547F9E1BDC0C0.subtitle}"
 	icon_item: "gtceu:steam_input_bus"
 	prerequisites: [
@@ -23,18 +24,20 @@
 		{
 			task_id: "typeomega:011DD3DE7B2FAD16"
 			optional: false
-			type: "item"
-			item: "gtceu:steam_input_bus"
+			type: "item_check"
+			item_id: "gtceu:steam_input_bus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:073494ED4B9C84DD"
 			optional: false
-			type: "item"
-			item: "gtceu:steam_output_bus"
+			type: "item_check"
+			item_id: "gtceu:steam_output_bus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

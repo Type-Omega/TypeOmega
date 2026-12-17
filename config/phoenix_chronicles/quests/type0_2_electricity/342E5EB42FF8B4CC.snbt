@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:0CF061631A7ADA0F"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_pump"
+			type: "item_check"
+			item_id: "gtceu:lv_pump"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

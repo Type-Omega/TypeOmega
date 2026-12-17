@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:2C0AF443BB0373C3"
 			optional: false
-			type: "item"
-			item: "gtceu:basic_integrated_circuit"
+			type: "item_check"
+			item_id: "gtceu:basic_integrated_circuit"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

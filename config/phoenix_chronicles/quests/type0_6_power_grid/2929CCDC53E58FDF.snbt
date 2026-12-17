@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:620FF332D4472D80"
 			optional: false
-			type: "item"
-			item: "gtceu:blue_alloy_ingot"
+			type: "item_check"
+			item_id: "gtceu:blue_alloy_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:4E9ADB037C986053"
 			optional: false
-			type: "item"
-			item: "gtceu:blue_alloy_bolt"
+			type: "item_check"
+			item_id: "gtceu:blue_alloy_bolt"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:14A6699778F249C1"
 			optional: false
-			type: "item"
-			item: "gtceu:large_engraving_laser"
+			type: "item_check"
+			item_id: "gtceu:large_engraving_laser"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:tungsten_steel_ingot"
+			item_id: "gtceu:tungsten_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:72695C41311DA530"
 			optional: false
-			type: "item"
-			item: "gtceu:turbine_rotor"
+			type: "item_check"
+			item_id: "gtceu:turbine_rotor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

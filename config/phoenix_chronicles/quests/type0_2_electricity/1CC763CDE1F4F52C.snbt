@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:651F897B124F8666"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_thermal_centrifuge"
+			type: "item_check"
+			item_id: "gtna:large_steam_thermal_centrifuge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

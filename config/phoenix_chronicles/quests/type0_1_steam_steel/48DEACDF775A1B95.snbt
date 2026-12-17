@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:17BCB3DF40578604"
 			optional: false
-			type: "item"
-			item: "gtceu:steel_plate"
+			type: "item_check"
+			item_id: "gtceu:steel_plate"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

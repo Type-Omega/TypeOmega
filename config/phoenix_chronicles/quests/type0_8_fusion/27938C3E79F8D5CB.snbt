@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:156820D2491CEAEB"
 			optional: false
-			type: "item"
-			item: "gtceu:tritium_bucket"
+			type: "item_check"
+			item_id: "gtceu:tritium_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

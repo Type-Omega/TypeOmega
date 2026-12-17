@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:3C1937FDE3633076"
 			optional: false
-			type: "item"
-			item: "gtceu:machine_controller_cover"
+			type: "item_check"
+			item_id: "gtceu:machine_controller_cover"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

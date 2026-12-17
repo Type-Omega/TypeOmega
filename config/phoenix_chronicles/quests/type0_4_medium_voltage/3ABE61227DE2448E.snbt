@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:745D2E34A302837C"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_fluid_solidifier"
+			type: "item_check"
+			item_id: "gtceu:lv_fluid_solidifier"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:2012FAFCE2A50707"
 			optional: false
-			type: "item"
-			item: "gtceu:ram_wafer"
+			type: "item_check"
+			item_id: "gtceu:ram_wafer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1B1102E102E40D2A"
 			optional: false
-			type: "item"
-			item: "gtceu:ram_chip"
+			type: "item_check"
+			item_id: "gtceu:ram_chip"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

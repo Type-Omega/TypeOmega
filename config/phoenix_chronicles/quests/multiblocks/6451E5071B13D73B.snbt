@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:2A6364A2ADDCD2FB"
 			optional: false
-			type: "item"
-			item: "gtna:pcb_factory"
+			type: "item_check"
+			item_id: "gtna:pcb_factory"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

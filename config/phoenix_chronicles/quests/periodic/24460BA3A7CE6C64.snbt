@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:5D4E42EA73DCFF63"
 			optional: false
-			type: "item"
-			item: "gtceu:neodymium_ingot"
+			type: "item_check"
+			item_id: "gtceu:neodymium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

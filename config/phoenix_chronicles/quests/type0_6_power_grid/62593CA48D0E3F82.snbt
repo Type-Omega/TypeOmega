@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:5C665F02BC8CB194"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_voltage_coil"
+			type: "item_check"
+			item_id: "gtceu:hv_voltage_coil"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

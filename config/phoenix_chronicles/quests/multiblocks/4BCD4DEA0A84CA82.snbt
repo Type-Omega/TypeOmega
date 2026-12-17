@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:75FF033DD64351F3"
 			optional: false
-			type: "item"
-			item: "gtna:steam_elevator_flight_module_ii"
+			type: "item_check"
+			item_id: "gtna:steam_elevator_flight_module_ii"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:aluminium_ingot"
+			item_id: "gtceu:aluminium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

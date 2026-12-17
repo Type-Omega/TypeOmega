@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2F8DE0BDC266A386"
 			optional: false
-			type: "item"
-			item: "gtceu:filter_casing"
+			type: "item_check"
+			item_id: "gtceu:filter_casing"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

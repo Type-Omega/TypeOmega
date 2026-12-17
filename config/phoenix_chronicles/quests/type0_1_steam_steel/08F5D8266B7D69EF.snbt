@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:3E18473E5A425A9E"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_centrifuge"
+			type: "item_check"
+			item_id: "gtna:large_steam_centrifuge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

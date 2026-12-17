@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:0DB9C304CC5BB881"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_furnace"
+			type: "item_check"
+			item_id: "gtna:large_steam_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

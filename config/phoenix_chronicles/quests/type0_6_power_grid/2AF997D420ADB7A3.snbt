@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:12A1CA862BC53951"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_chemical_bath"
+			type: "item_check"
+			item_id: "gtceu:hv_chemical_bath"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

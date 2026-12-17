@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:51C1A772AD492255"
 			optional: false
-			type: "item"
-			item: "gtceu:titanium_tetrachloride_bucket"
+			type: "item_check"
+			item_id: "gtceu:titanium_tetrachloride_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

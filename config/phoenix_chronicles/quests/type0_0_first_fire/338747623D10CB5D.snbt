@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:594D2AD0330BA5A8"
 			optional: false
-			type: "item"
-			item: "toolbelt:belt"
+			type: "item_check"
+			item_id: "toolbelt:belt"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

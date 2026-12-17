@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:44D176B34E2B13DC"
 			optional: false
-			type: "item"
-			item: "gtceu:niobium_ingot"
+			type: "item_check"
+			item_id: "gtceu:niobium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

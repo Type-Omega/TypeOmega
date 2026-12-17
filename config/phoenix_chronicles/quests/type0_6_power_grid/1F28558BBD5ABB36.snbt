@@ -23,26 +23,29 @@
 		{
 			task_id: "typeomega:1093D9D16A995111"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_macerator"
+			type: "item_check"
+			item_id: "gtceu:hv_macerator"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:4BF3FE515C0B3560"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_centrifuge"
+			type: "item_check"
+			item_id: "gtceu:hv_centrifuge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:6BEDE2C9D440C4E1"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_electrolyzer"
+			type: "item_check"
+			item_id: "gtceu:hv_electrolyzer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

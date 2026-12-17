@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:16B994615CC0CFF7"
 			optional: false
-			type: "item"
-			item: "gtna:hydraulic_pump"
+			type: "item_check"
+			item_id: "gtna:hydraulic_pump"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:30F67C356E2C7832"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_wiremill"
+			type: "item_check"
+			item_id: "gtceu:lv_wiremill"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:3F24B09C480C13C3"
 			optional: false
-			type: "item"
-			item: "gtceu:fine_steel_wire"
+			type: "item_check"
+			item_id: "gtceu:fine_steel_wire"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -31,18 +31,20 @@
 		{
 			task_id: "typeomega:46E54749B26A163C"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_sodium_battery"
+			type: "item_check"
+			item_id: "gtceu:mv_sodium_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:013715A0808C4255"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_battery_buffer_4x"
+			type: "item_check"
+			item_id: "gtceu:mv_battery_buffer_4x"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

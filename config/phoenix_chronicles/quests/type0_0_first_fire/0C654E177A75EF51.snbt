@@ -23,18 +23,18 @@
 		{
 			task_id: "typeomega:72545EA038D8626B"
 			optional: false
-			type: "item"
-			item: "minecraft:copper_ingot"
+			type: "item_check"
+			item_id: "minecraft:copper_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1F22090B931051CD"
 			optional: false
-			type: "item"
-			item: "itemfilters:tag"
-			count: 1
-			consume: true
+			type: "tag_item"
+			tag: "typeomega:raw_copper_ores"
+			required: 1
 		}
 	]
 }

@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:13A8710ED1332927"
 			optional: false
-			type: "item"
-			item: "gtceu:carbon_dust"
+			type: "item_check"
+			item_id: "gtceu:carbon_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

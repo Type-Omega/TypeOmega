@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:1360933FAFFF0B43"
 			optional: false
-			type: "item"
-			item: "ad_astra:rocket_nose_cone"
+			type: "item_check"
+			item_id: "ad_astra:rocket_nose_cone"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

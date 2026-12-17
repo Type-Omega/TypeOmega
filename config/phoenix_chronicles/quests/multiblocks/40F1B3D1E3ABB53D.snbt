@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:03EE3ADE04222B49"
 			optional: false
-			type: "item"
-			item: "gtceu:implosion_compressor"
+			type: "item_check"
+			item_id: "gtceu:implosion_compressor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:stainless_steel_ingot"
+			item_id: "gtceu:stainless_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

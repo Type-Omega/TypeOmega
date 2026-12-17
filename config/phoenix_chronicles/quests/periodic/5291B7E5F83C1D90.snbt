@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:33B4CCFA04ABA4BA"
 			optional: false
-			type: "item"
-			item: "gtceu:lead_ingot"
+			type: "item_check"
+			item_id: "gtceu:lead_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

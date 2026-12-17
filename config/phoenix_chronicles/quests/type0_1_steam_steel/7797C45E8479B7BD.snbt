@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:76F48183A3EC0B24"
 			optional: false
-			type: "item"
-			item: "gtna:manganese_universal_pipe"
+			type: "item_check"
+			item_id: "gtna:manganese_universal_pipe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

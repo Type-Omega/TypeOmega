@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:31768F75EF78BDAF"
 			optional: false
-			type: "item"
-			item: "gtna:large_naquadah_reactor"
+			type: "item_check"
+			item_id: "gtna:large_naquadah_reactor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

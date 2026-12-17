@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.6C4C8852EB3DF733.subtitle}"
 	icon_item: "gtceu:lv_steam_turbine"
 	prerequisites: [

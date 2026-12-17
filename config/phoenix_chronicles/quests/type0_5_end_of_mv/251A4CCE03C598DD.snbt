@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:47822E788F847824"
 			optional: false
-			type: "item"
-			item: "gtceu:wood_gas_bucket"
+			type: "item_check"
+			item_id: "gtceu:wood_gas_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:3CDDB6B96DC0F68D"
 			optional: false
-			type: "item"
-			item: "gtceu:biomass_bucket"
+			type: "item_check"
+			item_id: "gtceu:biomass_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

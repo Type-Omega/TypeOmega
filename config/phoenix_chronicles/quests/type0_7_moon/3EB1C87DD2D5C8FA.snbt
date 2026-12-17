@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:47E69D8C7DEA7440"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_extractor"
+			type: "item_check"
+			item_id: "gtceu:hv_extractor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

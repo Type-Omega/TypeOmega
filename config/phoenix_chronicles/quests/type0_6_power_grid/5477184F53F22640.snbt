@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.5477184F53F22640.subtitle}"
 	icon_item: "gtceu:large_chemical_reactor"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:5B957D41DDB17D59"
 			optional: false
-			type: "item"
-			item: "gtceu:large_chemical_reactor"
+			type: "item_check"
+			item_id: "gtceu:large_chemical_reactor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

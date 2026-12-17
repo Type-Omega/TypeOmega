@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6CBCD94D0FC5E188"
 			optional: false
-			type: "item"
-			item: "typeomega:tungsten_trioxide_dust"
+			type: "item_check"
+			item_id: "typeomega:tungsten_trioxide_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

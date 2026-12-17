@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:3F438066E4F5099C"
 			optional: false
-			type: "item"
-			item: "typeomega:anode_slime_dust"
+			type: "item_check"
+			item_id: "typeomega:anode_slime_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

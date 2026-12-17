@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:73656BE36281A896"
 			optional: false
-			type: "item"
-			item: "gtceu:molybdenum_ingot"
+			type: "item_check"
+			item_id: "gtceu:molybdenum_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

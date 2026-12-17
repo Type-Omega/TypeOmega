@@ -23,14 +23,16 @@
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:steel_pickaxe"
+			item_id: "gtceu:steel_pickaxe"
 			nbt: {Enchantments:[{id:"minecraft:fortune",lvl:3s},{id:"minecraft:unbreaking",lvl:3s},{id:"minecraft:efficiency",lvl:3s}]}
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "gtceu:steel_mining_hammer"
+			item_id: "gtceu:steel_mining_hammer"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

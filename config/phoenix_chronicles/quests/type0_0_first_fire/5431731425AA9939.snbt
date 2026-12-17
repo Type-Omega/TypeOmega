@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:543CAF23C5E8FAE3"
 			optional: false
-			type: "item"
-			item: "gtceu:iron_saw"
+			type: "item_check"
+			item_id: "gtceu:iron_saw"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
@@ -36,9 +37,10 @@
 		}
 		{
 			type: "item"
-			item: "gtceu:iron_saw"
+			item_id: "gtceu:iron_saw"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

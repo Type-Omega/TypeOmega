@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:3AE0FD11571E131C"
 			optional: false
-			type: "item"
-			item: "gtna:forge_of_gods"
+			type: "item_check"
+			item_id: "gtna:forge_of_gods"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

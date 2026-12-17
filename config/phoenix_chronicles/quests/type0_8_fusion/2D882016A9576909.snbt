@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:11CAC5420AA958F9"
 			optional: false
-			type: "item"
-			item: "gtceu:smd_diode"
+			type: "item_check"
+			item_id: "gtceu:smd_diode"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:5E3034C24D3DE742"
 			optional: false
-			type: "item"
-			item: "gtceu:beryllium_ingot"
+			type: "item_check"
+			item_id: "gtceu:beryllium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

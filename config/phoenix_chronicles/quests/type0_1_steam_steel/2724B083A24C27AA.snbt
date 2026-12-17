@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.2724B083A24C27AA.subtitle}"
 	icon_item: "gtceu:lp_steam_extractor"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:4783D0FA945F9AC2"
 			optional: false
-			type: "item"
-			item: "gtceu:lp_steam_extractor"
+			type: "item_check"
+			item_id: "gtceu:lp_steam_extractor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

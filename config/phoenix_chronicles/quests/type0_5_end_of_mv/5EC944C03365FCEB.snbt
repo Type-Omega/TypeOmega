@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:425A33826972162A"
 			optional: false
-			type: "item"
-			item: "gtceu:steel_turbine_casing"
+			type: "item_check"
+			item_id: "gtceu:steel_turbine_casing"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

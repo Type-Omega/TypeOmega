@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.22D0D19E42F333B1.subtitle}"
 	icon_item: "gtceu:hv_assembler"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:4717AE5A64B50758"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_assembler"
+			type: "item_check"
+			item_id: "gtceu:hv_assembler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

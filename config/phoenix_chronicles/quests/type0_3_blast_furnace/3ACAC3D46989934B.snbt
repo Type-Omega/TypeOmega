@@ -27,34 +27,38 @@
 		{
 			task_id: "typeomega:4B79157FEF78A21D"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_input_bus"
+			type: "item_check"
+			item_id: "gtceu:lv_input_bus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1E1F74B5B732522D"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_output_bus"
+			type: "item_check"
+			item_id: "gtceu:lv_output_bus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1954C5B960F337EA"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_input_hatch"
+			type: "item_check"
+			item_id: "gtceu:lv_input_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1911ADBCAD6FFCA0"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_output_hatch"
+			type: "item_check"
+			item_id: "gtceu:lv_output_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

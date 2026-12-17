@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:7E38620A5AB0E8C8"
 			optional: false
-			type: "item"
-			item: "gtceu:nano_processor_mainframe"
+			type: "item_check"
+			item_id: "gtceu:nano_processor_mainframe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

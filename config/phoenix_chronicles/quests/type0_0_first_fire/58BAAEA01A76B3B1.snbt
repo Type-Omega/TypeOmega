@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.58BAAEA01A76B3B1.subtitle}"
 	icon_item: "minecraft:campfire"
 	tasks: [

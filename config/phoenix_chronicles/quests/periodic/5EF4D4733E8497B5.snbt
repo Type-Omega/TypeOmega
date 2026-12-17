@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:4059311B0B6F6F4A"
 			optional: false
-			type: "item"
-			item: "gtceu:caesium_dust"
+			type: "item_check"
+			item_id: "gtceu:caesium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

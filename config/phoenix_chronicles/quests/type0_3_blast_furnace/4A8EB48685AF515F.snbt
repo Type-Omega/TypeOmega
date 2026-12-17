@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:5FA10B64D717C353"
 			optional: false
-			type: "item"
-			item: "gtceu:phenolic_printed_circuit_board"
+			type: "item_check"
+			item_id: "gtceu:phenolic_printed_circuit_board"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

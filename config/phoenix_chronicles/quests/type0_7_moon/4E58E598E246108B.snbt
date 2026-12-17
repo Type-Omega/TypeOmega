@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.4E58E598E246108B.subtitle}"
 	icon_item: "ad_astra:moon_stone"
 	prerequisites: [
@@ -32,15 +33,16 @@
 			task_id: "typeomega:20E3431A3E73BD0C"
 			optional: false
 			type: "dimension"
-			dimension: "ad_astra:moon"
+			dimension_id: "ad_astra:moon"
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "trofers:large_pillar"
+			item_id: "trofers:large_pillar"
 			nbt: {BlockEntityTag:{Trophy:"typeomega:first_landing"}}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

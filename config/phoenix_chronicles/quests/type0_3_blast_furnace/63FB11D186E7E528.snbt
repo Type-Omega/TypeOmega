@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:76AEBA7757EA5BBE"
 			optional: false
-			type: "item"
-			item: "gtceu:wrought_iron_ingot"
+			type: "item_check"
+			item_id: "gtceu:wrought_iron_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:0533B7DAF8F440C4"
 			optional: false
-			type: "item"
-			item: "typeomega:heavy_water_bucket"
+			type: "item_check"
+			item_id: "typeomega:heavy_water_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2C4C7A1D3D0CF2CD"
 			optional: false
-			type: "item"
-			item: "productivebees:bee_cage"
+			type: "item_check"
+			item_id: "productivebees:bee_cage"
 			count: 2
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

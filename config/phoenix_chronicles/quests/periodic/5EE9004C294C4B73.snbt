@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:2D1584500E42D7B1"
 			optional: false
-			type: "item"
-			item: "minecraft:gold_ingot"
+			type: "item_check"
+			item_id: "minecraft:gold_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

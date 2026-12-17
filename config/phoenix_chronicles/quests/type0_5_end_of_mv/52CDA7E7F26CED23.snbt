@@ -23,26 +23,29 @@
 		{
 			task_id: "typeomega:7A02AF0728F789EA"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_macerator"
+			type: "item_check"
+			item_id: "gtceu:mv_macerator"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:5C390B159E9A471C"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_ore_washer"
+			type: "item_check"
+			item_id: "gtceu:mv_ore_washer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:26782F5C90416FF7"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_centrifuge"
+			type: "item_check"
+			item_id: "gtceu:mv_centrifuge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

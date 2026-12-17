@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:4AC59487521695E2"
 			optional: false
-			type: "item"
-			item: "gtceu:cpu_wafer"
+			type: "item_check"
+			item_id: "gtceu:cpu_wafer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:15272CCA5DB33A09"
 			optional: false
-			type: "item"
-			item: "gtceu:cpu_chip"
+			type: "item_check"
+			item_id: "gtceu:cpu_chip"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

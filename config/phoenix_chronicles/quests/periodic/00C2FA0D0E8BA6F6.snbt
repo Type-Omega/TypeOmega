@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:47E2A17EDE5A032D"
 			optional: false
-			type: "item"
-			item: "minecraft:copper_ingot"
+			type: "item_check"
+			item_id: "minecraft:copper_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

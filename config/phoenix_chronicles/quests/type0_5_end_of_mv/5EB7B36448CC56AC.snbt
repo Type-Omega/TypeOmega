@@ -24,18 +24,20 @@
 		{
 			task_id: "typeomega:7556D0C137BDE2D1"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_super_tank"
+			type: "item_check"
+			item_id: "gtceu:mv_super_tank"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:6152B5CB6641A65C"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_super_chest"
+			type: "item_check"
+			item_id: "gtceu:mv_super_chest"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

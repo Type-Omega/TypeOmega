@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:6D4A3BE88426D72D"
 			optional: false
-			type: "item"
-			item: "gtceu:argon_bucket"
+			type: "item_check"
+			item_id: "gtceu:argon_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.64DBD22A0E2B2663.subtitle}"
 	icon_item: "gtceu:mv_electric_motor"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:25458AB792C51775"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_electric_motor"
+			type: "item_check"
+			item_id: "gtceu:mv_electric_motor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.4D5FE0F95AD07F5E.subtitle}"
 	icon_item: "typeomega:lv_mutation_chamber"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:136880B9674E73A3"
 			optional: false
-			type: "item"
-			item: "typeomega:lv_mutation_chamber"
+			type: "item_check"
+			item_id: "typeomega:lv_mutation_chamber"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

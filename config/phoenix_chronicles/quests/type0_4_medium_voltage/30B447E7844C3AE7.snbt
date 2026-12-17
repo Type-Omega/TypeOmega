@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:0D88E5DA67C8DFB3"
 			optional: false
-			type: "item"
-			item: "ae2:calculation_processor"
+			type: "item_check"
+			item_id: "ae2:calculation_processor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

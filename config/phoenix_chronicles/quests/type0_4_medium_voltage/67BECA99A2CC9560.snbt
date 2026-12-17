@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:3AB33D4F27B473D2"
 			optional: false
-			type: "item"
-			item: "gtceu:polyethylene_bucket"
+			type: "item_check"
+			item_id: "gtceu:polyethylene_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

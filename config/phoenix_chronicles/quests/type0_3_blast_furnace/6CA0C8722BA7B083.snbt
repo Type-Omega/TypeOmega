@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.6CA0C8722BA7B083.subtitle}"
 	icon_item: "gtceu:electric_blast_furnace"
 	prerequisites: [
@@ -43,10 +44,11 @@
 		{
 			task_id: "typeomega:4194C9F46FEF31CD"
 			optional: false
-			type: "item"
-			item: "gtceu:electric_blast_furnace"
+			type: "item_check"
+			item_id: "gtceu:electric_blast_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

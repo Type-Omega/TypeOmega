@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:690BC404E635DEB6"
 			optional: false
-			type: "item"
-			item: "gtceu:wrought_iron_plate"
+			type: "item_check"
+			item_id: "gtceu:wrought_iron_plate"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

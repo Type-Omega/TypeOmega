@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:09F103393F8E55A7"
 			optional: false
-			type: "item"
-			item: "trashcans:item_trash_can"
+			type: "item_check"
+			item_id: "trashcans:item_trash_can"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

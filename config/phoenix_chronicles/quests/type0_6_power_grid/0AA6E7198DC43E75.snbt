@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.0AA6E7198DC43E75.subtitle}"
 	icon_item: "gtceu:micro_processor_computer"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:3C65F35DA017E3D2"
 			optional: false
-			type: "item"
-			item: "gtceu:micro_processor_computer"
+			type: "item_check"
+			item_id: "gtceu:micro_processor_computer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

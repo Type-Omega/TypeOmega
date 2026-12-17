@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:459A166390647A98"
 			optional: false
-			type: "item"
-			item: "gtna:cracker_hub"
+			type: "item_check"
+			item_id: "gtna:cracker_hub"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

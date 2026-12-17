@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:7E53181A1FE391E7"
 			optional: false
-			type: "item"
-			item: "gtna:advanced_integrated_ore_processor"
+			type: "item_check"
+			item_id: "gtna:advanced_integrated_ore_processor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:586626FBE49E71CF"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_gas_turbine"
+			type: "item_check"
+			item_id: "gtceu:hv_gas_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

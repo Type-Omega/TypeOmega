@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2D896C1C0B8D649B"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_ore_washer"
+			type: "item_check"
+			item_id: "gtna:large_steam_ore_washer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

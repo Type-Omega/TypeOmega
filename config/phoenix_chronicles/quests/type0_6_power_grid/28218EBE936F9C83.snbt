@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.28218EBE936F9C83.subtitle}"
 	icon_item: "gtceu:distillation_tower"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:56B5FF7513257430"
 			optional: false
-			type: "item"
-			item: "gtceu:distillation_tower"
+			type: "item_check"
+			item_id: "gtceu:distillation_tower"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

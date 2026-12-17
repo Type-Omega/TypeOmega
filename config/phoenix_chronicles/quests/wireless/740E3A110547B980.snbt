@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7DC3FB4D5E01438B"
 			optional: false
-			type: "item"
-			item: "gtceu:uhv_ultimate_battery"
+			type: "item_check"
+			item_id: "gtceu:uhv_ultimate_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

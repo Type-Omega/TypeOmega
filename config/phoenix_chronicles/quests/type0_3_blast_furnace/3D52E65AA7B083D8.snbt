@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:307E8300A6AD08B9"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_bath"
+			type: "item_check"
+			item_id: "gtna:large_steam_bath"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

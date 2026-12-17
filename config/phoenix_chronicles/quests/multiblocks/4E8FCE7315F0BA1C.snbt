@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:3E320F7C1567DBA3"
 			optional: false
-			type: "item"
-			item: "gtceu:plasma_large_turbine"
+			type: "item_check"
+			item_id: "gtceu:plasma_large_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:rhodium_plated_palladium_ingot"
+			item_id: "gtceu:rhodium_plated_palladium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

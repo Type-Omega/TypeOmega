@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:32031D6DD967F650"
 			optional: false
-			type: "item"
-			item: "gtceu:dimethylhydrazine_bucket"
+			type: "item_check"
+			item_id: "gtceu:dimethylhydrazine_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

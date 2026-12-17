@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:595CC505DB090AF6"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_solar_boiler"
+			type: "item_check"
+			item_id: "gtna:large_steam_solar_boiler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

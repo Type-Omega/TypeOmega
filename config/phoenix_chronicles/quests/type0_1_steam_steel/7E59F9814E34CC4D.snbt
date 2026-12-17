@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:5D22B1497828D3F7"
 			optional: false
-			type: "item"
-			item: "gtceu:raw_rubber_dust"
+			type: "item_check"
+			item_id: "gtceu:raw_rubber_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

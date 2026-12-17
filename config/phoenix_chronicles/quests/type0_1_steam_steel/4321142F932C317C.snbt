@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.4321142F932C317C.subtitle}"
 	icon_item: "gtceu:primitive_blast_furnace"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:3CB18B56F7A44A9D"
 			optional: false
-			type: "item"
-			item: "gtceu:primitive_blast_furnace"
+			type: "item_check"
+			item_id: "gtceu:primitive_blast_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

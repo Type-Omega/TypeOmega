@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:401B1057AF05FEAD"
 			optional: false
-			type: "item"
-			item: "sophisticatedbackpacks:backpack"
+			type: "item_check"
+			item_id: "sophisticatedbackpacks:backpack"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

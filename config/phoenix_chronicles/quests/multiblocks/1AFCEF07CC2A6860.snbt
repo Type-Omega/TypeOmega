@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:0A1537111E201C67"
 			optional: false
-			type: "item"
-			item: "typeomega:tokamak_hv"
+			type: "item_check"
+			item_id: "typeomega:tokamak_hv"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:titanium_ingot"
+			item_id: "gtceu:titanium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

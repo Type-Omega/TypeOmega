@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:7FAE795E76FA3F2C"
 			optional: false
-			type: "item"
-			item: "gtceu:krypton_bucket"
+			type: "item_check"
+			item_id: "gtceu:krypton_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

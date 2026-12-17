@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.556C06C87CBBA4CC.subtitle}"
 	optional: true
 	icon_item: "gtceu:steam_large_turbine"
@@ -32,10 +33,11 @@
 		{
 			task_id: "typeomega:0051C791743F1CAB"
 			optional: false
-			type: "item"
-			item: "gtceu:steam_large_turbine"
+			type: "item_check"
+			item_id: "gtceu:steam_large_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

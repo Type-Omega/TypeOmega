@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.3C776CC343A812B1.subtitle}"
 	icon_item: "gtna:wireless_energy_network_output_terminal"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:4423290F5D0F02C7"
 			optional: false
-			type: "item"
-			item: "gtna:wireless_energy_network_output_terminal"
+			type: "item_check"
+			item_id: "gtna:wireless_energy_network_output_terminal"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

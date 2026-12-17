@@ -31,18 +31,20 @@
 		{
 			task_id: "typeomega:2D59196D234AD80C"
 			optional: false
-			type: "item"
-			item: "gtceu:ilc_wafer"
+			type: "item_check"
+			item_id: "gtceu:ilc_wafer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:78FF6EE999545A00"
 			optional: false
-			type: "item"
-			item: "gtceu:ilc_chip"
+			type: "item_check"
+			item_id: "gtceu:ilc_chip"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

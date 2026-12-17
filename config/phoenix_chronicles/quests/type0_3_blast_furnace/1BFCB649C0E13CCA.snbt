@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1BFCB649C0E13CCA.subtitle}"
 	icon_item: "gtceu:cupronickel_coil_block"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:3E5C6902FD69B7B4"
 			optional: false
-			type: "item"
-			item: "gtceu:cupronickel_coil_block"
+			type: "item_check"
+			item_id: "gtceu:cupronickel_coil_block"
 			count: 16
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

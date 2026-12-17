@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:7025206C4AB6C5D4"
 			optional: false
-			type: "item"
-			item: "gtceu:thorium_ingot"
+			type: "item_check"
+			item_id: "gtceu:thorium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

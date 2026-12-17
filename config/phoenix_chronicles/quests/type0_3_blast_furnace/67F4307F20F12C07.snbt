@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:030FC78CF91B2A16"
 			optional: false
-			type: "item"
-			item: "gtceu:aluminium_dust"
+			type: "item_check"
+			item_id: "gtceu:aluminium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

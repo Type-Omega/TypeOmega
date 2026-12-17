@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:28C6515D40DBC67D"
 			optional: false
-			type: "item"
-			item: "gtceu:data_bank"
+			type: "item_check"
+			item_id: "gtceu:data_bank"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:rhodium_plated_palladium_ingot"
+			item_id: "gtceu:rhodium_plated_palladium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

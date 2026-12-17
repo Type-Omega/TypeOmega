@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6120818F06674B68"
 			optional: false
-			type: "item"
-			item: "gtceu:steel_ingot"
+			type: "item_check"
+			item_id: "gtceu:steel_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

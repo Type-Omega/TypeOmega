@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:2548A8C5AC148A8B"
 			optional: false
-			type: "item"
-			item: "gtceu:ev_electric_motor"
+			type: "item_check"
+			item_id: "gtceu:ev_electric_motor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

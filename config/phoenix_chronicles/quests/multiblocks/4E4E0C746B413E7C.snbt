@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:076465976413B879"
 			optional: false
-			type: "item"
-			item: "gtna:dimensionally_transcendent_steam_oven"
+			type: "item_check"
+			item_id: "gtna:dimensionally_transcendent_steam_oven"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:tungsten_steel_ingot"
+			item_id: "gtceu:tungsten_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

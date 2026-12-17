@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2C36D4D3A8371947"
 			optional: false
-			type: "item"
-			item: "gtceu:wireless_transmitter_cover"
+			type: "item_check"
+			item_id: "gtceu:wireless_transmitter_cover"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

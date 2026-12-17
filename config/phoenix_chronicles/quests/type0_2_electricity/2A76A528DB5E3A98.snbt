@@ -35,10 +35,11 @@
 		{
 			task_id: "typeomega:1AA6F1A54975FFFF"
 			optional: false
-			type: "item"
-			item: "ae2:logic_processor"
+			type: "item_check"
+			item_id: "ae2:logic_processor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

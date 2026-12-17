@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:45EBD244547B2C8A"
 			optional: false
-			type: "item"
-			item: "gtceu:micro_processor_mainframe"
+			type: "item_check"
+			item_id: "gtceu:micro_processor_mainframe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

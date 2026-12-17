@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:00A10E074E2CAF95"
 			optional: false
-			type: "item"
-			item: "gtceu:phosphorus_boule"
+			type: "item_check"
+			item_id: "gtceu:phosphorus_boule"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

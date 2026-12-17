@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:4D624505FC840B8E"
 			optional: false
-			type: "item"
-			item: "minecraft:glowstone_dust"
+			type: "item_check"
+			item_id: "minecraft:glowstone_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

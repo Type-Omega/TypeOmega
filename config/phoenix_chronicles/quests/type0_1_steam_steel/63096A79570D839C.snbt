@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.63096A79570D839C.subtitle}"
 	icon_item: "gtna:precision_steam_component"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:44A1BB3F0C19DE90"
 			optional: false
-			type: "item"
-			item: "gtna:precision_steam_component"
+			type: "item_check"
+			item_id: "gtna:precision_steam_component"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

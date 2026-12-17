@@ -23,26 +23,29 @@
 		{
 			task_id: "typeomega:599851403E02DAB8"
 			optional: false
-			type: "item"
-			item: "gtceu:smd_resistor"
+			type: "item_check"
+			item_id: "gtceu:smd_resistor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:46E2DEDF2BE5D69C"
 			optional: false
-			type: "item"
-			item: "gtceu:smd_transistor"
+			type: "item_check"
+			item_id: "gtceu:smd_transistor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:50155D9B068F8959"
 			optional: false
-			type: "item"
-			item: "gtceu:smd_capacitor"
+			type: "item_check"
+			item_id: "gtceu:smd_capacitor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

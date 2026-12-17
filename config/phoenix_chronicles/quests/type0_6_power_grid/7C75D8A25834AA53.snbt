@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:62112AA4A8D4A024"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_electric_piston"
+			type: "item_check"
+			item_id: "gtceu:hv_electric_piston"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

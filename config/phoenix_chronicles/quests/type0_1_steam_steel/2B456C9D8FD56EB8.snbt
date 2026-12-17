@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:7B5313F711A0EDA4"
 			optional: false
-			type: "item"
-			item: "gtceu:glass_tube"
+			type: "item_check"
+			item_id: "gtceu:glass_tube"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

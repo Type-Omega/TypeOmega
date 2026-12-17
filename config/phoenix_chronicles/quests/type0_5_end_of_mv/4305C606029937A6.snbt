@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:50140BF008A0BE05"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_fluid_drilling_rig"
+			type: "item_check"
+			item_id: "gtceu:mv_fluid_drilling_rig"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

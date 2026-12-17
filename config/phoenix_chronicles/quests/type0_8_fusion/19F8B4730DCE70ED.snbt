@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:44817028CC6866CC"
 			optional: false
-			type: "item"
-			item: "typeomega:neutron_shield_casing"
+			type: "item_check"
+			item_id: "typeomega:neutron_shield_casing"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:077D51E99C5705EB"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_steam_turbine"
+			type: "item_check"
+			item_id: "gtceu:mv_steam_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

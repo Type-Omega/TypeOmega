@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:5327CA0D401B2343"
 			optional: false
-			type: "item"
-			item: "gtceu:deuterium_bucket"
+			type: "item_check"
+			item_id: "gtceu:deuterium_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

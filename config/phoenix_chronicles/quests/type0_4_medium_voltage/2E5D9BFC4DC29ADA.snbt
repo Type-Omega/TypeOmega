@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:1BB97AFF08949B8D"
 			optional: false
-			type: "item"
-			item: "gtceu:vanadium_dust"
+			type: "item_check"
+			item_id: "gtceu:vanadium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

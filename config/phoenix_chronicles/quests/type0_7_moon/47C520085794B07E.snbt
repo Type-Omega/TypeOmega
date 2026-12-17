@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:17AE84F2624C0A57"
 			optional: false
-			type: "item"
-			item: "ad_astra:gas_tank"
+			type: "item_check"
+			item_id: "ad_astra:gas_tank"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

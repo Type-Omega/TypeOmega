@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:3AD4CF414170D6D9"
 			optional: false
-			type: "item"
-			item: "gtceu:plastic_printed_circuit_board"
+			type: "item_check"
+			item_id: "gtceu:plastic_printed_circuit_board"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

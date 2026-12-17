@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:12A7A2F62978554B"
 			optional: false
-			type: "item"
-			item: "gtceu:cerium_dust"
+			type: "item_check"
+			item_id: "gtceu:cerium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

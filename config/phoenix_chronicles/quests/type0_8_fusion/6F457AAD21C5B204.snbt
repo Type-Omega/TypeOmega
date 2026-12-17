@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:39E77FC233324D7B"
 			optional: false
-			type: "item"
-			item: "gtceu:titanium_rotor"
+			type: "item_check"
+			item_id: "gtceu:titanium_rotor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

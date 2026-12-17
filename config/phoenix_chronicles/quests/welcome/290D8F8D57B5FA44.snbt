@@ -29,26 +29,30 @@
 	rewards: [
 		{
 			type: "item"
-			item: "industrial_platform:platform_builder"
+			item_id: "industrial_platform:platform_builder"
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "industrial_platform:industrial_platform"
+			item_id: "industrial_platform:industrial_platform"
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "constructionwand:infinity_wand"
+			item_id: "constructionwand:infinity_wand"
 			nbt: {
 				wand_options: { }
 			}
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "constructionwand:core_angel"
+			item_id: "constructionwand:core_angel"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

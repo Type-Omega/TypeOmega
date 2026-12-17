@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:4D3584FE12839CF4"
 			optional: false
-			type: "item"
-			item: "gtna:eye_of_harmony"
+			type: "item_check"
+			item_id: "gtna:eye_of_harmony"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

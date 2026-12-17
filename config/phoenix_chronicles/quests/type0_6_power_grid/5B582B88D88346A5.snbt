@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:7C4D3B53E8E099D7"
 			optional: false
-			type: "item"
-			item: "gtceu:stainless_steel_ingot"
+			type: "item_check"
+			item_id: "gtceu:stainless_steel_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

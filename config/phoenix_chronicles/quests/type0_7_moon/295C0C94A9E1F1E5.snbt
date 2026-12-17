@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.295C0C94A9E1F1E5.subtitle}"
 	icon_item: "ad_astra:tier_1_rocket"
 	prerequisites: [
@@ -43,10 +44,11 @@
 		{
 			task_id: "typeomega:504F1342DBDF7C53"
 			optional: false
-			type: "item"
-			item: "ad_astra:tier_1_rocket"
+			type: "item_check"
+			item_id: "ad_astra:tier_1_rocket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

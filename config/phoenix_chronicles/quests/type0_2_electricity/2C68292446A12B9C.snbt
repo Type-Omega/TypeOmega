@@ -32,10 +32,11 @@
 		{
 			task_id: "typeomega:139580C081A9CDF0"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_sensor"
+			type: "item_check"
+			item_id: "gtceu:lv_sensor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

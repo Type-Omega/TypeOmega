@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:4357085340C01A98"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_field_generator"
+			type: "item_check"
+			item_id: "gtceu:lv_field_generator"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

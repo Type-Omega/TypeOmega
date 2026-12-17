@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.351D0FD4BB6F02BB.subtitle}"
 	icon_item: "gtceu:tritium_bucket"
 	prerequisites: [
@@ -24,7 +25,7 @@
 			task_id: "typeomega:688D54034E90931D"
 			optional: false
 			type: "advancement"
-			advancement: "typeomega:type_zero/dt_ignition"
+			advancement_id: "typeomega:type_zero/dt_ignition"
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:2F3EC70265F9D91C"
 			optional: false
-			type: "item"
-			item: "gtna:magnetic_energy_reaction_furnace"
+			type: "item_check"
+			item_id: "gtna:magnetic_energy_reaction_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

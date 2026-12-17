@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.6A43F76F3DEA721C.subtitle}"
 	icon_item: "modernspace:personal_space_portal"
 	prerequisites: [
@@ -29,8 +30,9 @@
 	rewards: [
 		{
 			type: "item"
-			item: "modernspace:personal_space_portal"
+			item_id: "modernspace:personal_space_portal"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

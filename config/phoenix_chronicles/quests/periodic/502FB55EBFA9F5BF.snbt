@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:05DD4E30B8839911"
 			optional: false
-			type: "item"
-			item: "gtceu:silver_ingot"
+			type: "item_check"
+			item_id: "gtceu:silver_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

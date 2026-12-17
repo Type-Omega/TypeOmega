@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7D9A8161751106DC"
 			optional: false
-			type: "item"
-			item: "gtceu:iron_wrench"
+			type: "item_check"
+			item_id: "gtceu:iron_wrench"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
@@ -36,9 +37,10 @@
 		}
 		{
 			type: "item"
-			item: "gtceu:iron_wrench"
+			item_id: "gtceu:iron_wrench"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:7E10EA9E63F441AD"
 			optional: false
-			type: "item"
-			item: "gtna:nyarlathoteps_tentacle"
+			type: "item_check"
+			item_id: "gtna:nyarlathoteps_tentacle"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

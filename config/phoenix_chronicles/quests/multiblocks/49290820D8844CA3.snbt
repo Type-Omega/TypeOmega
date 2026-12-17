@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:59A7112AF598D924"
 			optional: false
-			type: "item"
-			item: "gtna:transcendent_plasma_mixer"
+			type: "item_check"
+			item_id: "gtna:transcendent_plasma_mixer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

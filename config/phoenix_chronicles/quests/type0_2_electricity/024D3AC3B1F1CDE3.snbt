@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:0AFA8C282DF88075"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_sifter"
+			type: "item_check"
+			item_id: "gtceu:lv_sifter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

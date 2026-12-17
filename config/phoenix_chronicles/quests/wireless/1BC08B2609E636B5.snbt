@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7850F2BC411B5337"
 			optional: false
-			type: "item"
-			item: "gtna:wireless_steam_output_hatch_steel"
+			type: "item_check"
+			item_id: "gtna:wireless_steam_output_hatch_steel"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

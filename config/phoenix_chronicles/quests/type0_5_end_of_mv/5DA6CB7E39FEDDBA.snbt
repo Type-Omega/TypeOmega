@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:7539C73299319AB7"
 			optional: false
-			type: "item"
-			item: "typeomega:assembling_plus"
+			type: "item_check"
+			item_id: "typeomega:assembling_plus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

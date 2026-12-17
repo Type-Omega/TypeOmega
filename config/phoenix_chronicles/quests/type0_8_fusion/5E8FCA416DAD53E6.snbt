@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:39101EAC4B4EE595"
 			optional: false
-			type: "item"
-			item: "gtceu:epoxy_printed_circuit_board"
+			type: "item_check"
+			item_id: "gtceu:epoxy_printed_circuit_board"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

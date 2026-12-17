@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.191DDE67898C4659.subtitle}"
 	icon_item: "gtceu:aluminium_ingot"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:16456DC858EE9284"
 			optional: false
-			type: "item"
-			item: "gtceu:aluminium_ingot"
+			type: "item_check"
+			item_id: "gtceu:aluminium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

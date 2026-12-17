@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:76828A1F39620A5A"
 			optional: false
-			type: "item"
-			item: "gtceu:maintenance_hatch"
+			type: "item_check"
+			item_id: "gtceu:maintenance_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

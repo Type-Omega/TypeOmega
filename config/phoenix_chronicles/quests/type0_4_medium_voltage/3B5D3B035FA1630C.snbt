@@ -23,34 +23,38 @@
 		{
 			task_id: "typeomega:4849E110A38FBA94"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_bender"
+			type: "item_check"
+			item_id: "gtceu:mv_bender"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:14B5E81722B5BE7A"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_wiremill"
+			type: "item_check"
+			item_id: "gtceu:mv_wiremill"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:23DD81E1AD810331"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_extruder"
+			type: "item_check"
+			item_id: "gtceu:mv_extruder"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:3326E013895ADF15"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_lathe"
+			type: "item_check"
+			item_id: "gtceu:mv_lathe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

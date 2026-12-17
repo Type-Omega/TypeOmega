@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:1716325AD3845522"
 			optional: false
-			type: "item"
-			item: "ae2:fluix_glass_cable"
+			type: "item_check"
+			item_id: "ae2:fluix_glass_cable"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:589E7D5912F97A4D"
 			optional: false
-			type: "item"
-			item: "gtceu:nichrome_coil_block"
+			type: "item_check"
+			item_id: "gtceu:nichrome_coil_block"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

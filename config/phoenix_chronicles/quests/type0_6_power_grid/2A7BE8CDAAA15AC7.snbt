@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:746AA28F79F08311"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_conveyor_module"
+			type: "item_check"
+			item_id: "gtceu:hv_conveyor_module"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1F7510E76EBAA11D.subtitle}"
 	icon_item: "typeomega:national_dispatch_center"
 	prerequisites: [
@@ -39,18 +40,20 @@
 		{
 			task_id: "typeomega:5C5B51E8724C3FC5"
 			optional: false
-			type: "item"
-			item: "typeomega:national_dispatch_center"
+			type: "item_check"
+			item_id: "typeomega:national_dispatch_center"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "trofers:large_plate"
+			item_id: "trofers:large_plate"
 			nbt: {BlockEntityTag:{Trophy:"typeomega:power_grid"}}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:2B7B7A4092AE45FA"
 			optional: false
-			type: "item"
-			item: "gtceu:zpm_fusion_reactor"
+			type: "item_check"
+			item_id: "gtceu:zpm_fusion_reactor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:naquadah_alloy_ingot"
+			item_id: "gtceu:naquadah_alloy_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

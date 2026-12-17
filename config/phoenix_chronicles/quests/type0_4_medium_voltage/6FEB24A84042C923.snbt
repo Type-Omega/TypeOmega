@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:6695305E1902B2B9"
 			optional: false
-			type: "item"
-			item: "gtceu:silicon_boule"
+			type: "item_check"
+			item_id: "gtceu:silicon_boule"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

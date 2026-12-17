@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:42E7FAEB8DFA23F5"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_robot_arm"
+			type: "item_check"
+			item_id: "gtceu:lv_robot_arm"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:54589BC0AC22EA05"
 			optional: false
-			type: "item"
-			item: "gtceu:advanced_energy_detector_cover"
+			type: "item_check"
+			item_id: "gtceu:advanced_energy_detector_cover"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

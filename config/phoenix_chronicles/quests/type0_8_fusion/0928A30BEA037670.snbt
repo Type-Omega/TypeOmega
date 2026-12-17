@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:33097254B9A793D4"
 			optional: false
-			type: "item"
-			item: "gtceu:nano_cpu_chip"
+			type: "item_check"
+			item_id: "gtceu:nano_cpu_chip"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

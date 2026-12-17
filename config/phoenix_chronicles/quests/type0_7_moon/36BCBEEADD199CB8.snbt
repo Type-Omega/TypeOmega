@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:3BE1136D26F3E7CE"
 			optional: false
-			type: "item"
-			item: "typeomega:rare_earth_oxide_dust"
+			type: "item_check"
+			item_id: "typeomega:rare_earth_oxide_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

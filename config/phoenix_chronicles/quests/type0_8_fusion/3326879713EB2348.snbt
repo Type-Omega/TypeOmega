@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:62BF2D47111EC2E0"
 			optional: false
-			type: "item"
-			item: "gtceu:titanium_dust"
+			type: "item_check"
+			item_id: "gtceu:titanium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

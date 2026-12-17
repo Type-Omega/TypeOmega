@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6F82D85A5B811493"
 			optional: false
-			type: "item"
-			item: "gtceu:vanadium_steel_buzz_saw_blade"
+			type: "item_check"
+			item_id: "gtceu:vanadium_steel_buzz_saw_blade"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:50B07979BCB4823A"
 			optional: false
-			type: "item"
-			item: "gtna:wireless_steam_input_hatch"
+			type: "item_check"
+			item_id: "gtna:wireless_steam_input_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

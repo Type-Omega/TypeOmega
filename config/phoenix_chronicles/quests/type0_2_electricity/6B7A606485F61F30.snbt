@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:504C8CCB21F86A49"
 			optional: false
-			type: "item"
-			item: "gtceu:quartzite_gem"
+			type: "item_check"
+			item_id: "gtceu:quartzite_gem"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

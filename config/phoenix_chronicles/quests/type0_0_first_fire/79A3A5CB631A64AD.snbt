@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7C552B32571EA6A8"
 			optional: false
-			type: "item"
-			item: "minecraft:redstone"
+			type: "item_check"
+			item_id: "minecraft:redstone"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

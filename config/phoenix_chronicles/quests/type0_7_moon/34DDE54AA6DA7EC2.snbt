@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:433D915016C59949"
 			optional: false
-			type: "item"
-			item: "ad_astra:moon_stone"
+			type: "item_check"
+			item_id: "ad_astra:moon_stone"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:50AEB6831017724A"
 			optional: false
-			type: "item"
-			item: "ad_astra:moon_sand"
+			type: "item_check"
+			item_id: "ad_astra:moon_sand"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

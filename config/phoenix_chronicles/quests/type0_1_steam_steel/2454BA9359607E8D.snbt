@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2FAAA0A99E8B198D"
 			optional: false
-			type: "item"
-			item: "gtceu:lp_steam_rock_crusher"
+			type: "item_check"
+			item_id: "gtceu:lp_steam_rock_crusher"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

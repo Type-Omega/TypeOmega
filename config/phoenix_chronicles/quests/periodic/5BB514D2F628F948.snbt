@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:78C94A4DEE3E1F71"
 			optional: false
-			type: "item"
-			item: "gtceu:phosphorus_dust"
+			type: "item_check"
+			item_id: "gtceu:phosphorus_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

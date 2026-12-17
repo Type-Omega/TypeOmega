@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:1BFFC80BE9762ED7"
 			optional: false
-			type: "item"
-			item: "gtceu:epoxy_circuit_board"
+			type: "item_check"
+			item_id: "gtceu:epoxy_circuit_board"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

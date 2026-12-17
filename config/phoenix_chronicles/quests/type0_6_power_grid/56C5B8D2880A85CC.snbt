@@ -35,10 +35,11 @@
 		{
 			task_id: "typeomega:5F2A8D562A42AE1F"
 			optional: false
-			type: "item"
-			item: "gtna:wireless_dynamo_hatch_1a_hv"
+			type: "item_check"
+			item_id: "gtna:wireless_dynamo_hatch_1a_hv"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

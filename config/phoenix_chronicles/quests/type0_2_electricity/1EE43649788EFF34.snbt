@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1EE43649788EFF34.subtitle}"
 	icon_item: "gtceu:lv_assembler"
 	prerequisites: [
@@ -23,26 +24,29 @@
 		{
 			task_id: "typeomega:17D88D60C1E28175"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_steam_turbine"
+			type: "item_check"
+			item_id: "gtceu:lv_steam_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:0BD38E121AF9DF33"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_assembler"
+			type: "item_check"
+			item_id: "gtceu:lv_assembler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "trofers:large_plate"
+			item_id: "trofers:large_plate"
 			nbt: {BlockEntityTag:{Trophy:"typeomega:electricity"}}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

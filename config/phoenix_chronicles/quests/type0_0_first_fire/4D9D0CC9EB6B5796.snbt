@@ -23,18 +23,18 @@
 		{
 			task_id: "typeomega:05CD7AC6F2353078"
 			optional: false
-			type: "item"
-			item: "gtceu:tin_ingot"
+			type: "item_check"
+			item_id: "gtceu:tin_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:4DF711EFCD2A55D8"
 			optional: false
-			type: "item"
-			item: "itemfilters:tag"
-			count: 1
-			consume: true
+			type: "tag_item"
+			tag: "typeomega:raw_tin_ores"
+			required: 1
 		}
 	]
 }

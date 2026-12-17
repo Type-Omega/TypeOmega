@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:66B9E3F0F9A1304C"
 			optional: false
-			type: "item"
-			item: "gtceu:capacitor"
+			type: "item_check"
+			item_id: "gtceu:capacitor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

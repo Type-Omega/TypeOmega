@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.2535A718162CB2E2.subtitle}"
 	icon_item: "gtceu:titanium_frame"
 	prerequisites: [

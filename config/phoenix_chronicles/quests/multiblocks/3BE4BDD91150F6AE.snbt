@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:4E512297A1458CB1"
 			optional: false
-			type: "item"
-			item: "gtceu:large_centrifuge"
+			type: "item_check"
+			item_id: "gtceu:large_centrifuge"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:tungsten_steel_ingot"
+			item_id: "gtceu:tungsten_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

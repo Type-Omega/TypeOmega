@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:4A9F1AD62B090FD6"
 			optional: false
-			type: "item"
-			item: "gtceu:smd_inductor"
+			type: "item_check"
+			item_id: "gtceu:smd_inductor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

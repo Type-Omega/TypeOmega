@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:3D91128A02DC8D5E"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_voltage_coil"
+			type: "item_check"
+			item_id: "gtceu:lv_voltage_coil"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

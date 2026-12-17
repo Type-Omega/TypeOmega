@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:689F958ABEEFA4FE"
 			optional: false
-			type: "item"
-			item: "typeomega:tokamak_magnet_coil"
+			type: "item_check"
+			item_id: "typeomega:tokamak_magnet_coil"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

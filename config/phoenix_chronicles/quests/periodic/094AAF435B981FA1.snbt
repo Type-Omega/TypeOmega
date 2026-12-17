@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:20D35DA7F0BE620E"
 			optional: false
-			type: "item"
-			item: "gtceu:ruthenium_ingot"
+			type: "item_check"
+			item_id: "gtceu:ruthenium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

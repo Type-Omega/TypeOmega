@@ -23,26 +23,29 @@
 		{
 			task_id: "typeomega:682A8C7C33E75CAA"
 			optional: false
-			type: "item"
-			item: "gtceu:moon_stone_talc_ore"
+			type: "item_check"
+			item_id: "gtceu:moon_stone_talc_ore"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:07ABA9AFBC5E7F22"
 			optional: false
-			type: "item"
-			item: "gtceu:moon_stone_soapstone_ore"
+			type: "item_check"
+			item_id: "gtceu:moon_stone_soapstone_ore"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:48C8C195490159BA"
 			optional: false
-			type: "item"
-			item: "gtceu:magnesium_dust"
+			type: "item_check"
+			item_id: "gtceu:magnesium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

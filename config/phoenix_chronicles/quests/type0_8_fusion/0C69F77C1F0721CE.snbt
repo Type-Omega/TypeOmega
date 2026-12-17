@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:30CC18D9B90BA8D4"
 			optional: false
-			type: "item"
-			item: "gtceu:epoxy_plate"
+			type: "item_check"
+			item_id: "gtceu:epoxy_plate"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

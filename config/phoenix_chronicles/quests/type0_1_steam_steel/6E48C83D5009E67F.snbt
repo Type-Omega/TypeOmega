@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:67BD04B812D14FA4"
 			optional: false
-			type: "item"
-			item: "gtna:output_boost_steam_fluid_hatch"
+			type: "item_check"
+			item_id: "gtna:output_boost_steam_fluid_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

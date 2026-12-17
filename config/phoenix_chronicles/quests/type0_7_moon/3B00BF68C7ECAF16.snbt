@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:055B82B8A1ADC3A0"
 			optional: false
-			type: "item"
-			item: "gtceu:phosphorus_wafer"
+			type: "item_check"
+			item_id: "gtceu:phosphorus_wafer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

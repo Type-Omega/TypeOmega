@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:529A8704102173F8"
 			optional: false
-			type: "item"
-			item: "ae2:controller"
+			type: "item_check"
+			item_id: "ae2:controller"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

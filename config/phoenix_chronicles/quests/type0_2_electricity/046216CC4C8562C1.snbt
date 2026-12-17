@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:008752E1A05745D4"
 			optional: false
-			type: "item"
-			item: "gtceu:liquid_fuel_jetpack"
+			type: "item_check"
+			item_id: "gtceu:liquid_fuel_jetpack"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

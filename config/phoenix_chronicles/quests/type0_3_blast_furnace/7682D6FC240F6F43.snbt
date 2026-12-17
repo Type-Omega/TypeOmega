@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.7682D6FC240F6F43.subtitle}"
 	icon_item: "gtceu:electric_blast_furnace"
 	prerequisites: [

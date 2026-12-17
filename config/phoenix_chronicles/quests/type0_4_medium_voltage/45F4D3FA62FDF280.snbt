@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.45F4D3FA62FDF280.subtitle}"
 	icon_item: "gtceu:mv_machine_casing"
 	prerequisites: [

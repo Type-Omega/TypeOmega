@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.24B8509CC132F0E5.subtitle}"
 	icon_item: "gtceu:vacuum_freezer"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:380E0648FF36718F"
 			optional: false
-			type: "item"
-			item: "gtceu:vacuum_freezer"
+			type: "item_check"
+			item_id: "gtceu:vacuum_freezer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

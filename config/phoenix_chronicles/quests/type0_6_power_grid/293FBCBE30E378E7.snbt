@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7EA599F9A137DE37"
 			optional: false
-			type: "item"
-			item: "gtceu:lithium_chloride_dust"
+			type: "item_check"
+			item_id: "gtceu:lithium_chloride_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,26 +23,29 @@
 		{
 			task_id: "typeomega:560D4BC9BAA25D44"
 			optional: false
-			type: "item"
-			item: "gtceu:moon_stone_pitchblende_ore"
+			type: "item_check"
+			item_id: "gtceu:moon_stone_pitchblende_ore"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:3A1232593F63E654"
 			optional: false
-			type: "item"
-			item: "gtceu:moon_stone_monazite_ore"
+			type: "item_check"
+			item_id: "gtceu:moon_stone_monazite_ore"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:13BF691EAE63395B"
 			optional: false
-			type: "item"
-			item: "gtceu:moon_stone_bauxite_ore"
+			type: "item_check"
+			item_id: "gtceu:moon_stone_bauxite_ore"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

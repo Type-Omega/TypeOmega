@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:2E253F47AF7ABCDA"
 			optional: false
-			type: "item"
-			item: "gtna:star_ultimate_material_forge_factory"
+			type: "item_check"
+			item_id: "gtna:star_ultimate_material_forge_factory"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

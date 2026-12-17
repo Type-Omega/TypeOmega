@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:69DE1F7EDFBFDD41"
 			optional: false
-			type: "item"
-			item: "typeomega:mission_control_casing"
+			type: "item_check"
+			item_id: "typeomega:mission_control_casing"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

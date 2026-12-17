@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:5A4CFBC2DDCE3EEB"
 			optional: false
-			type: "item"
-			item: "gtceu:ruby_lens"
+			type: "item_check"
+			item_id: "gtceu:ruby_lens"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:5F94DC1DEA7A84BD"
 			optional: false
-			type: "item"
-			item: "gtceu:platinum_dust"
+			type: "item_check"
+			item_id: "gtceu:platinum_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

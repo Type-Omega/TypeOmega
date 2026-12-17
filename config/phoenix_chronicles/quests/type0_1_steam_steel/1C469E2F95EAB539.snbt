@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:64A64AADE074C58B"
 			optional: false
-			type: "item"
-			item: "gtceu:red_alloy_ingot"
+			type: "item_check"
+			item_id: "gtceu:red_alloy_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

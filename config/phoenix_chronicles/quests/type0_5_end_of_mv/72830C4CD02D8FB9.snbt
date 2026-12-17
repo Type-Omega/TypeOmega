@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.72830C4CD02D8FB9.subtitle}"
 	optional: true
 	icon_item: "gtna:component_assembler"
@@ -28,10 +29,11 @@
 		{
 			task_id: "typeomega:2CF415CCAE7C0F4C"
 			optional: false
-			type: "item"
-			item: "gtna:component_assembler"
+			type: "item_check"
+			item_id: "gtna:component_assembler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

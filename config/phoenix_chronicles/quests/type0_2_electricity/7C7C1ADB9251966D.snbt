@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.7C7C1ADB9251966D.subtitle}"
 	icon_item: "gtceu:lv_steam_turbine"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:6E7550EE87D66AEF"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_steam_turbine"
+			type: "item_check"
+			item_id: "gtceu:lv_steam_turbine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

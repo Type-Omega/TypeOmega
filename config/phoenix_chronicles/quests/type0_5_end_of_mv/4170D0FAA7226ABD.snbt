@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:5BCFE6386D693748"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_circuit_assembler"
+			type: "item_check"
+			item_id: "gtceu:mv_circuit_assembler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

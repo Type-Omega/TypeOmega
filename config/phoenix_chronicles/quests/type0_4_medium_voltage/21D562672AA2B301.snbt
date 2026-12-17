@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:2B4B88E084477EE7"
 			optional: false
-			type: "item"
-			item: "ae2:pattern_encoding_terminal"
+			type: "item_check"
+			item_id: "ae2:pattern_encoding_terminal"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

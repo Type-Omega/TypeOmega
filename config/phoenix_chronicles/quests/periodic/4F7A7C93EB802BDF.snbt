@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:2687FC9CCE1D30A7"
 			optional: false
-			type: "item"
-			item: "gtceu:vanadium_ingot"
+			type: "item_check"
+			item_id: "gtceu:vanadium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

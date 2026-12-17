@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:04DBB43EABDFB5FD"
 			optional: false
-			type: "item"
-			item: "gtna:kerr_newman_homogenizer"
+			type: "item_check"
+			item_id: "gtna:kerr_newman_homogenizer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

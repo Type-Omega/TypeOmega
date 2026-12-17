@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:318359B859FD9B16"
 			optional: false
-			type: "item"
-			item: "gtceu:xenon_bucket"
+			type: "item_check"
+			item_id: "gtceu:xenon_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

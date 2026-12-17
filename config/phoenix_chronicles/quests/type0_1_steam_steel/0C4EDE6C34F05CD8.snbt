@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:408786536348DE44"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_forming_press"
+			type: "item_check"
+			item_id: "gtna:large_steam_forming_press"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

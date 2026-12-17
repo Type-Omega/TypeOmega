@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:27CB101FB046A66E"
 			optional: false
-			type: "item"
-			item: "gtceu:magnesium_dust"
+			type: "item_check"
+			item_id: "gtceu:magnesium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:297E7158A13A4B32"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_electrolyzer"
+			type: "item_check"
+			item_id: "gtceu:mv_electrolyzer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

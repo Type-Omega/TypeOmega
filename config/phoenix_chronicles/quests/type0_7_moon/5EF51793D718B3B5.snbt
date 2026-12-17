@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2EC29E5D73BE3153"
 			optional: false
-			type: "item"
-			item: "typeomega:rocket_assembly_casing"
+			type: "item_check"
+			item_id: "typeomega:rocket_assembly_casing"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

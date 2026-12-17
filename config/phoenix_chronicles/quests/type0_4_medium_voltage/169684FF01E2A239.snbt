@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:11A29B8F3EC3E201"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_cutter"
+			type: "item_check"
+			item_id: "gtceu:mv_cutter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

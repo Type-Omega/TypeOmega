@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:4F2DA18F8A8DFFC0"
 			optional: false
-			type: "item"
-			item: "typeomega:cosmodrome"
+			type: "item_check"
+			item_id: "typeomega:cosmodrome"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:titanium_ingot"
+			item_id: "gtceu:titanium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

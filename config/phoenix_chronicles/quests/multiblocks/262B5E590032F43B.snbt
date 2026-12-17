@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:5331C920F4B8DA71"
 			optional: false
-			type: "item"
-			item: "gtna:steam_lava_maker"
+			type: "item_check"
+			item_id: "gtna:steam_lava_maker"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:stainless_steel_ingot"
+			item_id: "gtceu:stainless_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

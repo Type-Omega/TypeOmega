@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:7623DFE8612B3DE5"
 			optional: false
-			type: "item"
-			item: "gtceu:orange_glass_lens"
+			type: "item_check"
+			item_id: "gtceu:orange_glass_lens"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:6791491C587FC399"
 			optional: false
-			type: "item"
-			item: "typeomega:processing_plus"
+			type: "item_check"
+			item_id: "typeomega:processing_plus"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

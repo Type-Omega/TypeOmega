@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:4B4A1154FCD8A858"
 			optional: false
-			type: "item"
-			item: "ae2:fluix_crystal"
+			type: "item_check"
+			item_id: "ae2:fluix_crystal"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

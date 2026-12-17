@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:044B36BE31A32192"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_rotor_holder"
+			type: "item_check"
+			item_id: "gtceu:hv_rotor_holder"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

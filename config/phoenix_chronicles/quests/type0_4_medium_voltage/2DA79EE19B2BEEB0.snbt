@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:3AE498DB5FAF9FDD"
 			optional: false
-			type: "item"
-			item: "gtceu:sapphire_lens"
+			type: "item_check"
+			item_id: "gtceu:sapphire_lens"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

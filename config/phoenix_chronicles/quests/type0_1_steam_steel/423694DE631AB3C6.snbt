@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:0692F8C9E781C61C"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_compressor"
+			type: "item_check"
+			item_id: "gtna:large_steam_compressor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

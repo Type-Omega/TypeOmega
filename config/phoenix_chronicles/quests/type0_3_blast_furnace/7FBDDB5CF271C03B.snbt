@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:460A04940723B8FC"
 			optional: false
-			type: "item"
-			item: "typeomega:carbon_anode"
+			type: "item_check"
+			item_id: "typeomega:carbon_anode"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

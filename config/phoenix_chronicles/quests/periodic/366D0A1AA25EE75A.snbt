@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:53548BB004E8F76E"
 			optional: false
-			type: "item"
-			item: "gtceu:bromine_bucket"
+			type: "item_check"
+			item_id: "gtceu:bromine_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

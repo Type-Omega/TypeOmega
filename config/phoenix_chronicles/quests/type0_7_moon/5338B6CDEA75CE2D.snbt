@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.5338B6CDEA75CE2D.subtitle}"
 	icon_item: "ad_astra:tier_1_rocket"
 	prerequisites: [

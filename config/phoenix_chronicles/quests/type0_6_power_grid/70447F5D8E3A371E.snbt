@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:45F336207A4B0D09"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_electric_pump"
+			type: "item_check"
+			item_id: "gtceu:hv_electric_pump"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

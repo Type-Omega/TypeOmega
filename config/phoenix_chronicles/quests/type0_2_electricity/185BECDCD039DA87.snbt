@@ -31,50 +31,56 @@
 		{
 			task_id: "typeomega:5FFA52B02ED03DE4"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_macerator"
+			type: "item_check"
+			item_id: "gtceu:lv_macerator"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:715079DD8568C1CF"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_electric_furnace"
+			type: "item_check"
+			item_id: "gtceu:lv_electric_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1F96480FA05847B3"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_alloy_smelter"
+			type: "item_check"
+			item_id: "gtceu:lv_alloy_smelter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:5338BA728C0BDE7D"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_extractor"
+			type: "item_check"
+			item_id: "gtceu:lv_extractor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:5999128C6C431405"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_compressor"
+			type: "item_check"
+			item_id: "gtceu:lv_compressor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:25FCDF650A0CC941"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_forge_hammer"
+			type: "item_check"
+			item_id: "gtceu:lv_forge_hammer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:54A8920E5F96E416"
 			optional: false
-			type: "item"
-			item: "typeomega:deshaborane_bucket"
+			type: "item_check"
+			item_id: "typeomega:deshaborane_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

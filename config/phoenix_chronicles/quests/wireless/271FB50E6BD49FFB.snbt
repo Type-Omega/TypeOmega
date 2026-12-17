@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:304FC6BF56C8555F"
 			optional: false
-			type: "item"
-			item: "gtceu:zpm_lapotronic_battery"
+			type: "item_check"
+			item_id: "gtceu:zpm_lapotronic_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:71B079B65D944E31"
 			optional: false
-			type: "item"
-			item: "minecraft:iron_ingot"
+			type: "item_check"
+			item_id: "minecraft:iron_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

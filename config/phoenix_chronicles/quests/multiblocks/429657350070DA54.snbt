@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:1357E7DE928F4D9D"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_sifter"
+			type: "item_check"
+			item_id: "gtna:large_steam_sifter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:bronze_ingot"
+			item_id: "gtceu:bronze_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

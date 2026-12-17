@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2C106D311F2E207B"
 			optional: false
-			type: "item"
-			item: "gtna:wireless_energy_hatch_1a_iv"
+			type: "item_check"
+			item_id: "gtna:wireless_energy_hatch_1a_iv"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

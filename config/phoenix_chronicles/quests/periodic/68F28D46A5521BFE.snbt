@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:45B639455E155D85"
 			optional: false
-			type: "item"
-			item: "gtceu:radon_bucket"
+			type: "item_check"
+			item_id: "gtceu:radon_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.0AB8BFAF6C72A8F9.subtitle}"
 	icon_item: "typeomega:lunar_probe"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:675BC08F9C88638D"
 			optional: false
-			type: "item"
-			item: "typeomega:lunar_probe"
+			type: "item_check"
+			item_id: "typeomega:lunar_probe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

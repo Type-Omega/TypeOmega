@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7C9DEC48D965122B"
 			optional: false
-			type: "item"
-			item: "gtceu:iv_lapotronic_battery"
+			type: "item_check"
+			item_id: "gtceu:iv_lapotronic_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

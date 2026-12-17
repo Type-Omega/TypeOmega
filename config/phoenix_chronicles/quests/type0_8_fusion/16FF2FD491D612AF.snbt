@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:1F8E13C034BAC376"
 			optional: false
-			type: "item"
-			item: "typeomega:zip_d_rocket_fuel_bucket"
+			type: "item_check"
+			item_id: "typeomega:zip_d_rocket_fuel_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

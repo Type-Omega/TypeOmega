@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:2F4B7CB72C00A7FF"
 			optional: false
-			type: "item"
-			item: "gtceu:data_orb"
+			type: "item_check"
+			item_id: "gtceu:data_orb"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

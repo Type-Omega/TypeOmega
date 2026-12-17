@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:44C9D0E98B3157DD"
 			optional: false
-			type: "item"
-			item: "gtceu:bronze_normal_fluid_pipe"
+			type: "item_check"
+			item_id: "gtceu:bronze_normal_fluid_pipe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

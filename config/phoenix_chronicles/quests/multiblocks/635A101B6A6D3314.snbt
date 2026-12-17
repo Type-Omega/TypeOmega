@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:69DB3F10EC665134"
 			optional: false
-			type: "item"
-			item: "gtna:steam_mega_compressor"
+			type: "item_check"
+			item_id: "gtna:steam_mega_compressor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:titanium_ingot"
+			item_id: "gtceu:titanium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:0ABD5F1F36EAC327"
 			optional: false
-			type: "item"
-			item: "typeomega:mars_probe"
+			type: "item_check"
+			item_id: "typeomega:mars_probe"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

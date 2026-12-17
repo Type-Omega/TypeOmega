@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:1BEEFED2804ED94E"
 			optional: false
-			type: "item"
-			item: "gtna:duration_tester"
+			type: "item_check"
+			item_id: "gtna:duration_tester"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:bronze_ingot"
+			item_id: "gtceu:bronze_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

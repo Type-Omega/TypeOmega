@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:0E95E8AE2803D244"
 			optional: false
-			type: "item"
-			item: "typeomega:blister_copper_ingot"
+			type: "item_check"
+			item_id: "typeomega:blister_copper_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

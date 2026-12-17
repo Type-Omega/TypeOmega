@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.47022DC0A95F643C.subtitle}"
 	icon_item: "gtceu:hv_energy_input_hatch"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:7490DD41EF73199E"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_energy_input_hatch"
+			type: "item_check"
+			item_id: "gtceu:hv_energy_input_hatch"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

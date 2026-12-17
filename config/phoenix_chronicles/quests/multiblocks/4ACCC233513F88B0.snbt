@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.4ACCC233513F88B0.subtitle}"
 	icon_item: "gtceu:terminal"
 	tasks: [

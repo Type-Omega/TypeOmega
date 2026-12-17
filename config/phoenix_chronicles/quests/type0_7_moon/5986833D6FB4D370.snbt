@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:4AFCE791A92AD1F5"
 			optional: false
-			type: "item"
-			item: "ad_astra:rocket_fin"
+			type: "item_check"
+			item_id: "ad_astra:rocket_fin"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

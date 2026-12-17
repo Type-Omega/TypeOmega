@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6983C053D5FF7F6A"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_gas_collector"
+			type: "item_check"
+			item_id: "gtceu:lv_gas_collector"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:42AB1563796B44C6"
 			optional: false
-			type: "item"
-			item: "gtna:primitive_stone_furnace"
+			type: "item_check"
+			item_id: "gtna:primitive_stone_furnace"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:rhodium_plated_palladium_ingot"
+			item_id: "gtceu:rhodium_plated_palladium_ingot"
 			count: 2
+			push_to_ae2: true
 		}
 	]
 }

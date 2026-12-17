@@ -1,4 +1,7 @@
 id: 64DEEAE00F8CCCAE
 display_name: "{typeomega.quest.group.64DEEAE00F8CCCAE}"
+icon: "gtceu:electric_blast_furnace"
+color: "0xD35400"
+name_color: "0xFFFFFF"
 chapters:
   - CHEMISTRY

@@ -1,5 +1,8 @@
 id: 148BC844BA1B4853
 display_name: "{typeomega.quest.group.148BC844BA1B4853}"
+icon: "gtceu:lv_machine_hull"
+color: "0x2E86AB"
+name_color: "0xFFFFFF"
 chapters:
   - MULTIBLOCKS
   - PERIODIC

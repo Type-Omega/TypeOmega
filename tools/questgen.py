@@ -1141,7 +1141,7 @@ def write_languages(english: dict[str, str]) -> None:
 
 
 def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
-    """Emit Phoenix Chronicles categories/*.yml and quests/<chapter>/<id>.snbt."""
+    """Emit Phoenix Chronicles categories/*.yml, quests/<chapter>/<id>.snbt, and lang pack."""
     if PHOENIX_OUT.exists():
         shutil.rmtree(PHOENIX_OUT)
     cat_dir = PHOENIX_OUT / "categories"
@@ -1151,16 +1151,39 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
         gid = data.get("group", "")
         if gid in group_chapters:
             group_chapters[gid].append(file.upper())
+    group_styles = {
+        "148BC844BA1B4853": ("gtceu:lv_machine_hull", "0x2E86AB", "0xFFFFFF"),
+        "390D444A6AEBE3D2": ("gtceu:chemical_reactor", "0x3A9D23", "0xFFFFFF"),
+        "3FDC799CF6961510": ("gtna:flux_matrix", "0x9B59B6", "0xFFFFFF"),
+        "5CDBA930BF6993C3": ("productivebees:honeycomb", "0xE67E22", "0xFFFFFF"),
+        "64DEEAE00F8CCCAE": ("gtceu:electric_blast_furnace", "0xD35400", "0xFFFFFF"),
+    }
     for g in groups["chapter_groups"]:
         gid = g["id"]
+        icon, color, name_color = group_styles.get(gid, ("minecraft:book", "0x4A90E2", "0xFFFFFF"))
         lines = [
             f"id: {gid}",
             f"display_name: \"{g['title']}\"",
+            f"icon: \"{icon}\"",
+            f"color: \"{color}\"",
+            f"name_color: \"{name_color}\"",
             "chapters:",
         ]
         for ch in group_chapters.get(gid, []):
             lines.append(f"  - {ch}")
         (cat_dir / f"{gid}.yml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    # Copy/generate Phoenix Chronicles lang pack structure (QuestLangRegistry)
+    (PHOENIX_OUT / "pack.mcmeta").write_text(
+        '{\n  "pack": {\n    "pack_format": 15,\n    "description": "Phoenix Chronicles quest translations"\n  }\n}\n',
+        encoding="utf-8",
+    )
+    pc_lang_dir = PHOENIX_OUT / "assets" / "phoenix_chronicles" / "lang"
+    pc_lang_dir.mkdir(parents=True, exist_ok=True)
+    src_lang_dir = PACK / "resourcepacks" / "typeomega-quests-lang" / "assets" / "typeomega" / "lang"
+    if src_lang_dir.exists():
+        for lang_file in src_lang_dir.glob("*.json"):
+            shutil.copy2(lang_file, pc_lang_dir / lang_file.name)
 
     quests_root = PHOENIX_OUT / "quests"
     total_quests = 0
@@ -1171,10 +1194,12 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
             qid = q["id"]
             deps = q.get("dependencies", [])
             parent = deps[0] if deps else "none"
+            desc_raw = "\n".join(q.get("description", [])) if isinstance(q.get("description"), list) else str(q.get("description", ""))
+            size_val = float(str(q.get("size", "1.0d")).rstrip("dDfF"))
             pc_quest: dict = {
                 "id": qid,
                 "title": q.get("title", qid),
-                "description": "\n".join(q.get("description", [])) if isinstance(q.get("description"), list) else str(q.get("description", "")),
+                "description": desc_raw,
                 "chapter": file.upper(),
                 "shape": str(q.get("shape", "SQUARE")).upper(),
                 "parent": parent,
@@ -1185,6 +1210,8 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
                 "repeat_mode": "NONE",
                 "repeat_cooldown_hours": snbt.Raw("0"),
             }
+            if size_val >= 1.5:
+                pc_quest["node_size"] = "LARGE"
             if q.get("subtitle"):
                 pc_quest["subtitle"] = q["subtitle"]
             if q.get("optional"):
@@ -1202,24 +1229,37 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
                 t_out: dict = {"task_id": f"typeomega:{t.get('id', qid)}", "optional": bool(t.get("optional", False))}
                 if ttype == "item":
                     item_val = t.get("item", "")
+                    tag_filter = None
                     if isinstance(item_val, dict):
-                        item_val = item_val.get("id", "")
-                    t_out["type"] = "item"
-                    t_out["item"] = item_val
-                    t_out["count"] = snbt.Raw(str(int(str(t.get("count", 1)).rstrip("lL"))))
-                    t_out["consume"] = bool(t.get("consume_items", False))
+                        if item_val.get("id") == "itemfilters:tag":
+                            m = re.search(r'value\s*:\s*"([^"]+)"', str(item_val.get("tag", "")))
+                            tag_filter = m.group(1) if m else ""
+                        else:
+                            item_val = item_val.get("id", "")
+                    if tag_filter:
+                        t_out["type"] = "tag_item"
+                        t_out["tag"] = tag_filter
+                        t_out["required"] = snbt.Raw(str(int(str(t.get("count", 1)).rstrip("lL"))))
+                    else:
+                        t_out["type"] = "item_check"
+                        t_out["item_id"] = item_val
+                        t_out["count"] = snbt.Raw(str(int(str(t.get("count", 1)).rstrip("lL"))))
+                        t_out["consume"] = bool(t.get("consume_items", False))
+                        t_out["check_ae2_storage"] = True
                 elif ttype == "fluid":
-                    t_out["type"] = "fluid"
-                    t_out["fluid"] = t.get("fluid", "")
+                    t_out["type"] = "fluid_check"
+                    t_out["fluid_id"] = t.get("fluid", "")
                     t_out["amount"] = snbt.Raw(str(int(str(t.get("amount", 1000)).rstrip("lL"))))
+                    t_out["consume"] = bool(t.get("consume_items", False))
+                    t_out["check_ae2_storage"] = True
                 elif ttype == "checkmark":
                     t_out["type"] = "checkmark"
                 elif ttype == "advancement":
                     t_out["type"] = "advancement"
-                    t_out["advancement"] = t.get("advancement", "")
+                    t_out["advancement_id"] = t.get("advancement", "")
                 elif ttype == "dimension":
                     t_out["type"] = "dimension"
-                    t_out["dimension"] = t.get("dimension", "minecraft:overworld")
+                    t_out["dimension_id"] = t.get("dimension", "minecraft:overworld")
                 else:
                     t_out["type"] = ttype
                 tasks_out.append(t_out)
@@ -1232,12 +1272,13 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
                 if rtype == "item":
                     item_val = r.get("item", "")
                     if isinstance(item_val, dict):
-                        r_out["item"] = item_val.get("id", "")
+                        r_out["item_id"] = item_val.get("id", "")
                         if item_val.get("tag"):
                             r_out["nbt"] = item_val["tag"]
                     else:
-                        r_out["item"] = item_val
+                        r_out["item_id"] = item_val
                     r_out["count"] = snbt.Raw(str(int(str(r.get("count", 1)).rstrip("lL"))))
+                    r_out["push_to_ae2"] = True
                 elif rtype == "command":
                     r_out["command"] = r.get("command", "")
                 elif rtype in ("xp", "xp_levels"):

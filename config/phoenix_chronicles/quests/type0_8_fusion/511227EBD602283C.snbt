@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.511227EBD602283C.subtitle}"
 	icon_item: "gtceu:titanium_ingot"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:4CCCA3A3CFD03C62"
 			optional: false
-			type: "item"
-			item: "gtceu:titanium_ingot"
+			type: "item_check"
+			item_id: "gtceu:titanium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

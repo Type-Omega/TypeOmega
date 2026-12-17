@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:18AE43AE6E2920F6"
 			optional: false
-			type: "item"
-			item: "gtna:component_assembler"
+			type: "item_check"
+			item_id: "gtna:component_assembler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:aluminium_ingot"
+			item_id: "gtceu:aluminium_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

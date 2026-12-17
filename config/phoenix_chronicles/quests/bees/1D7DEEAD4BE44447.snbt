@@ -23,22 +23,25 @@
 		{
 			task_id: "typeomega:2CB42CE47EC459DF"
 			optional: false
-			type: "item"
-			item: "productivebees:configurable_honeycomb"
+			type: "item_check"
+			item_id: "productivebees:configurable_honeycomb"
 			count: 8
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "productivebees:bee_cage"
+			item_id: "productivebees:bee_cage"
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "productivebees:honey_treat"
+			item_id: "productivebees:honey_treat"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

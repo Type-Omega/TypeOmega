@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6AB705861D2713C5"
 			optional: false
-			type: "item"
-			item: "gtceu:cobalt_dust"
+			type: "item_check"
+			item_id: "gtceu:cobalt_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

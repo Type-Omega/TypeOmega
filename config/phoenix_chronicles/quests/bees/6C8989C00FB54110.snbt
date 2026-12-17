@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.6C8989C00FB54110.subtitle}"
 	icon_item: "typeomega:lv_industrial_apiary"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:5031EE08DFA530F4"
 			optional: false
-			type: "item"
-			item: "typeomega:lv_industrial_apiary"
+			type: "item_check"
+			item_id: "typeomega:lv_industrial_apiary"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

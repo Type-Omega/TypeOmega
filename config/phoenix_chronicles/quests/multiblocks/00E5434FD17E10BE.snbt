@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:361F45B449358F0E"
 			optional: false
-			type: "item"
-			item: "gtna:steam_elevator_ore_processor_module"
+			type: "item_check"
+			item_id: "gtna:steam_elevator_ore_processor_module"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:steel_ingot"
+			item_id: "gtceu:steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

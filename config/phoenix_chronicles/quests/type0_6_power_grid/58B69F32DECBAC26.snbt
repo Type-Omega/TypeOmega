@@ -23,18 +23,20 @@
 		{
 			task_id: "typeomega:1676646E2C5CD683"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_emitter"
+			type: "item_check"
+			item_id: "gtceu:hv_emitter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:119D5121CD07C3E0"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_sensor"
+			type: "item_check"
+			item_id: "gtceu:hv_sensor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

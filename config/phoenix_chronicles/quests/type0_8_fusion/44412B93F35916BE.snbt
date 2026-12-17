@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6B6EA26788794630"
 			optional: false
-			type: "item"
-			item: "gtceu:ev_vanadium_battery"
+			type: "item_check"
+			item_id: "gtceu:ev_vanadium_battery"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

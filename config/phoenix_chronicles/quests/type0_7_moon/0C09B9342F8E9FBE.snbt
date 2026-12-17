@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.0C09B9342F8E9FBE.subtitle}"
 	icon_item: "typeomega:lunar_survey_data"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:23F3BBA6A97A4F0C"
 			optional: false
-			type: "item"
-			item: "typeomega:lunar_survey_data"
+			type: "item_check"
+			item_id: "typeomega:lunar_survey_data"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

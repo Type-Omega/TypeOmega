@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:65DD2BC07DB6D5F3"
 			optional: false
-			type: "item"
-			item: "gtna:hydraulic_conveyor"
+			type: "item_check"
+			item_id: "gtna:hydraulic_conveyor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

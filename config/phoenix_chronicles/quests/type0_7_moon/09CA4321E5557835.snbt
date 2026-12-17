@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:049F185870778917"
 			optional: false
-			type: "item"
-			item: "ad_astra:steel_engine"
+			type: "item_check"
+			item_id: "ad_astra:steel_engine"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

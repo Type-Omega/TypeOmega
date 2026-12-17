@@ -23,34 +23,38 @@
 		{
 			task_id: "typeomega:04578F4788851ECB"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_mixer"
+			type: "item_check"
+			item_id: "gtceu:hv_mixer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:1753E1363255B8DA"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_autoclave"
+			type: "item_check"
+			item_id: "gtceu:hv_autoclave"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:17928793D9DCFF19"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_extractor"
+			type: "item_check"
+			item_id: "gtceu:hv_extractor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:61A986338FA4DE62"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_canner"
+			type: "item_check"
+			item_id: "gtceu:hv_canner"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -27,18 +27,20 @@
 		{
 			task_id: "typeomega:0155ADF2AE07357F"
 			optional: false
-			type: "item"
-			item: "ae2:drive"
+			type: "item_check"
+			item_id: "ae2:drive"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:24B7BAAC30BAA8AE"
 			optional: false
-			type: "item"
-			item: "ae2:item_storage_cell_1k"
+			type: "item_check"
+			item_id: "ae2:item_storage_cell_1k"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:2BEE729EA51D81F5"
 			optional: false
-			type: "item"
-			item: "gtceu:magnetic_steel_rod"
+			type: "item_check"
+			item_id: "gtceu:magnetic_steel_rod"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

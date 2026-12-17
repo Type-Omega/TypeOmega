@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6F10A5CFBFBC502D"
 			optional: false
-			type: "item"
-			item: "gtna:hydraulic_piston"
+			type: "item_check"
+			item_id: "gtna:hydraulic_piston"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

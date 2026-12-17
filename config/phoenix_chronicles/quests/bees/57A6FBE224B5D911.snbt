@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:3FC62628B04E0141"
 			optional: false
-			type: "item"
-			item: "minecraft:honey_bottle"
+			type: "item_check"
+			item_id: "minecraft:honey_bottle"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

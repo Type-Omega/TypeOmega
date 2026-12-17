@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.38C765ED930DB32A.subtitle}"
 	icon_item: "gtceu:steam_grinder"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:6BFA8EC46EEDC941"
 			optional: false
-			type: "item"
-			item: "gtceu:steam_grinder"
+			type: "item_check"
+			item_id: "gtceu:steam_grinder"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

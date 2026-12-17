@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.07885F79B626E296.subtitle}"
 	icon_item: "typeomega:national_dispatch_center"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:1C7286510EE1BE71"
 			optional: false
-			type: "item"
-			item: "typeomega:national_dispatch_center"
+			type: "item_check"
+			item_id: "typeomega:national_dispatch_center"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

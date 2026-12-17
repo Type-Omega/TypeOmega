@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:426D2837E59B0E9B"
 			optional: false
-			type: "item"
-			item: "gtceu:steel_large_boiler"
+			type: "item_check"
+			item_id: "gtceu:steel_large_boiler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

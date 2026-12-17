@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:5652F3C90FAF2A29"
 			optional: false
-			type: "item"
-			item: "gtceu:cobalt_brass_buzz_saw_blade"
+			type: "item_check"
+			item_id: "gtceu:cobalt_brass_buzz_saw_blade"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

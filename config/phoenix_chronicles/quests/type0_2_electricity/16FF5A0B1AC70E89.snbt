@@ -31,10 +31,11 @@
 		{
 			task_id: "typeomega:24A4413FAEA8918D"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_emitter"
+			type: "item_check"
+			item_id: "gtceu:lv_emitter"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

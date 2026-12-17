@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:50918AC26DD10382"
 			optional: false
-			type: "item"
-			item: "gtceu:nano_cpu_wafer"
+			type: "item_check"
+			item_id: "gtceu:nano_cpu_wafer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

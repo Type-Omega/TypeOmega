@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:25B7EC72C8FCDC7F"
 			optional: false
-			type: "item"
-			item: "gtna:steam_assembly_block"
+			type: "item_check"
+			item_id: "gtna:steam_assembly_block"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

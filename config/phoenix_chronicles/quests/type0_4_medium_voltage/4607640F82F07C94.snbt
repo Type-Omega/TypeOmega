@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:74555FA4C7511771"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_transformer_1a"
+			type: "item_check"
+			item_id: "gtceu:mv_transformer_1a"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

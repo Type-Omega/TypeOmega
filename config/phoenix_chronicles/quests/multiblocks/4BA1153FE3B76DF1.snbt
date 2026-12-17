@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:2B8F6DED7DF76635"
 			optional: false
-			type: "item"
-			item: "gtna:steam_elevator_entity_crusher_module_i"
+			type: "item_check"
+			item_id: "gtna:steam_elevator_entity_crusher_module_i"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:steel_ingot"
+			item_id: "gtceu:steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

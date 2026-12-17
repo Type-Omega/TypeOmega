@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:4C96B0A4A5A70E3E"
 			optional: false
-			type: "item"
-			item: "gtna:giant_electrochemical_workstation"
+			type: "item_check"
+			item_id: "gtna:giant_electrochemical_workstation"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:neutronium_ingot"
+			item_id: "gtceu:neutronium_ingot"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

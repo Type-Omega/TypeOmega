@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1E8B2B8F9D36A6DF.subtitle}"
 	icon_item: "gtceu:iron_hammer"
 	prerequisites: [
@@ -23,18 +24,20 @@
 		{
 			task_id: "typeomega:36AB789A7DAC94D2"
 			optional: false
-			type: "item"
-			item: "gtceu:iron_hammer"
+			type: "item_check"
+			item_id: "gtceu:iron_hammer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 		{
 			task_id: "typeomega:343A0110A5EA2A33"
 			optional: false
-			type: "item"
-			item: "gtceu:iron_file"
+			type: "item_check"
+			item_id: "gtceu:iron_file"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
@@ -44,15 +47,17 @@
 		}
 		{
 			type: "item"
-			item: "gtceu:iron_hammer"
+			item_id: "gtceu:iron_hammer"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 		{
 			type: "item"
-			item: "gtceu:iron_file"
+			item_id: "gtceu:iron_file"
 			nbt: {Unbreakable:1b}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

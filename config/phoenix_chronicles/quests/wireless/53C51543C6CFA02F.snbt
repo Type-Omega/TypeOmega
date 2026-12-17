@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.53C51543C6CFA02F.subtitle}"
 	icon_item: "gtceu:power_substation"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:0779C410272AA537"
 			optional: false
-			type: "item"
-			item: "gtceu:power_substation"
+			type: "item_check"
+			item_id: "gtceu:power_substation"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

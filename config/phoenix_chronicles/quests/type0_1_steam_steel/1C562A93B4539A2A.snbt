@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1C562A93B4539A2A.subtitle}"
 	icon_item: "gtceu:rubber_ingot"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:7EECCA0C303C3578"
 			optional: false
-			type: "item"
-			item: "gtceu:rubber_ingot"
+			type: "item_check"
+			item_id: "gtceu:rubber_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -28,10 +28,11 @@
 		{
 			task_id: "typeomega:45B0246AF08E5A4B"
 			optional: false
-			type: "item"
-			item: "typeomega:lithium_breeding_blanket"
+			type: "item_check"
+			item_id: "typeomega:lithium_breeding_blanket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

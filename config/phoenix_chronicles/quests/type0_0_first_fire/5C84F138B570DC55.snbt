@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.5C84F138B570DC55.subtitle}"
 	icon_item: "gtceu:terminal"
 	prerequisites: [
@@ -41,8 +42,9 @@
 	rewards: [
 		{
 			type: "item"
-			item: "gtna:nexus_structure_terminal"
+			item_id: "gtna:nexus_structure_terminal"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1D2312B21B27F74A.subtitle}"
 	icon_item: "gtceu:hv_machine_hull"
 	prerequisites: [
@@ -31,18 +32,20 @@
 		{
 			task_id: "typeomega:44303B757B7451EC"
 			optional: false
-			type: "item"
-			item: "gtceu:hv_machine_hull"
+			type: "item_check"
+			item_id: "gtceu:hv_machine_hull"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "trofers:large_plate"
+			item_id: "trofers:large_plate"
 			nbt: {BlockEntityTag:{Trophy:"typeomega:medium_voltage"}}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

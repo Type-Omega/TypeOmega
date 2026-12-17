@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:09D4780D8FA74409"
 			optional: false
-			type: "item"
-			item: "gtceu:dinitrogen_tetroxide_bucket"
+			type: "item_check"
+			item_id: "gtceu:dinitrogen_tetroxide_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:77ABF2BD00FD1D77"
 			optional: false
-			type: "item"
-			item: "gtceu:samarium_ingot"
+			type: "item_check"
+			item_id: "gtceu:samarium_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.4BED0AD235FE870E.subtitle}"
 	icon_item: "typeomega:rocket_assembler"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:54FBBF8E7F2043AD"
 			optional: false
-			type: "item"
-			item: "typeomega:rocket_assembler"
+			type: "item_check"
+			item_id: "typeomega:rocket_assembler"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

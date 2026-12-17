@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:68DE0E4A1A04A301"
 			optional: false
-			type: "item"
-			item: "gtceu:hot_kanthal_ingot"
+			type: "item_check"
+			item_id: "gtceu:hot_kanthal_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:69640E436DCCC135"
 			optional: false
-			type: "item"
-			item: "gtceu:boron_dust"
+			type: "item_check"
+			item_id: "gtceu:boron_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

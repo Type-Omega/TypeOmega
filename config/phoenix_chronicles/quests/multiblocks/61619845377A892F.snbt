@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:50B220C0A8BB0911"
 			optional: false
-			type: "item"
-			item: "gtceu:large_material_press"
+			type: "item_check"
+			item_id: "gtceu:large_material_press"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:tungsten_steel_ingot"
+			item_id: "gtceu:tungsten_steel_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }

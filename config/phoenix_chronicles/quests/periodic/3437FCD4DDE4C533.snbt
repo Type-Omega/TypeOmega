@@ -18,10 +18,11 @@
 		{
 			task_id: "typeomega:545F9085BFAECA9F"
 			optional: false
-			type: "item"
-			item: "gtceu:rubidium_dust"
+			type: "item_check"
+			item_id: "gtceu:rubidium_dust"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

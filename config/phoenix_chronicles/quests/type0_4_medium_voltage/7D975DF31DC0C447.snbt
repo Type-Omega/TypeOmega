@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:0764633CF0845D01"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_electric_pump"
+			type: "item_check"
+			item_id: "gtceu:mv_electric_pump"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

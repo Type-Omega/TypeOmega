@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:782647AE95E0BD8E"
 			optional: false
-			type: "item"
-			item: "minecraft:coal"
+			type: "item_check"
+			item_id: "minecraft:coal"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

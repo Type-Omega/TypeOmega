@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:56E61D8AD2397145"
 			optional: false
-			type: "item"
-			item: "gtceu:mv_mixer"
+			type: "item_check"
+			item_id: "gtceu:mv_mixer"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

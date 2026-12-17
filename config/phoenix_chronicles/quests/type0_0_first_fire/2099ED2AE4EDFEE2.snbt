@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:7A7AFDAA8B21B1F0"
 			optional: false
-			type: "item"
-			item: "minecraft:stick"
+			type: "item_check"
+			item_id: "minecraft:stick"
 			count: 4
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

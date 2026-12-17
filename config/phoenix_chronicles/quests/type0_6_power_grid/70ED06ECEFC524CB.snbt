@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:0D99B6C8EA0A6CEF"
 			optional: false
-			type: "item"
-			item: "gtceu:sodium_potassium_bucket"
+			type: "item_check"
+			item_id: "gtceu:sodium_potassium_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

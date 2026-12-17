@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:08B31B22E0620902"
 			optional: false
-			type: "item"
-			item: "gtceu:steel_gearbox"
+			type: "item_check"
+			item_id: "gtceu:steel_gearbox"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

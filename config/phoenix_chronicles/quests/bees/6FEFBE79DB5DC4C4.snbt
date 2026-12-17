@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.6FEFBE79DB5DC4C4.subtitle}"
 	icon_item: "minecraft:clay"
 	prerequisites: [

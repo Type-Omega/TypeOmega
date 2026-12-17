@@ -29,8 +29,9 @@
 	rewards: [
 		{
 			type: "item"
-			item: "modernspace:portable_central_teleporter"
+			item_id: "modernspace:portable_central_teleporter"
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

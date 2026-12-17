@@ -24,10 +24,11 @@
 		{
 			task_id: "typeomega:4D3E4F8F2D07E439"
 			optional: false
-			type: "item"
-			item: "gtna:large_steam_bending"
+			type: "item_check"
+			item_id: "gtna:large_steam_bending"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:3C58FEB281CDC925"
 			optional: false
-			type: "item"
-			item: "gtna:clay_compound_ingot"
+			type: "item_check"
+			item_id: "gtna:clay_compound_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

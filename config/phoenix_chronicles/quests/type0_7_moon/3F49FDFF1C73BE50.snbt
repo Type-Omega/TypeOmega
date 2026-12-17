@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:66E442C9A049B3ED"
 			optional: false
-			type: "item"
-			item: "typeomega:rare_earth_leach_bucket"
+			type: "item_check"
+			item_id: "typeomega:rare_earth_leach_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

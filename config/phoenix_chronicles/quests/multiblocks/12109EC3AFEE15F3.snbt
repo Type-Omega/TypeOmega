@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.12109EC3AFEE15F3.subtitle}"
 	icon_item: "gtceu:lv_machine_hull"
 	prerequisites: [
@@ -27,10 +28,11 @@
 		{
 			task_id: "typeomega:1D7BE66F37EA4480"
 			optional: false
-			type: "item"
-			item: "gtceu:lv_machine_hull"
+			type: "item_check"
+			item_id: "gtceu:lv_machine_hull"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

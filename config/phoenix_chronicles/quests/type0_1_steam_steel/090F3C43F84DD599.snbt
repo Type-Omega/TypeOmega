@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.090F3C43F84DD599.subtitle}"
 	icon_item: "gtceu:steel_ingot"
 	prerequisites: [
@@ -23,10 +24,11 @@
 		{
 			task_id: "typeomega:4151ECA0C83A3F9D"
 			optional: false
-			type: "item"
-			item: "gtceu:steel_ingot"
+			type: "item_check"
+			item_id: "gtceu:steel_ingot"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6FF90BFA93B229AC"
 			optional: false
-			type: "item"
-			item: "gtceu:liquid_oxygen_bucket"
+			type: "item_check"
+			item_id: "gtceu:liquid_oxygen_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

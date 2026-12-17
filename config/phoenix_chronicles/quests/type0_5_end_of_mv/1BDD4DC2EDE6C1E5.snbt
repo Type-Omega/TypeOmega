@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.1BDD4DC2EDE6C1E5.subtitle}"
 	icon_item: "gtceu:advanced_integrated_circuit"
 	prerequisites: [
@@ -31,10 +32,11 @@
 		{
 			task_id: "typeomega:386DE84FA86A8779"
 			optional: false
-			type: "item"
-			item: "gtceu:advanced_integrated_circuit"
+			type: "item_check"
+			item_id: "gtceu:advanced_integrated_circuit"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

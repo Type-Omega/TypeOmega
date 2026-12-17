@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.788FBA4D18E8D159.subtitle}"
 	icon_item: "ad_astra:mars_stone"
 	prerequisites: [
@@ -28,15 +29,16 @@
 			task_id: "typeomega:6E9F32FF7E8884E6"
 			optional: false
 			type: "dimension"
-			dimension: "ad_astra:mars"
+			dimension_id: "ad_astra:mars"
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "trofers:large_pillar"
+			item_id: "trofers:large_pillar"
 			nbt: {BlockEntityTag:{Trophy:"typeomega:fusion"}}
 			count: 1
+			push_to_ae2: true
 		}
 	]
 }

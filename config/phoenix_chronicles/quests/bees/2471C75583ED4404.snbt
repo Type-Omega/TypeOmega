@@ -23,10 +23,11 @@
 		{
 			task_id: "typeomega:6DF594A0B6281CC9"
 			optional: false
-			type: "item"
-			item: "gtceu:oil_bucket"
+			type: "item_check"
+			item_id: "gtceu:oil_bucket"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

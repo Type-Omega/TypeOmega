@@ -27,10 +27,11 @@
 		{
 			task_id: "typeomega:1DABAC7D73366350"
 			optional: false
-			type: "item"
-			item: "gtceu:magnetic_neodymium_rod"
+			type: "item_check"
+			item_id: "gtceu:magnetic_neodymium_rod"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 }

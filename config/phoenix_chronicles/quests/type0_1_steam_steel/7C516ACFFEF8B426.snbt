@@ -11,6 +11,7 @@
 	visibility: "VISIBLE"
 	repeat_mode: "NONE"
 	repeat_cooldown_hours: 0
+	node_size: "LARGE"
 	subtitle: "{typeomega.quest.7C516ACFFEF8B426.subtitle}"
 	icon_item: "gtceu:coke_oven"
 	prerequisites: [
@@ -23,17 +24,19 @@
 		{
 			task_id: "typeomega:5F73B461F5863CD3"
 			optional: false
-			type: "item"
-			item: "gtceu:coke_oven"
+			type: "item_check"
+			item_id: "gtceu:coke_oven"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "minecraft:coal"
+			item_id: "minecraft:coal"
 			count: 16
+			push_to_ae2: true
 		}
 	]
 }

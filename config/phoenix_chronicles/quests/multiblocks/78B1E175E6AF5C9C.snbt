@@ -24,17 +24,19 @@
 		{
 			task_id: "typeomega:73CF1556468D505B"
 			optional: false
-			type: "item"
-			item: "gtna:hyper_pressure_reactor"
+			type: "item_check"
+			item_id: "gtna:hyper_pressure_reactor"
 			count: 1
 			consume: true
+			check_ae2_storage: true
 		}
 	]
 	rewards: [
 		{
 			type: "item"
-			item: "gtceu:bronze_ingot"
+			item_id: "gtceu:bronze_ingot"
 			count: 4
+			push_to_ae2: true
 		}
 	]
 }
