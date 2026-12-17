@@ -1,0 +1,13 @@
+name = "GregPacks"
+filename = "gregpacks-0.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e6898f12f4babfd7321f02f4ce2c7f1d507e4c2d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10385008
+project-id = 1839447
