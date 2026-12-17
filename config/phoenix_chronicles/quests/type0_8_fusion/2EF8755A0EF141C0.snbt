@@ -1,0 +1,36 @@
+{
+	id: "2EF8755A0EF141C0"
+	title: "{typeomega.quest.2EF8755A0EF141C0.title}"
+	description: "{typeomega.quest.2EF8755A0EF141C0.desc.0}\n\n{typeomega.quest.2EF8755A0EF141C0.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "708E39004F892C66"
+	positionX: 640
+	positionY: 200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2EF8755A0EF141C0.subtitle}"
+	icon_item: "minecraft:glowstone_dust"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+		{
+			id: "24136ECEAC1270D2"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4D624505FC840B8E"
+			optional: false
+			type: "item"
+			item: "minecraft:glowstone_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

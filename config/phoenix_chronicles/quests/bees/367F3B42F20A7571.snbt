@@ -1,0 +1,36 @@
+{
+	id: "367F3B42F20A7571"
+	title: "{typeomega.quest.367F3B42F20A7571.title}"
+	description: "{typeomega.quest.367F3B42F20A7571.desc.0}\n\n{typeomega.quest.367F3B42F20A7571.desc.2}"
+	chapter: "BEES"
+	shape: "HEXAGON"
+	parent: "6BE78B92C43109E3"
+	positionX: 600
+	positionY: -120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.367F3B42F20A7571.subtitle}"
+	icon_item: "gtceu:purified_chromite_ore"
+	prerequisites: [
+		{
+			id: "6BE78B92C43109E3"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3DB78BE6AECB535B"
+			optional: false
+			type: "item"
+			item: "gtceu:purified_chromite_ore"
+			count: 4
+			consume: true
+		}
+	]
+}

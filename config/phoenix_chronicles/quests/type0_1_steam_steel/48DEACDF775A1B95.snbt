@@ -1,0 +1,32 @@
+{
+	id: "48DEACDF775A1B95"
+	title: "{typeomega.quest.48DEACDF775A1B95.title}"
+	description: "{typeomega.quest.48DEACDF775A1B95.desc.0}\n\n{typeomega.quest.48DEACDF775A1B95.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "090F3C43F84DD599"
+	positionX: 1240
+	positionY: 180
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.48DEACDF775A1B95.subtitle}"
+	icon_item: "gtceu:steel_plate"
+	prerequisites: [
+		{
+			id: "090F3C43F84DD599"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:17BCB3DF40578604"
+			optional: false
+			type: "item"
+			item: "gtceu:steel_plate"
+			count: 1
+			consume: true
+		}
+	]
+}

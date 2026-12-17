@@ -1,0 +1,38 @@
+{
+	id: "2FA07E275E197444"
+	title: "{typeomega.quest.2FA07E275E197444.title}"
+	description: "{typeomega.quest.2FA07E275E197444.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "56CEEEB42E4CD2BD"
+	positionX: 2960
+	positionY: 3620
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2FA07E275E197444.subtitle}"
+	optional: true
+	icon_item: "typeomega:sodium_tetrafluoroborate_dust"
+	prerequisites: [
+		{
+			id: "56CEEEB42E4CD2BD"
+			required: true
+		}
+		{
+			id: "17BAC4416A7B99AF"
+			required: true
+		}
+		{
+			id: "12B6AE12DFFD2522"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:40D9ED51BFCAABA1"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

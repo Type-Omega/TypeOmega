@@ -1,0 +1,40 @@
+{
+	id: "6EDE3DFE36A242ED"
+	title: "{block.gtna.steam_woodcutter}"
+	description: "\n{typeomega.quest.6EDE3DFE36A242ED.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 0
+	positionY: 700
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6EDE3DFE36A242ED.subtitle}"
+	optional: true
+	icon_item: "gtna:steam_woodcutter"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7B6038FB4C0E92FA"
+			optional: false
+			type: "item"
+			item: "gtna:steam_woodcutter"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

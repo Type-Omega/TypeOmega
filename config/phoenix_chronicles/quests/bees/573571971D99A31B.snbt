@@ -1,0 +1,29 @@
+{
+	id: "573571971D99A31B"
+	title: "{typeomega.quest.573571971D99A31B.title}"
+	description: "{typeomega.quest.573571971D99A31B.desc.0}\n\n{typeomega.quest.573571971D99A31B.desc.2}"
+	chapter: "BEES"
+	shape: "SQUARE"
+	parent: "1D7DEEAD4BE44447"
+	positionX: 1200
+	positionY: -320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.573571971D99A31B.subtitle}"
+	icon_item: "minecraft:iron_block"
+	prerequisites: [
+		{
+			id: "1D7DEEAD4BE44447"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:25DCCCFFCC3A6091"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "772BF96176BB4A59"
+	title: "{block.gtna.giant_flotation_tank}"
+	description: "\n{typeomega.quest.772BF96176BB4A59.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 1600
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.772BF96176BB4A59.subtitle}"
+	optional: true
+	icon_item: "gtna:giant_flotation_tank"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:59ADC6D985371675"
+			optional: false
+			type: "item"
+			item: "gtna:giant_flotation_tank"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

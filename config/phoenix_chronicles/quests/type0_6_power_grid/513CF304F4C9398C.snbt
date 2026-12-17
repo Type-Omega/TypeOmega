@@ -1,0 +1,30 @@
+{
+	id: "513CF304F4C9398C"
+	title: "{typeomega.quest.513CF304F4C9398C.title}"
+	description: "{typeomega.quest.513CF304F4C9398C.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "DIAMOND"
+	parent: "1F7510E76EBAA11D"
+	positionX: -160
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.513CF304F4C9398C.subtitle}"
+	optional: true
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "1F7510E76EBAA11D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:47F5F4AE39B765C9"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

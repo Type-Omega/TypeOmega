@@ -1,0 +1,34 @@
+{
+	id: "63C4834606A037AC"
+	title: "{typeomega.quest.63C4834606A037AC.title}"
+	description: "{typeomega.quest.63C4834606A037AC.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "09BE074206F5722F"
+	positionX: 3060
+	positionY: 1240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.63C4834606A037AC.subtitle}"
+	optional: true
+	icon_item: "gtceu:potassium_dichromate_dust"
+	prerequisites: [
+		{
+			id: "09BE074206F5722F"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:57F7A1D48D899B38"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

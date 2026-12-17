@@ -1,0 +1,40 @@
+{
+	id: "43FD52D6D8F0E287"
+	title: "{block.gtceu.electric_blast_furnace}"
+	description: "{gtceu.multiblock.electric_blast_furnace.description}\n{gtceu.machine.electric_blast_furnace.tooltip}\n{gtceu.machine.electric_blast_furnace.tooltip.0}\n{gtceu.machine.electric_blast_furnace.tooltip.1}\n{gtceu.machine.electric_blast_furnace.tooltip.2}\n\n{typeomega.quest.43FD52D6D8F0E287.desc.6}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "12109EC3AFEE15F3"
+	positionX: 500
+	positionY: 940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.43FD52D6D8F0E287.subtitle}"
+	optional: true
+	icon_item: "gtceu:electric_blast_furnace"
+	prerequisites: [
+		{
+			id: "12109EC3AFEE15F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:602D75B0075872CD"
+			optional: false
+			type: "item"
+			item: "gtceu:electric_blast_furnace"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:steel_ingot"
+			count: 4
+		}
+	]
+}

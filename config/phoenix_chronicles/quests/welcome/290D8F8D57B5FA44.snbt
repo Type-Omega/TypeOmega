@@ -1,0 +1,54 @@
+{
+	id: "290D8F8D57B5FA44"
+	title: "{typeomega.quest.290D8F8D57B5FA44.title}"
+	description: "{typeomega.quest.290D8F8D57B5FA44.desc.0}\n\n{typeomega.quest.290D8F8D57B5FA44.desc.2}\n\n{typeomega.quest.290D8F8D57B5FA44.desc.4}"
+	chapter: "WELCOME"
+	shape: "HEXAGON"
+	parent: "48ED4F35ECCFD529"
+	positionX: 240
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.290D8F8D57B5FA44.subtitle}"
+	icon_item: "industrial_platform:platform_builder"
+	prerequisites: [
+		{
+			id: "48ED4F35ECCFD529"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2B3F7B039A5B79C1"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "industrial_platform:platform_builder"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "industrial_platform:industrial_platform"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "constructionwand:infinity_wand"
+			nbt: {
+				wand_options: { }
+			}
+			count: 1
+		}
+		{
+			type: "item"
+			item: "constructionwand:core_angel"
+			count: 1
+		}
+	]
+}

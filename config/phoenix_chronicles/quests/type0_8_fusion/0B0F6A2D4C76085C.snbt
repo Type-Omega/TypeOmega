@@ -1,0 +1,69 @@
+{
+	id: "0B0F6A2D4C76085C"
+	title: "{typeomega.quest.0B0F6A2D4C76085C.title}"
+	description: "{typeomega.quest.0B0F6A2D4C76085C.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "511227EBD602283C"
+	positionX: -160
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0B0F6A2D4C76085C.subtitle}"
+	optional: true
+	icon_item: "gtceu:hv_titanium_drill"
+	prerequisites: [
+		{
+			id: "511227EBD602283C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:674DF3D4EC78267D"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_titanium_drill"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:6624F225B6163FB8"
+			optional: false
+			type: "item"
+			item: "gtceu:titanium_pickaxe"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:38CD63A9F80C6C9E"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_titanium_wrench"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:hv_titanium_drill"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:titanium_pickaxe"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:hv_titanium_wrench"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+	]
+}

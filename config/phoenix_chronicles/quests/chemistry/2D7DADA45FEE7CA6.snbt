@@ -1,0 +1,34 @@
+{
+	id: "2D7DADA45FEE7CA6"
+	title: "{typeomega.quest.2D7DADA45FEE7CA6.title}"
+	description: "{typeomega.quest.2D7DADA45FEE7CA6.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7B29E13AE0CDCF19"
+	positionX: 3560
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2D7DADA45FEE7CA6.subtitle}"
+	optional: true
+	icon_item: "typeomega:silica_aerogel_dust"
+	prerequisites: [
+		{
+			id: "7B29E13AE0CDCF19"
+			required: true
+		}
+		{
+			id: "4271881E64E8D6F1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4AC1D7ED78B1E3A1"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

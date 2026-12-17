@@ -1,0 +1,34 @@
+{
+	id: "465E1DD14E97891E"
+	title: "{typeomega.quest.465E1DD14E97891E.title}"
+	description: "{typeomega.quest.465E1DD14E97891E.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "13BA9F8FC84F2FD3"
+	positionX: 3260
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.465E1DD14E97891E.subtitle}"
+	optional: true
+	icon_item: "gtceu:fluoroantimonic_acid_bucket"
+	prerequisites: [
+		{
+			id: "13BA9F8FC84F2FD3"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:07AFE49F9582003F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

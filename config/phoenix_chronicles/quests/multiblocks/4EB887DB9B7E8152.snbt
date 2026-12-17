@@ -1,0 +1,40 @@
+{
+	id: "4EB887DB9B7E8152"
+	title: "{block.gtceu.ev_large_miner}"
+	description: "\n{typeomega.quest.4EB887DB9B7E8152.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "49C023B9BBA75B98"
+	positionX: 1700
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4EB887DB9B7E8152.subtitle}"
+	optional: true
+	icon_item: "gtceu:ev_large_miner"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3731EFADD40F87EB"
+			optional: false
+			type: "item"
+			item: "gtceu:ev_large_miner"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

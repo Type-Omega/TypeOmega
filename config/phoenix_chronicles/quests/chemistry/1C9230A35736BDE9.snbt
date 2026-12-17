@@ -1,0 +1,30 @@
+{
+	id: "1C9230A35736BDE9"
+	title: "{typeomega.quest.1C9230A35736BDE9.title}"
+	description: "{typeomega.quest.1C9230A35736BDE9.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "78A463FA8CC55202"
+	positionX: 200
+	positionY: 4180
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1C9230A35736BDE9.subtitle}"
+	optional: true
+	icon_item: "gtceu:calcium_hydroxide_dust"
+	prerequisites: [
+		{
+			id: "78A463FA8CC55202"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5882570DC190285E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

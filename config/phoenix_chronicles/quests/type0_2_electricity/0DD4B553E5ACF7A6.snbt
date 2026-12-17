@@ -1,0 +1,60 @@
+{
+	id: "0DD4B553E5ACF7A6"
+	title: "{typeomega.quest.0DD4B553E5ACF7A6.title}"
+	description: "{typeomega.quest.0DD4B553E5ACF7A6.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "7397E7E5E0BCA611"
+	positionX: -480
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0DD4B553E5ACF7A6.subtitle}"
+	icon_item: "gtceu:lv_bender"
+	prerequisites: [
+		{
+			id: "7397E7E5E0BCA611"
+			required: true
+		}
+		{
+			id: "4C19D9F1710A1CE7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1537C4A0EAD05EEE"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_bender"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:5EA1A8E1FD0A37A9"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_lathe"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:6C3E906D1453DBC4"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_extruder"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:02C70F82A17FC9E1"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_forming_press"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "456D70AFB9508750"
+	title: "{typeomega.quest.456D70AFB9508750.title}"
+	description: "{typeomega.quest.456D70AFB9508750.desc.0}\n\n{typeomega.quest.456D70AFB9508750.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "PENTAGON"
+	parent: "465CD040F6D37388"
+	positionX: 800
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.456D70AFB9508750.subtitle}"
+	icon_item: "gtceu:polytetrafluoroethylene_ingot"
+	prerequisites: [
+		{
+			id: "465CD040F6D37388"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:611E96A4BF9B87F7"
+			optional: false
+			type: "item"
+			item: "gtceu:polytetrafluoroethylene_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	id: "1E9423D0E1B81D95"
+	title: "{typeomega.quest.1E9423D0E1B81D95.title}"
+	description: "{typeomega.quest.1E9423D0E1B81D95.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "GEAR"
+	parent: "4F30152C26E39EC0"
+	positionX: -240
+	positionY: 240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1E9423D0E1B81D95.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_circuit_assembler"
+	prerequisites: [
+		{
+			id: "4F30152C26E39EC0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:052FFDBBB70CCC68"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_circuit_assembler"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "16AB6EA2CCBC1C23"
+	title: "{block.gtna.universal_factory}"
+	description: "\n{typeomega.quest.16AB6EA2CCBC1C23.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "0FB6866EFDE3AE94"
+	positionX: 2100
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.16AB6EA2CCBC1C23.subtitle}"
+	optional: true
+	icon_item: "gtna:universal_factory"
+	prerequisites: [
+		{
+			id: "0FB6866EFDE3AE94"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:161C375A977DCB60"
+			optional: false
+			type: "item"
+			item: "gtna:universal_factory"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:aluminium_ingot"
+			count: 4
+		}
+	]
+}

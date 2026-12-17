@@ -1,0 +1,40 @@
+{
+	id: "72ACF73851F95519"
+	title: "{block.gtna.dimensionally_transcendent_dirt_forge}"
+	description: "\n{typeomega.quest.72ACF73851F95519.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 500
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.72ACF73851F95519.subtitle}"
+	optional: true
+	icon_item: "gtna:dimensionally_transcendent_dirt_forge"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:721E7B0D66BB93D5"
+			optional: false
+			type: "item"
+			item: "gtna:dimensionally_transcendent_dirt_forge"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

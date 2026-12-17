@@ -1,0 +1,36 @@
+{
+	id: "70ED06ECEFC524CB"
+	title: "{typeomega.quest.70ED06ECEFC524CB.title}"
+	description: "{typeomega.quest.70ED06ECEFC524CB.desc.0}\n\n{typeomega.quest.70ED06ECEFC524CB.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "58924E6415175FE6"
+	positionX: 640
+	positionY: 1160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.70ED06ECEFC524CB.subtitle}"
+	icon_item: "gtceu:sodium_potassium_bucket"
+	prerequisites: [
+		{
+			id: "58924E6415175FE6"
+			required: true
+		}
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0D99B6C8EA0A6CEF"
+			optional: false
+			type: "item"
+			item: "gtceu:sodium_potassium_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "065EEB1B27A0AC2F"
+	title: "{typeomega.quest.065EEB1B27A0AC2F.title}"
+	description: "{typeomega.quest.065EEB1B27A0AC2F.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "HEXAGON"
+	parent: "130C5B9AD18D33C1"
+	positionX: 680
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.065EEB1B27A0AC2F.subtitle}"
+	icon_item: "gtceu:lv_canner"
+	prerequisites: [
+		{
+			id: "130C5B9AD18D33C1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1086BDAB5A6DBB13"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_canner"
+			count: 1
+			consume: true
+		}
+	]
+}

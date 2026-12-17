@@ -1,0 +1,32 @@
+{
+	id: "2DB7E90CE03DC87B"
+	title: "{typeomega.quest.2DB7E90CE03DC87B.title}"
+	description: "{typeomega.quest.2DB7E90CE03DC87B.desc.0}\n\n{typeomega.quest.2DB7E90CE03DC87B.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "5FE893B1788AD42A"
+	positionX: 360
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2DB7E90CE03DC87B.subtitle}"
+	icon_item: "gtceu:heatproof_machine_casing"
+	prerequisites: [
+		{
+			id: "5FE893B1788AD42A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:10417FD1945A0106"
+			optional: false
+			type: "item"
+			item: "gtceu:heatproof_machine_casing"
+			count: 1
+			consume: true
+		}
+	]
+}

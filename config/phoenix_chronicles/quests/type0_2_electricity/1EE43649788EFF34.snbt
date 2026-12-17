@@ -1,0 +1,48 @@
+{
+	id: "1EE43649788EFF34"
+	title: "{typeomega.quest.1EE43649788EFF34.title}"
+	description: "{typeomega.quest.1EE43649788EFF34.desc.0}\n\n{typeomega.quest.1EE43649788EFF34.desc.2}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "GEAR"
+	parent: "7AE6994CCFF76FBD"
+	positionX: 0
+	positionY: 1440
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1EE43649788EFF34.subtitle}"
+	icon_item: "gtceu:lv_assembler"
+	prerequisites: [
+		{
+			id: "7AE6994CCFF76FBD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:17D88D60C1E28175"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_steam_turbine"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:0BD38E121AF9DF33"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_assembler"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "trofers:large_plate"
+			nbt: {BlockEntityTag:{Trophy:"typeomega:electricity"}}
+			count: 1
+		}
+	]
+}

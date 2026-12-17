@@ -10,3 +10,8 @@ fancymenu  # removed: the title menu is native and 3D now
 konkrete  # FancyMenu dependency
 melody  # FancyMenu dependency
 craftingchain   # Crafting Chain: replaced by NEI Features for JEI, GTNH NEI bookmarks and chains (D-555)
+moldraw         # GregTech Molecule Drawings: removed from pack (D-562)
+ftbquests       # FTB Quests: replaced by Phoenix Chronicles (D-563)
+certain_questing_additions  # depends on ftbquests (D-563)
+better_quest_popup          # FTB Quests popup: replaced by Phoenix Chronicles native toasts (D-563)
+itemfilters     # Item Filters: FTB Quests tag filter addon, not needed with Phoenix Chronicles (D-563)

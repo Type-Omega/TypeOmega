@@ -1,0 +1,37 @@
+{
+	id: "046216CC4C8562C1"
+	title: "{typeomega.quest.046216CC4C8562C1.title}"
+	description: "{typeomega.quest.046216CC4C8562C1.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "CIRCLE"
+	parent: "7F7D51AC08EEF3D0"
+	positionX: 120
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.046216CC4C8562C1.subtitle}"
+	optional: true
+	icon_item: "gtceu:liquid_fuel_jetpack"
+	prerequisites: [
+		{
+			id: "7F7D51AC08EEF3D0"
+			required: true
+		}
+		{
+			id: "1EE43649788EFF34"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:008752E1A05745D4"
+			optional: false
+			type: "item"
+			item: "gtceu:liquid_fuel_jetpack"
+			count: 1
+			consume: true
+		}
+	]
+}

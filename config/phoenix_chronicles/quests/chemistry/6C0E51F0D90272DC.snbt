@@ -1,0 +1,30 @@
+{
+	id: "6C0E51F0D90272DC"
+	title: "{typeomega.quest.6C0E51F0D90272DC.title}"
+	description: "{typeomega.quest.6C0E51F0D90272DC.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7C516ACFFEF8B426"
+	positionX: 200
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6C0E51F0D90272DC.subtitle}"
+	optional: true
+	icon_item: "gtceu:charcoal_byproducts_bucket"
+	prerequisites: [
+		{
+			id: "7C516ACFFEF8B426"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:75EAFCE6C47035F4"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

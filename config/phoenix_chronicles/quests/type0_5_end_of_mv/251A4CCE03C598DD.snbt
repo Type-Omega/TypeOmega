@@ -1,0 +1,40 @@
+{
+	id: "251A4CCE03C598DD"
+	title: "{typeomega.quest.251A4CCE03C598DD.title}"
+	description: "{typeomega.quest.251A4CCE03C598DD.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "OCTAGON"
+	parent: "7284E0A8148E6967"
+	positionX: 840
+	positionY: 320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.251A4CCE03C598DD.subtitle}"
+	icon_item: "gtceu:wood_gas_bucket"
+	prerequisites: [
+		{
+			id: "7284E0A8148E6967"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:47822E788F847824"
+			optional: false
+			type: "item"
+			item: "gtceu:wood_gas_bucket"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:3CDDB6B96DC0F68D"
+			optional: false
+			type: "item"
+			item: "gtceu:biomass_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

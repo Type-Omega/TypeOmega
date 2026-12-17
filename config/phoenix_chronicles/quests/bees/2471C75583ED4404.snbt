@@ -1,0 +1,32 @@
+{
+	id: "2471C75583ED4404"
+	title: "{typeomega.quest.2471C75583ED4404.title}"
+	description: "{typeomega.quest.2471C75583ED4404.desc.0}"
+	chapter: "BEES"
+	shape: "SQUARE"
+	parent: "0CDCC4FA08FEFCE3"
+	positionX: 200
+	positionY: -200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2471C75583ED4404.subtitle}"
+	icon_item: "gtceu:oil_bucket"
+	prerequisites: [
+		{
+			id: "0CDCC4FA08FEFCE3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6DF594A0B6281CC9"
+			optional: false
+			type: "item"
+			item: "gtceu:oil_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

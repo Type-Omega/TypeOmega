@@ -1,0 +1,32 @@
+{
+	id: "390D6D5C82CDE86D"
+	title: "{typeomega.quest.390D6D5C82CDE86D.title}"
+	description: "{typeomega.quest.390D6D5C82CDE86D.desc.0}\n\n{typeomega.quest.390D6D5C82CDE86D.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "708E39004F892C66"
+	positionX: 480
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.390D6D5C82CDE86D.subtitle}"
+	icon_item: "gtceu:liquid_oxygen_bucket"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6FF90BFA93B229AC"
+			optional: false
+			type: "item"
+			item: "gtceu:liquid_oxygen_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

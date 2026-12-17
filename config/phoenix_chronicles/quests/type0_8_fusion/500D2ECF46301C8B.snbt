@@ -1,0 +1,33 @@
+{
+	id: "500D2ECF46301C8B"
+	title: "{typeomega.quest.500D2ECF46301C8B.title}"
+	description: "{typeomega.quest.500D2ECF46301C8B.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "205F66D8B7CBAACF"
+	positionX: -680
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.500D2ECF46301C8B.subtitle}"
+	optional: true
+	icon_item: "gtceu:tungsten_dust"
+	prerequisites: [
+		{
+			id: "205F66D8B7CBAACF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:62AE14F0654F4369"
+			optional: false
+			type: "item"
+			item: "gtceu:tungsten_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

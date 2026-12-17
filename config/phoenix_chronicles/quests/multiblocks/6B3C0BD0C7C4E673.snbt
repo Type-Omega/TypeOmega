@@ -1,0 +1,40 @@
+{
+	id: "6B3C0BD0C7C4E673"
+	title: "{block.gtna.mega_wiremill}"
+	description: "\n{typeomega.quest.6B3C0BD0C7C4E673.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 1700
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6B3C0BD0C7C4E673.subtitle}"
+	optional: true
+	icon_item: "gtna:mega_wiremill"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2C052C931F71FEFE"
+			optional: false
+			type: "item"
+			item: "gtna:mega_wiremill"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

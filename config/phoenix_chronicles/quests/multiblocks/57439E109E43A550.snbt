@@ -1,0 +1,40 @@
+{
+	id: "57439E109E43A550"
+	title: "{block.gtna.hand_of_arachne}"
+	description: "\n{typeomega.quest.57439E109E43A550.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 4500
+	positionY: 3960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.57439E109E43A550.subtitle}"
+	optional: true
+	icon_item: "gtna:hand_of_arachne"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:752F354EC1053629"
+			optional: false
+			type: "item"
+			item: "gtna:hand_of_arachne"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

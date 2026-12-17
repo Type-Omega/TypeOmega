@@ -1,0 +1,29 @@
+{
+	id: "2535A718162CB2E2"
+	title: "{typeomega.quest.2535A718162CB2E2.title}"
+	description: "{typeomega.quest.2535A718162CB2E2.desc.0}\n\n{typeomega.quest.2535A718162CB2E2.desc.2}"
+	chapter: "BEES"
+	shape: "GEAR"
+	parent: "507C05D569D966B0"
+	positionX: 1200
+	positionY: -120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2535A718162CB2E2.subtitle}"
+	icon_item: "gtceu:titanium_frame"
+	prerequisites: [
+		{
+			id: "507C05D569D966B0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:505C77643D75BE21"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

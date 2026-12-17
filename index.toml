@@ -689,10 +689,6 @@ file = "defaultconfigs/ftbxmodcompat/ftbxmodcompat.snbt"
 hash = "a16630bdc2fbecab73b939d2adb903481b3c1f84bf1bd02cc2bed1d1189f9770"
 
 [[files]]
-file = "mods/BetterQuestPopup-1.20.1-forge-1.1.0.jar"
-hash = "6e65d4818073b8b8a4de985dabd5a5e0982b6b7d20c70b564578ab86561eb9e0"
-
-[[files]]
 file = "mods/ad_astra.pw.toml"
 hash = "16b7ba68b0de49eea2511bdb20d85ef694644e5e58d27865250d89c4c11e51f3"
 metafile = true
@@ -779,11 +775,6 @@ metafile = true
 [[files]]
 file = "mods/buildinggadgets2.pw.toml"
 hash = "657ba73af16c8b69ae7c833c44079a8521941374ad576f7912a0cd81ac8dae9f"
-metafile = true
-
-[[files]]
-file = "mods/certain_questing_additions.pw.toml"
-hash = "3acaf4f869403f765f14d77dd163a83f9d9d8f05660d8bc47487fc54e6349551"
 metafile = true
 
 [[files]]
@@ -1007,11 +998,6 @@ hash = "0b3c3f788e1157f330295ef655808eab2b907c6032095040c0e5c66aa3d3369a"
 metafile = true
 
 [[files]]
-file = "mods/ftbquests.pw.toml"
-hash = "b3c265cb69c610d2db674d1db8c0f6acb28f65e8e6b6cdccf4c3e7040be70518"
-metafile = true
-
-[[files]]
 file = "mods/ftbteams.pw.toml"
 hash = "bb3e1127ba2b98422b29d14a62db8da9fa2211e328bbc7b53033c4111bfa2203"
 metafile = true
@@ -1062,8 +1048,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.15.jar"
-hash = "253799e4d4484bacfe8d05a922ead193b813b19acdeb6a905eda772c05250f06"
+file = "mods/gtna-0.6.14.jar"
+hash = "11e8276146993ae883a713f270701df8689f5362f1db85641c23b97203737219"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1083,11 +1069,6 @@ metafile = true
 [[files]]
 file = "mods/infiniverse.pw.toml"
 hash = "8a99881366c62452d5a01cd30e2c20bfe6b47bc451e4829cf759df6e2f5f8a97"
-metafile = true
-
-[[files]]
-file = "mods/itemfilters.pw.toml"
-hash = "ff92eddb2bf6f1afe9fa7fc73d63ea9419e0cff77fbd4fd2936b51525fe9340c"
 metafile = true
 
 [[files]]
@@ -1170,11 +1151,6 @@ hash = "cd1f92278faa154d978a4d6e97c7e0788805213afe5d897a4448fd9b421f1171"
 metafile = true
 
 [[files]]
-file = "mods/moldraw.pw.toml"
-hash = "5d8c555589a768d0fcffbd78133a7fa62ed74fb07e191e0ffe6d9c802d6f1dee"
-metafile = true
-
-[[files]]
 file = "mods/moremorelang.pw.toml"
 hash = "fc5e344a3588fa58a91afb9376735a853e8ae892d14cdb7709898d69a3e8d862"
 metafile = true
@@ -1218,6 +1194,10 @@ metafile = true
 file = "mods/openloader.pw.toml"
 hash = "dd36471409fda726249713090a9c3e3e29a70869ddc7af217f3904bcae6e35fc"
 metafile = true
+
+[[files]]
+file = "mods/phoenix_chronicles-10.0.1.jar"
+hash = "8d2823c7a8aec15d1b383a820eab93c04690bc0a66d786e12b7c1138a7cffb28"
 
 [[files]]
 file = "mods/pipez.pw.toml"
@@ -1350,7 +1330,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "dd47b38f4b832188e91c9f8c34f8271bf10b08421b7517fc3caf54fd91537586"
+hash = "80ae0934ccb0d8e906af30a18f9d1538e6da90f5121817b0bc79f21154d13c51"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.16.jar"

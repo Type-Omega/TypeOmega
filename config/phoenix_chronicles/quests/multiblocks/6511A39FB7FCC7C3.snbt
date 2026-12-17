@@ -1,0 +1,40 @@
+{
+	id: "6511A39FB7FCC7C3"
+	title: "{block.typeomega.mixing_plus}"
+	description: "{typeomega.machine.mixing_plus.tooltip.humor}\n{typeomega.machine.mixing_plus.tooltip.purpose}\n\n{typeomega.quest.6511A39FB7FCC7C3.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "GEAR"
+	parent: "0FB6866EFDE3AE94"
+	positionX: 4200
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6511A39FB7FCC7C3.subtitle}"
+	optional: true
+	icon_item: "typeomega:mixing_plus"
+	prerequisites: [
+		{
+			id: "0FB6866EFDE3AE94"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:69FB99CB1B28A211"
+			optional: false
+			type: "item"
+			item: "typeomega:mixing_plus"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:aluminium_ingot"
+			count: 4
+		}
+	]
+}

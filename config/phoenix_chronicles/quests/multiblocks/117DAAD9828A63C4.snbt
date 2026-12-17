@@ -1,0 +1,40 @@
+{
+	id: "117DAAD9828A63C4"
+	title: "{block.gtna.bec_storage}"
+	description: "\n{typeomega.quest.117DAAD9828A63C4.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 3300
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.117DAAD9828A63C4.subtitle}"
+	optional: true
+	icon_item: "gtna:bec_storage"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:021FEC0A14A92D80"
+			optional: false
+			type: "item"
+			item: "gtna:bec_storage"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

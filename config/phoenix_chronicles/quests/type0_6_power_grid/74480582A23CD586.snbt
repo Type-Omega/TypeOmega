@@ -1,0 +1,32 @@
+{
+	id: "74480582A23CD586"
+	title: "{typeomega.quest.74480582A23CD586.title}"
+	description: "{typeomega.quest.74480582A23CD586.desc.0}\n\n{typeomega.quest.74480582A23CD586.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "24B8509CC132F0E5"
+	positionX: -160
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.74480582A23CD586.subtitle}"
+	icon_item: "gtceu:nichrome_ingot"
+	prerequisites: [
+		{
+			id: "24B8509CC132F0E5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:243EF071A2801CFD"
+			optional: false
+			type: "item"
+			item: "gtceu:nichrome_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

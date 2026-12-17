@@ -1,0 +1,56 @@
+{
+	id: "4271881E64E8D6F1"
+	title: "{typeomega.quest.4271881E64E8D6F1.title}"
+	description: "{typeomega.quest.4271881E64E8D6F1.desc.0}\n\n{typeomega.quest.4271881E64E8D6F1.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "HEXAGON"
+	parent: "1F28558BBD5ABB36"
+	positionX: -320
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4271881E64E8D6F1.subtitle}"
+	icon_item: "gtceu:hv_mixer"
+	prerequisites: [
+		{
+			id: "1F28558BBD5ABB36"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:04578F4788851ECB"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_mixer"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:1753E1363255B8DA"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_autoclave"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:17928793D9DCFF19"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_extractor"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:61A986338FA4DE62"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_canner"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "4A8EB48685AF515F"
+	title: "{typeomega.quest.4A8EB48685AF515F.title}"
+	description: "{typeomega.quest.4A8EB48685AF515F.desc.0}\n\n{typeomega.quest.4A8EB48685AF515F.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "20AEB7859BE1F396"
+	positionX: -360
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4A8EB48685AF515F.subtitle}"
+	icon_item: "gtceu:phenolic_printed_circuit_board"
+	prerequisites: [
+		{
+			id: "20AEB7859BE1F396"
+			required: true
+		}
+		{
+			id: "7855371D01D29EE0"
+			required: true
+		}
+		{
+			id: "42B6BF594E3CB09B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5FA10B64D717C353"
+			optional: false
+			type: "item"
+			item: "gtceu:phenolic_printed_circuit_board"
+			count: 1
+			consume: true
+		}
+	]
+}

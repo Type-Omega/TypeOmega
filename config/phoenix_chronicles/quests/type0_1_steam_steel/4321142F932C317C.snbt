@@ -1,0 +1,36 @@
+{
+	id: "4321142F932C317C"
+	title: "{typeomega.quest.4321142F932C317C.title}"
+	description: "{typeomega.quest.4321142F932C317C.desc.0}\n\n{typeomega.quest.4321142F932C317C.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "HEXAGON"
+	parent: "4346B72442CBDAC2"
+	positionX: 900
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4321142F932C317C.subtitle}"
+	icon_item: "gtceu:primitive_blast_furnace"
+	prerequisites: [
+		{
+			id: "4346B72442CBDAC2"
+			required: true
+		}
+		{
+			id: "7C516ACFFEF8B426"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3CB18B56F7A44A9D"
+			optional: false
+			type: "item"
+			item: "gtceu:primitive_blast_furnace"
+			count: 1
+			consume: true
+		}
+	]
+}

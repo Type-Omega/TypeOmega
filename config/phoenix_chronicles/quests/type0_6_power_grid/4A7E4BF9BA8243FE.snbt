@@ -1,0 +1,36 @@
+{
+	id: "4A7E4BF9BA8243FE"
+	title: "{typeomega.quest.4A7E4BF9BA8243FE.title}"
+	description: "{typeomega.quest.4A7E4BF9BA8243FE.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "HEXAGON"
+	parent: "0AA6E7198DC43E75"
+	positionX: -480
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4A7E4BF9BA8243FE.subtitle}"
+	icon_item: "gtceu:hv_circuit_assembler"
+	prerequisites: [
+		{
+			id: "0AA6E7198DC43E75"
+			required: true
+		}
+		{
+			id: "58B69F32DECBAC26"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:60E8E4B283B3A8A3"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_circuit_assembler"
+			count: 1
+			consume: true
+		}
+	]
+}

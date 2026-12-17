@@ -1,0 +1,40 @@
+{
+	id: "64E2713F4BD1CA19"
+	title: "{block.gtna.duration_tester}"
+	description: "\n{typeomega.quest.64E2713F4BD1CA19.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 4200
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.64E2713F4BD1CA19.subtitle}"
+	optional: true
+	icon_item: "gtna:duration_tester"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1BEEFED2804ED94E"
+			optional: false
+			type: "item"
+			item: "gtna:duration_tester"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

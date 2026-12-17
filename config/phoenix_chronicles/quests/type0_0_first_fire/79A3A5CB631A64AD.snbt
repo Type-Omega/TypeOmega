@@ -1,0 +1,32 @@
+{
+	id: "79A3A5CB631A64AD"
+	title: "{typeomega.quest.79A3A5CB631A64AD.title}"
+	description: "{typeomega.quest.79A3A5CB631A64AD.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "77C098D4A3FFFC38"
+	positionX: 260
+	positionY: 940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.79A3A5CB631A64AD.subtitle}"
+	icon_item: "minecraft:redstone"
+	prerequisites: [
+		{
+			id: "77C098D4A3FFFC38"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7C552B32571EA6A8"
+			optional: false
+			type: "item"
+			item: "minecraft:redstone"
+			count: 1
+			consume: true
+		}
+	]
+}

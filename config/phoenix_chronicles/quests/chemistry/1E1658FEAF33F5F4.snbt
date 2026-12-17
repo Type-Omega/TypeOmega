@@ -1,0 +1,34 @@
+{
+	id: "1E1658FEAF33F5F4"
+	title: "{typeomega.quest.1E1658FEAF33F5F4.title}"
+	description: "{typeomega.quest.1E1658FEAF33F5F4.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5AEEAD9416369E09"
+	positionX: 1300
+	positionY: 1900
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1E1658FEAF33F5F4.subtitle}"
+	optional: true
+	icon_item: "gtceu:sulfuric_gas_bucket"
+	prerequisites: [
+		{
+			id: "5AEEAD9416369E09"
+			required: true
+		}
+		{
+			id: "09F174EFD13D02AF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1EA5F023821BD289"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

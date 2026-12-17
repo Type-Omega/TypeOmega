@@ -1,0 +1,34 @@
+{
+	id: "4CAD700F7968B59A"
+	title: "{typeomega.quest.4CAD700F7968B59A.title}"
+	description: "{typeomega.quest.4CAD700F7968B59A.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "60DAE74A0F5E00C0"
+	positionX: 2960
+	positionY: 3420
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4CAD700F7968B59A.subtitle}"
+	optional: true
+	icon_item: "gtna:lithium_oxide_dust"
+	prerequisites: [
+		{
+			id: "60DAE74A0F5E00C0"
+			required: true
+		}
+		{
+			id: "78A463FA8CC55202"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0A6F1A58117F92B3"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

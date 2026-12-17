@@ -1,0 +1,30 @@
+{
+	id: "7A4954ACBD71773B"
+	title: "{typeomega.quest.7A4954ACBD71773B.title}"
+	description: "{typeomega.quest.7A4954ACBD71773B.desc.0}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "DIAMOND"
+	parent: "6CA0C8722BA7B083"
+	positionX: 240
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7A4954ACBD71773B.subtitle}"
+	optional: true
+	icon_item: "gtceu:cupronickel_coil_block"
+	prerequisites: [
+		{
+			id: "6CA0C8722BA7B083"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:025FF1C393A891D4"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

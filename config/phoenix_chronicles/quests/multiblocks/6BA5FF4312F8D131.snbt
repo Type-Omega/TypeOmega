@@ -1,0 +1,40 @@
+{
+	id: "6BA5FF4312F8D131"
+	title: "{block.gtna.large_steam_wiremill}"
+	description: "\n{typeomega.quest.6BA5FF4312F8D131.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 300
+	positionY: 500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6BA5FF4312F8D131.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_wiremill"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6B71912122576642"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_wiremill"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

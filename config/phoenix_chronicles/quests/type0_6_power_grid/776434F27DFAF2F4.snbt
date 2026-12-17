@@ -1,0 +1,44 @@
+{
+	id: "776434F27DFAF2F4"
+	title: "{typeomega.quest.776434F27DFAF2F4.title}"
+	description: "{typeomega.quest.776434F27DFAF2F4.desc.0}\n\n{typeomega.quest.776434F27DFAF2F4.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "3A61F8B357B47A39"
+	positionX: -160
+	positionY: 1320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.776434F27DFAF2F4.subtitle}"
+	icon_item: "gtceu:hv_lithium_battery"
+	prerequisites: [
+		{
+			id: "3A61F8B357B47A39"
+			required: true
+		}
+		{
+			id: "7E0695B61E847F30"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1B685588AB163A6E"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_lithium_battery"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:06756B3678A993BB"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_battery_buffer_4x"
+			count: 1
+			consume: true
+		}
+	]
+}

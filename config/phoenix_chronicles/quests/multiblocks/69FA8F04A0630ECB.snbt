@@ -1,0 +1,40 @@
+{
+	id: "69FA8F04A0630ECB"
+	title: "{block.gtna.steam_elevator_monster_repellent_module_ii}"
+	description: "\n{typeomega.quest.69FA8F04A0630ECB.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "12109EC3AFEE15F3"
+	positionX: 300
+	positionY: 1140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.69FA8F04A0630ECB.subtitle}"
+	optional: true
+	icon_item: "gtna:steam_elevator_monster_repellent_module_ii"
+	prerequisites: [
+		{
+			id: "12109EC3AFEE15F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0B48B7621C8C16CC"
+			optional: false
+			type: "item"
+			item: "gtna:steam_elevator_monster_repellent_module_ii"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:steel_ingot"
+			count: 4
+		}
+	]
+}

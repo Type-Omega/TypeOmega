@@ -1,0 +1,40 @@
+{
+	id: "3B197B449D6BFF6A"
+	title: "{block.gtna.high_energy_laser_lathe}"
+	description: "\n{typeomega.quest.3B197B449D6BFF6A.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2300
+	positionY: 3960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3B197B449D6BFF6A.subtitle}"
+	optional: true
+	icon_item: "gtna:high_energy_laser_lathe"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:15C49ADE5EF35A69"
+			optional: false
+			type: "item"
+			item: "gtna:high_energy_laser_lathe"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

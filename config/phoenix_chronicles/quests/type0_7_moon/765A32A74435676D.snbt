@@ -1,0 +1,60 @@
+{
+	id: "765A32A74435676D"
+	title: "{typeomega.quest.765A32A74435676D.title}"
+	description: "{typeomega.quest.765A32A74435676D.desc.0}\n\n{typeomega.quest.765A32A74435676D.desc.2}"
+	chapter: "TYPE0_7_MOON"
+	shape: "PENTAGON"
+	parent: "47C520085794B07E"
+	positionX: 800
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.765A32A74435676D.subtitle}"
+	icon_item: "ad_astra:space_suit"
+	prerequisites: [
+		{
+			id: "47C520085794B07E"
+			required: true
+		}
+		{
+			id: "74DF073946E800DD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5618038465BC9805"
+			optional: false
+			type: "item"
+			item: "ad_astra:space_helmet"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:00FE5B460BD426B8"
+			optional: false
+			type: "item"
+			item: "ad_astra:space_suit"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:5689EF9F49E16C24"
+			optional: false
+			type: "item"
+			item: "ad_astra:space_pants"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:3B25747ED97DE7F0"
+			optional: false
+			type: "item"
+			item: "ad_astra:space_boots"
+			count: 1
+			consume: true
+		}
+	]
+}

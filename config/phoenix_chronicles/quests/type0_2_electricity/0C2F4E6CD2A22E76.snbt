@@ -1,0 +1,41 @@
+{
+	id: "0C2F4E6CD2A22E76"
+	title: "{typeomega.quest.0C2F4E6CD2A22E76.title}"
+	description: "{typeomega.quest.0C2F4E6CD2A22E76.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "CIRCLE"
+	parent: "02ED9BD14E615C7A"
+	positionX: 600
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0C2F4E6CD2A22E76.subtitle}"
+	optional: true
+	icon_item: "gtceu:lv_steel_drill"
+	prerequisites: [
+		{
+			id: "02ED9BD14E615C7A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1C6E3D09A43369B0"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_steel_drill"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:lv_steel_drill"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+	]
+}

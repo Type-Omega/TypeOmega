@@ -1,0 +1,32 @@
+{
+	id: "4B354D12292AE4D0"
+	title: "{typeomega.quest.4B354D12292AE4D0.title}"
+	description: "{typeomega.quest.4B354D12292AE4D0.desc.0}\n\n{typeomega.quest.4B354D12292AE4D0.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "PENTAGON"
+	parent: "293FBCBE30E378E7"
+	positionX: -840
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4B354D12292AE4D0.subtitle}"
+	icon_item: "gtceu:lithium_dust"
+	prerequisites: [
+		{
+			id: "293FBCBE30E378E7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5BAF536ADD07E0EA"
+			optional: false
+			type: "item"
+			item: "gtceu:lithium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "6D778CBA7BE4D5D6"
+	title: "{typeomega.quest.6D778CBA7BE4D5D6.title}"
+	description: "{typeomega.quest.6D778CBA7BE4D5D6.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "HEXAGON"
+	parent: "7018586F5F688B0A"
+	positionX: -380
+	positionY: 1420
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6D778CBA7BE4D5D6.subtitle}"
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "7018586F5F688B0A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1A8C7E826A4E8980"
+			optional: false
+			type: "item"
+			item: "typeomega:kardashev_meter"
+			count: 1
+			consume: true
+		}
+	]
+}

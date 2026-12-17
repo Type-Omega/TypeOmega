@@ -1,0 +1,38 @@
+{
+	id: "174757CF7C22E607"
+	title: "{typeomega.quest.174757CF7C22E607.title}"
+	description: "{typeomega.quest.174757CF7C22E607.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "4D7C84A970CCF92A"
+	positionX: 2100
+	positionY: 1620
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.174757CF7C22E607.subtitle}"
+	optional: true
+	icon_item: "gtceu:dimethyldichlorosilane_bucket"
+	prerequisites: [
+		{
+			id: "4D7C84A970CCF92A"
+			required: true
+		}
+		{
+			id: "5B4BF22E9AB278A7"
+			required: true
+		}
+		{
+			id: "78A463FA8CC55202"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:38A71A7D5819FD57"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

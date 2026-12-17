@@ -1,0 +1,27 @@
+{
+	id: "16CD62FFB650B207"
+	title: "{typeomega.quest.16CD62FFB650B207.title}"
+	description: "{typeomega.quest.16CD62FFB650B207.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -780
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.16CD62FFB650B207.subtitle}"
+	optional: true
+	icon_item: "gtceu:lanthanum_dust"
+	tasks: [
+		{
+			task_id: "typeomega:0DD96AC9FB792520"
+			optional: false
+			type: "item"
+			item: "gtceu:lanthanum_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

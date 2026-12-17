@@ -1,0 +1,33 @@
+{
+	id: "6779A797E97C9C1B"
+	title: "{typeomega.quest.6779A797E97C9C1B.title}"
+	description: "{typeomega.quest.6779A797E97C9C1B.desc.0}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "GEAR"
+	parent: "6CA0C8722BA7B083"
+	positionX: 160
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6779A797E97C9C1B.subtitle}"
+	optional: true
+	icon_item: "typeomega:large_furnace"
+	prerequisites: [
+		{
+			id: "6CA0C8722BA7B083"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0C63DE22C84D577C"
+			optional: false
+			type: "item"
+			item: "typeomega:large_furnace"
+			count: 1
+			consume: true
+		}
+	]
+}

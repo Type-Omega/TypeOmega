@@ -1,0 +1,40 @@
+{
+	id: "34DDE54AA6DA7EC2"
+	title: "{typeomega.quest.34DDE54AA6DA7EC2.title}"
+	description: "{typeomega.quest.34DDE54AA6DA7EC2.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "4E58E598E246108B"
+	positionX: 120
+	positionY: 1360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.34DDE54AA6DA7EC2.subtitle}"
+	icon_item: "ad_astra:moon_stone"
+	prerequisites: [
+		{
+			id: "4E58E598E246108B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:433D915016C59949"
+			optional: false
+			type: "item"
+			item: "ad_astra:moon_stone"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:50AEB6831017724A"
+			optional: false
+			type: "item"
+			item: "ad_astra:moon_sand"
+			count: 1
+			consume: true
+		}
+	]
+}

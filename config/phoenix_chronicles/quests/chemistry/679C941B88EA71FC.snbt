@@ -1,0 +1,30 @@
+{
+	id: "679C941B88EA71FC"
+	title: "{typeomega.quest.679C941B88EA71FC.title}"
+	description: "{typeomega.quest.679C941B88EA71FC.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "4C35E407A46AAE88"
+	positionX: 700
+	positionY: 860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.679C941B88EA71FC.subtitle}"
+	optional: true
+	icon_item: "gtceu:sulfur_trioxide_bucket"
+	prerequisites: [
+		{
+			id: "4C35E407A46AAE88"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7159F2152B18BA4A"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

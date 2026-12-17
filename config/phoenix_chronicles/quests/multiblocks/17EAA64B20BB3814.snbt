@@ -1,0 +1,40 @@
+{
+	id: "17EAA64B20BB3814"
+	title: "{block.gtceu.extreme_combustion_engine}"
+	description: "{gtceu.multiblock.extreme_combustion_engine.description}\n{gtceu.machine.extreme_combustion_engine.tooltip}\n\n{typeomega.quest.17EAA64B20BB3814.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 2600
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.17EAA64B20BB3814.subtitle}"
+	optional: true
+	icon_item: "gtceu:extreme_combustion_engine"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:472328345442D139"
+			optional: false
+			type: "item"
+			item: "gtceu:extreme_combustion_engine"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

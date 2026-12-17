@@ -1,0 +1,40 @@
+{
+	id: "4E8FCE7315F0BA1C"
+	title: "{block.gtceu.plasma_large_turbine}"
+	description: "\n{typeomega.quest.4E8FCE7315F0BA1C.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 2800
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4E8FCE7315F0BA1C.subtitle}"
+	optional: true
+	icon_item: "gtceu:plasma_large_turbine"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3E320F7C1567DBA3"
+			optional: false
+			type: "item"
+			item: "gtceu:plasma_large_turbine"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

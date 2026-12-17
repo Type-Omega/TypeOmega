@@ -1,0 +1,40 @@
+{
+	id: "58B69F32DECBAC26"
+	title: "{typeomega.quest.58B69F32DECBAC26.title}"
+	description: "{typeomega.quest.58B69F32DECBAC26.desc.0}\n\n{typeomega.quest.58B69F32DECBAC26.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "59787607A3146FB1"
+	positionX: 160
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.58B69F32DECBAC26.subtitle}"
+	icon_item: "gtceu:hv_emitter"
+	prerequisites: [
+		{
+			id: "59787607A3146FB1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1676646E2C5CD683"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_emitter"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:119D5121CD07C3E0"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_sensor"
+			count: 1
+			consume: true
+		}
+	]
+}

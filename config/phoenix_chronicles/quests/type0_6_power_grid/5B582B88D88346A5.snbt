@@ -1,0 +1,37 @@
+{
+	id: "5B582B88D88346A5"
+	title: "{typeomega.quest.5B582B88D88346A5.title}"
+	description: "{typeomega.quest.5B582B88D88346A5.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "40A07F7EAA8622EA"
+	positionX: -680
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5B582B88D88346A5.subtitle}"
+	optional: true
+	icon_item: "gtceu:stainless_steel_ingot"
+	prerequisites: [
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+		{
+			id: "3972D0D5A17F3FAE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7C4D3B53E8E099D7"
+			optional: false
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

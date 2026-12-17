@@ -1,0 +1,40 @@
+{
+	id: "24B8509CC132F0E5"
+	title: "{typeomega.quest.24B8509CC132F0E5.title}"
+	description: "{typeomega.quest.24B8509CC132F0E5.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "GEAR"
+	parent: "0AA6E7198DC43E75"
+	positionX: -160
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.24B8509CC132F0E5.subtitle}"
+	icon_item: "gtceu:vacuum_freezer"
+	prerequisites: [
+		{
+			id: "0AA6E7198DC43E75"
+			required: true
+		}
+		{
+			id: "70447F5D8E3A371E"
+			required: true
+		}
+		{
+			id: "267C6E35C250AD66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:380E0648FF36718F"
+			optional: false
+			type: "item"
+			item: "gtceu:vacuum_freezer"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	id: "7B910B6C3A138730"
+	title: "{typeomega.quest.7B910B6C3A138730.title}"
+	description: "{typeomega.quest.7B910B6C3A138730.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "GEAR"
+	parent: "024D3AC3B1F1CDE3"
+	positionX: -600
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7B910B6C3A138730.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_sifter"
+	prerequisites: [
+		{
+			id: "024D3AC3B1F1CDE3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1E95E664DDCC31AE"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_sifter"
+			count: 1
+			consume: true
+		}
+	]
+}

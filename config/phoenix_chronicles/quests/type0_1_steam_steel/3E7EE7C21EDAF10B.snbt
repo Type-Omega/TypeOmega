@@ -1,0 +1,36 @@
+{
+	id: "3E7EE7C21EDAF10B"
+	title: "{typeomega.quest.3E7EE7C21EDAF10B.title}"
+	description: "{typeomega.quest.3E7EE7C21EDAF10B.desc.0}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "DIAMOND"
+	parent: "203B3D513E0C8E95"
+	positionX: 740
+	positionY: 300
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3E7EE7C21EDAF10B.subtitle}"
+	icon_item: "gtna:large_steam_furnace"
+	prerequisites: [
+		{
+			id: "203B3D513E0C8E95"
+			required: true
+		}
+		{
+			id: "63096A79570D839C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0DB9C304CC5BB881"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_furnace"
+			count: 1
+			consume: true
+		}
+	]
+}

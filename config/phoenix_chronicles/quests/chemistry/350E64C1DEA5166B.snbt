@@ -1,0 +1,30 @@
+{
+	id: "350E64C1DEA5166B"
+	title: "{typeomega.quest.350E64C1DEA5166B.title}"
+	description: "{typeomega.quest.350E64C1DEA5166B.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "4B5A7E52334D0102"
+	positionX: 3260
+	positionY: 1520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.350E64C1DEA5166B.subtitle}"
+	optional: true
+	icon_item: "gtna:polystyrene_bucket"
+	prerequisites: [
+		{
+			id: "4B5A7E52334D0102"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:08D23BEEC0BB3B80"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

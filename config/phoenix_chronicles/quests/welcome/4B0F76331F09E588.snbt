@@ -1,0 +1,36 @@
+{
+	id: "4B0F76331F09E588"
+	title: "{typeomega.quest.4B0F76331F09E588.title}"
+	description: "{typeomega.quest.4B0F76331F09E588.desc.0}\n\n{typeomega.quest.4B0F76331F09E588.desc.2}"
+	chapter: "WELCOME"
+	shape: "DIAMOND"
+	parent: "290D8F8D57B5FA44"
+	positionX: 400
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4B0F76331F09E588.subtitle}"
+	optional: true
+	icon_item: "minecraft:sunflower"
+	prerequisites: [
+		{
+			id: "290D8F8D57B5FA44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:035D14259BEFAAB1"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/gamerule doWeatherCycle false"
+		}
+	]
+}

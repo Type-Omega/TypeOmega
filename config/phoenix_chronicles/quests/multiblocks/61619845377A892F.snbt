@@ -1,0 +1,40 @@
+{
+	id: "61619845377A892F"
+	title: "{block.gtceu.large_material_press}"
+	description: "\n{typeomega.quest.61619845377A892F.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 2300
+	positionY: 2600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.61619845377A892F.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_material_press"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:50B220C0A8BB0911"
+			optional: false
+			type: "item"
+			item: "gtceu:large_material_press"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

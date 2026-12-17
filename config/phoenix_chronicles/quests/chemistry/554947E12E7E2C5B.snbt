@@ -1,0 +1,30 @@
+{
+	id: "554947E12E7E2C5B"
+	title: "{typeomega.quest.554947E12E7E2C5B.title}"
+	description: "{typeomega.quest.554947E12E7E2C5B.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "13755F153C8AEDF1"
+	positionX: 1900
+	positionY: 1140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.554947E12E7E2C5B.subtitle}"
+	optional: true
+	icon_item: "gtceu:sodium_bicarbonate_dust"
+	prerequisites: [
+		{
+			id: "13755F153C8AEDF1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:66E0A3799A7CE6B6"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

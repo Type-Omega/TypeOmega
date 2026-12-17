@@ -1,0 +1,23 @@
+{
+	id: "4ACCC233513F88B0"
+	title: "{typeomega.quest.4ACCC233513F88B0.title}"
+	description: "{typeomega.quest.4ACCC233513F88B0.desc.0}\n\n{typeomega.quest.4ACCC233513F88B0.desc.2}"
+	chapter: "MULTIBLOCKS"
+	shape: "GEAR"
+	parent: "none"
+	positionX: -200
+	positionY: -240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4ACCC233513F88B0.subtitle}"
+	icon_item: "gtceu:terminal"
+	tasks: [
+		{
+			task_id: "typeomega:73D9C230BC4498CF"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

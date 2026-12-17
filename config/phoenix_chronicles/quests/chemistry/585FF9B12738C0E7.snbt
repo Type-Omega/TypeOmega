@@ -1,0 +1,30 @@
+{
+	id: "585FF9B12738C0E7"
+	title: "{typeomega.quest.585FF9B12738C0E7.title}"
+	description: "{typeomega.quest.585FF9B12738C0E7.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5C7E8AB3AFDB732C"
+	positionX: 1600
+	positionY: 3820
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.585FF9B12738C0E7.subtitle}"
+	optional: true
+	icon_item: "typeomega:tungsten_trioxide_dust"
+	prerequisites: [
+		{
+			id: "5C7E8AB3AFDB732C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:153D7A1FA9426903"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

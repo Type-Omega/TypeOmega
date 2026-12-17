@@ -1,0 +1,40 @@
+{
+	id: "5052D58655FD2859"
+	title: "{block.gtna.integrated_ore_processor}"
+	description: "\n{typeomega.quest.5052D58655FD2859.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 1800
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5052D58655FD2859.subtitle}"
+	optional: true
+	icon_item: "gtna:integrated_ore_processor"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:288AF5C9C1FBD2C8"
+			optional: false
+			type: "item"
+			item: "gtna:integrated_ore_processor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

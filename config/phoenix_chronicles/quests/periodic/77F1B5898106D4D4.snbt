@@ -1,0 +1,27 @@
+{
+	id: "77F1B5898106D4D4"
+	title: "{typeomega.quest.77F1B5898106D4D4.title}"
+	description: "{typeomega.quest.77F1B5898106D4D4.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -420
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.77F1B5898106D4D4.subtitle}"
+	optional: true
+	icon_item: "gtceu:tungsten_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:1313C1593D895845"
+			optional: false
+			type: "item"
+			item: "gtceu:tungsten_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

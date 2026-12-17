@@ -1,0 +1,30 @@
+{
+	id: "5B8B89790447D531"
+	title: "{typeomega.quest.5B8B89790447D531.title}"
+	description: "{typeomega.quest.5B8B89790447D531.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "1A159F02DE6DD205"
+	positionX: 1800
+	positionY: 1240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5B8B89790447D531.subtitle}"
+	optional: true
+	icon_item: "gtceu:dinitrogen_tetroxide_bucket"
+	prerequisites: [
+		{
+			id: "1A159F02DE6DD205"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2263153688055D23"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

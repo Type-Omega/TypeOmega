@@ -1,0 +1,32 @@
+{
+	id: "6AC10718196C8411"
+	title: "{typeomega.quest.6AC10718196C8411.title}"
+	description: "{typeomega.quest.6AC10718196C8411.desc.0}\n\n{typeomega.quest.6AC10718196C8411.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "0FD19E08FEFEAFB6"
+	positionX: 280
+	positionY: -140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6AC10718196C8411.subtitle}"
+	icon_item: "gtceu:coke_oven_brick"
+	prerequisites: [
+		{
+			id: "0FD19E08FEFEAFB6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6976FA7A46B6A34D"
+			optional: false
+			type: "item"
+			item: "gtceu:coke_oven_bricks"
+			count: 1
+			consume: true
+		}
+	]
+}

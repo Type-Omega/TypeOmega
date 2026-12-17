@@ -1,0 +1,32 @@
+{
+	id: "6B7A606485F61F30"
+	title: "{typeomega.quest.6B7A606485F61F30.title}"
+	description: "{typeomega.quest.6B7A606485F61F30.desc.0}\n\n{typeomega.quest.6B7A606485F61F30.desc.2}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "CIRCLE"
+	parent: "024D3AC3B1F1CDE3"
+	positionX: -480
+	positionY: 1200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6B7A606485F61F30.subtitle}"
+	icon_item: "gtceu:quartzite_gem"
+	prerequisites: [
+		{
+			id: "024D3AC3B1F1CDE3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:504C8CCB21F86A49"
+			optional: false
+			type: "item"
+			item: "gtceu:quartzite_gem"
+			count: 1
+			consume: true
+		}
+	]
+}

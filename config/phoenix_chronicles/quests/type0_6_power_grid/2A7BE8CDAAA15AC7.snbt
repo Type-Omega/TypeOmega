@@ -1,0 +1,32 @@
+{
+	id: "2A7BE8CDAAA15AC7"
+	title: "{typeomega.quest.2A7BE8CDAAA15AC7.title}"
+	description: "{typeomega.quest.2A7BE8CDAAA15AC7.desc.0}\n\n{typeomega.quest.2A7BE8CDAAA15AC7.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "44CB086D95D875D4"
+	positionX: 320
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2A7BE8CDAAA15AC7.subtitle}"
+	icon_item: "gtceu:hv_conveyor_module"
+	prerequisites: [
+		{
+			id: "44CB086D95D875D4"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:746AA28F79F08311"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_conveyor_module"
+			count: 1
+			consume: true
+		}
+	]
+}

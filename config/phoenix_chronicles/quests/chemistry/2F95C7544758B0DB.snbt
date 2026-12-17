@@ -1,0 +1,30 @@
+{
+	id: "2F95C7544758B0DB"
+	title: "{typeomega.quest.2F95C7544758B0DB.title}"
+	description: "{typeomega.quest.2F95C7544758B0DB.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5FCC9B4C8CC08783"
+	positionX: 800
+	positionY: 860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2F95C7544758B0DB.subtitle}"
+	optional: true
+	icon_item: "gtceu:fluorine_bucket"
+	prerequisites: [
+		{
+			id: "5FCC9B4C8CC08783"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:79992BCFF05B3618"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

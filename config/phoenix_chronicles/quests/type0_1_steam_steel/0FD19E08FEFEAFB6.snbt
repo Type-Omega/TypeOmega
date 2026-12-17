@@ -1,0 +1,32 @@
+{
+	id: "0FD19E08FEFEAFB6"
+	title: "{typeomega.quest.0FD19E08FEFEAFB6.title}"
+	description: "{typeomega.quest.0FD19E08FEFEAFB6.desc.0}\n\n{typeomega.quest.0FD19E08FEFEAFB6.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "HEXAGON"
+	parent: "164B4BE647B71EEA"
+	positionX: 280
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0FD19E08FEFEAFB6.subtitle}"
+	icon_item: "gtceu:lp_steam_alloy_smelter"
+	prerequisites: [
+		{
+			id: "164B4BE647B71EEA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2F5131FBECE11B4C"
+			optional: false
+			type: "item"
+			item: "gtceu:lp_steam_alloy_smelter"
+			count: 1
+			consume: true
+		}
+	]
+}

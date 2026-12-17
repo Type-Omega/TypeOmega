@@ -1,0 +1,32 @@
+{
+	id: "127CB69452E4E28A"
+	title: "{typeomega.quest.127CB69452E4E28A.title}"
+	description: "{typeomega.quest.127CB69452E4E28A.desc.0}\n\n{typeomega.quest.127CB69452E4E28A.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "469BC29D567529A4"
+	positionX: -320
+	positionY: -400
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.127CB69452E4E28A.subtitle}"
+	icon_item: "gtceu:chromium_dust"
+	prerequisites: [
+		{
+			id: "469BC29D567529A4"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:15A18FF2BA08CA46"
+			optional: false
+			type: "item"
+			item: "gtceu:chromium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

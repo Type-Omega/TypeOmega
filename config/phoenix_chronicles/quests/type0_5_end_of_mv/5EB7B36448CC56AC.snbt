@@ -1,0 +1,41 @@
+{
+	id: "5EB7B36448CC56AC"
+	title: "{typeomega.quest.5EB7B36448CC56AC.title}"
+	description: "{typeomega.quest.5EB7B36448CC56AC.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "59D725152BF1E4AD"
+	positionX: 520
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5EB7B36448CC56AC.subtitle}"
+	optional: true
+	icon_item: "gtceu:mv_super_tank"
+	prerequisites: [
+		{
+			id: "59D725152BF1E4AD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7556D0C137BDE2D1"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_super_tank"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:6152B5CB6641A65C"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_super_chest"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "1701BD68865B94A9"
+	title: "{block.gtna.godforge_exotic_module}"
+	description: "\n{typeomega.quest.1701BD68865B94A9.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 800
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1701BD68865B94A9.subtitle}"
+	optional: true
+	icon_item: "gtna:godforge_exotic_module"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:448A21B9713E1197"
+			optional: false
+			type: "item"
+			item: "gtna:godforge_exotic_module"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

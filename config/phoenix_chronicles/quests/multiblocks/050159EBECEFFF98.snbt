@@ -1,0 +1,40 @@
+{
+	id: "050159EBECEFFF98"
+	title: "{block.gtna.rocket_large_turbine}"
+	description: "\n{typeomega.quest.050159EBECEFFF98.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 2700
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.050159EBECEFFF98.subtitle}"
+	optional: true
+	icon_item: "gtna:rocket_large_turbine"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3F4F822A2E33FE13"
+			optional: false
+			type: "item"
+			item: "gtna:rocket_large_turbine"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

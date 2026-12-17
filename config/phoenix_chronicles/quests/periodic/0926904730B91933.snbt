@@ -1,0 +1,27 @@
+{
+	id: "0926904730B91933"
+	title: "{typeomega.quest.0926904730B91933.title}"
+	description: "{typeomega.quest.0926904730B91933.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 300
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0926904730B91933.subtitle}"
+	optional: true
+	icon_item: "gtceu:zinc_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:51418A3554AB6B94"
+			optional: false
+			type: "item"
+			item: "gtceu:zinc_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

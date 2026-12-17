@@ -1,0 +1,36 @@
+{
+	id: "413159B92290A4C1"
+	title: "{typeomega.quest.413159B92290A4C1.title}"
+	description: "{typeomega.quest.413159B92290A4C1.desc.0}\n\n{typeomega.quest.413159B92290A4C1.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "130C5B9AD18D33C1"
+	positionX: -320
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.413159B92290A4C1.subtitle}"
+	icon_item: "gtceu:diamond_lens"
+	prerequisites: [
+		{
+			id: "130C5B9AD18D33C1"
+			required: true
+		}
+		{
+			id: "3B5D3B035FA1630C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5B9C9B23C5A5E299"
+			optional: false
+			type: "item"
+			item: "gtceu:diamond_lens"
+			count: 1
+			consume: true
+		}
+	]
+}

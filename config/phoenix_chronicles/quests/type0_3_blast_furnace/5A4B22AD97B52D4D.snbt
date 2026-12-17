@@ -1,0 +1,52 @@
+{
+	id: "5A4B22AD97B52D4D"
+	title: "{typeomega.quest.5A4B22AD97B52D4D.title}"
+	description: "{typeomega.quest.5A4B22AD97B52D4D.desc.0}\n\n{typeomega.quest.5A4B22AD97B52D4D.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "3825BFF26088344B"
+	positionX: -720
+	positionY: 600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5A4B22AD97B52D4D.subtitle}"
+	icon_item: "gtceu:gallium_dust"
+	prerequisites: [
+		{
+			id: "3825BFF26088344B"
+			required: true
+		}
+		{
+			id: "51217F9B23470AF9"
+			required: true
+		}
+		{
+			id: "38405D3C982D41BD"
+			required: true
+		}
+		{
+			id: "1FB54A02C5238DE7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:38C1FF4D0E4E8B13"
+			optional: false
+			type: "item"
+			item: "gtceu:gallium_dust"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:5E608BD36228488F"
+			optional: false
+			type: "item"
+			item: "gtceu:arsenic_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

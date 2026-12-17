@@ -1,0 +1,27 @@
+{
+	id: "5F46B73E28C67821"
+	title: "{typeomega.quest.5F46B73E28C67821.title}"
+	description: "{typeomega.quest.5F46B73E28C67821.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 660
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5F46B73E28C67821.subtitle}"
+	optional: true
+	icon_item: "gtceu:bismuth_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:22CDC2E528A1FB57"
+			optional: false
+			type: "item"
+			item: "gtceu:bismuth_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

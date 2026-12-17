@@ -1,0 +1,40 @@
+{
+	id: "4408FE0132EB0D92"
+	title: "{block.gtna.giant_electrochemical_workstation}"
+	description: "\n{typeomega.quest.4408FE0132EB0D92.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 1100
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4408FE0132EB0D92.subtitle}"
+	optional: true
+	icon_item: "gtna:giant_electrochemical_workstation"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4C96B0A4A5A70E3E"
+			optional: false
+			type: "item"
+			item: "gtna:giant_electrochemical_workstation"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

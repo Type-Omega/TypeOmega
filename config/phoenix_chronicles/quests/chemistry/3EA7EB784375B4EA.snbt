@@ -1,0 +1,30 @@
+{
+	id: "3EA7EB784375B4EA"
+	title: "{typeomega.quest.3EA7EB784375B4EA.title}"
+	description: "{typeomega.quest.3EA7EB784375B4EA.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5477184F53F22640"
+	positionX: 200
+	positionY: 4540
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3EA7EB784375B4EA.subtitle}"
+	optional: true
+	icon_item: "gtceu:dichlorobenzidine_bucket"
+	prerequisites: [
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5E65B4CE339CD0B2"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

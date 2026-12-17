@@ -1,0 +1,32 @@
+{
+	id: "70CDE24DAC19DB83"
+	title: "{typeomega.quest.70CDE24DAC19DB83.title}"
+	description: "{typeomega.quest.70CDE24DAC19DB83.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "0BDA071949A7575A"
+	positionX: 160
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.70CDE24DAC19DB83.subtitle}"
+	icon_item: "typeomega:lv_electromagnetic_hull"
+	prerequisites: [
+		{
+			id: "0BDA071949A7575A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:181E1FA8F2548CC5"
+			optional: false
+			type: "item"
+			item: "typeomega:lv_electromagnetic_hull"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "53194400A6A45F50"
+	title: "{block.gtna.industrial_slaughterhouse}"
+	description: "\n{typeomega.quest.53194400A6A45F50.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "12109EC3AFEE15F3"
+	positionX: 3100
+	positionY: 940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.53194400A6A45F50.subtitle}"
+	optional: true
+	icon_item: "gtna:industrial_slaughterhouse"
+	prerequisites: [
+		{
+			id: "12109EC3AFEE15F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2F3F696FDCB14F2A"
+			optional: false
+			type: "item"
+			item: "gtna:industrial_slaughterhouse"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:steel_ingot"
+			count: 4
+		}
+	]
+}

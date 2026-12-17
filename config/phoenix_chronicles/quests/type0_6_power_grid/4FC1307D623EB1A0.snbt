@@ -1,0 +1,40 @@
+{
+	id: "4FC1307D623EB1A0"
+	title: "{typeomega.quest.4FC1307D623EB1A0.title}"
+	description: "{typeomega.quest.4FC1307D623EB1A0.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "74480582A23CD586"
+	positionX: -160
+	positionY: 1160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4FC1307D623EB1A0.subtitle}"
+	icon_item: "gtceu:nichrome_coil_block"
+	prerequisites: [
+		{
+			id: "74480582A23CD586"
+			required: true
+		}
+		{
+			id: "22D0D19E42F333B1"
+			required: true
+		}
+		{
+			id: "4271881E64E8D6F1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:589E7D5912F97A4D"
+			optional: false
+			type: "item"
+			item: "gtceu:nichrome_coil_block"
+			count: 1
+			consume: true
+		}
+	]
+}

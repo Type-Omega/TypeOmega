@@ -1,0 +1,30 @@
+{
+	id: "13B25D31A4A94152"
+	title: "{typeomega.quest.13B25D31A4A94152.title}"
+	description: "{typeomega.quest.13B25D31A4A94152.desc.0}\n\n{typeomega.quest.13B25D31A4A94152.desc.2}\n\n{typeomega.quest.13B25D31A4A94152.desc.4}"
+	chapter: "WELCOME"
+	shape: "PENTAGON"
+	parent: "48ED4F35ECCFD529"
+	positionX: -240
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.13B25D31A4A94152.subtitle}"
+	optional: true
+	icon_item: "minecraft:book"
+	prerequisites: [
+		{
+			id: "48ED4F35ECCFD529"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:007997840AD396E0"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

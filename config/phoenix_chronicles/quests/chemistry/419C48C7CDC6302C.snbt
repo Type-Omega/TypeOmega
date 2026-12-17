@@ -1,0 +1,38 @@
+{
+	id: "419C48C7CDC6302C"
+	title: "{typeomega.quest.419C48C7CDC6302C.title}"
+	description: "{typeomega.quest.419C48C7CDC6302C.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "61C86473E99FCCE1"
+	positionX: 2400
+	positionY: 3140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.419C48C7CDC6302C.subtitle}"
+	optional: true
+	icon_item: "typeomega:boron_trifluoride_bucket"
+	prerequisites: [
+		{
+			id: "61C86473E99FCCE1"
+			required: true
+		}
+		{
+			id: "13BA9F8FC84F2FD3"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:24761B22A29E391C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

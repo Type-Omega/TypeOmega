@@ -1,0 +1,30 @@
+{
+	id: "3D01E2A0E2618D0C"
+	title: "{typeomega.quest.3D01E2A0E2618D0C.title}"
+	description: "{typeomega.quest.3D01E2A0E2618D0C.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "085963F78F9D6E45"
+	positionX: 1700
+	positionY: 2760
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3D01E2A0E2618D0C.subtitle}"
+	optional: true
+	icon_item: "gtceu:platinum_group_sludge_dust"
+	prerequisites: [
+		{
+			id: "085963F78F9D6E45"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:29F67E3242222B1F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "2D882016A9576909"
+	title: "{typeomega.quest.2D882016A9576909.title}"
+	description: "{typeomega.quest.2D882016A9576909.desc.0}\n\n{typeomega.quest.2D882016A9576909.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "4F7448A960F24520"
+	positionX: 640
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2D882016A9576909.subtitle}"
+	icon_item: "gtceu:smd_diode"
+	prerequisites: [
+		{
+			id: "4F7448A960F24520"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:11CAC5420AA958F9"
+			optional: false
+			type: "item"
+			item: "gtceu:smd_diode"
+			count: 1
+			consume: true
+		}
+	]
+}

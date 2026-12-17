@@ -1,0 +1,30 @@
+{
+	id: "231114E009176FEA"
+	title: "{typeomega.quest.231114E009176FEA.title}"
+	description: "{typeomega.quest.231114E009176FEA.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "2B5D2BF69C92171D"
+	positionX: 1600
+	positionY: 4000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.231114E009176FEA.subtitle}"
+	optional: true
+	icon_item: "gtceu:steam_cracked_propane_bucket"
+	prerequisites: [
+		{
+			id: "2B5D2BF69C92171D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5452B8DF02A1DBAE"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

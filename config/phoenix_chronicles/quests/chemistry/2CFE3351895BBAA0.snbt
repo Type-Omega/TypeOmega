@@ -1,0 +1,38 @@
+{
+	id: "2CFE3351895BBAA0"
+	title: "{typeomega.quest.2CFE3351895BBAA0.title}"
+	description: "{typeomega.quest.2CFE3351895BBAA0.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "128B817894B80F24"
+	positionX: 3260
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2CFE3351895BBAA0.subtitle}"
+	optional: true
+	icon_item: "gtceu:dimethylbenzene_bucket"
+	prerequisites: [
+		{
+			id: "128B817894B80F24"
+			required: true
+		}
+		{
+			id: "33A0F406926C65B1"
+			required: true
+		}
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3E41D26A527B5C9D"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

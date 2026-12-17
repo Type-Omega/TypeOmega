@@ -1,0 +1,30 @@
+{
+	id: "0B747AEC595B364B"
+	title: "{typeomega.quest.0B747AEC595B364B.title}"
+	description: "{typeomega.quest.0B747AEC595B364B.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5FCC9B4C8CC08783"
+	positionX: 1200
+	positionY: 4000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0B747AEC595B364B.subtitle}"
+	optional: true
+	icon_item: "gtceu:silicon_dioxide_dust"
+	prerequisites: [
+		{
+			id: "5FCC9B4C8CC08783"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1970C68A6F33BE74"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

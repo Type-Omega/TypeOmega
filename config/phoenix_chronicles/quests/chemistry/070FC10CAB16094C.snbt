@@ -1,0 +1,30 @@
+{
+	id: "070FC10CAB16094C"
+	title: "{typeomega.quest.070FC10CAB16094C.title}"
+	description: "{typeomega.quest.070FC10CAB16094C.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "51202C890BCEB811"
+	positionX: 3060
+	positionY: 2000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.070FC10CAB16094C.subtitle}"
+	optional: true
+	icon_item: "gtceu:lightly_hydro_cracked_light_fuel_bucket"
+	prerequisites: [
+		{
+			id: "51202C890BCEB811"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:40F4897D29FF248F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "357AE9759AFE72EF"
+	title: "{typeomega.quest.357AE9759AFE72EF.title}"
+	description: "{typeomega.quest.357AE9759AFE72EF.desc.0}\n\n{typeomega.quest.357AE9759AFE72EF.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "HEXAGON"
+	parent: "16061EF55BA34EF3"
+	positionX: 1980
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.357AE9759AFE72EF.subtitle}"
+	icon_item: "gtceu:vacuum_tube"
+	prerequisites: [
+		{
+			id: "16061EF55BA34EF3"
+			required: true
+		}
+		{
+			id: "2B456C9D8FD56EB8"
+			required: true
+		}
+		{
+			id: "3AFE21A6444616BE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:275604C18E4E4194"
+			optional: false
+			type: "item"
+			item: "gtceu:vacuum_tube"
+			count: 1
+			consume: true
+		}
+	]
+}

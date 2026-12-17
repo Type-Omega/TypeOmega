@@ -1,0 +1,38 @@
+{
+	id: "257C1E601955B776"
+	title: "{typeomega.quest.257C1E601955B776.title}"
+	description: "{typeomega.quest.257C1E601955B776.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5B4BF22E9AB278A7"
+	positionX: 2400
+	positionY: 2280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.257C1E601955B776.subtitle}"
+	optional: true
+	icon_item: "typeomega:trichlorosilane_bucket"
+	prerequisites: [
+		{
+			id: "5B4BF22E9AB278A7"
+			required: true
+		}
+		{
+			id: "2DEB10F0C4ABE055"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2E3FD15982540510"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

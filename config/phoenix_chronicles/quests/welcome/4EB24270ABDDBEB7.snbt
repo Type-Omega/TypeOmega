@@ -1,0 +1,30 @@
+{
+	id: "4EB24270ABDDBEB7"
+	title: "{typeomega.quest.4EB24270ABDDBEB7.title}"
+	description: "{typeomega.quest.4EB24270ABDDBEB7.desc.0}\n\n{typeomega.quest.4EB24270ABDDBEB7.desc.2}\n\n{typeomega.quest.4EB24270ABDDBEB7.desc.4}"
+	chapter: "WELCOME"
+	shape: "PENTAGON"
+	parent: "48ED4F35ECCFD529"
+	positionX: -240
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4EB24270ABDDBEB7.subtitle}"
+	optional: true
+	icon_item: "minecraft:crafting_table"
+	prerequisites: [
+		{
+			id: "48ED4F35ECCFD529"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:440DFD89CD363167"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "01E28A1803F38B4A"
+	title: "{typeomega.quest.01E28A1803F38B4A.title}"
+	description: "{typeomega.quest.01E28A1803F38B4A.desc.0}\n\n{typeomega.quest.01E28A1803F38B4A.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "24B8509CC132F0E5"
+	positionX: 0
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.01E28A1803F38B4A.subtitle}"
+	icon_item: "gtceu:magnesium_diboride_ingot"
+	prerequisites: [
+		{
+			id: "24B8509CC132F0E5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7A28CCC837517EA1"
+			optional: false
+			type: "item"
+			item: "gtceu:magnesium_diboride_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

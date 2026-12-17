@@ -1,0 +1,40 @@
+{
+	id: "4B1E6F0CB0245408"
+	title: "{block.gtceu.large_chemical_reactor}"
+	description: "{gtceu.multiblock.large_chemical_reactor.description}\n{gtceu.machine.large_chemical_reactor.tooltip}\n\n{typeomega.quest.4B1E6F0CB0245408.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "7083ACEA5E57DB44"
+	positionX: 1100
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4B1E6F0CB0245408.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_chemical_reactor"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0F9C44A2AE0D7686"
+			optional: false
+			type: "item"
+			item: "gtceu:large_chemical_reactor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

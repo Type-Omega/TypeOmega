@@ -1,0 +1,40 @@
+{
+	id: "4387FC9D0351AEAC"
+	title: "{block.gtna.me_storage}"
+	description: "\n{typeomega.quest.4387FC9D0351AEAC.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "629451595D51E47B"
+	positionX: 3400
+	positionY: 3280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4387FC9D0351AEAC.subtitle}"
+	optional: true
+	icon_item: "gtna:me_storage"
+	prerequisites: [
+		{
+			id: "629451595D51E47B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:423EAAF4F9E3543A"
+			optional: false
+			type: "item"
+			item: "gtna:me_storage"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:naquadah_alloy_ingot"
+			count: 2
+		}
+	]
+}

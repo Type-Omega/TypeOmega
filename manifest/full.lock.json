@@ -19,7 +19,6 @@
     "avaritia",
     "badoptimizations",
     "balm",
-    "better_quest_popup",
     "betterp2p",
     "botarium",
     "buildinggadgets2",
@@ -88,6 +87,7 @@
     "immediatelyfast",
     "industrial_platform",
     "infiniverse",
+    "itemfilters",
     "jade",
     "jadeaddons",
     "jei",
@@ -117,6 +117,7 @@
     "oculus",
     "openloader",
     "particlerain",
+    "phoenix_chronicles",
     "pipez",
     "placebo",
     "planomega",
@@ -156,13 +157,18 @@
   ],
   "excluded": [
     "avaritia",
+    "better_quest_popup",
+    "certain_questing_additions",
     "craftingchain",
     "extendedae_plus",
     "fabricate",
     "fancymenu",
+    "ftbquests",
     "gtmthings",
+    "itemfilters",
     "konkrete",
     "melody",
+    "moldraw",
     "packmenu",
     "particlerain"
   ],
@@ -324,14 +330,6 @@
       "requires": []
     },
     {
-      "mod_id": "better_quest_popup",
-      "filename": "BetterQuestPopup-1.20.1-forge-1.1.0.jar",
-      "sha256": "6e65d4818073b8b8a4de985dabd5a5e0982b6b7d20c70b564578ab86561eb9e0",
-      "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-11-30-releases/BetterQuestPopup-1.20.1-forge-1.1.0.jar",
-      "requires": []
-    },
-    {
       "mod_id": "betterp2p",
       "filename": "betterp2p-1.5.0-forge.jar",
       "sha256": "af3db500145f352a21bc2cd86d1f854e5f3c1486a8659b493a5b2fbc3ba0776f",
@@ -361,18 +359,6 @@
       "project_id": 298187,
       "file_id": 6850495,
       "requires": []
-    },
-    {
-      "mod_id": "certain_questing_additions",
-      "filename": "certain_questing_additions-forge-1.2.1.0-mc1.20.1.jar",
-      "sha256": "e68d933e1080e1053f31e51035f37b26f952b89de8a43ad34bacc896fb80505c",
-      "source": "curseforge",
-      "project_id": 1372051,
-      "file_id": 10052913,
-      "requires": [
-        "architectury",
-        "ftbquests"
-      ]
     },
     {
       "mod_id": "chisel",
@@ -559,17 +545,6 @@
       "project_id": 908741,
       "file_id": 5681725,
       "requires": []
-    },
-    {
-      "mod_id": "itemfilters",
-      "filename": "item-filters-forge-2001.1.0-build.59.jar",
-      "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49",
-      "source": "curseforge",
-      "project_id": 309674,
-      "file_id": 4838266,
-      "requires": [
-        "architectury"
-      ]
     },
     {
       "mod_id": "embeddium_extra",
@@ -828,19 +803,6 @@
       ]
     },
     {
-      "mod_id": "ftbquests",
-      "filename": "ftb-quests-forge-2001.4.22.jar",
-      "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68",
-      "source": "curseforge",
-      "project_id": 289412,
-      "file_id": 8078538,
-      "requires": [
-        "architectury",
-        "ftblibrary",
-        "ftbteams"
-      ]
-    },
-    {
       "mod_id": "ftbteams",
       "filename": "ftb-teams-forge-2001.3.2.jar",
       "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
@@ -946,10 +908,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.15.jar",
-      "sha256": "253799e4d4484bacfe8d05a922ead193b813b19acdeb6a905eda772c05250f06",
+      "filename": "gtna-0.6.14.jar",
+      "sha256": "11e8276146993ae883a713f270701df8689f5362f1db85641c23b97203737219",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-16-bees-textures/gtna-0.6.15.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/gtna-0.6.14.jar",
       "requires": []
     },
     {
@@ -1144,17 +1106,6 @@
       "requires": []
     },
     {
-      "mod_id": "moldraw",
-      "filename": "gtmoldraw-3.4.0.jar",
-      "sha256": "ff0716a24d5fc08f1299371f4d88b138495259e1c14744d622ad972298d10d46",
-      "source": "curseforge",
-      "project_id": 1348330,
-      "file_id": 8810504,
-      "requires": [
-        "gtceu"
-      ]
-    },
-    {
       "mod_id": "moremorelang",
       "filename": "moremorelang-1.0.5.jar",
       "sha256": "b540e9619fcaf471086cc98e1bd051312ddf858b3aad1b8f54e2538bb6327c83",
@@ -1235,6 +1186,14 @@
       "source": "curseforge",
       "project_id": 354339,
       "file_id": 7613218,
+      "requires": []
+    },
+    {
+      "mod_id": "phoenix_chronicles",
+      "filename": "phoenix_chronicles-10.0.1.jar",
+      "sha256": "8d2823c7a8aec15d1b383a820eab93c04690bc0a66d786e12b7c1138a7cffb28",
+      "source": "local-build",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-phoenix/phoenix_chronicles-10.0.1.jar",
       "requires": []
     },
     {
@@ -1489,9 +1448,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "dd47b38f4b832188e91c9f8c34f8271bf10b08421b7517fc3caf54fd91537586",
+      "sha256": "80ae0934ccb0d8e906af30a18f9d1538e6da90f5121817b0bc79f21154d13c51",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-16-bees-textures/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-15-apiary/typeomega-0.1.0.jar",
       "requires": []
     },
     {

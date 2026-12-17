@@ -1,0 +1,32 @@
+{
+	id: "26AB1911F70FCD57"
+	title: "{typeomega.quest.26AB1911F70FCD57.title}"
+	description: "{typeomega.quest.26AB1911F70FCD57.desc.0}\n\n{typeomega.quest.26AB1911F70FCD57.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "3A61F8B357B47A39"
+	positionX: -480
+	positionY: 200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.26AB1911F70FCD57.subtitle}"
+	icon_item: "gtceu:inductor"
+	prerequisites: [
+		{
+			id: "3A61F8B357B47A39"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:48FF78FA8A5E76FE"
+			optional: false
+			type: "item"
+			item: "gtceu:inductor"
+			count: 1
+			consume: true
+		}
+	]
+}

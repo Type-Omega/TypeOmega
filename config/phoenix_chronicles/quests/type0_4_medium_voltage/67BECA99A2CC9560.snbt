@@ -1,0 +1,36 @@
+{
+	id: "67BECA99A2CC9560"
+	title: "{typeomega.quest.67BECA99A2CC9560.title}"
+	description: "{typeomega.quest.67BECA99A2CC9560.desc.0}\n\n{typeomega.quest.67BECA99A2CC9560.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "4A6458825C9F79C9"
+	positionX: 480
+	positionY: -960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.67BECA99A2CC9560.subtitle}"
+	icon_item: "gtceu:polyethylene_bucket"
+	prerequisites: [
+		{
+			id: "4A6458825C9F79C9"
+			required: true
+		}
+		{
+			id: "68E9692F12971271"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3AB33D4F27B473D2"
+			optional: false
+			type: "item"
+			item: "gtceu:polyethylene_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

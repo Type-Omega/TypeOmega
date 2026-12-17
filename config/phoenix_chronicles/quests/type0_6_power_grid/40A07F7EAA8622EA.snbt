@@ -1,0 +1,32 @@
+{
+	id: "40A07F7EAA8622EA"
+	title: "{typeomega.quest.40A07F7EAA8622EA.title}"
+	description: "{typeomega.quest.40A07F7EAA8622EA.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "HEXAGON"
+	parent: "478C815972B678DE"
+	positionX: 800
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.40A07F7EAA8622EA.subtitle}"
+	icon_item: "gtceu:hv_chemical_reactor"
+	prerequisites: [
+		{
+			id: "478C815972B678DE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:044EAD6412CFC9AC"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_chemical_reactor"
+			count: 1
+			consume: true
+		}
+	]
+}

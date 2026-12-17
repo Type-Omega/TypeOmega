@@ -23,6 +23,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import shutil
 import sys
 import tomllib
 from pathlib import Path
@@ -36,6 +37,7 @@ ROOT = PACK.parent
 SRC = PACK / "quests-src"
 LEGACY = SRC / "legacy"
 OUT = PACK / "config" / "ftbquests" / "quests"
+PHOENIX_OUT = PACK / "config" / "phoenix_chronicles"
 REGISTRY = PACK / "manifest" / "registry"
 
 ROW = 1.5
@@ -1138,6 +1140,117 @@ def write_languages(english: dict[str, str]) -> None:
             if missing else (LANG_SRC / f"{lang}.missing.json").unlink(missing_ok=True)
 
 
+def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
+    """Emit Phoenix Chronicles categories/*.yml and quests/<chapter>/<id>.snbt."""
+    if PHOENIX_OUT.exists():
+        shutil.rmtree(PHOENIX_OUT)
+    cat_dir = PHOENIX_OUT / "categories"
+    cat_dir.mkdir(parents=True, exist_ok=True)
+    group_chapters: dict[str, list[str]] = {g["id"]: [] for g in groups["chapter_groups"]}
+    for file, data in chapters.items():
+        gid = data.get("group", "")
+        if gid in group_chapters:
+            group_chapters[gid].append(file.upper())
+    for g in groups["chapter_groups"]:
+        gid = g["id"]
+        lines = [
+            f"id: {gid}",
+            f"display_name: \"{g['title']}\"",
+            "chapters:",
+        ]
+        for ch in group_chapters.get(gid, []):
+            lines.append(f"  - {ch}")
+        (cat_dir / f"{gid}.yml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    quests_root = PHOENIX_OUT / "quests"
+    total_quests = 0
+    for file, data in chapters.items():
+        ch_dir = quests_root / file.lower()
+        ch_dir.mkdir(parents=True, exist_ok=True)
+        for q in data.get("quests", []):
+            qid = q["id"]
+            deps = q.get("dependencies", [])
+            parent = deps[0] if deps else "none"
+            pc_quest: dict = {
+                "id": qid,
+                "title": q.get("title", qid),
+                "description": "\n".join(q.get("description", [])) if isinstance(q.get("description"), list) else str(q.get("description", "")),
+                "chapter": file.upper(),
+                "shape": str(q.get("shape", "SQUARE")).upper(),
+                "parent": parent,
+                "positionX": snbt.Raw(str(int(round(float(str(q.get("x", 0)).rstrip("dDfF")) * 80)))),
+                "positionY": snbt.Raw(str(int(round(float(str(q.get("y", 0)).rstrip("dDfF")) * 80)))),
+                "position_is_center": True,
+                "visibility": "VISIBLE",
+                "repeat_mode": "NONE",
+                "repeat_cooldown_hours": snbt.Raw("0"),
+            }
+            if q.get("subtitle"):
+                pc_quest["subtitle"] = q["subtitle"]
+            if q.get("optional"):
+                pc_quest["optional"] = True
+            icon = q.get("icon")
+            if isinstance(icon, str):
+                pc_quest["icon_item"] = icon
+            elif isinstance(icon, dict) and icon.get("id"):
+                pc_quest["icon_item"] = icon["id"]
+            if deps:
+                pc_quest["prerequisites"] = [{"id": d, "required": True} for d in deps]
+            tasks_out = []
+            for t in q.get("tasks", []):
+                ttype = t.get("type", "item")
+                t_out: dict = {"task_id": f"typeomega:{t.get('id', qid)}", "optional": bool(t.get("optional", False))}
+                if ttype == "item":
+                    item_val = t.get("item", "")
+                    if isinstance(item_val, dict):
+                        item_val = item_val.get("id", "")
+                    t_out["type"] = "item"
+                    t_out["item"] = item_val
+                    t_out["count"] = snbt.Raw(str(int(str(t.get("count", 1)).rstrip("lL"))))
+                    t_out["consume"] = bool(t.get("consume_items", False))
+                elif ttype == "fluid":
+                    t_out["type"] = "fluid"
+                    t_out["fluid"] = t.get("fluid", "")
+                    t_out["amount"] = snbt.Raw(str(int(str(t.get("amount", 1000)).rstrip("lL"))))
+                elif ttype == "checkmark":
+                    t_out["type"] = "checkmark"
+                elif ttype == "advancement":
+                    t_out["type"] = "advancement"
+                    t_out["advancement"] = t.get("advancement", "")
+                elif ttype == "dimension":
+                    t_out["type"] = "dimension"
+                    t_out["dimension"] = t.get("dimension", "minecraft:overworld")
+                else:
+                    t_out["type"] = ttype
+                tasks_out.append(t_out)
+            if tasks_out:
+                pc_quest["tasks"] = tasks_out
+            rewards_out = []
+            for r in q.get("rewards", []):
+                rtype = r.get("type", "item")
+                r_out: dict = {"type": rtype}
+                if rtype == "item":
+                    item_val = r.get("item", "")
+                    if isinstance(item_val, dict):
+                        r_out["item"] = item_val.get("id", "")
+                        if item_val.get("tag"):
+                            r_out["nbt"] = item_val["tag"]
+                    else:
+                        r_out["item"] = item_val
+                    r_out["count"] = snbt.Raw(str(int(str(r.get("count", 1)).rstrip("lL"))))
+                elif rtype == "command":
+                    r_out["command"] = r.get("command", "")
+                elif rtype in ("xp", "xp_levels"):
+                    r_out["type"] = "xp"
+                    r_out["amount"] = snbt.Raw(str(int(str(r.get("xp", r.get("xp_levels", 1))).rstrip("lL"))))
+                rewards_out.append(r_out)
+            if rewards_out:
+                pc_quest["rewards"] = rewards_out
+            (ch_dir / f"{qid}.snbt").write_text(snbt.dumps(pc_quest), encoding="utf-8")
+            total_quests += 1
+    print(f"wrote phoenix_chronicles: {len(chapters)} chapters, {total_quests} quests -> {PHOENIX_OUT.relative_to(PACK)}")
+
+
 def cmd_build() -> int:
     book = Book()
     chapters = book.build()
@@ -1162,6 +1275,7 @@ def cmd_build() -> int:
         f'\t\t{{ id: "{g["id"]}", title: "{g["title"]}" }}' for g in groups["chapter_groups"]) + "\n\t]\n}\n"
     (OUT / "chapter_groups.snbt").write_text(text, encoding="utf-8")
     print(f"wrote chapter_groups.snbt ({len(groups['chapter_groups'])} groups)")
+    write_phoenix_chronicles(chapters, groups)
     return cmd_check()
 
 

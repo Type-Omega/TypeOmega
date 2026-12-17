@@ -1,0 +1,30 @@
+{
+	id: "70BB919FB68C46F8"
+	title: "{typeomega.quest.70BB919FB68C46F8.title}"
+	description: "{typeomega.quest.70BB919FB68C46F8.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "DIAMOND"
+	parent: "286596D13176F389"
+	positionX: 480
+	positionY: 1520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.70BB919FB68C46F8.subtitle}"
+	optional: true
+	icon_item: "gtna:wireless_energy_hatch_1a_hv"
+	prerequisites: [
+		{
+			id: "286596D13176F389"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:29533C22A6A2753D"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

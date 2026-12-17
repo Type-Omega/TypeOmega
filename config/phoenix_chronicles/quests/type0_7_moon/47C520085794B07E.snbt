@@ -1,0 +1,32 @@
+{
+	id: "47C520085794B07E"
+	title: "{typeomega.quest.47C520085794B07E.title}"
+	description: "{typeomega.quest.47C520085794B07E.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "5338B6CDEA75CE2D"
+	positionX: 800
+	positionY: 320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.47C520085794B07E.subtitle}"
+	icon_item: "ad_astra:gas_tank"
+	prerequisites: [
+		{
+			id: "5338B6CDEA75CE2D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:17AE84F2624C0A57"
+			optional: false
+			type: "item"
+			item: "ad_astra:gas_tank"
+			count: 1
+			consume: true
+		}
+	]
+}

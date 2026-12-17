@@ -1,0 +1,30 @@
+{
+	id: "7C3DBEA64565131D"
+	title: "{typeomega.quest.7C3DBEA64565131D.title}"
+	description: "{typeomega.quest.7C3DBEA64565131D.desc.0}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "DIAMOND"
+	parent: "7682D6FC240F6F43"
+	positionX: 240
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7C3DBEA64565131D.subtitle}"
+	optional: true
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "7682D6FC240F6F43"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6F6157A2313D6A56"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

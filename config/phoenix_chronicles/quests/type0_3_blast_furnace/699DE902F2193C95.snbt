@@ -1,0 +1,32 @@
+{
+	id: "699DE902F2193C95"
+	title: "{typeomega.quest.699DE902F2193C95.title}"
+	description: "{typeomega.quest.699DE902F2193C95.desc.0}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "HEXAGON"
+	parent: "389C0053A3D1E3C9"
+	positionX: 120
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.699DE902F2193C95.subtitle}"
+	icon_item: "gtceu:lv_cutter"
+	prerequisites: [
+		{
+			id: "389C0053A3D1E3C9"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:68A802D1F43E9AA6"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_cutter"
+			count: 1
+			consume: true
+		}
+	]
+}

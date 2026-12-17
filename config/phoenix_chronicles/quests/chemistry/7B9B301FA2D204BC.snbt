@@ -1,0 +1,38 @@
+{
+	id: "7B9B301FA2D204BC"
+	title: "{typeomega.quest.7B9B301FA2D204BC.title}"
+	description: "{typeomega.quest.7B9B301FA2D204BC.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "2DEB10F0C4ABE055"
+	positionX: 3060
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7B9B301FA2D204BC.subtitle}"
+	optional: true
+	icon_item: "gtceu:diluted_hydrochloric_acid_bucket"
+	prerequisites: [
+		{
+			id: "2DEB10F0C4ABE055"
+			required: true
+		}
+		{
+			id: "2BBB9F00ADA6DC59"
+			required: true
+		}
+		{
+			id: "5335E4596A319B78"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:79C24C2D3165C886"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

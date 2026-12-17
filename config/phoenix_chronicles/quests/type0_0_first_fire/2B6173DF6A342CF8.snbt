@@ -1,0 +1,32 @@
+{
+	id: "2B6173DF6A342CF8"
+	title: "{typeomega.quest.2B6173DF6A342CF8.title}"
+	description: "{typeomega.quest.2B6173DF6A342CF8.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "HEXAGON"
+	parent: "2099ED2AE4EDFEE2"
+	positionX: 0
+	positionY: 540
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2B6173DF6A342CF8.subtitle}"
+	icon_item: "typeomega:crafting_station"
+	prerequisites: [
+		{
+			id: "2099ED2AE4EDFEE2"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:50366AA80439932C"
+			optional: false
+			type: "item"
+			item: "typeomega:crafting_station"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	id: "5F0AFFBED476561A"
+	title: "{typeomega.quest.5F0AFFBED476561A.title}"
+	description: "{typeomega.quest.5F0AFFBED476561A.desc.0}\n\n{typeomega.quest.5F0AFFBED476561A.desc.2}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "2A76A528DB5E3A98"
+	positionX: -480
+	positionY: 1560
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5F0AFFBED476561A.subtitle}"
+	icon_item: "ae2:controller"
+	prerequisites: [
+		{
+			id: "2A76A528DB5E3A98"
+			required: true
+		}
+		{
+			id: "189F1268A475D05C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:529A8704102173F8"
+			optional: false
+			type: "item"
+			item: "ae2:controller"
+			count: 1
+			consume: true
+		}
+	]
+}

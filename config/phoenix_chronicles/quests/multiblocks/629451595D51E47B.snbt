@@ -1,0 +1,36 @@
+{
+	id: "629451595D51E47B"
+	title: "{typeomega.quest.629451595D51E47B.title}"
+	description: "{typeomega.quest.629451595D51E47B.desc.0}"
+	chapter: "MULTIBLOCKS"
+	shape: "SQUARE"
+	parent: "3C08B93BCA111DB2"
+	positionX: -200
+	positionY: 3330
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.629451595D51E47B.subtitle}"
+	icon_item: "gtceu:zpm_machine_hull"
+	prerequisites: [
+		{
+			id: "3C08B93BCA111DB2"
+			required: true
+		}
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0C03F9BDF2D46167"
+			optional: false
+			type: "item"
+			item: "gtceu:zpm_machine_hull"
+			count: 1
+			consume: true
+		}
+	]
+}

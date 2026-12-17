@@ -1,0 +1,48 @@
+{
+	id: "5C84F138B570DC55"
+	title: "{typeomega.quest.5C84F138B570DC55.title}"
+	description: "{typeomega.quest.5C84F138B570DC55.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "PENTAGON"
+	parent: "56C605904BB30068"
+	positionX: 280
+	positionY: 1600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5C84F138B570DC55.subtitle}"
+	icon_item: "gtceu:terminal"
+	prerequisites: [
+		{
+			id: "56C605904BB30068"
+			required: true
+		}
+		{
+			id: "79A3A5CB631A64AD"
+			required: true
+		}
+		{
+			id: "41802C3C9033F878"
+			required: true
+		}
+		{
+			id: "5431731425AA9939"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4FF4128E57C17E70"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtna:nexus_structure_terminal"
+			count: 1
+		}
+	]
+}

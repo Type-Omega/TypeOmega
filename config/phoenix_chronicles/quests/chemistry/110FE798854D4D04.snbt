@@ -1,0 +1,30 @@
+{
+	id: "110FE798854D4D04"
+	title: "{typeomega.quest.110FE798854D4D04.title}"
+	description: "{typeomega.quest.110FE798854D4D04.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "6440C07710F96A63"
+	positionX: 800
+	positionY: 3820
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.110FE798854D4D04.subtitle}"
+	optional: true
+	icon_item: "typeomega:rare_earth_sulfate_dust"
+	prerequisites: [
+		{
+			id: "6440C07710F96A63"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7BEBFD01E0C41C64"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

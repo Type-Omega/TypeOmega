@@ -1,0 +1,30 @@
+{
+	id: "1261D5DC9D8FF80A"
+	title: "{typeomega.quest.1261D5DC9D8FF80A.title}"
+	description: "{typeomega.quest.1261D5DC9D8FF80A.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7930A3583808AAA7"
+	positionX: 3460
+	positionY: 1900
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1261D5DC9D8FF80A.subtitle}"
+	optional: true
+	icon_item: "gtceu:severely_steam_cracked_gas_bucket"
+	prerequisites: [
+		{
+			id: "7930A3583808AAA7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:79CEEA98C7633673"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

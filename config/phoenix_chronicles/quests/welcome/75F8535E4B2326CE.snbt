@@ -1,0 +1,36 @@
+{
+	id: "75F8535E4B2326CE"
+	title: "{typeomega.quest.75F8535E4B2326CE.title}"
+	description: "{typeomega.quest.75F8535E4B2326CE.desc.0}\n\n{typeomega.quest.75F8535E4B2326CE.desc.2}"
+	chapter: "WELCOME"
+	shape: "DIAMOND"
+	parent: "290D8F8D57B5FA44"
+	positionX: 400
+	positionY: 120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.75F8535E4B2326CE.subtitle}"
+	optional: true
+	icon_item: "minecraft:golden_carrot"
+	prerequisites: [
+		{
+			id: "290D8F8D57B5FA44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:13A362E087AE314C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/effect give @s minecraft:night_vision infinite 0 true"
+		}
+	]
+}

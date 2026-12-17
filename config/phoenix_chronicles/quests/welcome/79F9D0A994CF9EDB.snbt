@@ -1,0 +1,36 @@
+{
+	id: "79F9D0A994CF9EDB"
+	title: "{typeomega.quest.79F9D0A994CF9EDB.title}"
+	description: "{typeomega.quest.79F9D0A994CF9EDB.desc.0}\n\n{typeomega.quest.79F9D0A994CF9EDB.desc.2}"
+	chapter: "WELCOME"
+	shape: "DIAMOND"
+	parent: "290D8F8D57B5FA44"
+	positionX: 400
+	positionY: -120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.79F9D0A994CF9EDB.subtitle}"
+	optional: true
+	icon_item: "minecraft:clock"
+	prerequisites: [
+		{
+			id: "290D8F8D57B5FA44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5096CBC8A0297816"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/gamerule doDaylightCycle false"
+		}
+	]
+}

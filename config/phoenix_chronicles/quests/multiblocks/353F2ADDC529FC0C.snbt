@@ -1,0 +1,40 @@
+{
+	id: "353F2ADDC529FC0C"
+	title: "{block.gtna.industrial_flotation_cell}"
+	description: "\n{typeomega.quest.353F2ADDC529FC0C.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 1600
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.353F2ADDC529FC0C.subtitle}"
+	optional: true
+	icon_item: "gtna:industrial_flotation_cell"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1D702A0FD23B6835"
+			optional: false
+			type: "item"
+			item: "gtna:industrial_flotation_cell"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

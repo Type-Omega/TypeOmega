@@ -1,0 +1,40 @@
+{
+	id: "3C2D1FC738BD5E69"
+	title: "{typeomega.quest.3C2D1FC738BD5E69.title}"
+	description: "{typeomega.quest.3C2D1FC738BD5E69.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "HEXAGON"
+	parent: "1F7510E76EBAA11D"
+	positionX: 160
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3C2D1FC738BD5E69.subtitle}"
+	icon_item: "gtna:wireless_energy_hatch_1a_hv"
+	prerequisites: [
+		{
+			id: "1F7510E76EBAA11D"
+			required: true
+		}
+		{
+			id: "58B69F32DECBAC26"
+			required: true
+		}
+		{
+			id: "1F1A5B7FDCC7B16B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3378EA67D41B28BB"
+			optional: false
+			type: "item"
+			item: "gtna:wireless_energy_hatch_1a_hv"
+			count: 1
+			consume: true
+		}
+	]
+}

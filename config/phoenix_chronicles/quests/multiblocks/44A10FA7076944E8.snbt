@@ -1,0 +1,40 @@
+{
+	id: "44A10FA7076944E8"
+	title: "{block.gtceu.vacuum_freezer}"
+	description: "{gtceu.multiblock.vacuum_freezer.description}\n{gtceu.machine.vacuum_freezer.tooltip}\n\n{typeomega.quest.44A10FA7076944E8.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "49C023B9BBA75B98"
+	positionX: 600
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.44A10FA7076944E8.subtitle}"
+	optional: true
+	icon_item: "gtceu:vacuum_freezer"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:19FBF5885A9300A4"
+			optional: false
+			type: "item"
+			item: "gtceu:vacuum_freezer"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

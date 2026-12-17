@@ -1,0 +1,32 @@
+{
+	id: "1F6E53847D2635D0"
+	title: "{typeomega.quest.1F6E53847D2635D0.title}"
+	description: "{typeomega.quest.1F6E53847D2635D0.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "HEXAGON"
+	parent: "60C4FFD5B7F630CD"
+	positionX: 960
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1F6E53847D2635D0.subtitle}"
+	icon_item: "gtceu:mv_combustion"
+	prerequisites: [
+		{
+			id: "60C4FFD5B7F630CD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6C6200EB22F1750D"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_combustion"
+			count: 1
+			consume: true
+		}
+	]
+}

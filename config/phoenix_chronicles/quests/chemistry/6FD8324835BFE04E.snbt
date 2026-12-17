@@ -1,0 +1,34 @@
+{
+	id: "6FD8324835BFE04E"
+	title: "{typeomega.quest.6FD8324835BFE04E.title}"
+	description: "{typeomega.quest.6FD8324835BFE04E.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7E2829A294045980"
+	positionX: 1400
+	positionY: 3720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6FD8324835BFE04E.subtitle}"
+	optional: true
+	icon_item: "gtceu:lithium_chloride_dust"
+	prerequisites: [
+		{
+			id: "7E2829A294045980"
+			required: true
+		}
+		{
+			id: "2DEB10F0C4ABE055"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3806D3715D8F956C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

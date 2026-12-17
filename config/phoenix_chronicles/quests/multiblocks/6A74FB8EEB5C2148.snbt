@@ -1,0 +1,40 @@
+{
+	id: "6A74FB8EEB5C2148"
+	title: "{block.gtna.space_probe_surface_reception}"
+	description: "\n{typeomega.quest.6A74FB8EEB5C2148.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 3700
+	positionY: 3960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6A74FB8EEB5C2148.subtitle}"
+	optional: true
+	icon_item: "gtna:space_probe_surface_reception"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:79884CABBD3C1353"
+			optional: false
+			type: "item"
+			item: "gtna:space_probe_surface_reception"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

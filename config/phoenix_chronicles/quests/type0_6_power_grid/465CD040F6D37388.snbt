@@ -1,0 +1,29 @@
+{
+	id: "465CD040F6D37388"
+	title: "{typeomega.quest.465CD040F6D37388.title}"
+	description: "{typeomega.quest.465CD040F6D37388.desc.0}\n\n{typeomega.quest.465CD040F6D37388.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "OCTAGON"
+	parent: "40A07F7EAA8622EA"
+	positionX: 800
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.465CD040F6D37388.subtitle}"
+	icon_item: "gtceu:tetrafluoroethylene_bucket"
+	prerequisites: [
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:06467BF9D911E018"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

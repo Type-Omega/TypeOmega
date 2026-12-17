@@ -24,7 +24,7 @@ def audit(argv=None):
     ap.add_argument(
         "--prism",
         type=Path,
-        default=Path.home() / ".local/share/PrismLauncher/instances/GTIA (full pack)/minecraft/config/ftbquests/quests",
+        default=Path.home() / ".local/share/PrismLauncher/instances/GTIA (full pack)/minecraft/config/phoenix_chronicles/quests",
     )
     ap.add_argument(
         "--check-prism",
@@ -33,7 +33,7 @@ def audit(argv=None):
     )
     args = ap.parse_args(argv)
     pack = Path(__file__).resolve().parents[1]
-    source = pack / "config/ftbquests/quests"
+    source = pack / "config/phoenix_chronicles/quests"
     legacy = pack / "quests-src/legacy"
     backup = legacy / "start-author-2026-09-30"
     from questgen import ident

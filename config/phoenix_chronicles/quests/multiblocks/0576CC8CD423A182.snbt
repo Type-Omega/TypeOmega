@@ -1,0 +1,40 @@
+{
+	id: "0576CC8CD423A182"
+	title: "{block.gtceu.power_substation}"
+	description: "{gtceu.machine.power_substation.tooltip.0}\n{gtceu.machine.power_substation.tooltip.1}\n{gtceu.machine.power_substation.tooltip.2}\n{gtceu.machine.power_substation.tooltip.3}\n{gtceu.machine.power_substation.tooltip.4}\n{gtceu.machine.power_substation.tooltip.5}\n{gtceu.machine.power_substation.tooltip.6}\n\n{typeomega.quest.0576CC8CD423A182.desc.8}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 3700
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0576CC8CD423A182.subtitle}"
+	optional: true
+	icon_item: "gtceu:power_substation"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7A61DE72F02810D5"
+			optional: false
+			type: "item"
+			item: "gtceu:power_substation"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

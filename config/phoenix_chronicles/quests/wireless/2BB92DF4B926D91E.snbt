@@ -1,0 +1,32 @@
+{
+	id: "2BB92DF4B926D91E"
+	title: "{typeomega.quest.2BB92DF4B926D91E.title}"
+	description: "{typeomega.quest.2BB92DF4B926D91E.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "066B268E1BEDCDDA"
+	positionX: 880
+	positionY: 440
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2BB92DF4B926D91E.subtitle}"
+	icon_item: "gtna:wireless_dynamo_hatch_1a_zpm"
+	prerequisites: [
+		{
+			id: "066B268E1BEDCDDA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:341B868D4457D595"
+			optional: false
+			type: "item"
+			item: "gtna:wireless_dynamo_hatch_1a_zpm"
+			count: 1
+			consume: true
+		}
+	]
+}

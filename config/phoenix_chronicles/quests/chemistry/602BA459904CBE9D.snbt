@@ -1,0 +1,30 @@
+{
+	id: "602BA459904CBE9D"
+	title: "{typeomega.quest.602BA459904CBE9D.title}"
+	description: "{typeomega.quest.602BA459904CBE9D.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5335E4596A319B78"
+	positionX: 2960
+	positionY: 1620
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.602BA459904CBE9D.subtitle}"
+	optional: true
+	icon_item: "gtceu:aminophenol_bucket"
+	prerequisites: [
+		{
+			id: "5335E4596A319B78"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5936600CD80F0767"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

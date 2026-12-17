@@ -1,0 +1,40 @@
+{
+	id: "4E4E0C746B413E7C"
+	title: "{block.gtna.dimensionally_transcendent_steam_oven}"
+	description: "\n{typeomega.quest.4E4E0C746B413E7C.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 0
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4E4E0C746B413E7C.subtitle}"
+	optional: true
+	icon_item: "gtna:dimensionally_transcendent_steam_oven"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:076465976413B879"
+			optional: false
+			type: "item"
+			item: "gtna:dimensionally_transcendent_steam_oven"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

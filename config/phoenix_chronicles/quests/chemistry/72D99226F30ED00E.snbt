@@ -1,0 +1,34 @@
+{
+	id: "72D99226F30ED00E"
+	title: "{typeomega.quest.72D99226F30ED00E.title}"
+	description: "{typeomega.quest.72D99226F30ED00E.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "09F174EFD13D02AF"
+	positionX: 1700
+	positionY: 3420
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.72D99226F30ED00E.subtitle}"
+	optional: true
+	icon_item: "gtceu:helium_bucket"
+	prerequisites: [
+		{
+			id: "09F174EFD13D02AF"
+			required: true
+		}
+		{
+			id: "1D2312B21B27F74A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:49BD77E7D6AD1268"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

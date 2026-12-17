@@ -1,0 +1,32 @@
+{
+	id: "20FB76E2D87F5328"
+	title: "{typeomega.quest.20FB76E2D87F5328.title}"
+	description: "{typeomega.quest.20FB76E2D87F5328.desc.0}\n\n{typeomega.quest.20FB76E2D87F5328.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "7D9B88F65AAE8102"
+	positionX: -320
+	positionY: -800
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.20FB76E2D87F5328.subtitle}"
+	icon_item: "gtceu:mv_robot_arm"
+	prerequisites: [
+		{
+			id: "7D9B88F65AAE8102"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6F42B7002AB846F8"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_robot_arm"
+			count: 1
+			consume: true
+		}
+	]
+}

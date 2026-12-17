@@ -1,0 +1,40 @@
+{
+	id: "436F9B3878B7456D"
+	title: "{block.gtceu.steam_large_turbine}"
+	description: "\n{typeomega.quest.436F9B3878B7456D.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "7083ACEA5E57DB44"
+	positionX: 0
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.436F9B3878B7456D.subtitle}"
+	optional: true
+	icon_item: "gtceu:steam_large_turbine"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:52A03004C4C225D3"
+			optional: false
+			type: "item"
+			item: "gtceu:steam_large_turbine"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

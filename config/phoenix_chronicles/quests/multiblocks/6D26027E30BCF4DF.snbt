@@ -1,0 +1,40 @@
+{
+	id: "6D26027E30BCF4DF"
+	title: "{block.gtceu.large_maceration_tower}"
+	description: "\n{typeomega.quest.6D26027E30BCF4DF.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 1500
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6D26027E30BCF4DF.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_maceration_tower"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4C645DA2102886B8"
+			optional: false
+			type: "item"
+			item: "gtceu:large_maceration_tower"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

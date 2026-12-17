@@ -1,0 +1,38 @@
+{
+	id: "13BA9F8FC84F2FD3"
+	title: "{typeomega.quest.13BA9F8FC84F2FD3.title}"
+	description: "{typeomega.quest.13BA9F8FC84F2FD3.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "3362263A843796EA"
+	positionX: 800
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.13BA9F8FC84F2FD3.subtitle}"
+	optional: true
+	icon_item: "gtceu:hydrofluoric_acid_bucket"
+	prerequisites: [
+		{
+			id: "3362263A843796EA"
+			required: true
+		}
+		{
+			id: "2F95C7544758B0DB"
+			required: true
+		}
+		{
+			id: "11B1D953F675D865"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:02CAF8C1BA0D349E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

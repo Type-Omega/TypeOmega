@@ -1,0 +1,38 @@
+{
+	id: "7930A3583808AAA7"
+	title: "{typeomega.quest.7930A3583808AAA7.title}"
+	description: "{typeomega.quest.7930A3583808AAA7.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "1E1658FEAF33F5F4"
+	positionX: 1800
+	positionY: 1900
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7930A3583808AAA7.subtitle}"
+	optional: true
+	icon_item: "gtceu:refinery_gas_bucket"
+	prerequisites: [
+		{
+			id: "1E1658FEAF33F5F4"
+			required: true
+		}
+		{
+			id: "3362263A843796EA"
+			required: true
+		}
+		{
+			id: "1D2312B21B27F74A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:659E5D21E084CC3A"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

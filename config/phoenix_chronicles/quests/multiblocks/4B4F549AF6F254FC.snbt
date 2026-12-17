@@ -1,0 +1,40 @@
+{
+	id: "4B4F549AF6F254FC"
+	title: "{block.gtceu.large_assembler}"
+	description: "\n{typeomega.quest.4B4F549AF6F254FC.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 2100
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4B4F549AF6F254FC.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_assembler"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:101FE243914F87C0"
+			optional: false
+			type: "item"
+			item: "gtceu:large_assembler"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

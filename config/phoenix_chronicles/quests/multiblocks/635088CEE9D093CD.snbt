@@ -1,0 +1,40 @@
+{
+	id: "635088CEE9D093CD"
+	title: "{block.gtceu.multi_smelter}"
+	description: "\n{typeomega.quest.635088CEE9D093CD.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "7083ACEA5E57DB44"
+	positionX: 500
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.635088CEE9D093CD.subtitle}"
+	optional: true
+	icon_item: "gtceu:multi_smelter"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2FBBAC1644EF4727"
+			optional: false
+			type: "item"
+			item: "gtceu:multi_smelter"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

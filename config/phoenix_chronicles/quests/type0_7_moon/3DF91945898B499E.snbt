@@ -1,0 +1,40 @@
+{
+	id: "3DF91945898B499E"
+	title: "{typeomega.quest.3DF91945898B499E.title}"
+	description: "{typeomega.quest.3DF91945898B499E.desc.0}\n\n{typeomega.quest.3DF91945898B499E.desc.2}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "4E58E598E246108B"
+	positionX: 600
+	positionY: 1360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3DF91945898B499E.subtitle}"
+	icon_item: "ad_astra:desh_ingot"
+	prerequisites: [
+		{
+			id: "4E58E598E246108B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:37541349A0558297"
+			optional: false
+			type: "item"
+			item: "ad_astra:raw_desh"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:0B3DC57F4654DB24"
+			optional: false
+			type: "item"
+			item: "ad_astra:desh_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

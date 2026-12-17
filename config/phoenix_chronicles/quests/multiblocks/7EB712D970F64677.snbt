@@ -1,0 +1,40 @@
+{
+	id: "7EB712D970F64677"
+	title: "{block.gtna.nanites_circuit_assembly_factory}"
+	description: "\n{typeomega.quest.7EB712D970F64677.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2100
+	positionY: 4060
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7EB712D970F64677.subtitle}"
+	optional: true
+	icon_item: "gtna:nanites_circuit_assembly_factory"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:61C7DC6E5130FC5F"
+			optional: false
+			type: "item"
+			item: "gtna:nanites_circuit_assembly_factory"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

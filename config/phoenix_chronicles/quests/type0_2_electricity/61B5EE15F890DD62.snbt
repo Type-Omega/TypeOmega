@@ -1,0 +1,32 @@
+{
+	id: "61B5EE15F890DD62"
+	title: "{typeomega.quest.61B5EE15F890DD62.title}"
+	description: "{typeomega.quest.61B5EE15F890DD62.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "7F7D51AC08EEF3D0"
+	positionX: 360
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.61B5EE15F890DD62.subtitle}"
+	icon_item: "typeomega:lv_fluid_hull"
+	prerequisites: [
+		{
+			id: "7F7D51AC08EEF3D0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:04C9167AA95C84AA"
+			optional: false
+			type: "item"
+			item: "typeomega:lv_fluid_hull"
+			count: 1
+			consume: true
+		}
+	]
+}

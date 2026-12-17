@@ -1,0 +1,36 @@
+{
+	id: "0128ABAEBE252D60"
+	title: "{typeomega.quest.0128ABAEBE252D60.title}"
+	description: "{typeomega.quest.0128ABAEBE252D60.desc.0}\n\n{typeomega.quest.0128ABAEBE252D60.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "130C5B9AD18D33C1"
+	positionX: 160
+	positionY: 280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0128ABAEBE252D60.subtitle}"
+	icon_item: "gtceu:steel_gearbox"
+	prerequisites: [
+		{
+			id: "130C5B9AD18D33C1"
+			required: true
+		}
+		{
+			id: "032B5DA0B689B7DE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:08B31B22E0620902"
+			optional: false
+			type: "item"
+			item: "gtceu:steel_gearbox"
+			count: 1
+			consume: true
+		}
+	]
+}

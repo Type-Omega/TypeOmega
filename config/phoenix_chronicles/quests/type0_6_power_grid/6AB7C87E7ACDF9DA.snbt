@@ -1,0 +1,36 @@
+{
+	id: "6AB7C87E7ACDF9DA"
+	title: "{typeomega.quest.6AB7C87E7ACDF9DA.title}"
+	description: "{typeomega.quest.6AB7C87E7ACDF9DA.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "HEXAGON"
+	parent: "62593CA48D0E3F82"
+	positionX: 320
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6AB7C87E7ACDF9DA.subtitle}"
+	icon_item: "gtceu:hv_energy_output_hatch"
+	prerequisites: [
+		{
+			id: "62593CA48D0E3F82"
+			required: true
+		}
+		{
+			id: "0BEEB750535DB630"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:50BDC891B360A5AF"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_energy_output_hatch"
+			count: 1
+			consume: true
+		}
+	]
+}

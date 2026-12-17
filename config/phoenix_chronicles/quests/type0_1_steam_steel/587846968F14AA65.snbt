@@ -1,0 +1,32 @@
+{
+	id: "587846968F14AA65"
+	title: "{typeomega.quest.587846968F14AA65.title}"
+	description: "{typeomega.quest.587846968F14AA65.desc.0}\n\n{typeomega.quest.587846968F14AA65.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "164B4BE647B71EEA"
+	positionX: 280
+	positionY: 300
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.587846968F14AA65.subtitle}"
+	icon_item: "gtceu:lp_steam_furnace"
+	prerequisites: [
+		{
+			id: "164B4BE647B71EEA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2837F9EB99030A9E"
+			optional: false
+			type: "item"
+			item: "gtceu:lp_steam_furnace"
+			count: 1
+			consume: true
+		}
+	]
+}

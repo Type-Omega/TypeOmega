@@ -1,0 +1,34 @@
+{
+	id: "7FF40BEF3B704BC4"
+	title: "{typeomega.quest.7FF40BEF3B704BC4.title}"
+	description: "{typeomega.quest.7FF40BEF3B704BC4.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7027978B1A41559C"
+	positionX: 3060
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7FF40BEF3B704BC4.subtitle}"
+	optional: true
+	icon_item: "gtceu:phthalic_acid_bucket"
+	prerequisites: [
+		{
+			id: "7027978B1A41559C"
+			required: true
+		}
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5AAEB4F453F4141C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

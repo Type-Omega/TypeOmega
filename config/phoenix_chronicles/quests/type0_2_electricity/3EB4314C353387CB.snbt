@@ -1,0 +1,33 @@
+{
+	id: "3EB4314C353387CB"
+	title: "{typeomega.quest.3EB4314C353387CB.title}"
+	description: "{typeomega.quest.3EB4314C353387CB.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "GEAR"
+	parent: "0DD4B553E5ACF7A6"
+	positionX: -480
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3EB4314C353387CB.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_lathe"
+	prerequisites: [
+		{
+			id: "0DD4B553E5ACF7A6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7B47FB1A94D6E1FA"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_lathe"
+			count: 1
+			consume: true
+		}
+	]
+}

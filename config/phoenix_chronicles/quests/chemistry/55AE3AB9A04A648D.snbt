@@ -1,0 +1,38 @@
+{
+	id: "55AE3AB9A04A648D"
+	title: "{typeomega.quest.55AE3AB9A04A648D.title}"
+	description: "{typeomega.quest.55AE3AB9A04A648D.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "788996902C8E6AAB"
+	positionX: 3360
+	positionY: 1520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.55AE3AB9A04A648D.subtitle}"
+	optional: true
+	icon_item: "gtceu:butyraldehyde_bucket"
+	prerequisites: [
+		{
+			id: "788996902C8E6AAB"
+			required: true
+		}
+		{
+			id: "350BE37353D0ABFE"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2B17DE0E25E2A0E0"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

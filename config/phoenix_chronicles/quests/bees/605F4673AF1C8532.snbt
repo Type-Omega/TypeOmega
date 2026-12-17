@@ -1,0 +1,30 @@
+{
+	id: "605F4673AF1C8532"
+	title: "{typeomega.quest.605F4673AF1C8532.title}"
+	description: "{typeomega.quest.605F4673AF1C8532.desc.0}"
+	chapter: "BEES"
+	shape: "PENTAGON"
+	parent: "573571971D99A31B"
+	positionX: 1360
+	positionY: -320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.605F4673AF1C8532.subtitle}"
+	optional: true
+	icon_item: "gtceu:steel_dust"
+	prerequisites: [
+		{
+			id: "573571971D99A31B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:163C094A083AE4D7"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

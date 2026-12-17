@@ -1,0 +1,40 @@
+{
+	id: "5FE893B1788AD42A"
+	title: "{typeomega.quest.5FE893B1788AD42A.title}"
+	description: "{typeomega.quest.5FE893B1788AD42A.desc.0}\n\n{typeomega.quest.5FE893B1788AD42A.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "0FD19E08FEFEAFB6"
+	positionX: 480
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5FE893B1788AD42A.subtitle}"
+	icon_item: "gtceu:invar_plate"
+	prerequisites: [
+		{
+			id: "0FD19E08FEFEAFB6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5DEBB237A8E252A7"
+			optional: false
+			type: "item"
+			item: "gtceu:invar_plate"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:54ECB8CA7CA47C3C"
+			optional: false
+			type: "item"
+			item: "gtceu:invar_frame"
+			count: 1
+			consume: true
+		}
+	]
+}

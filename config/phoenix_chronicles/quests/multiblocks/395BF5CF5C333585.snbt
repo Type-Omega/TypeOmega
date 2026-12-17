@@ -1,0 +1,40 @@
+{
+	id: "395BF5CF5C333585"
+	title: "{block.gtceu.steam_grinder}"
+	description: "{gtceu.multiblock.steam_grinder.description}\n{gtceu.machine.steam_grinder.tooltip}\n\n{typeomega.quest.395BF5CF5C333585.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 300
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.395BF5CF5C333585.subtitle}"
+	optional: true
+	icon_item: "gtceu:steam_grinder"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4D1CED00861A6019"
+			optional: false
+			type: "item"
+			item: "gtceu:steam_grinder"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

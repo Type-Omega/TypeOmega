@@ -1,0 +1,40 @@
+{
+	id: "63D05AB2B3B1A431"
+	title: "{block.gtna.advanced_integrated_ore_processor}"
+	description: "\n{typeomega.quest.63D05AB2B3B1A431.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 1500
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.63D05AB2B3B1A431.subtitle}"
+	optional: true
+	icon_item: "gtna:advanced_integrated_ore_processor"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7E53181A1FE391E7"
+			optional: false
+			type: "item"
+			item: "gtna:advanced_integrated_ore_processor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

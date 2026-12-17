@@ -1,0 +1,40 @@
+{
+	id: "2964584E1BE990A5"
+	title: "{block.gtna.void_fluid_drilling_rig}"
+	description: "\n{typeomega.quest.2964584E1BE990A5.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "49C023B9BBA75B98"
+	positionX: 1800
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2964584E1BE990A5.subtitle}"
+	optional: true
+	icon_item: "gtna:void_fluid_drilling_rig"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0F5CE62E95E8369F"
+			optional: false
+			type: "item"
+			item: "gtna:void_fluid_drilling_rig"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

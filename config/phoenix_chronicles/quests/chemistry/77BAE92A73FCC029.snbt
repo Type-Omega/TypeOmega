@@ -1,0 +1,30 @@
+{
+	id: "77BAE92A73FCC029"
+	title: "{typeomega.quest.77BAE92A73FCC029.title}"
+	description: "{typeomega.quest.77BAE92A73FCC029.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "23C7C8B90E03D6FB"
+	positionX: 2400
+	positionY: 3520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.77BAE92A73FCC029.subtitle}"
+	optional: true
+	icon_item: "gtceu:deuterium_bucket"
+	prerequisites: [
+		{
+			id: "23C7C8B90E03D6FB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4D9EDA8BBA0697DD"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

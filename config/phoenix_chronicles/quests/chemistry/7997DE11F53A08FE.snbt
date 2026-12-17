@@ -1,0 +1,30 @@
+{
+	id: "7997DE11F53A08FE"
+	title: "{typeomega.quest.7997DE11F53A08FE.title}"
+	description: "{typeomega.quest.7997DE11F53A08FE.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "558FABDF948B0856"
+	positionX: 2400
+	positionY: 1620
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7997DE11F53A08FE.subtitle}"
+	optional: true
+	icon_item: "gtceu:polytetrafluoroethylene_bucket"
+	prerequisites: [
+		{
+			id: "558FABDF948B0856"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:653A243E9DC5057E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

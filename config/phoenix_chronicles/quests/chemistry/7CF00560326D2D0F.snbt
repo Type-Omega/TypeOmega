@@ -1,0 +1,34 @@
+{
+	id: "7CF00560326D2D0F"
+	title: "{typeomega.quest.7CF00560326D2D0F.title}"
+	description: "{typeomega.quest.7CF00560326D2D0F.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "749EF62113EFDF34"
+	positionX: 2000
+	positionY: 1140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7CF00560326D2D0F.subtitle}"
+	optional: true
+	icon_item: "gtceu:dimethylamine_bucket"
+	prerequisites: [
+		{
+			id: "749EF62113EFDF34"
+			required: true
+		}
+		{
+			id: "537A81EB222F2D76"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4C222AA0A99CBE6B"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

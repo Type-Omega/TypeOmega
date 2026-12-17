@@ -1,0 +1,39 @@
+{
+	id: "3FA70542B7EEAF2A"
+	title: "{typeomega.quest.3FA70542B7EEAF2A.title}"
+	description: "{typeomega.quest.3FA70542B7EEAF2A.desc.0}\n\n{typeomega.quest.3FA70542B7EEAF2A.desc.2}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "DIAMOND"
+	parent: "58BAAEA01A76B3B1"
+	positionX: 120
+	positionY: 180
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3FA70542B7EEAF2A.subtitle}"
+	icon_item: "gtceu:neutronium_hammer"
+	prerequisites: [
+		{
+			id: "58BAAEA01A76B3B1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3AB2C0938D9A9D1E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/typeomega subsidiary choose easy"
+		}
+		{
+			type: "command"
+			command: "/ftbquests change_progress @s complete 16591B1187907F93"
+		}
+	]
+}

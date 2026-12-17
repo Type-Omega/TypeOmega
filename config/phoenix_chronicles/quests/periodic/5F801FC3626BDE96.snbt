@@ -1,0 +1,27 @@
+{
+	id: "5F801FC3626BDE96"
+	title: "{typeomega.quest.5F801FC3626BDE96.title}"
+	description: "{typeomega.quest.5F801FC3626BDE96.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 60
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5F801FC3626BDE96.subtitle}"
+	optional: true
+	icon_item: "gtceu:nickel_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:6CE0FC598F44EA97"
+			optional: false
+			type: "item"
+			item: "gtceu:nickel_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

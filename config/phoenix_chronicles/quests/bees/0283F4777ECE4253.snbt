@@ -1,0 +1,32 @@
+{
+	id: "0283F4777ECE4253"
+	title: "{typeomega.quest.0283F4777ECE4253.title}"
+	description: "{typeomega.quest.0283F4777ECE4253.desc.0}"
+	chapter: "BEES"
+	shape: "SQUARE"
+	parent: "57A6FBE224B5D911"
+	positionX: 720
+	positionY: -600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0283F4777ECE4253.subtitle}"
+	icon_item: "productivebees:honey_treat"
+	prerequisites: [
+		{
+			id: "57A6FBE224B5D911"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5FADA0BEC2686E2A"
+			optional: false
+			type: "item"
+			item: "productivebees:honey_treat"
+			count: 4
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "5477184F53F22640"
+	title: "{typeomega.quest.5477184F53F22640.title}"
+	description: "{typeomega.quest.5477184F53F22640.desc.0}\n\n{typeomega.quest.5477184F53F22640.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "GEAR"
+	parent: "4E855206AB78A60E"
+	positionX: 800
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5477184F53F22640.subtitle}"
+	icon_item: "gtceu:large_chemical_reactor"
+	prerequisites: [
+		{
+			id: "4E855206AB78A60E"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5B957D41DDB17D59"
+			optional: false
+			type: "item"
+			item: "gtceu:large_chemical_reactor"
+			count: 1
+			consume: true
+		}
+	]
+}

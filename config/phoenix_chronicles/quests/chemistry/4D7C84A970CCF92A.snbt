@@ -1,0 +1,34 @@
+{
+	id: "4D7C84A970CCF92A"
+	title: "{typeomega.quest.4D7C84A970CCF92A.title}"
+	description: "{typeomega.quest.4D7C84A970CCF92A.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "128B817894B80F24"
+	positionX: 1800
+	positionY: 1620
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4D7C84A970CCF92A.subtitle}"
+	optional: true
+	icon_item: "gtceu:chloromethane_bucket"
+	prerequisites: [
+		{
+			id: "128B817894B80F24"
+			required: true
+		}
+		{
+			id: "3CFB839E8248694E"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2F1FD56634B15274"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	id: "170FEB5262739F9B"
+	title: "{typeomega.quest.170FEB5262739F9B.title}"
+	description: "{typeomega.quest.170FEB5262739F9B.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "GEAR"
+	parent: "1FB54A02C5238DE7"
+	positionX: -360
+	positionY: 240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.170FEB5262739F9B.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_centrifuge"
+	prerequisites: [
+		{
+			id: "1FB54A02C5238DE7"
+			required: true
+		}
+		{
+			id: "4F30152C26E39EC0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7618818DAB378282"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_centrifuge"
+			count: 1
+			consume: true
+		}
+	]
+}

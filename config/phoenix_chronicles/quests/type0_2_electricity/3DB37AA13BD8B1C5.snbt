@@ -1,0 +1,32 @@
+{
+	id: "3DB37AA13BD8B1C5"
+	title: "{typeomega.quest.3DB37AA13BD8B1C5.title}"
+	description: "{typeomega.quest.3DB37AA13BD8B1C5.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "61B5EE15F890DD62"
+	positionX: 240
+	positionY: 600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3DB37AA13BD8B1C5.subtitle}"
+	icon_item: "gtceu:lv_ore_washer"
+	prerequisites: [
+		{
+			id: "61B5EE15F890DD62"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:198272FD77AC7F25"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_ore_washer"
+			count: 1
+			consume: true
+		}
+	]
+}

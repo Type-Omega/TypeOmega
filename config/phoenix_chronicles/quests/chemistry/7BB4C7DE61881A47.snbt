@@ -1,0 +1,30 @@
+{
+	id: "7BB4C7DE61881A47"
+	title: "{typeomega.quest.7BB4C7DE61881A47.title}"
+	description: "{typeomega.quest.7BB4C7DE61881A47.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "78A463FA8CC55202"
+	positionX: 900
+	positionY: 4180
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7BB4C7DE61881A47.subtitle}"
+	optional: true
+	icon_item: "gtna:cobalt_oxide_dust"
+	prerequisites: [
+		{
+			id: "78A463FA8CC55202"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:44E6167378934578"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

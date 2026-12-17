@@ -1,0 +1,30 @@
+{
+	id: "66BB610C38405E78"
+	title: "{typeomega.quest.66BB610C38405E78.title}"
+	description: "{typeomega.quest.66BB610C38405E78.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "DIAMOND"
+	parent: "708E39004F892C66"
+	positionX: -160
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.66BB610C38405E78.subtitle}"
+	optional: true
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:01D8626F17396387"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

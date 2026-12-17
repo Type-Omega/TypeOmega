@@ -1,0 +1,40 @@
+{
+	id: "49E6EA416C7DEF05"
+	title: "{block.gtna.reaction_furnace}"
+	description: "\n{typeomega.quest.49E6EA416C7DEF05.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "0FB6866EFDE3AE94"
+	positionX: 600
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.49E6EA416C7DEF05.subtitle}"
+	optional: true
+	icon_item: "gtna:reaction_furnace"
+	prerequisites: [
+		{
+			id: "0FB6866EFDE3AE94"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4C05CBFD074B37DD"
+			optional: false
+			type: "item"
+			item: "gtna:reaction_furnace"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:aluminium_ingot"
+			count: 4
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	id: "7F2B2A04DE406042"
+	title: "{typeomega.quest.7F2B2A04DE406042.title}"
+	description: "{typeomega.quest.7F2B2A04DE406042.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "GEAR"
+	parent: "3671F97927741757"
+	positionX: -240
+	positionY: -120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7F2B2A04DE406042.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_cutting"
+	prerequisites: [
+		{
+			id: "3671F97927741757"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:14DE291037197042"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_cutting"
+			count: 1
+			consume: true
+		}
+	]
+}

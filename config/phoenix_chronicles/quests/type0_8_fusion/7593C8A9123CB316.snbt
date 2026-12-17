@@ -1,0 +1,36 @@
+{
+	id: "7593C8A9123CB316"
+	title: "{typeomega.quest.7593C8A9123CB316.title}"
+	description: "{typeomega.quest.7593C8A9123CB316.desc.0}\n\n{typeomega.quest.7593C8A9123CB316.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "708E39004F892C66"
+	positionX: 480
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7593C8A9123CB316.subtitle}"
+	icon_item: "gtceu:smd_inductor"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+		{
+			id: "52BB45525E5B8C83"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4A9F1AD62B090FD6"
+			optional: false
+			type: "item"
+			item: "gtceu:smd_inductor"
+			count: 1
+			consume: true
+		}
+	]
+}

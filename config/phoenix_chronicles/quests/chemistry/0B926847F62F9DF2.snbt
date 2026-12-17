@@ -1,0 +1,30 @@
+{
+	id: "0B926847F62F9DF2"
+	title: "{typeomega.quest.0B926847F62F9DF2.title}"
+	description: "{typeomega.quest.0B926847F62F9DF2.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "51202C890BCEB811"
+	positionX: 3460
+	positionY: 2100
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0B926847F62F9DF2.subtitle}"
+	optional: true
+	icon_item: "gtceu:severely_steam_cracked_light_fuel_bucket"
+	prerequisites: [
+		{
+			id: "51202C890BCEB811"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:67E313AA391BE291"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

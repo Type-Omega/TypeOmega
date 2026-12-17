@@ -1,0 +1,30 @@
+{
+	id: "3703B503F79FD247"
+	title: "{typeomega.quest.3703B503F79FD247.title}"
+	description: "{typeomega.quest.3703B503F79FD247.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "15564BF91174FB74"
+	positionX: 1200
+	positionY: 1520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3703B503F79FD247.subtitle}"
+	optional: true
+	icon_item: "gtceu:glycerol_bucket"
+	prerequisites: [
+		{
+			id: "15564BF91174FB74"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:56D753CB7ACBC399"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

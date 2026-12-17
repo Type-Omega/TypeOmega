@@ -1,0 +1,40 @@
+{
+	id: "30B447E7844C3AE7"
+	title: "{typeomega.quest.30B447E7844C3AE7.title}"
+	description: "{typeomega.quest.30B447E7844C3AE7.desc.0}\n\n{typeomega.quest.30B447E7844C3AE7.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "1A438497B6FFE072"
+	positionX: 800
+	positionY: -720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.30B447E7844C3AE7.subtitle}"
+	icon_item: "ae2:calculation_processor"
+	prerequisites: [
+		{
+			id: "1A438497B6FFE072"
+			required: true
+		}
+		{
+			id: "0A9221404FB9FAAF"
+			required: true
+		}
+		{
+			id: "4A2305ACB7A1B0C3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0D88E5DA67C8DFB3"
+			optional: false
+			type: "item"
+			item: "ae2:calculation_processor"
+			count: 1
+			consume: true
+		}
+	]
+}

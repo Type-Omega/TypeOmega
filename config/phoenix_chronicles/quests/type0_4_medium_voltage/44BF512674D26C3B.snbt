@@ -1,0 +1,40 @@
+{
+	id: "44BF512674D26C3B"
+	title: "{typeomega.quest.44BF512674D26C3B.title}"
+	description: "{typeomega.quest.44BF512674D26C3B.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "HEXAGON"
+	parent: "7D975DF31DC0C447"
+	positionX: 160
+	positionY: -560
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.44BF512674D26C3B.subtitle}"
+	icon_item: "gtceu:mv_chemical_bath"
+	prerequisites: [
+		{
+			id: "7D975DF31DC0C447"
+			required: true
+		}
+		{
+			id: "7DEA308487795A64"
+			required: true
+		}
+		{
+			id: "39C2C18884075494"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:55CA7CAF9D91DCA4"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_chemical_bath"
+			count: 1
+			consume: true
+		}
+	]
+}

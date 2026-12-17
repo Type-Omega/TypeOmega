@@ -1,0 +1,33 @@
+{
+	id: "07BD93305A70B7D7"
+	title: "{typeomega.quest.07BD93305A70B7D7.title}"
+	description: "{typeomega.quest.07BD93305A70B7D7.desc.0}\n\n{typeomega.quest.07BD93305A70B7D7.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "OCTAGON"
+	parent: "27681F504A4B0195"
+	positionX: -600
+	positionY: 120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.07BD93305A70B7D7.subtitle}"
+	icon_item: "typeomega:cryolite_dust"
+	prerequisites: [
+		{
+			id: "27681F504A4B0195"
+			required: true
+		}
+		{
+			id: "0508E951778B03BC"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5AB7A62595BD50FE"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

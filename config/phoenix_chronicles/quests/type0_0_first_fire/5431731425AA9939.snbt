@@ -1,0 +1,44 @@
+{
+	id: "5431731425AA9939"
+	title: "{typeomega.quest.5431731425AA9939.title}"
+	description: "{typeomega.quest.5431731425AA9939.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "1E8B2B8F9D36A6DF"
+	positionX: 120
+	positionY: 1280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5431731425AA9939.subtitle}"
+	icon_item: "gtceu:iron_saw"
+	prerequisites: [
+		{
+			id: "1E8B2B8F9D36A6DF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:543CAF23C5E8FAE3"
+			optional: false
+			type: "item"
+			item: "gtceu:iron_saw"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/typeomega subsidiary give saw"
+		}
+		{
+			type: "item"
+			item: "gtceu:iron_saw"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+	]
+}

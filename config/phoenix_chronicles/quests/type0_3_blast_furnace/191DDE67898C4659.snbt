@@ -1,0 +1,40 @@
+{
+	id: "191DDE67898C4659"
+	title: "{typeomega.quest.191DDE67898C4659.title}"
+	description: "{typeomega.quest.191DDE67898C4659.desc.0}\n\n{typeomega.quest.191DDE67898C4659.desc.2}\n\n{typeomega.quest.191DDE67898C4659.desc.4}\n\n{typeomega.quest.191DDE67898C4659.desc.6}\n\n{typeomega.quest.191DDE67898C4659.desc.8}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "HEXAGON"
+	parent: "6CA0C8722BA7B083"
+	positionX: 0
+	positionY: 800
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.191DDE67898C4659.subtitle}"
+	icon_item: "gtceu:aluminium_ingot"
+	prerequisites: [
+		{
+			id: "6CA0C8722BA7B083"
+			required: true
+		}
+		{
+			id: "1DED2ADD040B3643"
+			required: true
+		}
+		{
+			id: "2D8F6688123E22DE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:16456DC858EE9284"
+			optional: false
+			type: "item"
+			item: "gtceu:aluminium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

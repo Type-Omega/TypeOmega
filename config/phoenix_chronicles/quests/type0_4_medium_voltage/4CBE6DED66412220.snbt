@@ -1,0 +1,49 @@
+{
+	id: "4CBE6DED66412220"
+	title: "{typeomega.quest.4CBE6DED66412220.title}"
+	description: "{typeomega.quest.4CBE6DED66412220.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "708F82B4F42304F7"
+	positionX: 960
+	positionY: -960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4CBE6DED66412220.subtitle}"
+	optional: true
+	icon_item: "ae2:interface"
+	prerequisites: [
+		{
+			id: "708F82B4F42304F7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0CE88F3E8CDE0A75"
+			optional: false
+			type: "item"
+			item: "ae2:interface"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:4424B19137A2EA93"
+			optional: false
+			type: "item"
+			item: "ae2:import_bus"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:6686364CE625AE13"
+			optional: false
+			type: "item"
+			item: "ae2:export_bus"
+			count: 1
+			consume: true
+		}
+	]
+}

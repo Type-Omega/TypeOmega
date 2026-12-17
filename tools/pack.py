@@ -66,9 +66,10 @@ LOCAL_BUILDS = {
     # The org's planner (PlanOmega) and Better Quest Popup, shipped as release jars.
     "planomega": Path(os.environ.get(
         "PLANOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/planomega-0.1.5.jar")),
-    "better_quest_popup": Path(os.environ.get(
-        "BETTERQUESTPOPUP_JAR",
-        ROOT.parent / "GTIA-arquivo/jar-backups/2026-11-30-releases/BetterQuestPopup-1.20.1-forge-1.1.0.jar")),
+    # Phoenix Chronicles (with bundled PhoenixWiki via JarInJar), replaces FTB Quests (D-563).
+    "phoenix_chronicles": Path(os.environ.get(
+        "PHOENIXCHRONICLES_JAR",
+        ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-17-phoenix/phoenix_chronicles-10.0.1.jar")),
 }
 
 
@@ -321,10 +322,10 @@ def cmd_sync(args) -> int:
     if not changes:
         print(f"{name} is already up to date")
         return 0
-    quests = target / "config" / "ftbquests"
+    quests = target / "config" / "phoenix_chronicles"
     if quests.exists():
         stamp = time.strftime("%Y%m%d-%H%M%S")
-        backup = Path.home() / "MineProjects" / "GTIA-arquivo" / "config-backups" / f"{name}-{stamp}" / "ftbquests"
+        backup = Path.home() / "MineProjects" / "GTIA-arquivo" / "config-backups" / f"{name}-{stamp}" / "phoenix_chronicles"
         shutil.copytree(quests, backup)
         print(f"backup of the instance's quests: {backup}")
     for source, destination in changes:

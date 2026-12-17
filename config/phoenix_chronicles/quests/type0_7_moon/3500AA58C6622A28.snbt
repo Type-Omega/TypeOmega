@@ -1,0 +1,48 @@
+{
+	id: "3500AA58C6622A28"
+	title: "{typeomega.quest.3500AA58C6622A28.title}"
+	description: "{typeomega.quest.3500AA58C6622A28.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "4E58E598E246108B"
+	positionX: 360
+	positionY: 1360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3500AA58C6622A28.subtitle}"
+	icon_item: "gtceu:magnesium_dust"
+	prerequisites: [
+		{
+			id: "4E58E598E246108B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:682A8C7C33E75CAA"
+			optional: false
+			type: "item"
+			item: "gtceu:moon_stone_talc_ore"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:07ABA9AFBC5E7F22"
+			optional: false
+			type: "item"
+			item: "gtceu:moon_stone_soapstone_ore"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:48C8C195490159BA"
+			optional: false
+			type: "item"
+			item: "gtceu:magnesium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	id: "7B1319AA86A6DC20"
+	title: "{typeomega.quest.7B1319AA86A6DC20.title}"
+	description: "{typeomega.quest.7B1319AA86A6DC20.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "OCTAGON"
+	parent: "28218EBE936F9C83"
+	positionX: -480
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7B1319AA86A6DC20.subtitle}"
+	icon_item: "gtceu:oil_bucket"
+	prerequisites: [
+		{
+			id: "28218EBE936F9C83"
+			required: true
+		}
+		{
+			id: "7C61E0CAF3E2A6D2"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:471C68C8A7EBE66C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

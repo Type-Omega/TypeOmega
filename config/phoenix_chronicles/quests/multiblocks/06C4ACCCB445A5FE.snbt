@@ -1,0 +1,40 @@
+{
+	id: "06C4ACCCB445A5FE"
+	title: "{block.gtna.hyper_reactor}"
+	description: "\n{typeomega.quest.06C4ACCCB445A5FE.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 4300
+	positionY: 4060
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.06C4ACCCB445A5FE.subtitle}"
+	optional: true
+	icon_item: "gtna:hyper_reactor"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3A6D388D88950319"
+			optional: false
+			type: "item"
+			item: "gtna:hyper_reactor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

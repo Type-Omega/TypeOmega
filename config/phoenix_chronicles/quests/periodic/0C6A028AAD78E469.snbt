@@ -1,0 +1,27 @@
+{
+	id: "0C6A028AAD78E469"
+	title: "{typeomega.quest.0C6A028AAD78E469.title}"
+	description: "{typeomega.quest.0C6A028AAD78E469.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -1020
+	positionY: 240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0C6A028AAD78E469.subtitle}"
+	optional: true
+	icon_item: "gtceu:lithium_dust"
+	tasks: [
+		{
+			task_id: "typeomega:40BD089094E8DABC"
+			optional: false
+			type: "item"
+			item: "gtceu:lithium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

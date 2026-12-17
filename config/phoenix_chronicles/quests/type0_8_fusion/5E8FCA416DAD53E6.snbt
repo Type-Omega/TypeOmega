@@ -1,0 +1,36 @@
+{
+	id: "5E8FCA416DAD53E6"
+	title: "{typeomega.quest.5E8FCA416DAD53E6.title}"
+	description: "{typeomega.quest.5E8FCA416DAD53E6.desc.0}\n\n{typeomega.quest.5E8FCA416DAD53E6.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "7177B43620498D6A"
+	positionX: 320
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5E8FCA416DAD53E6.subtitle}"
+	icon_item: "gtceu:epoxy_printed_circuit_board"
+	prerequisites: [
+		{
+			id: "7177B43620498D6A"
+			required: true
+		}
+		{
+			id: "39B9FC08F6E0B7E6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:39101EAC4B4EE595"
+			optional: false
+			type: "item"
+			item: "gtceu:epoxy_printed_circuit_board"
+			count: 1
+			consume: true
+		}
+	]
+}

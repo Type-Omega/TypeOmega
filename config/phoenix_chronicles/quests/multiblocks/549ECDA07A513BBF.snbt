@@ -1,0 +1,40 @@
+{
+	id: "549ECDA07A513BBF"
+	title: "{block.gtceu.luv_large_miner}"
+	description: "\n{typeomega.quest.549ECDA07A513BBF.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 1500
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.549ECDA07A513BBF.subtitle}"
+	optional: true
+	icon_item: "gtceu:luv_large_miner"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:420F6C9CB57B050D"
+			optional: false
+			type: "item"
+			item: "gtceu:luv_large_miner"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

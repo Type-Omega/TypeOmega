@@ -1,0 +1,32 @@
+{
+	id: "5DF55B71153E3A6D"
+	title: "{typeomega.quest.5DF55B71153E3A6D.title}"
+	description: "{typeomega.quest.5DF55B71153E3A6D.desc.0}\n\n{typeomega.quest.5DF55B71153E3A6D.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "32AD658AC7209322"
+	positionX: 240
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5DF55B71153E3A6D.subtitle}"
+	icon_item: "gtceu:cobalt_dust"
+	prerequisites: [
+		{
+			id: "32AD658AC7209322"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6AB705861D2713C5"
+			optional: false
+			type: "item"
+			item: "gtceu:cobalt_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

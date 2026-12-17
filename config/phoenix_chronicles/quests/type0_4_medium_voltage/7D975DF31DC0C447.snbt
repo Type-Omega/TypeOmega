@@ -1,0 +1,32 @@
+{
+	id: "7D975DF31DC0C447"
+	title: "{typeomega.quest.7D975DF31DC0C447.title}"
+	description: "{typeomega.quest.7D975DF31DC0C447.desc.0}\n\n{typeomega.quest.7D975DF31DC0C447.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "64DBD22A0E2B2663"
+	positionX: 160
+	positionY: -680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7D975DF31DC0C447.subtitle}"
+	icon_item: "gtceu:mv_electric_pump"
+	prerequisites: [
+		{
+			id: "64DBD22A0E2B2663"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0764633CF0845D01"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_electric_pump"
+			count: 1
+			consume: true
+		}
+	]
+}

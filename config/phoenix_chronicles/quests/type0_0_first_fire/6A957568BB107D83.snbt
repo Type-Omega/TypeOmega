@@ -1,0 +1,36 @@
+{
+	id: "6A957568BB107D83"
+	title: "{typeomega.quest.6A957568BB107D83.title}"
+	description: "{typeomega.quest.6A957568BB107D83.desc.0}\n\n{typeomega.quest.6A957568BB107D83.desc.2}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "0C654E177A75EF51"
+	positionX: -180
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6A957568BB107D83.subtitle}"
+	icon_item: "gtceu:bronze_dust"
+	prerequisites: [
+		{
+			id: "0C654E177A75EF51"
+			required: true
+		}
+		{
+			id: "4D9D0CC9EB6B5796"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:79617D1D4F59D83B"
+			optional: false
+			type: "item"
+			item: "gtceu:bronze_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

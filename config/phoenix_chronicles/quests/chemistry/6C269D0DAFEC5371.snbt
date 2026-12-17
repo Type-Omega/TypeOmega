@@ -1,0 +1,34 @@
+{
+	id: "6C269D0DAFEC5371"
+	title: "{typeomega.quest.6C269D0DAFEC5371.title}"
+	description: "{typeomega.quest.6C269D0DAFEC5371.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "3CFB839E8248694E"
+	positionX: 3060
+	positionY: 580
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6C269D0DAFEC5371.subtitle}"
+	optional: true
+	icon_item: "gtceu:nitrosyl_chloride_bucket"
+	prerequisites: [
+		{
+			id: "3CFB839E8248694E"
+			required: true
+		}
+		{
+			id: "19E4805EA563E6A0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4F31A0DF3032AEC6"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

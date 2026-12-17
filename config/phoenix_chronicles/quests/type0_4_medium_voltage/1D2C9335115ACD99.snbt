@@ -1,0 +1,41 @@
+{
+	id: "1D2C9335115ACD99"
+	title: "{typeomega.quest.1D2C9335115ACD99.title}"
+	description: "{typeomega.quest.1D2C9335115ACD99.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "30B447E7844C3AE7"
+	positionX: 800
+	positionY: -600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1D2C9335115ACD99.subtitle}"
+	optional: true
+	icon_item: "ae2:item_storage_cell_4k"
+	prerequisites: [
+		{
+			id: "30B447E7844C3AE7"
+			required: true
+		}
+		{
+			id: "7DF694A02603095E"
+			required: true
+		}
+		{
+			id: "6A00F56C2B42C8CB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1138444FB07027F1"
+			optional: false
+			type: "item"
+			item: "ae2:item_storage_cell_4k"
+			count: 1
+			consume: true
+		}
+	]
+}

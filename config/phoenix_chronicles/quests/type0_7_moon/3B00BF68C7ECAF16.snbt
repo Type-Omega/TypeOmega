@@ -1,0 +1,32 @@
+{
+	id: "3B00BF68C7ECAF16"
+	title: "{typeomega.quest.3B00BF68C7ECAF16.title}"
+	description: "{typeomega.quest.3B00BF68C7ECAF16.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "6F328ADE33BBF0F9"
+	positionX: -480
+	positionY: 320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3B00BF68C7ECAF16.subtitle}"
+	icon_item: "gtceu:phosphorus_wafer"
+	prerequisites: [
+		{
+			id: "6F328ADE33BBF0F9"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:055B82B8A1ADC3A0"
+			optional: false
+			type: "item"
+			item: "gtceu:phosphorus_wafer"
+			count: 1
+			consume: true
+		}
+	]
+}

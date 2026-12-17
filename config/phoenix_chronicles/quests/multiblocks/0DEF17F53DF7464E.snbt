@@ -1,0 +1,40 @@
+{
+	id: "0DEF17F53DF7464E"
+	title: "{block.typeomega.rocket_assembler}"
+	description: "{typeomega.machine.rocket_assembler.tooltip.humor}\n{typeomega.machine.rocket_assembler.tooltip.pad}\n{typeomega.machine.rocket_assembler.tooltip.purpose}\n{typeomega.machine.rocket_assembler.tooltip.tier_1}\n{typeomega.machine.rocket_assembler.tooltip.tier_2}\n\n{typeomega.quest.0DEF17F53DF7464E.desc.6}"
+	chapter: "MULTIBLOCKS"
+	shape: "GEAR"
+	parent: "7083ACEA5E57DB44"
+	positionX: 2100
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0DEF17F53DF7464E.subtitle}"
+	optional: true
+	icon_item: "typeomega:rocket_assembler"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2972984BD221E21F"
+			optional: false
+			type: "item"
+			item: "typeomega:rocket_assembler"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

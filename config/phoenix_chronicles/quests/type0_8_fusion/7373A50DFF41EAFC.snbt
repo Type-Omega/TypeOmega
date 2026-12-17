@@ -1,0 +1,32 @@
+{
+	id: "7373A50DFF41EAFC"
+	title: "{typeomega.quest.7373A50DFF41EAFC.title}"
+	description: "{typeomega.quest.7373A50DFF41EAFC.desc.0}\n\n{typeomega.quest.7373A50DFF41EAFC.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "40B4CC410C4481F3"
+	positionX: 800
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7373A50DFF41EAFC.subtitle}"
+	icon_item: "gtceu:aqua_regia_bucket"
+	prerequisites: [
+		{
+			id: "40B4CC410C4481F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:021B17B345158CBE"
+			optional: false
+			type: "item"
+			item: "gtceu:aqua_regia_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	id: "65BB5F1E3A49A0EB"
+	title: "{typeomega.quest.65BB5F1E3A49A0EB.title}"
+	description: "{typeomega.quest.65BB5F1E3A49A0EB.desc.0}\n\n{typeomega.quest.65BB5F1E3A49A0EB.desc.2}"
+	chapter: "BEES"
+	shape: "DIAMOND"
+	parent: "0CDCC4FA08FEFCE3"
+	positionX: 400
+	positionY: 40
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.65BB5F1E3A49A0EB.subtitle}"
+	optional: true
+	icon_item: "minecraft:honey_block"
+	prerequisites: [
+		{
+			id: "0CDCC4FA08FEFCE3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2A5E644432DEA110"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

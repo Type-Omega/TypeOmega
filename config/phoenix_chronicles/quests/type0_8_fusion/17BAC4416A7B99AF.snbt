@@ -1,0 +1,32 @@
+{
+	id: "17BAC4416A7B99AF"
+	title: "{typeomega.quest.17BAC4416A7B99AF.title}"
+	description: "{typeomega.quest.17BAC4416A7B99AF.desc.0}\n\n{typeomega.quest.17BAC4416A7B99AF.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "4D4EDD4BB607C236"
+	positionX: 240
+	positionY: 1160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.17BAC4416A7B99AF.subtitle}"
+	icon_item: "typeomega:boron_trifluoride_bucket"
+	prerequisites: [
+		{
+			id: "4D4EDD4BB607C236"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:169C27EE9D1E71DE"
+			optional: false
+			type: "item"
+			item: "typeomega:boron_trifluoride_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

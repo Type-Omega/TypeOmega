@@ -1,0 +1,32 @@
+{
+	id: "4E855206AB78A60E"
+	title: "{typeomega.quest.4E855206AB78A60E.title}"
+	description: "{typeomega.quest.4E855206AB78A60E.desc.0}\n\n{typeomega.quest.4E855206AB78A60E.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "456D70AFB9508750"
+	positionX: 800
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4E855206AB78A60E.subtitle}"
+	icon_item: "gtceu:inert_machine_casing"
+	prerequisites: [
+		{
+			id: "456D70AFB9508750"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:714F5C07D377612D"
+			optional: false
+			type: "item"
+			item: "gtceu:inert_machine_casing"
+			count: 1
+			consume: true
+		}
+	]
+}

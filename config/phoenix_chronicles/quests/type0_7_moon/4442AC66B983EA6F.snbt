@@ -1,0 +1,30 @@
+{
+	id: "4442AC66B983EA6F"
+	title: "{typeomega.quest.4442AC66B983EA6F.title}"
+	description: "{typeomega.quest.4442AC66B983EA6F.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "DIAMOND"
+	parent: "5BACF8FD062F8804"
+	positionX: -480
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4442AC66B983EA6F.subtitle}"
+	optional: true
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "5BACF8FD062F8804"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:496AD9E9DD598E02"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

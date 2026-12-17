@@ -1,0 +1,32 @@
+{
+	id: "41BEC28E3DE99535"
+	title: "{typeomega.quest.41BEC28E3DE99535.title}"
+	description: "{typeomega.quest.41BEC28E3DE99535.desc.0}"
+	chapter: "BEES"
+	shape: "HEXAGON"
+	parent: "534EA0EFEFEF196A"
+	positionX: 200
+	positionY: -480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.41BEC28E3DE99535.subtitle}"
+	icon_item: "productivebees:bee_cage"
+	prerequisites: [
+		{
+			id: "534EA0EFEFEF196A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2C4C7A1D3D0CF2CD"
+			optional: false
+			type: "item"
+			item: "productivebees:bee_cage"
+			count: 2
+			consume: true
+		}
+	]
+}

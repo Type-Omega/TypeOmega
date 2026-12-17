@@ -1,0 +1,30 @@
+{
+	id: "0D5B4B9243EBEF42"
+	title: "{typeomega.quest.0D5B4B9243EBEF42.title}"
+	description: "{typeomega.quest.0D5B4B9243EBEF42.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7027978B1A41559C"
+	positionX: 3060
+	positionY: 860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0D5B4B9243EBEF42.subtitle}"
+	optional: true
+	icon_item: "gtceu:gypsum_dust"
+	prerequisites: [
+		{
+			id: "7027978B1A41559C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:41958A15D30B992F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

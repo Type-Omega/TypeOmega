@@ -1,0 +1,30 @@
+{
+	id: "5610B2CA5C0D8428"
+	title: "{typeomega.quest.5610B2CA5C0D8428.title}"
+	description: "{typeomega.quest.5610B2CA5C0D8428.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "2DEB10F0C4ABE055"
+	positionX: 800
+	positionY: 760
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5610B2CA5C0D8428.subtitle}"
+	optional: true
+	icon_item: "gtceu:iron_iii_chloride_bucket"
+	prerequisites: [
+		{
+			id: "2DEB10F0C4ABE055"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7FF3B8A980742F5E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

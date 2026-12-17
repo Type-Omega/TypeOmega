@@ -1,0 +1,40 @@
+{
+	id: "262B5E590032F43B"
+	title: "{block.gtna.steam_lava_maker}"
+	description: "\n{typeomega.quest.262B5E590032F43B.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "7083ACEA5E57DB44"
+	positionX: 100
+	positionY: 2020
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.262B5E590032F43B.subtitle}"
+	optional: true
+	icon_item: "gtna:steam_lava_maker"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5331C920F4B8DA71"
+			optional: false
+			type: "item"
+			item: "gtna:steam_lava_maker"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

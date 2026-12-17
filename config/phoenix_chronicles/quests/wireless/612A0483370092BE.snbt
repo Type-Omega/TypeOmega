@@ -1,0 +1,32 @@
+{
+	id: "612A0483370092BE"
+	title: "{typeomega.quest.612A0483370092BE.title}"
+	description: "{typeomega.quest.612A0483370092BE.desc.0}"
+	chapter: "WIRELESS"
+	shape: "HEXAGON"
+	parent: "0A168EF669C7CF44"
+	positionX: 760
+	positionY: 1240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.612A0483370092BE.subtitle}"
+	icon_item: "gtna:wireless_energy_network_input_terminal"
+	prerequisites: [
+		{
+			id: "0A168EF669C7CF44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:362A7EC60B0C19CF"
+			optional: false
+			type: "item"
+			item: "gtna:wireless_energy_network_input_terminal"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	id: "6EBE6C5D9D248635"
+	title: "{typeomega.quest.6EBE6C5D9D248635.title}"
+	description: "{typeomega.quest.6EBE6C5D9D248635.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -660
+	positionY: 600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6EBE6C5D9D248635.subtitle}"
+	optional: true
+	icon_item: "gtceu:zirconium_dust"
+	tasks: [
+		{
+			task_id: "typeomega:30301523DA687810"
+			optional: false
+			type: "item"
+			item: "gtceu:zirconium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

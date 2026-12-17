@@ -1,0 +1,29 @@
+{
+	id: "265AB5CA2DC90CF1"
+	title: "{typeomega.quest.265AB5CA2DC90CF1.title}"
+	description: "{typeomega.quest.265AB5CA2DC90CF1.desc.0}\n\n{typeomega.quest.265AB5CA2DC90CF1.desc.2}"
+	chapter: "WIRELESS"
+	shape: "HEXAGON"
+	parent: "5C019B5E2846B9D4"
+	positionX: 120
+	positionY: 220
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.265AB5CA2DC90CF1.subtitle}"
+	icon_item: "gtna:wireless_steam_input_hatch"
+	prerequisites: [
+		{
+			id: "5C019B5E2846B9D4"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3DCECCEF3D29941C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

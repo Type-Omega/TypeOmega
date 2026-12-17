@@ -1,0 +1,33 @@
+{
+	id: "59557BA3E17B5A83"
+	title: "{typeomega.quest.59557BA3E17B5A83.title}"
+	description: "{typeomega.quest.59557BA3E17B5A83.desc.0}\n\n{typeomega.quest.59557BA3E17B5A83.desc.2}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "OCTAGON"
+	parent: "5FCC9B4C8CC08783"
+	positionX: 360
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.59557BA3E17B5A83.subtitle}"
+	icon_item: "gtceu:sodium_hydroxide_dust"
+	prerequisites: [
+		{
+			id: "5FCC9B4C8CC08783"
+			required: true
+		}
+		{
+			id: "1FB54A02C5238DE7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7CED6A7113663031"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

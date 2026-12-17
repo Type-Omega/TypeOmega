@@ -1,0 +1,30 @@
+{
+	id: "078CC1DBE918516F"
+	title: "{typeomega.quest.078CC1DBE918516F.title}"
+	description: "{typeomega.quest.078CC1DBE918516F.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "40A07F7EAA8622EA"
+	positionX: 400
+	positionY: 4360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.078CC1DBE918516F.subtitle}"
+	optional: true
+	icon_item: "gtceu:diethylenetriamine_pentaacetonitrile_bucket"
+	prerequisites: [
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3EB97E80B1F7BD6D"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

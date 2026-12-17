@@ -1,0 +1,36 @@
+{
+	id: "6A43F76F3DEA721C"
+	title: "{typeomega.quest.6A43F76F3DEA721C.title}"
+	description: "{typeomega.quest.6A43F76F3DEA721C.desc.0}\n\n{typeomega.quest.6A43F76F3DEA721C.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "HEXAGON"
+	parent: "164B4BE647B71EEA"
+	positionX: -160
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6A43F76F3DEA721C.subtitle}"
+	icon_item: "modernspace:personal_space_portal"
+	prerequisites: [
+		{
+			id: "164B4BE647B71EEA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:48D5D673A209BF04"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "modernspace:personal_space_portal"
+			count: 2
+		}
+	]
+}

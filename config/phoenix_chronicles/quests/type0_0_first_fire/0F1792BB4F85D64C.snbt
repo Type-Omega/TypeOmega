@@ -1,0 +1,48 @@
+{
+	id: "0F1792BB4F85D64C"
+	title: "{typeomega.quest.0F1792BB4F85D64C.title}"
+	description: "{typeomega.quest.0F1792BB4F85D64C.desc.0}\n\n{typeomega.quest.0F1792BB4F85D64C.desc.2}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "HEXAGON"
+	parent: "7018586F5F688B0A"
+	positionX: 0
+	positionY: 1620
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0F1792BB4F85D64C.subtitle}"
+	icon_item: "gtceu:lp_steam_solid_boiler"
+	prerequisites: [
+		{
+			id: "7018586F5F688B0A"
+			required: true
+		}
+		{
+			id: "0C75C356D8235C45"
+			required: true
+		}
+		{
+			id: "5F469188B16FB743"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0F395F99D7B255B3"
+			optional: false
+			type: "item"
+			item: "gtceu:lp_steam_solid_boiler"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "trofers:large_plate"
+			nbt: {BlockEntityTag:{Trophy:"typeomega:first_fire"}}
+			count: 1
+		}
+	]
+}

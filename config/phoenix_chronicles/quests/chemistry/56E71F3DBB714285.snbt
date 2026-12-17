@@ -1,0 +1,34 @@
+{
+	id: "56E71F3DBB714285"
+	title: "{typeomega.quest.56E71F3DBB714285.title}"
+	description: "{typeomega.quest.56E71F3DBB714285.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "409279432FB9F991"
+	positionX: 3460
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.56E71F3DBB714285.subtitle}"
+	optional: true
+	icon_item: "gtceu:niobium_nitride_dust"
+	prerequisites: [
+		{
+			id: "409279432FB9F991"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3142F9B5349A10C7"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

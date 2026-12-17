@@ -1,0 +1,40 @@
+{
+	id: "1F256E7207BE216C"
+	title: "{block.gtceu.large_mixer}"
+	description: "\n{typeomega.quest.1F256E7207BE216C.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 1200
+	positionY: 2600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1F256E7207BE216C.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_mixer"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2106636350D8C674"
+			optional: false
+			type: "item"
+			item: "gtceu:large_mixer"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

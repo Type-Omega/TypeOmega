@@ -1,0 +1,32 @@
+{
+	id: "40FC1A5D35713C55"
+	title: "{typeomega.quest.40FC1A5D35713C55.title}"
+	description: "{typeomega.quest.40FC1A5D35713C55.desc.0}\n\n{typeomega.quest.40FC1A5D35713C55.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "130C5B9AD18D33C1"
+	positionX: 160
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.40FC1A5D35713C55.subtitle}"
+	icon_item: "gtceu:blue_steel_ingot"
+	prerequisites: [
+		{
+			id: "130C5B9AD18D33C1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3F10DB69BDD5197F"
+			optional: false
+			type: "item"
+			item: "gtceu:blue_steel_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

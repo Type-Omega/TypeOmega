@@ -1,0 +1,32 @@
+{
+	id: "40B4CC410C4481F3"
+	title: "{typeomega.quest.40B4CC410C4481F3.title}"
+	description: "{typeomega.quest.40B4CC410C4481F3.desc.0}\n\n{typeomega.quest.40B4CC410C4481F3.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "708E39004F892C66"
+	positionX: 800
+	positionY: 200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.40B4CC410C4481F3.subtitle}"
+	icon_item: "gtceu:nitric_acid_bucket"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:15DFC497A885B74D"
+			optional: false
+			type: "item"
+			item: "gtceu:nitric_acid_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

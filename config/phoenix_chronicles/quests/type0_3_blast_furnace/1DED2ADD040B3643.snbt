@@ -1,0 +1,36 @@
+{
+	id: "1DED2ADD040B3643"
+	title: "{typeomega.quest.1DED2ADD040B3643.title}"
+	description: "{typeomega.quest.1DED2ADD040B3643.desc.0}\n\n{typeomega.quest.1DED2ADD040B3643.desc.2}\n\n{typeomega.quest.1DED2ADD040B3643.desc.4}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "67F4307F20F12C07"
+	positionX: 360
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1DED2ADD040B3643.subtitle}"
+	icon_item: "typeomega:crude_aluminium_ingot"
+	prerequisites: [
+		{
+			id: "67F4307F20F12C07"
+			required: true
+		}
+		{
+			id: "185BECDCD039DA87"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4EA281DBBB764A88"
+			optional: false
+			type: "item"
+			item: "typeomega:crude_aluminium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

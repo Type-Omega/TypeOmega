@@ -1,0 +1,40 @@
+{
+	id: "40F1B3D1E3ABB53D"
+	title: "{block.gtceu.implosion_compressor}"
+	description: "{gtceu.multiblock.implosion_compressor.description}\n{gtceu.machine.implosion_compressor.tooltip}\n\n{typeomega.quest.40F1B3D1E3ABB53D.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "7083ACEA5E57DB44"
+	positionX: 2000
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.40F1B3D1E3ABB53D.subtitle}"
+	optional: true
+	icon_item: "gtceu:implosion_compressor"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:03EE3ADE04222B49"
+			optional: false
+			type: "item"
+			item: "gtceu:implosion_compressor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

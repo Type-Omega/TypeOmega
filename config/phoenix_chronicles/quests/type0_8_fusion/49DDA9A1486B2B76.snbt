@@ -1,0 +1,36 @@
+{
+	id: "49DDA9A1486B2B76"
+	title: "{typeomega.quest.49DDA9A1486B2B76.title}"
+	description: "{typeomega.quest.49DDA9A1486B2B76.desc.0}\n\n{typeomega.quest.49DDA9A1486B2B76.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "75C88560046AB7BF"
+	positionX: 320
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.49DDA9A1486B2B76.subtitle}"
+	icon_item: "typeomega:deshaborane_bucket"
+	prerequisites: [
+		{
+			id: "75C88560046AB7BF"
+			required: true
+		}
+		{
+			id: "3DF91945898B499E"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:54A8920E5F96E416"
+			optional: false
+			type: "item"
+			item: "typeomega:deshaborane_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

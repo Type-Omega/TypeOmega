@@ -1,0 +1,23 @@
+{
+	id: "48ED4F35ECCFD529"
+	title: "{typeomega.quest.48ED4F35ECCFD529.title}"
+	description: "{typeomega.quest.48ED4F35ECCFD529.desc.0}\n\n{typeomega.quest.48ED4F35ECCFD529.desc.2}\n\n{typeomega.quest.48ED4F35ECCFD529.desc.4}"
+	chapter: "WELCOME"
+	shape: "GEAR"
+	parent: "none"
+	positionX: 0
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.48ED4F35ECCFD529.subtitle}"
+	icon_item: "minecraft:grass_block"
+	tasks: [
+		{
+			task_id: "typeomega:38A38D1CE31408C3"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

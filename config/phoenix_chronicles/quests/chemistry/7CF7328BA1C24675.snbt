@@ -1,0 +1,30 @@
+{
+	id: "7CF7328BA1C24675"
+	title: "{typeomega.quest.7CF7328BA1C24675.title}"
+	description: "{typeomega.quest.7CF7328BA1C24675.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "1B29C4CBED16529E"
+	positionX: 200
+	positionY: 760
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7CF7328BA1C24675.subtitle}"
+	optional: true
+	icon_item: "gtceu:sulfur_dust"
+	prerequisites: [
+		{
+			id: "1B29C4CBED16529E"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:02E5B68750066E7E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

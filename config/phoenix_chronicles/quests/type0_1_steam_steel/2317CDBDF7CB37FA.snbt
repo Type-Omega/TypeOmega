@@ -1,0 +1,124 @@
+{
+	id: "2317CDBDF7CB37FA"
+	title: "{typeomega.quest.2317CDBDF7CB37FA.title}"
+	description: "{typeomega.quest.2317CDBDF7CB37FA.desc.0}\n\n{typeomega.quest.2317CDBDF7CB37FA.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "HEXAGON"
+	parent: "48DEACDF775A1B95"
+	positionX: 1560
+	positionY: 300
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2317CDBDF7CB37FA.subtitle}"
+	icon_item: "gtceu:empty_mold"
+	prerequisites: [
+		{
+			id: "48DEACDF775A1B95"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0819B9C84CFFD5E7"
+			optional: false
+			type: "item"
+			item: "gtceu:empty_mold"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:anvil_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:ball_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:block_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:bottle_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:cylinder_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:gear_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:huge_pipe_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:ingot_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:large_pipe_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:name_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:normal_pipe_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:nugget_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:pill_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:plate_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:rotor_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:small_gear_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:small_pipe_casting_mold"
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:tiny_pipe_casting_mold"
+			count: 1
+		}
+	]
+}

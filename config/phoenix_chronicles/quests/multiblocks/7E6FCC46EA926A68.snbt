@@ -1,0 +1,40 @@
+{
+	id: "7E6FCC46EA926A68"
+	title: "{block.gtceu.gas_large_turbine}"
+	description: "\n{typeomega.quest.7E6FCC46EA926A68.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "49C023B9BBA75B98"
+	positionX: 2500
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7E6FCC46EA926A68.subtitle}"
+	optional: true
+	icon_item: "gtceu:gas_large_turbine"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2EDDF9F27927B1B1"
+			optional: false
+			type: "item"
+			item: "gtceu:gas_large_turbine"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

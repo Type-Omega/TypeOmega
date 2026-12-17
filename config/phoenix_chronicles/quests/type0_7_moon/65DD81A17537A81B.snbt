@@ -1,0 +1,30 @@
+{
+	id: "65DD81A17537A81B"
+	title: "{typeomega.quest.65DD81A17537A81B.title}"
+	description: "{typeomega.quest.65DD81A17537A81B.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "OCTAGON"
+	parent: "2E85D7E2D285CDD3"
+	positionX: 120
+	positionY: 1840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.65DD81A17537A81B.subtitle}"
+	optional: true
+	icon_item: "gtceu:helium_3_bucket"
+	prerequisites: [
+		{
+			id: "2E85D7E2D285CDD3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:35B66638E7C4C1CC"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

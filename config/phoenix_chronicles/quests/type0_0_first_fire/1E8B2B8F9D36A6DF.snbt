@@ -1,0 +1,58 @@
+{
+	id: "1E8B2B8F9D36A6DF"
+	title: "{typeomega.quest.1E8B2B8F9D36A6DF.title}"
+	description: "{typeomega.quest.1E8B2B8F9D36A6DF.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "1C1AD5D02A9CD7CD"
+	positionX: 100
+	positionY: 1100
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1E8B2B8F9D36A6DF.subtitle}"
+	icon_item: "gtceu:iron_hammer"
+	prerequisites: [
+		{
+			id: "1C1AD5D02A9CD7CD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:36AB789A7DAC94D2"
+			optional: false
+			type: "item"
+			item: "gtceu:iron_hammer"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:343A0110A5EA2A33"
+			optional: false
+			type: "item"
+			item: "gtceu:iron_file"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/typeomega subsidiary give hand_tools"
+		}
+		{
+			type: "item"
+			item: "gtceu:iron_hammer"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+		{
+			type: "item"
+			item: "gtceu:iron_file"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+	]
+}

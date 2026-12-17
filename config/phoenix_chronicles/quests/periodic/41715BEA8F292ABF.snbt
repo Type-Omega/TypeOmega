@@ -1,0 +1,24 @@
+{
+	id: "41715BEA8F292ABF"
+	title: "{typeomega.quest.41715BEA8F292ABF.title}"
+	description: "{typeomega.quest.41715BEA8F292ABF.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -300
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.41715BEA8F292ABF.subtitle}"
+	optional: true
+	icon_item: "minecraft:paper"
+	tasks: [
+		{
+			task_id: "typeomega:47FCA32418DEFEB9"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

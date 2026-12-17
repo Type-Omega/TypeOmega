@@ -1,0 +1,30 @@
+{
+	id: "036C20840D4478C9"
+	title: "{typeomega.quest.036C20840D4478C9.title}"
+	description: "{typeomega.quest.036C20840D4478C9.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "40A07F7EAA8622EA"
+	positionX: 500
+	positionY: 4360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.036C20840D4478C9.subtitle}"
+	optional: true
+	icon_item: "gtceu:hydrogen_peroxide_bucket"
+	prerequisites: [
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6210FB39EBD0A4C3"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

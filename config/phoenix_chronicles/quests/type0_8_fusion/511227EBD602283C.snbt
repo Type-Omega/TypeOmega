@@ -1,0 +1,32 @@
+{
+	id: "511227EBD602283C"
+	title: "{typeomega.quest.511227EBD602283C.title}"
+	description: "{typeomega.quest.511227EBD602283C.desc.0}\n\n{typeomega.quest.511227EBD602283C.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "PENTAGON"
+	parent: "271BD5BF8213A59D"
+	positionX: 0
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.511227EBD602283C.subtitle}"
+	icon_item: "gtceu:titanium_ingot"
+	prerequisites: [
+		{
+			id: "271BD5BF8213A59D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4CCCA3A3CFD03C62"
+			optional: false
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

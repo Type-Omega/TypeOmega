@@ -1,0 +1,27 @@
+{
+	id: "7BAF3EA6D9EE178C"
+	title: "{typeomega.quest.7BAF3EA6D9EE178C.title}"
+	description: "{typeomega.quest.7BAF3EA6D9EE178C.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -60
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7BAF3EA6D9EE178C.subtitle}"
+	optional: true
+	icon_item: "gtceu:europium_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:776710612B24DC48"
+			optional: false
+			type: "item"
+			item: "gtceu:europium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

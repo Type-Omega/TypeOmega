@@ -1,0 +1,32 @@
+{
+	id: "57BD216C289EF5FA"
+	title: "{typeomega.quest.57BD216C289EF5FA.title}"
+	description: "{typeomega.quest.57BD216C289EF5FA.desc.0}\n\n{typeomega.quest.57BD216C289EF5FA.desc.2}\n\n{typeomega.quest.57BD216C289EF5FA.desc.4}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "1FB54A02C5238DE7"
+	positionX: 360
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.57BD216C289EF5FA.subtitle}"
+	icon_item: "gtceu:glue_bucket"
+	prerequisites: [
+		{
+			id: "1FB54A02C5238DE7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0840F6E4F16FD24A"
+			optional: false
+			type: "item"
+			item: "gtceu:glue_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

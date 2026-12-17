@@ -1,0 +1,32 @@
+{
+	id: "6D9F862A26A00138"
+	title: "{typeomega.quest.6D9F862A26A00138.title}"
+	description: "{typeomega.quest.6D9F862A26A00138.desc.0}\n\n{typeomega.quest.6D9F862A26A00138.desc.2}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "5338B6CDEA75CE2D"
+	positionX: -160
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6D9F862A26A00138.subtitle}"
+	icon_item: "gtceu:hypochlorous_acid_bucket"
+	prerequisites: [
+		{
+			id: "5338B6CDEA75CE2D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7E5C9078C8AE4E3E"
+			optional: false
+			type: "item"
+			item: "gtceu:hypochlorous_acid_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

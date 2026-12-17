@@ -1,0 +1,32 @@
+{
+	id: "5EF174AA6785D554"
+	title: "{typeomega.quest.5EF174AA6785D554.title}"
+	description: "{typeomega.quest.5EF174AA6785D554.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "63AEBFBFB432C5DD"
+	positionX: -360
+	positionY: 180
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5EF174AA6785D554.subtitle}"
+	icon_item: "gtceu:machine_controller_cover"
+	prerequisites: [
+		{
+			id: "63AEBFBFB432C5DD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3C1937FDE3633076"
+			optional: false
+			type: "item"
+			item: "gtceu:machine_controller_cover"
+			count: 1
+			consume: true
+		}
+	]
+}

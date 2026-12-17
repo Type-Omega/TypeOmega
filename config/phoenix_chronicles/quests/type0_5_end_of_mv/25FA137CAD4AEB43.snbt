@@ -1,0 +1,40 @@
+{
+	id: "25FA137CAD4AEB43"
+	title: "{typeomega.quest.25FA137CAD4AEB43.title}"
+	description: "{typeomega.quest.25FA137CAD4AEB43.desc.0}\n\n{typeomega.quest.25FA137CAD4AEB43.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "130C5B9AD18D33C1"
+	positionX: 0
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.25FA137CAD4AEB43.subtitle}"
+	icon_item: "gtceu:electrum_ingot"
+	prerequisites: [
+		{
+			id: "130C5B9AD18D33C1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7688290187317615"
+			optional: false
+			type: "item"
+			item: "gtceu:electrum_ingot"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:1185DC28BEF050F9"
+			optional: false
+			type: "item"
+			item: "gtceu:fine_electrum_wire"
+			count: 1
+			consume: true
+		}
+	]
+}

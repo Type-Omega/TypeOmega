@@ -1,0 +1,40 @@
+{
+	id: "0CBA6815D87FB858"
+	title: "{block.gtna.primitive_distillation_tower}"
+	description: "\n{typeomega.quest.0CBA6815D87FB858.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "12109EC3AFEE15F3"
+	positionX: 300
+	positionY: 940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0CBA6815D87FB858.subtitle}"
+	optional: true
+	icon_item: "gtna:primitive_distillation_tower"
+	prerequisites: [
+		{
+			id: "12109EC3AFEE15F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:31DF31DE0BBD5ED1"
+			optional: false
+			type: "item"
+			item: "gtna:primitive_distillation_tower"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:steel_ingot"
+			count: 4
+		}
+	]
+}

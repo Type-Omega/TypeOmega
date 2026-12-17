@@ -1,0 +1,30 @@
+{
+	id: "77B394962F12188A"
+	title: "{typeomega.quest.77B394962F12188A.title}"
+	description: "{typeomega.quest.77B394962F12188A.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "39B9FC08F6E0B7E6"
+	positionX: 1000
+	positionY: 4360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.77B394962F12188A.subtitle}"
+	optional: true
+	icon_item: "gtceu:rock_salt_dust"
+	prerequisites: [
+		{
+			id: "39B9FC08F6E0B7E6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:20097E69EE732078"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "6FEEF8EEC2BB491C"
+	title: "{typeomega.quest.6FEEF8EEC2BB491C.title}"
+	description: "{typeomega.quest.6FEEF8EEC2BB491C.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "420ED93BC091AEF0"
+	positionX: 960
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6FEEF8EEC2BB491C.subtitle}"
+	icon_item: "gtceu:palladium_dust"
+	prerequisites: [
+		{
+			id: "420ED93BC091AEF0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6A8EE93A92F9D870"
+			optional: false
+			type: "item"
+			item: "gtceu:palladium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

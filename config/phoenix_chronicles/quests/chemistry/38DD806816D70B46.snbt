@@ -1,0 +1,30 @@
+{
+	id: "38DD806816D70B46"
+	title: "{typeomega.quest.38DD806816D70B46.title}"
+	description: "{typeomega.quest.38DD806816D70B46.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "1B29C4CBED16529E"
+	positionX: 200
+	positionY: 2660
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.38DD806816D70B46.subtitle}"
+	optional: true
+	icon_item: "gtceu:magnesium_dust"
+	prerequisites: [
+		{
+			id: "1B29C4CBED16529E"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5AD354BACD077D32"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

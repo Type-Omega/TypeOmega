@@ -1,0 +1,32 @@
+{
+	id: "1BC08B2609E636B5"
+	title: "{typeomega.quest.1BC08B2609E636B5.title}"
+	description: "{typeomega.quest.1BC08B2609E636B5.desc.0}\n\n{typeomega.quest.1BC08B2609E636B5.desc.2}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "265AB5CA2DC90CF1"
+	positionX: 40
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1BC08B2609E636B5.subtitle}"
+	icon_item: "gtna:wireless_steam_output_hatch_steel"
+	prerequisites: [
+		{
+			id: "265AB5CA2DC90CF1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7850F2BC411B5337"
+			optional: false
+			type: "item"
+			item: "gtna:wireless_steam_output_hatch_steel"
+			count: 1
+			consume: true
+		}
+	]
+}

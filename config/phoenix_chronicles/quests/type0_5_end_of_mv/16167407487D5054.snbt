@@ -1,0 +1,30 @@
+{
+	id: "16167407487D5054"
+	title: "{typeomega.quest.16167407487D5054.title}"
+	description: "{typeomega.quest.16167407487D5054.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "DIAMOND"
+	parent: "130C5B9AD18D33C1"
+	positionX: 160
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.16167407487D5054.subtitle}"
+	optional: true
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "130C5B9AD18D33C1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:06BB7893B3C89918"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

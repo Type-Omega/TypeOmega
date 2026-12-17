@@ -1,0 +1,30 @@
+{
+	id: "3A013B69A818827F"
+	title: "{typeomega.quest.3A013B69A818827F.title}"
+	description: "{typeomega.quest.3A013B69A818827F.desc.0}"
+	chapter: "BEES"
+	shape: "DIAMOND"
+	parent: "65BB5F1E3A49A0EB"
+	positionX: 400
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3A013B69A818827F.subtitle}"
+	optional: true
+	icon_item: "typeomega:mv_mutation_chamber"
+	prerequisites: [
+		{
+			id: "65BB5F1E3A49A0EB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:668E637E392EFABE"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

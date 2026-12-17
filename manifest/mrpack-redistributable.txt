@@ -24,7 +24,6 @@ ftbbackups2
 ftbchunks
 ftbessentials
 ftblibrary
-ftbquests
 ftbteams
 ftbultimine
 ftbxmodcompat

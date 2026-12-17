@@ -1,0 +1,40 @@
+{
+	id: "3AD17F0597462DA0"
+	title: "{typeomega.quest.3AD17F0597462DA0.title}"
+	description: "{typeomega.quest.3AD17F0597462DA0.desc.0}\n\n{typeomega.quest.3AD17F0597462DA0.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "HEXAGON"
+	parent: "3CD03DE49E30FB04"
+	positionX: 480
+	positionY: -160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3AD17F0597462DA0.subtitle}"
+	icon_item: "gtceu:mv_laser_engraver"
+	prerequisites: [
+		{
+			id: "3CD03DE49E30FB04"
+			required: true
+		}
+		{
+			id: "7D9B88F65AAE8102"
+			required: true
+		}
+		{
+			id: "39C2C18884075494"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:65C49E7684DCCCD4"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_laser_engraver"
+			count: 1
+			consume: true
+		}
+	]
+}

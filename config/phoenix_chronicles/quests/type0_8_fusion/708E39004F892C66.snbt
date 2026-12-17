@@ -1,0 +1,29 @@
+{
+	id: "708E39004F892C66"
+	title: "{typeomega.quest.708E39004F892C66.title}"
+	description: "{typeomega.quest.708E39004F892C66.desc.0}\n\n{typeomega.quest.708E39004F892C66.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "GEAR"
+	parent: "4E58E598E246108B"
+	positionX: 0
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.708E39004F892C66.subtitle}"
+	icon_item: "gtceu:helium_3_bucket"
+	prerequisites: [
+		{
+			id: "4E58E598E246108B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:58F9555141FE0D71"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

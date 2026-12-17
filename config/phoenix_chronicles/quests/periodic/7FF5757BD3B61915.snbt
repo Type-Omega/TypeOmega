@@ -1,0 +1,27 @@
+{
+	id: "7FF5757BD3B61915"
+	title: "{typeomega.quest.7FF5757BD3B61915.title}"
+	description: "{typeomega.quest.7FF5757BD3B61915.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -300
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7FF5757BD3B61915.subtitle}"
+	optional: true
+	icon_item: "gtceu:manganese_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:116F45B0BCB101E8"
+			optional: false
+			type: "item"
+			item: "gtceu:manganese_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

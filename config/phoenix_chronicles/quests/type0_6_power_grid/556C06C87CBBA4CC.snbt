@@ -1,0 +1,41 @@
+{
+	id: "556C06C87CBBA4CC"
+	title: "{typeomega.quest.556C06C87CBBA4CC.title}"
+	description: "{typeomega.quest.556C06C87CBBA4CC.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "GEAR"
+	parent: "3B0326F6ED523439"
+	positionX: 0
+	positionY: 1120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.556C06C87CBBA4CC.subtitle}"
+	optional: true
+	icon_item: "gtceu:steam_large_turbine"
+	prerequisites: [
+		{
+			id: "3B0326F6ED523439"
+			required: true
+		}
+		{
+			id: "1A411E44EE338918"
+			required: true
+		}
+		{
+			id: "7D3EE80E6AC2C461"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0051C791743F1CAB"
+			optional: false
+			type: "item"
+			item: "gtceu:steam_large_turbine"
+			count: 1
+			consume: true
+		}
+	]
+}

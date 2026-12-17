@@ -1,0 +1,36 @@
+{
+	id: "7AE6994CCFF76FBD"
+	title: "{typeomega.quest.7AE6994CCFF76FBD.title}"
+	description: "{typeomega.quest.7AE6994CCFF76FBD.desc.0}\n\n{typeomega.quest.7AE6994CCFF76FBD.desc.2}\n\n{typeomega.quest.7AE6994CCFF76FBD.desc.4}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "4CA5AAEBB3B184AF"
+	positionX: 0
+	positionY: 1200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7AE6994CCFF76FBD.subtitle}"
+	icon_item: "typeomega:lv_precision_hull"
+	prerequisites: [
+		{
+			id: "4CA5AAEBB3B184AF"
+			required: true
+		}
+		{
+			id: "62FB9842CD36A1A7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:09D8C55937668EB2"
+			optional: false
+			type: "item"
+			item: "typeomega:lv_precision_hull"
+			count: 1
+			consume: true
+		}
+	]
+}

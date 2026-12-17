@@ -1,0 +1,29 @@
+{
+	id: "76593A77A7CEB2F3"
+	title: "{typeomega.quest.76593A77A7CEB2F3.title}"
+	description: "{typeomega.quest.76593A77A7CEB2F3.desc.0}"
+	chapter: "WELCOME"
+	shape: "GEAR"
+	parent: "290D8F8D57B5FA44"
+	positionX: 600
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.76593A77A7CEB2F3.subtitle}"
+	icon_item: "minecraft:oak_sapling"
+	prerequisites: [
+		{
+			id: "290D8F8D57B5FA44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:684810DB627C4E91"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

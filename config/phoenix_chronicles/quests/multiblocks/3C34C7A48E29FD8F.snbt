@@ -1,0 +1,40 @@
+{
+	id: "3C34C7A48E29FD8F"
+	title: "{block.gtna.kinetic_orbital_lance}"
+	description: "\n{typeomega.quest.3C34C7A48E29FD8F.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 4000
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3C34C7A48E29FD8F.subtitle}"
+	optional: true
+	icon_item: "gtna:kinetic_orbital_lance"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7E47CB94E6963438"
+			optional: false
+			type: "item"
+			item: "gtna:kinetic_orbital_lance"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

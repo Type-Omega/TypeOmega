@@ -1,0 +1,30 @@
+{
+	id: "2B09657C9EE75C74"
+	title: "{typeomega.quest.2B09657C9EE75C74.title}"
+	description: "{typeomega.quest.2B09657C9EE75C74.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "0503B52AA0A5EA02"
+	positionX: 900
+	positionY: 580
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2B09657C9EE75C74.subtitle}"
+	optional: true
+	icon_item: "gtceu:sodium_dust"
+	prerequisites: [
+		{
+			id: "0503B52AA0A5EA02"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0C40088E5052E435"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

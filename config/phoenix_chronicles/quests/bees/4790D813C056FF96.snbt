@@ -1,0 +1,30 @@
+{
+	id: "4790D813C056FF96"
+	title: "{typeomega.quest.4790D813C056FF96.title}"
+	description: "{typeomega.quest.4790D813C056FF96.desc.0}\n\n{typeomega.quest.4790D813C056FF96.desc.2}"
+	chapter: "BEES"
+	shape: "DIAMOND"
+	parent: "21AD28D820DFECB8"
+	positionX: 1400
+	positionY: -560
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4790D813C056FF96.subtitle}"
+	optional: true
+	icon_item: "gtceu:diluted_hydrochloric_acid_bucket"
+	prerequisites: [
+		{
+			id: "21AD28D820DFECB8"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:54254855C400A796"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "52A87A0D0668A4E1"
+	title: "{block.gtceu.large_autoclave}"
+	description: "\n{typeomega.quest.52A87A0D0668A4E1.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 1000
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.52A87A0D0668A4E1.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_autoclave"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2BDF60CF48F6A2C5"
+			optional: false
+			type: "item"
+			item: "gtceu:large_autoclave"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

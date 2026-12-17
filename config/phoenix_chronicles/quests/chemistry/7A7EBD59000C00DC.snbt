@@ -1,0 +1,34 @@
+{
+	id: "7A7EBD59000C00DC"
+	title: "{typeomega.quest.7A7EBD59000C00DC.title}"
+	description: "{typeomega.quest.7A7EBD59000C00DC.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "22F7BD7591C6C651"
+	positionX: 3560
+	positionY: 380
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7A7EBD59000C00DC.subtitle}"
+	optional: true
+	icon_item: "gtceu:polyphenylene_sulfide_bucket"
+	prerequisites: [
+		{
+			id: "22F7BD7591C6C651"
+			required: true
+		}
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6E435CA1BB8D385B"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

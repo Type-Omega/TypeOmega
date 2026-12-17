@@ -1,0 +1,32 @@
+{
+	id: "3E06D355867C6049"
+	title: "{typeomega.quest.3E06D355867C6049.title}"
+	description: "{typeomega.quest.3E06D355867C6049.desc.0}\n\n{typeomega.quest.3E06D355867C6049.desc.2}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "07885F79B626E296"
+	positionX: 440
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3E06D355867C6049.subtitle}"
+	icon_item: "typeomega:grid_transponder"
+	prerequisites: [
+		{
+			id: "07885F79B626E296"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:527C1CF93B71566A"
+			optional: false
+			type: "item"
+			item: "typeomega:grid_transponder"
+			count: 1
+			consume: true
+		}
+	]
+}

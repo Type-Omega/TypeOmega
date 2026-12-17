@@ -1,0 +1,40 @@
+{
+	id: "16FF5A0B1AC70E89"
+	title: "{typeomega.quest.16FF5A0B1AC70E89.title}"
+	description: "{typeomega.quest.16FF5A0B1AC70E89.desc.0}\n\n{typeomega.quest.16FF5A0B1AC70E89.desc.2}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "CIRCLE"
+	parent: "7425592C2BF036E4"
+	positionX: -360
+	positionY: 1200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.16FF5A0B1AC70E89.subtitle}"
+	icon_item: "gtceu:lv_emitter"
+	prerequisites: [
+		{
+			id: "7425592C2BF036E4"
+			required: true
+		}
+		{
+			id: "6B7A606485F61F30"
+			required: true
+		}
+		{
+			id: "6826338CB30B8FC8"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:24A4413FAEA8918D"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_emitter"
+			count: 1
+			consume: true
+		}
+	]
+}

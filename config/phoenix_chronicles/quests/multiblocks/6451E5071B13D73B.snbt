@@ -1,0 +1,40 @@
+{
+	id: "6451E5071B13D73B"
+	title: "{block.gtna.pcb_factory}"
+	description: "\n{typeomega.quest.6451E5071B13D73B.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2300
+	positionY: 4060
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6451E5071B13D73B.subtitle}"
+	optional: true
+	icon_item: "gtna:pcb_factory"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2A6364A2ADDCD2FB"
+			optional: false
+			type: "item"
+			item: "gtna:pcb_factory"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

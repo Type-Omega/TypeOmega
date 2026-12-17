@@ -1,0 +1,30 @@
+{
+	id: "0555D01A04D81978"
+	title: "{typeomega.quest.0555D01A04D81978.title}"
+	description: "{typeomega.quest.0555D01A04D81978.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "DIAMOND"
+	parent: "58BAAEA01A76B3B1"
+	positionX: 220
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0555D01A04D81978.subtitle}"
+	optional: true
+	icon_item: "minecraft:knowledge_book"
+	prerequisites: [
+		{
+			id: "58BAAEA01A76B3B1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:25E0392265EFF038"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

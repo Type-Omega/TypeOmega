@@ -1,0 +1,30 @@
+{
+	id: "20F57677B976E8E4"
+	title: "{typeomega.quest.20F57677B976E8E4.title}"
+	description: "{typeomega.quest.20F57677B976E8E4.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "DIAMOND"
+	parent: "662D2472E615B12A"
+	positionX: 320
+	positionY: 1800
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.20F57677B976E8E4.subtitle}"
+	optional: true
+	icon_item: "ad_astra:netherite_space_helmet"
+	prerequisites: [
+		{
+			id: "662D2472E615B12A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4EEDB2B89F30820A"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

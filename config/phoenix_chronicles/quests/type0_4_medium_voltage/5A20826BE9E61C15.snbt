@@ -1,0 +1,36 @@
+{
+	id: "5A20826BE9E61C15"
+	title: "{typeomega.quest.5A20826BE9E61C15.title}"
+	description: "{typeomega.quest.5A20826BE9E61C15.desc.0}\n\n{typeomega.quest.5A20826BE9E61C15.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "6FEB24A84042C923"
+	positionX: 480
+	positionY: -400
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5A20826BE9E61C15.subtitle}"
+	icon_item: "gtceu:silicon_wafer"
+	prerequisites: [
+		{
+			id: "6FEB24A84042C923"
+			required: true
+		}
+		{
+			id: "169684FF01E2A239"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:530F4251BE3F80BD"
+			optional: false
+			type: "item"
+			item: "gtceu:silicon_wafer"
+			count: 1
+			consume: true
+		}
+	]
+}

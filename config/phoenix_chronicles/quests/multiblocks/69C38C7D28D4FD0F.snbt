@@ -1,0 +1,40 @@
+{
+	id: "69C38C7D28D4FD0F"
+	title: "{block.gtceu.large_electrolyzer}"
+	description: "\n{typeomega.quest.69C38C7D28D4FD0F.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 1100
+	positionY: 2600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.69C38C7D28D4FD0F.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_electrolyzer"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:447C72C2F6D1DD7C"
+			optional: false
+			type: "item"
+			item: "gtceu:large_electrolyzer"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

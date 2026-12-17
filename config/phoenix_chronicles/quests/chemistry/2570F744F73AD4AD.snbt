@@ -1,0 +1,34 @@
+{
+	id: "2570F744F73AD4AD"
+	title: "{typeomega.quest.2570F744F73AD4AD.title}"
+	description: "{typeomega.quest.2570F744F73AD4AD.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "6DC67C6BE4F84C4B"
+	positionX: 800
+	positionY: 4180
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2570F744F73AD4AD.subtitle}"
+	optional: true
+	icon_item: "gtceu:tetranitromethane_bucket"
+	prerequisites: [
+		{
+			id: "6DC67C6BE4F84C4B"
+			required: true
+		}
+		{
+			id: "40B4CC410C4481F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:37833DF44D79C294"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

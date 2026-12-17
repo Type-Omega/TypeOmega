@@ -1,0 +1,30 @@
+{
+	id: "5335E4596A319B78"
+	title: "{typeomega.quest.5335E4596A319B78.title}"
+	description: "{typeomega.quest.5335E4596A319B78.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "34709F31729C8E88"
+	positionX: 2000
+	positionY: 1520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5335E4596A319B78.subtitle}"
+	optional: true
+	icon_item: "gtceu:phenol_bucket"
+	prerequisites: [
+		{
+			id: "34709F31729C8E88"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3F1951D6FB9162F0"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

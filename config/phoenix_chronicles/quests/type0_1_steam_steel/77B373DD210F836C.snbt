@@ -1,0 +1,36 @@
+{
+	id: "77B373DD210F836C"
+	title: "{typeomega.quest.77B373DD210F836C.title}"
+	description: "{typeomega.quest.77B373DD210F836C.desc.0}\n\n{typeomega.quest.77B373DD210F836C.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "HEXAGON"
+	parent: "50EF7B4DD553FCF4"
+	positionX: 280
+	positionY: 660
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.77B373DD210F836C.subtitle}"
+	icon_item: "gtceu:lp_steam_forge_hammer"
+	prerequisites: [
+		{
+			id: "50EF7B4DD553FCF4"
+			required: true
+		}
+		{
+			id: "6DD3FF83516104EC"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3155FEF83B2784B4"
+			optional: false
+			type: "item"
+			item: "gtceu:lp_steam_forge_hammer"
+			count: 1
+			consume: true
+		}
+	]
+}

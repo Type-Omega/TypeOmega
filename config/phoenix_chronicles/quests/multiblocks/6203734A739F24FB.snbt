@@ -1,0 +1,40 @@
+{
+	id: "6203734A739F24FB"
+	title: "{block.gtna.stone_superheater}"
+	description: "\n{typeomega.quest.6203734A739F24FB.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 700
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6203734A739F24FB.subtitle}"
+	optional: true
+	icon_item: "gtna:stone_superheater"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4BAEA1DABDD8B817"
+			optional: false
+			type: "item"
+			item: "gtna:stone_superheater"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

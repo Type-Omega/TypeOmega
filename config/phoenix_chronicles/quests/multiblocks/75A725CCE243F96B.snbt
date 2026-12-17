@@ -1,0 +1,40 @@
+{
+	id: "75A725CCE243F96B"
+	title: "{block.gtna.stellar_containment_chamber}"
+	description: "\n{typeomega.quest.75A725CCE243F96B.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 4200
+	positionY: 4260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.75A725CCE243F96B.subtitle}"
+	optional: true
+	icon_item: "gtna:stellar_containment_chamber"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:18686C3BDC1EFA1E"
+			optional: false
+			type: "item"
+			item: "gtna:stellar_containment_chamber"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

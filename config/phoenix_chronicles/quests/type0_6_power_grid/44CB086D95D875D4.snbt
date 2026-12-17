@@ -1,0 +1,32 @@
+{
+	id: "44CB086D95D875D4"
+	title: "{typeomega.quest.44CB086D95D875D4.title}"
+	description: "{typeomega.quest.44CB086D95D875D4.desc.0}\n\n{typeomega.quest.44CB086D95D875D4.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "PENTAGON"
+	parent: "3A61F8B357B47A39"
+	positionX: 0
+	positionY: 200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.44CB086D95D875D4.subtitle}"
+	icon_item: "gtceu:hv_electric_motor"
+	prerequisites: [
+		{
+			id: "3A61F8B357B47A39"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:60A32A2C479FFC79"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_electric_motor"
+			count: 1
+			consume: true
+		}
+	]
+}

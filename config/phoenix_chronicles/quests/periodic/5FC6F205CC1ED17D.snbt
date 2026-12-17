@@ -1,0 +1,27 @@
+{
+	id: "5FC6F205CC1ED17D"
+	title: "{typeomega.quest.5FC6F205CC1ED17D.title}"
+	description: "{typeomega.quest.5FC6F205CC1ED17D.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 780
+	positionY: 240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5FC6F205CC1ED17D.subtitle}"
+	optional: true
+	icon_item: "gtceu:oxygen_bucket"
+	tasks: [
+		{
+			task_id: "typeomega:1C38546088C59F6C"
+			optional: false
+			type: "item"
+			item: "gtceu:oxygen_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

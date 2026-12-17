@@ -1,0 +1,30 @@
+{
+	id: "5A4BFDE06FF6D43B"
+	title: "{typeomega.quest.5A4BFDE06FF6D43B.title}"
+	description: "{typeomega.quest.5A4BFDE06FF6D43B.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "469BC29D567529A4"
+	positionX: 2100
+	positionY: 1520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5A4BFDE06FF6D43B.subtitle}"
+	optional: true
+	icon_item: "gtceu:butadiene_bucket"
+	prerequisites: [
+		{
+			id: "469BC29D567529A4"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:19C7645F95575C57"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "384381BB85B9D608"
+	title: "{typeomega.quest.384381BB85B9D608.title}"
+	description: "{typeomega.quest.384381BB85B9D608.desc.0}\n\n{typeomega.quest.384381BB85B9D608.desc.2}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "6A957568BB107D83"
+	positionX: -180
+	positionY: 1240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.384381BB85B9D608.subtitle}"
+	icon_item: "gtceu:bronze_ingot"
+	prerequisites: [
+		{
+			id: "6A957568BB107D83"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2CC7A3468B234D2F"
+			optional: false
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "350037C56156280E"
+	title: "{block.gtceu.coke_oven}"
+	description: "{gtceu.multiblock.coke_oven.description}\n{gtceu.machine.coke_oven.tooltip}\n\n{typeomega.quest.350037C56156280E.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 0
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.350037C56156280E.subtitle}"
+	optional: true
+	icon_item: "gtceu:coke_oven"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:445BD2233A9D9A32"
+			optional: false
+			type: "item"
+			item: "gtceu:coke_oven"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

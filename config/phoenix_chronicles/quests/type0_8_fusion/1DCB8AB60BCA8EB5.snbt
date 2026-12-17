@@ -1,0 +1,36 @@
+{
+	id: "1DCB8AB60BCA8EB5"
+	title: "{typeomega.quest.1DCB8AB60BCA8EB5.title}"
+	description: "{typeomega.quest.1DCB8AB60BCA8EB5.desc.0}\n\n{typeomega.quest.1DCB8AB60BCA8EB5.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "16B3216E91914BF7"
+	positionX: 0
+	positionY: 1320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1DCB8AB60BCA8EB5.subtitle}"
+	icon_item: "ad_astra:desh_tank"
+	prerequisites: [
+		{
+			id: "16B3216E91914BF7"
+			required: true
+		}
+		{
+			id: "511227EBD602283C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:781E6D50359A4D37"
+			optional: false
+			type: "item"
+			item: "ad_astra:desh_tank"
+			count: 1
+			consume: true
+		}
+	]
+}

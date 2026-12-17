@@ -1,0 +1,34 @@
+{
+	id: "7CF058702976D211"
+	title: "{typeomega.quest.7CF058702976D211.title}"
+	description: "{typeomega.quest.7CF058702976D211.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "DIAMOND"
+	parent: "639BF560AAC52206"
+	positionX: -680
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7CF058702976D211.subtitle}"
+	optional: true
+	icon_item: "ae2:pattern_provider"
+	prerequisites: [
+		{
+			id: "639BF560AAC52206"
+			required: true
+		}
+		{
+			id: "45745D95FE878AC3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5B89AE5FD95990D7"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

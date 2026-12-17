@@ -1,0 +1,41 @@
+{
+	id: "402519C2C61633D7"
+	title: "{typeomega.quest.402519C2C61633D7.title}"
+	description: "{typeomega.quest.402519C2C61633D7.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "GEAR"
+	parent: "4E855206AB78A60E"
+	positionX: 640
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.402519C2C61633D7.subtitle}"
+	optional: true
+	icon_item: "typeomega:mixing_plus"
+	prerequisites: [
+		{
+			id: "4E855206AB78A60E"
+			required: true
+		}
+		{
+			id: "7977D689BD41C031"
+			required: true
+		}
+		{
+			id: "267C6E35C250AD66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1495FCC7474F6526"
+			optional: false
+			type: "item"
+			item: "typeomega:mixing_plus"
+			count: 1
+			consume: true
+		}
+	]
+}

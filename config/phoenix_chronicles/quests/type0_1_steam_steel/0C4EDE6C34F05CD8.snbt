@@ -1,0 +1,32 @@
+{
+	id: "0C4EDE6C34F05CD8"
+	title: "{typeomega.quest.0C4EDE6C34F05CD8.title}"
+	description: "{typeomega.quest.0C4EDE6C34F05CD8.desc.0}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "DIAMOND"
+	parent: "423694DE631AB3C6"
+	positionX: 1240
+	positionY: 580
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0C4EDE6C34F05CD8.subtitle}"
+	icon_item: "gtna:large_steam_forming_press"
+	prerequisites: [
+		{
+			id: "423694DE631AB3C6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:408786536348DE44"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_forming_press"
+			count: 1
+			consume: true
+		}
+	]
+}

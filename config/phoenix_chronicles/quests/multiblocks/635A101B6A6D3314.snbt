@@ -1,0 +1,40 @@
+{
+	id: "635A101B6A6D3314"
+	title: "{block.gtna.steam_mega_compressor}"
+	description: "\n{typeomega.quest.635A101B6A6D3314.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "49C023B9BBA75B98"
+	positionX: 0
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.635A101B6A6D3314.subtitle}"
+	optional: true
+	icon_item: "gtna:steam_mega_compressor"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:69DB3F10EC665134"
+			optional: false
+			type: "item"
+			item: "gtna:steam_mega_compressor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

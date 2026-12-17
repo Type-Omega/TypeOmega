@@ -1,0 +1,32 @@
+{
+	id: "55773C0FE587BE72"
+	title: "{typeomega.quest.55773C0FE587BE72.title}"
+	description: "{typeomega.quest.55773C0FE587BE72.desc.0}\n\n{typeomega.quest.55773C0FE587BE72.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "01E28A1803F38B4A"
+	positionX: -320
+	positionY: 1160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.55773C0FE587BE72.subtitle}"
+	icon_item: "gtceu:mv_field_generator"
+	prerequisites: [
+		{
+			id: "01E28A1803F38B4A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2F81746E91EE83E2"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_field_generator"
+			count: 1
+			consume: true
+		}
+	]
+}

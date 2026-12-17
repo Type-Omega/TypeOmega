@@ -1,0 +1,40 @@
+{
+	id: "427E1276BFE8626F"
+	title: "{block.gtna.dyson_sphere_receiving_station}"
+	description: "\n{typeomega.quest.427E1276BFE8626F.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 3900
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.427E1276BFE8626F.subtitle}"
+	optional: true
+	icon_item: "gtna:dyson_sphere_receiving_station"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:75C489CFEBEBFD4E"
+			optional: false
+			type: "item"
+			item: "gtna:dyson_sphere_receiving_station"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

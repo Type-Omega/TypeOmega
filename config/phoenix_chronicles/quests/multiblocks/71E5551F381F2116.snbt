@@ -1,0 +1,40 @@
+{
+	id: "71E5551F381F2116"
+	title: "{block.gtceu.mega_blast_furnace}"
+	description: "\n{typeomega.quest.71E5551F381F2116.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "629451595D51E47B"
+	positionX: 500
+	positionY: 3280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.71E5551F381F2116.subtitle}"
+	optional: true
+	icon_item: "gtceu:mega_blast_furnace"
+	prerequisites: [
+		{
+			id: "629451595D51E47B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:45A0A6620F41B84E"
+			optional: false
+			type: "item"
+			item: "gtceu:mega_blast_furnace"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:naquadah_alloy_ingot"
+			count: 2
+		}
+	]
+}

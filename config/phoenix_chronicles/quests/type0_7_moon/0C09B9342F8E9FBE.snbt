@@ -1,0 +1,40 @@
+{
+	id: "0C09B9342F8E9FBE"
+	title: "{typeomega.quest.0C09B9342F8E9FBE.title}"
+	description: "{typeomega.quest.0C09B9342F8E9FBE.desc.0}\n\n{typeomega.quest.0C09B9342F8E9FBE.desc.2}"
+	chapter: "TYPE0_7_MOON"
+	shape: "PENTAGON"
+	parent: "0AB8BFAF6C72A8F9"
+	positionX: -160
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0C09B9342F8E9FBE.subtitle}"
+	icon_item: "typeomega:lunar_survey_data"
+	prerequisites: [
+		{
+			id: "0AB8BFAF6C72A8F9"
+			required: true
+		}
+		{
+			id: "5BACF8FD062F8804"
+			required: true
+		}
+		{
+			id: "41C28E8DB9484332"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:23F3BBA6A97A4F0C"
+			optional: false
+			type: "item"
+			item: "typeomega:lunar_survey_data"
+			count: 1
+			consume: true
+		}
+	]
+}

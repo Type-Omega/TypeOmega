@@ -1,0 +1,27 @@
+{
+	id: "390B70BFDBFA3FF9"
+	title: "{typeomega.quest.390B70BFDBFA3FF9.title}"
+	description: "{typeomega.quest.390B70BFDBFA3FF9.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 780
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.390B70BFDBFA3FF9.subtitle}"
+	optional: true
+	icon_item: "gtceu:sulfur_dust"
+	tasks: [
+		{
+			task_id: "typeomega:7DE2EDE542C3F649"
+			optional: false
+			type: "item"
+			item: "gtceu:sulfur_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

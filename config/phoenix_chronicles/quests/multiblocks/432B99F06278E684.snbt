@@ -1,0 +1,40 @@
+{
+	id: "432B99F06278E684"
+	title: "{block.gtna.dimensionally_transcendent_plasma_forge}"
+	description: "\n{typeomega.quest.432B99F06278E684.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2700
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.432B99F06278E684.subtitle}"
+	optional: true
+	icon_item: "gtna:dimensionally_transcendent_plasma_forge"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3286E43A0764B820"
+			optional: false
+			type: "item"
+			item: "gtna:dimensionally_transcendent_plasma_forge"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

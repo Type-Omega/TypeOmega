@@ -1,0 +1,38 @@
+{
+	id: "78D9E2F0372F0EF4"
+	title: "{typeomega.quest.78D9E2F0372F0EF4.title}"
+	description: "{typeomega.quest.78D9E2F0372F0EF4.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "3D01E2A0E2618D0C"
+	positionX: 2300
+	positionY: 2660
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.78D9E2F0372F0EF4.subtitle}"
+	optional: true
+	icon_item: "gtceu:inert_metal_mixture_dust"
+	prerequisites: [
+		{
+			id: "3D01E2A0E2618D0C"
+			required: true
+		}
+		{
+			id: "1EE3AF8ED80D00CD"
+			required: true
+		}
+		{
+			id: "1A9F964CF9703EDD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4FA20AE3881EF14D"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

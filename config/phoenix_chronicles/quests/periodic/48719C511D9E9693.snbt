@@ -1,0 +1,27 @@
+{
+	id: "48719C511D9E9693"
+	title: "{typeomega.quest.48719C511D9E9693.title}"
+	description: "{typeomega.quest.48719C511D9E9693.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -420
+	positionY: 1200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.48719C511D9E9693.subtitle}"
+	optional: true
+	icon_item: "gtceu:uranium_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:247BC4BDC96139D2"
+			optional: false
+			type: "item"
+			item: "gtceu:uranium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "2B60623506E19F28"
+	title: "{typeomega.quest.2B60623506E19F28.title}"
+	description: "{typeomega.quest.2B60623506E19F28.desc.0}\n\n{typeomega.quest.2B60623506E19F28.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "7CEA7EFEA8E9B256"
+	positionX: 840
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2B60623506E19F28.subtitle}"
+	icon_item: "gtceu:lv_field_generator"
+	prerequisites: [
+		{
+			id: "7CEA7EFEA8E9B256"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4357085340C01A98"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_field_generator"
+			count: 1
+			consume: true
+		}
+	]
+}

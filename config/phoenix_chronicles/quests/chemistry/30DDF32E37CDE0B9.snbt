@@ -1,0 +1,30 @@
+{
+	id: "30DDF32E37CDE0B9"
+	title: "{typeomega.quest.30DDF32E37CDE0B9.title}"
+	description: "{typeomega.quest.30DDF32E37CDE0B9.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "09F174EFD13D02AF"
+	positionX: 400
+	positionY: 4000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.30DDF32E37CDE0B9.subtitle}"
+	optional: true
+	icon_item: "gtceu:coke_dust"
+	prerequisites: [
+		{
+			id: "09F174EFD13D02AF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:643E41C2666D48DB"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

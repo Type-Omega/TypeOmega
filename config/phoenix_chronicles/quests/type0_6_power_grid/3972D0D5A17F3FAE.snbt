@@ -1,0 +1,36 @@
+{
+	id: "3972D0D5A17F3FAE"
+	title: "{typeomega.quest.3972D0D5A17F3FAE.title}"
+	description: "{typeomega.quest.3972D0D5A17F3FAE.desc.0}\n\n{typeomega.quest.3972D0D5A17F3FAE.desc.2}\n\n{typeomega.quest.3972D0D5A17F3FAE.desc.4}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "PENTAGON"
+	parent: "2165F42A8E2BAB6F"
+	positionX: -360
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3972D0D5A17F3FAE.subtitle}"
+	icon_item: "gtceu:argon_bucket"
+	prerequisites: [
+		{
+			id: "2165F42A8E2BAB6F"
+			required: true
+		}
+		{
+			id: "28218EBE936F9C83"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6D4A3BE88426D72D"
+			optional: false
+			type: "item"
+			item: "gtceu:argon_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

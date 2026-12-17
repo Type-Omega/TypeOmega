@@ -1,0 +1,30 @@
+{
+	id: "54359513D40E600A"
+	title: "{typeomega.quest.54359513D40E600A.title}"
+	description: "{typeomega.quest.54359513D40E600A.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "DIAMOND"
+	parent: "420ED93BC091AEF0"
+	positionX: 1080
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.54359513D40E600A.subtitle}"
+	optional: true
+	icon_item: "minecraft:gold_ingot"
+	prerequisites: [
+		{
+			id: "420ED93BC091AEF0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7793C658B3307FF1"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

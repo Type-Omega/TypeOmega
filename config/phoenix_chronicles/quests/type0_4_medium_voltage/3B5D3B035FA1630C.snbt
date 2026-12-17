@@ -1,0 +1,56 @@
+{
+	id: "3B5D3B035FA1630C"
+	title: "{typeomega.quest.3B5D3B035FA1630C.title}"
+	description: "{typeomega.quest.3B5D3B035FA1630C.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "HEXAGON"
+	parent: "39C2C18884075494"
+	positionX: 160
+	positionY: -960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3B5D3B035FA1630C.subtitle}"
+	icon_item: "gtceu:mv_bender"
+	prerequisites: [
+		{
+			id: "39C2C18884075494"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4849E110A38FBA94"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_bender"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:14B5E81722B5BE7A"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_wiremill"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:23DD81E1AD810331"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_extruder"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:3326E013895ADF15"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_lathe"
+			count: 1
+			consume: true
+		}
+	]
+}

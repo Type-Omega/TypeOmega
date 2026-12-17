@@ -1,0 +1,36 @@
+{
+	id: "2AEDE667DC0FCF01"
+	title: "{typeomega.quest.2AEDE667DC0FCF01.title}"
+	description: "{typeomega.quest.2AEDE667DC0FCF01.desc.0}\n\n{typeomega.quest.2AEDE667DC0FCF01.desc.2}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "18900879055C34A9"
+	positionX: 120
+	positionY: 320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2AEDE667DC0FCF01.subtitle}"
+	icon_item: "gtceu:dimethylamine_bucket"
+	prerequisites: [
+		{
+			id: "18900879055C34A9"
+			required: true
+		}
+		{
+			id: "701600AD71BD27C8"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:14E93053439C634B"
+			optional: false
+			type: "item"
+			item: "gtceu:dimethylamine_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

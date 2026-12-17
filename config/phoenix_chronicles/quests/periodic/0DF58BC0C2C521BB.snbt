@@ -1,0 +1,27 @@
+{
+	id: "0DF58BC0C2C521BB"
+	title: "{typeomega.quest.0DF58BC0C2C521BB.title}"
+	description: "{typeomega.quest.0DF58BC0C2C521BB.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -660
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0DF58BC0C2C521BB.subtitle}"
+	optional: true
+	icon_item: "gtceu:cerium_dust"
+	tasks: [
+		{
+			task_id: "typeomega:12A7A2F62978554B"
+			optional: false
+			type: "item"
+			item: "gtceu:cerium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

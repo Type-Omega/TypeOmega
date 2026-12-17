@@ -1,0 +1,30 @@
+{
+	id: "085963F78F9D6E45"
+	title: "{typeomega.quest.085963F78F9D6E45.title}"
+	description: "{typeomega.quest.085963F78F9D6E45.desc.0}\n\n{typeomega.quest.085963F78F9D6E45.desc.2}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "1A159F02DE6DD205"
+	positionX: 1800
+	positionY: 1140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.085963F78F9D6E45.subtitle}"
+	optional: true
+	icon_item: "gtceu:nitric_acid_bucket"
+	prerequisites: [
+		{
+			id: "1A159F02DE6DD205"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6384C9277072C857"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

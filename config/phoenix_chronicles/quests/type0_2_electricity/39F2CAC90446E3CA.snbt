@@ -1,0 +1,30 @@
+{
+	id: "39F2CAC90446E3CA"
+	title: "{typeomega.quest.39F2CAC90446E3CA.title}"
+	description: "{typeomega.quest.39F2CAC90446E3CA.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "DIAMOND"
+	parent: "6C4C8852EB3DF733"
+	positionX: -120
+	positionY: -120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.39F2CAC90446E3CA.subtitle}"
+	optional: true
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "6C4C8852EB3DF733"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0DEBAAADE0F8C8C4"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "11B1D953F675D865"
+	title: "{typeomega.quest.11B1D953F675D865.title}"
+	description: "{typeomega.quest.11B1D953F675D865.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "61B5EE15F890DD62"
+	positionX: 600
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.11B1D953F675D865.subtitle}"
+	icon_item: "gtceu:lv_chemical_reactor"
+	prerequisites: [
+		{
+			id: "61B5EE15F890DD62"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6B16FE8C8E00A72E"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_chemical_reactor"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	id: "300B0F0B24E908FD"
+	title: "{typeomega.quest.300B0F0B24E908FD.title}"
+	description: "{typeomega.quest.300B0F0B24E908FD.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "GEAR"
+	parent: "0894BE8B2745C3C5"
+	positionX: 240
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.300B0F0B24E908FD.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_mixer"
+	prerequisites: [
+		{
+			id: "0894BE8B2745C3C5"
+			required: true
+		}
+		{
+			id: "4F30152C26E39EC0"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:61D8C99FCC22D898"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_mixer"
+			count: 1
+			consume: true
+		}
+	]
+}

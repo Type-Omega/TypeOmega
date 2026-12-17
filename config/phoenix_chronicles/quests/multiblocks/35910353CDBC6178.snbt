@@ -1,0 +1,40 @@
+{
+	id: "35910353CDBC6178"
+	title: "{block.gtna.eye_of_wood}"
+	description: "\n{typeomega.quest.35910353CDBC6178.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "12109EC3AFEE15F3"
+	positionX: 3000
+	positionY: 940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.35910353CDBC6178.subtitle}"
+	optional: true
+	icon_item: "gtna:eye_of_wood"
+	prerequisites: [
+		{
+			id: "12109EC3AFEE15F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3106051DC044B1A1"
+			optional: false
+			type: "item"
+			item: "gtna:eye_of_wood"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:steel_ingot"
+			count: 4
+		}
+	]
+}

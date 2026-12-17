@@ -1,0 +1,30 @@
+{
+	id: "4C58C4CD61D5370D"
+	title: "{typeomega.quest.4C58C4CD61D5370D.title}"
+	description: "{typeomega.quest.4C58C4CD61D5370D.desc.0}\n\n{\"text\":\"https://discord.gg/TW5vugknk5\",\"color\":\"gold\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/TW5vugknk5\"}}\n\n{typeomega.quest.4C58C4CD61D5370D.desc.4}"
+	chapter: "WELCOME"
+	shape: "PENTAGON"
+	parent: "48ED4F35ECCFD529"
+	positionX: 0
+	positionY: 240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4C58C4CD61D5370D.subtitle}"
+	optional: true
+	icon_item: "minecraft:bell"
+	prerequisites: [
+		{
+			id: "48ED4F35ECCFD529"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2B594345D19AE8CC"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

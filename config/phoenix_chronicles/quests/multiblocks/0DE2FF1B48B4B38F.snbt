@@ -1,0 +1,40 @@
+{
+	id: "0DE2FF1B48B4B38F"
+	title: "{block.gtceu.large_extractor}"
+	description: "\n{typeomega.quest.0DE2FF1B48B4B38F.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 2000
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0DE2FF1B48B4B38F.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_extractor"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:16E02CF3AA270DED"
+			optional: false
+			type: "item"
+			item: "gtceu:large_extractor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

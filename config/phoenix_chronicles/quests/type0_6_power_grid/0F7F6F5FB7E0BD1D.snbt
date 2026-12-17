@@ -1,0 +1,32 @@
+{
+	id: "0F7F6F5FB7E0BD1D"
+	title: "{typeomega.quest.0F7F6F5FB7E0BD1D.title}"
+	description: "{typeomega.quest.0F7F6F5FB7E0BD1D.desc.0}\n\n{typeomega.quest.0F7F6F5FB7E0BD1D.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "5ECA2D711C47F7B9"
+	positionX: 480
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0F7F6F5FB7E0BD1D.subtitle}"
+	icon_item: "gtceu:lpic_wafer"
+	prerequisites: [
+		{
+			id: "5ECA2D711C47F7B9"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:507A67E07C3C9161"
+			optional: false
+			type: "item"
+			item: "gtceu:lpic_wafer"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "639C35AFBC329A04"
+	title: "{block.gtna.chemical_plant}"
+	description: "\n{typeomega.quest.639C35AFBC329A04.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 1000
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.639C35AFBC329A04.subtitle}"
+	optional: true
+	icon_item: "gtna:chemical_plant"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:451B56CB6ACBE8FA"
+			optional: false
+			type: "item"
+			item: "gtna:chemical_plant"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

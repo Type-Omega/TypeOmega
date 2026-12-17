@@ -1,0 +1,34 @@
+{
+	id: "12B6AE12DFFD2522"
+	title: "{typeomega.quest.12B6AE12DFFD2522.title}"
+	description: "{typeomega.quest.12B6AE12DFFD2522.desc.0}\n\n{typeomega.quest.12B6AE12DFFD2522.desc.2}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "28D1EBB3F762158F"
+	positionX: 2600
+	positionY: 3420
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.12B6AE12DFFD2522.subtitle}"
+	optional: true
+	icon_item: "gtceu:argon_bucket"
+	prerequisites: [
+		{
+			id: "28D1EBB3F762158F"
+			required: true
+		}
+		{
+			id: "28218EBE936F9C83"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:689EA7606303E60B"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

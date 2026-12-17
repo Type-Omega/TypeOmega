@@ -1,0 +1,30 @@
+{
+	id: "3DAA9E351958E05D"
+	title: "{typeomega.quest.3DAA9E351958E05D.title}"
+	description: "{typeomega.quest.3DAA9E351958E05D.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "15564BF91174FB74"
+	positionX: 800
+	positionY: 2480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3DAA9E351958E05D.subtitle}"
+	optional: true
+	icon_item: "typeomega:carbon_anode"
+	prerequisites: [
+		{
+			id: "15564BF91174FB74"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:64C1483B35828D72"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

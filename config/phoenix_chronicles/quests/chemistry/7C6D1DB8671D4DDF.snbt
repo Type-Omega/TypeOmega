@@ -1,0 +1,30 @@
+{
+	id: "7C6D1DB8671D4DDF"
+	title: "{typeomega.quest.7C6D1DB8671D4DDF.title}"
+	description: "{typeomega.quest.7C6D1DB8671D4DDF.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "15564BF91174FB74"
+	positionX: 1200
+	positionY: 3040
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7C6D1DB8671D4DDF.subtitle}"
+	optional: true
+	icon_item: "gtceu:borax_dust"
+	prerequisites: [
+		{
+			id: "15564BF91174FB74"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:492083695084D82E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

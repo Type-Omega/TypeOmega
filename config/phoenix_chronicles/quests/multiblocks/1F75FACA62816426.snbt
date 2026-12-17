@@ -1,0 +1,40 @@
+{
+	id: "1F75FACA62816426"
+	title: "{block.gtna.rare_earth_centrifugal}"
+	description: "\n{typeomega.quest.1F75FACA62816426.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 1100
+	positionY: 3960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1F75FACA62816426.subtitle}"
+	optional: true
+	icon_item: "gtna:rare_earth_centrifugal"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:01DB388894885AD2"
+			optional: false
+			type: "item"
+			item: "gtna:rare_earth_centrifugal"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

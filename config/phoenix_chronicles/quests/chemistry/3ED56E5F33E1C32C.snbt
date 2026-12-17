@@ -1,0 +1,38 @@
+{
+	id: "3ED56E5F33E1C32C"
+	title: "{typeomega.quest.3ED56E5F33E1C32C.title}"
+	description: "{typeomega.quest.3ED56E5F33E1C32C.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "4AF68D69894D6B5B"
+	positionX: 1700
+	positionY: 2100
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3ED56E5F33E1C32C.subtitle}"
+	optional: true
+	icon_item: "gtceu:naphtha_bucket"
+	prerequisites: [
+		{
+			id: "4AF68D69894D6B5B"
+			required: true
+		}
+		{
+			id: "3362263A843796EA"
+			required: true
+		}
+		{
+			id: "1D2312B21B27F74A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5C9A1BF325EC0166"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

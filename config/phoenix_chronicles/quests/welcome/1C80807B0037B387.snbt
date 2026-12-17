@@ -1,0 +1,30 @@
+{
+	id: "1C80807B0037B387"
+	title: "{typeomega.quest.1C80807B0037B387.title}"
+	description: "{typeomega.quest.1C80807B0037B387.desc.0}\n\n{typeomega.quest.1C80807B0037B387.desc.2}\n\n{typeomega.quest.1C80807B0037B387.desc.4}"
+	chapter: "WELCOME"
+	shape: "PENTAGON"
+	parent: "48ED4F35ECCFD529"
+	positionX: -240
+	positionY: -160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1C80807B0037B387.subtitle}"
+	optional: true
+	icon_item: "minecraft:map"
+	prerequisites: [
+		{
+			id: "48ED4F35ECCFD529"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1E84DFB212F83727"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

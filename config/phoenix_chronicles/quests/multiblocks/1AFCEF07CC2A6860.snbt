@@ -1,0 +1,40 @@
+{
+	id: "1AFCEF07CC2A6860"
+	title: "{block.typeomega.tokamak_hv}"
+	description: "{typeomega.machine.tokamak_hv.tooltip.closes}\n{typeomega.machine.tokamak_hv.tooltip.coolant}\n{typeomega.machine.tokamak_hv.tooltip.cools}\n{typeomega.machine.tokamak_hv.tooltip.cycle}\n{typeomega.machine.tokamak_hv.tooltip.dhe3}\n{typeomega.machine.tokamak_hv.tooltip.dt}\n{typeomega.machine.tokamak_hv.tooltip.dynamos}\n{typeomega.machine.tokamak_hv.tooltip.humor}\n{typeomega.machine.tokamak_hv.tooltip.no}\n{typeomega.machine.tokamak_hv.tooltip.no_overclock}\n{typeomega.machine.tokamak_hv.tooltip.start}\n\n{typeomega.quest.1AFCEF07CC2A6860.desc.12}"
+	chapter: "MULTIBLOCKS"
+	shape: "GEAR"
+	parent: "49C023B9BBA75B98"
+	positionX: 4400
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1AFCEF07CC2A6860.subtitle}"
+	optional: true
+	icon_item: "typeomega:tokamak_hv"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0A1537111E201C67"
+			optional: false
+			type: "item"
+			item: "typeomega:tokamak_hv"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

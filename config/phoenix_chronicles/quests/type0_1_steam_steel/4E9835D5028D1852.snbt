@@ -1,0 +1,36 @@
+{
+	id: "4E9835D5028D1852"
+	title: "{typeomega.quest.4E9835D5028D1852.title}"
+	description: "{typeomega.quest.4E9835D5028D1852.desc.0}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "6A43F76F3DEA721C"
+	positionX: -160
+	positionY: 120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4E9835D5028D1852.subtitle}"
+	icon_item: "modernspace:portable_central_teleporter"
+	prerequisites: [
+		{
+			id: "6A43F76F3DEA721C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6446FC2E0AB6EE26"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "modernspace:portable_central_teleporter"
+			count: 1
+		}
+	]
+}

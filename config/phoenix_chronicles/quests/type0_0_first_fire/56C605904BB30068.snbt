@@ -1,0 +1,32 @@
+{
+	id: "56C605904BB30068"
+	title: "{typeomega.quest.56C605904BB30068.title}"
+	description: "{typeomega.quest.56C605904BB30068.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "1E8B2B8F9D36A6DF"
+	positionX: 380
+	positionY: 1280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.56C605904BB30068.subtitle}"
+	icon_item: "gtceu:wrought_iron_ingot"
+	prerequisites: [
+		{
+			id: "1E8B2B8F9D36A6DF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0232E72170A01F8C"
+			optional: false
+			type: "item"
+			item: "gtceu:wrought_iron_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

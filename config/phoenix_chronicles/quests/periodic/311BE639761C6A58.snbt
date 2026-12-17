@@ -1,0 +1,27 @@
+{
+	id: "311BE639761C6A58"
+	title: "{typeomega.quest.311BE639761C6A58.title}"
+	description: "{typeomega.quest.311BE639761C6A58.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -180
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.311BE639761C6A58.subtitle}"
+	optional: true
+	icon_item: "minecraft:iron_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:71B079B65D944E31"
+			optional: false
+			type: "item"
+			item: "minecraft:iron_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

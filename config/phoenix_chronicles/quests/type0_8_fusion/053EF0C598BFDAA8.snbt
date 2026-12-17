@@ -1,0 +1,32 @@
+{
+	id: "053EF0C598BFDAA8"
+	title: "{typeomega.quest.053EF0C598BFDAA8.title}"
+	description: "{typeomega.quest.053EF0C598BFDAA8.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "708E39004F892C66"
+	positionX: -680
+	positionY: 200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.053EF0C598BFDAA8.subtitle}"
+	icon_item: "typeomega:sodium_tungstate_bucket"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2E3D2CD0C606C98C"
+			optional: false
+			type: "item"
+			item: "typeomega:sodium_tungstate_bucket"
+			count: 1
+			consume: true
+		}
+	]
+}

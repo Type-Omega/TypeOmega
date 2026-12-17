@@ -1,0 +1,40 @@
+{
+	id: "5273DB956E3F3720"
+	title: "{block.gtceu.bronze_large_boiler}"
+	description: "\n{typeomega.quest.5273DB956E3F3720.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "12109EC3AFEE15F3"
+	positionX: 0
+	positionY: 940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5273DB956E3F3720.subtitle}"
+	optional: true
+	icon_item: "gtceu:bronze_large_boiler"
+	prerequisites: [
+		{
+			id: "12109EC3AFEE15F3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6764BE4CC19E9ACB"
+			optional: false
+			type: "item"
+			item: "gtceu:bronze_large_boiler"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:steel_ingot"
+			count: 4
+		}
+	]
+}

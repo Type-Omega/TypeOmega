@@ -1,0 +1,32 @@
+{
+	id: "7855371D01D29EE0"
+	title: "{typeomega.quest.7855371D01D29EE0.title}"
+	description: "{typeomega.quest.7855371D01D29EE0.desc.0}\n\n{typeomega.quest.7855371D01D29EE0.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "0DD4B553E5ACF7A6"
+	positionX: -240
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7855371D01D29EE0.subtitle}"
+	icon_item: "gtceu:silver_foil"
+	prerequisites: [
+		{
+			id: "0DD4B553E5ACF7A6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3323929766324FCF"
+			optional: false
+			type: "item"
+			item: "gtceu:silver_foil"
+			count: 1
+			consume: true
+		}
+	]
+}

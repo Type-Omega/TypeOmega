@@ -1,0 +1,30 @@
+{
+	id: "396CB92788D4EDD4"
+	title: "{typeomega.quest.396CB92788D4EDD4.title}"
+	description: "{typeomega.quest.396CB92788D4EDD4.desc.0}\n\n{typeomega.quest.396CB92788D4EDD4.desc.2}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "37EA97DC81413FBD"
+	positionX: 800
+	positionY: 2280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.396CB92788D4EDD4.subtitle}"
+	optional: true
+	icon_item: "typeomega:alumina_dust"
+	prerequisites: [
+		{
+			id: "37EA97DC81413FBD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3A4ABACD92E7B411"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

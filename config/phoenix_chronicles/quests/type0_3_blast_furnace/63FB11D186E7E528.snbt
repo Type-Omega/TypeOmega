@@ -1,0 +1,32 @@
+{
+	id: "63FB11D186E7E528"
+	title: "{typeomega.quest.63FB11D186E7E528.title}"
+	description: "{typeomega.quest.63FB11D186E7E528.desc.0}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "725F1E8FCBB1BF05"
+	positionX: -120
+	positionY: 1320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.63FB11D186E7E528.subtitle}"
+	icon_item: "gtceu:wrought_iron_ingot"
+	prerequisites: [
+		{
+			id: "725F1E8FCBB1BF05"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:76AEBA7757EA5BBE"
+			optional: false
+			type: "item"
+			item: "gtceu:wrought_iron_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

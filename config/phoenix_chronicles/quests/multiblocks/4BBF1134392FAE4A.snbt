@@ -1,0 +1,40 @@
+{
+	id: "4BBF1134392FAE4A"
+	title: "{block.typeomega.separating_plus}"
+	description: "{typeomega.machine.separating_plus.tooltip.humor}\n{typeomega.machine.separating_plus.tooltip.purpose}\n\n{typeomega.quest.4BBF1134392FAE4A.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "GEAR"
+	parent: "0FB6866EFDE3AE94"
+	positionX: 4400
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4BBF1134392FAE4A.subtitle}"
+	optional: true
+	icon_item: "typeomega:separating_plus"
+	prerequisites: [
+		{
+			id: "0FB6866EFDE3AE94"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:36FC36D239FEED77"
+			optional: false
+			type: "item"
+			item: "typeomega:separating_plus"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:aluminium_ingot"
+			count: 4
+		}
+	]
+}

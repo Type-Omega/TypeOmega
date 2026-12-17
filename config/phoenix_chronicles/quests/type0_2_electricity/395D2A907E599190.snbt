@@ -1,0 +1,32 @@
+{
+	id: "395D2A907E599190"
+	title: "{typeomega.quest.395D2A907E599190.title}"
+	description: "{typeomega.quest.395D2A907E599190.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "61B5EE15F890DD62"
+	positionX: 360
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.395D2A907E599190.subtitle}"
+	icon_item: "gtceu:lv_fermenter"
+	prerequisites: [
+		{
+			id: "61B5EE15F890DD62"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:73FD8EE5C9B0035B"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_fermenter"
+			count: 1
+			consume: true
+		}
+	]
+}

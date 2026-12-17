@@ -1,0 +1,40 @@
+{
+	id: "1FA42C055EB1D5D9"
+	title: "{block.gtna.primitive_stone_furnace}"
+	description: "\n{typeomega.quest.1FA42C055EB1D5D9.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 0
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1FA42C055EB1D5D9.subtitle}"
+	optional: true
+	icon_item: "gtna:primitive_stone_furnace"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:42AB1563796B44C6"
+			optional: false
+			type: "item"
+			item: "gtna:primitive_stone_furnace"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

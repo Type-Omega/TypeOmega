@@ -1,0 +1,30 @@
+{
+	id: "3EAF36768AA0B731"
+	title: "{typeomega.quest.3EAF36768AA0B731.title}"
+	description: "{typeomega.quest.3EAF36768AA0B731.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5477184F53F22640"
+	positionX: 200
+	positionY: 4000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3EAF36768AA0B731.subtitle}"
+	optional: true
+	icon_item: "gtceu:antimony_trioxide_dust"
+	prerequisites: [
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4556624B12C6770F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

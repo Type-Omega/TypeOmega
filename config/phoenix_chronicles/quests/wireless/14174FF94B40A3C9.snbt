@@ -1,0 +1,32 @@
+{
+	id: "14174FF94B40A3C9"
+	title: "{typeomega.quest.14174FF94B40A3C9.title}"
+	description: ""
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "69734E3841835D23"
+	positionX: 600
+	positionY: 1240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.14174FF94B40A3C9.subtitle}"
+	icon_item: "gtna:nexus_capacitor_max"
+	prerequisites: [
+		{
+			id: "69734E3841835D23"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:425F047CFF001FE3"
+			optional: false
+			type: "item"
+			item: "gtna:nexus_capacitor_max"
+			count: 1
+			consume: true
+		}
+	]
+}

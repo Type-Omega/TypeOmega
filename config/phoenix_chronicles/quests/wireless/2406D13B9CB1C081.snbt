@@ -1,0 +1,32 @@
+{
+	id: "2406D13B9CB1C081"
+	title: "{typeomega.quest.2406D13B9CB1C081.title}"
+	description: "{typeomega.quest.2406D13B9CB1C081.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "743CBB040B47448D"
+	positionX: 760
+	positionY: 280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2406D13B9CB1C081.subtitle}"
+	icon_item: "gtna:wireless_energy_hatch_1a_iv"
+	prerequisites: [
+		{
+			id: "743CBB040B47448D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2C106D311F2E207B"
+			optional: false
+			type: "item"
+			item: "gtna:wireless_energy_hatch_1a_iv"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "389C0053A3D1E3C9"
+	title: "{typeomega.quest.389C0053A3D1E3C9.title}"
+	description: "{typeomega.quest.389C0053A3D1E3C9.desc.0}\n\n{typeomega.quest.389C0053A3D1E3C9.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "191DDE67898C4659"
+	positionX: 240
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.389C0053A3D1E3C9.subtitle}"
+	icon_item: "gtceu:cobalt_brass_buzz_saw_blade"
+	prerequisites: [
+		{
+			id: "191DDE67898C4659"
+			required: true
+		}
+		{
+			id: "5DF55B71153E3A6D"
+			required: true
+		}
+		{
+			id: "7425592C2BF036E4"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5652F3C90FAF2A29"
+			optional: false
+			type: "item"
+			item: "gtceu:cobalt_brass_buzz_saw_blade"
+			count: 1
+			consume: true
+		}
+	]
+}

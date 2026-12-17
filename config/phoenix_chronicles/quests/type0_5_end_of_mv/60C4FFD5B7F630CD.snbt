@@ -1,0 +1,33 @@
+{
+	id: "60C4FFD5B7F630CD"
+	title: "{typeomega.quest.60C4FFD5B7F630CD.title}"
+	description: "{typeomega.quest.60C4FFD5B7F630CD.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "OCTAGON"
+	parent: "4305C606029937A6"
+	positionX: 840
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.60C4FFD5B7F630CD.subtitle}"
+	icon_item: "gtceu:diesel_bucket"
+	prerequisites: [
+		{
+			id: "4305C606029937A6"
+			required: true
+		}
+		{
+			id: "7C61E0CAF3E2A6D2"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:41DF433E1DECB367"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

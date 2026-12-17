@@ -1,0 +1,36 @@
+{
+	id: "21AD28D820DFECB8"
+	title: "{typeomega.quest.21AD28D820DFECB8.title}"
+	description: "{typeomega.quest.21AD28D820DFECB8.desc.0}\n\n{typeomega.quest.21AD28D820DFECB8.desc.2}"
+	chapter: "BEES"
+	shape: "GEAR"
+	parent: "1D7DEEAD4BE44447"
+	positionX: 1200
+	positionY: -560
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.21AD28D820DFECB8.subtitle}"
+	icon_item: "gtceu:purified_copper_ore"
+	prerequisites: [
+		{
+			id: "1D7DEEAD4BE44447"
+			required: true
+		}
+		{
+			id: "59557BA3E17B5A83"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2B81957D06B8B51F"
+			optional: false
+			type: "item"
+			item: "gtceu:purified_copper_ore"
+			count: 4
+			consume: true
+		}
+	]
+}

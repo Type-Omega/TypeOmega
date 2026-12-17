@@ -1,0 +1,30 @@
+{
+	id: "36D10E570CCF6474"
+	title: "{typeomega.quest.36D10E570CCF6474.title}"
+	description: "{typeomega.quest.36D10E570CCF6474.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "0848000906402B37"
+	positionX: 2780
+	positionY: 3140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.36D10E570CCF6474.subtitle}"
+	optional: true
+	icon_item: "typeomega:zip_d_rocket_fuel_bucket"
+	prerequisites: [
+		{
+			id: "0848000906402B37"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1B5D704CBD921620"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

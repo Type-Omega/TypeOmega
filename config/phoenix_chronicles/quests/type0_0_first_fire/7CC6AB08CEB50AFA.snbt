@@ -1,0 +1,36 @@
+{
+	id: "7CC6AB08CEB50AFA"
+	title: "{typeomega.quest.7CC6AB08CEB50AFA.title}"
+	description: "{typeomega.quest.7CC6AB08CEB50AFA.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "DIAMOND"
+	parent: "77C098D4A3FFFC38"
+	positionX: -200
+	positionY: 800
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7CC6AB08CEB50AFA.subtitle}"
+	optional: true
+	icon_item: "gtceu:cassiterite_indicator"
+	prerequisites: [
+		{
+			id: "77C098D4A3FFFC38"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:668B2F78AFB8C48C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/typeomega subsidiary give prospector"
+		}
+	]
+}

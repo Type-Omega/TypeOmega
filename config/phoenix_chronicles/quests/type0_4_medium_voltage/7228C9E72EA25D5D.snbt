@@ -1,0 +1,30 @@
+{
+	id: "7228C9E72EA25D5D"
+	title: "{typeomega.quest.7228C9E72EA25D5D.title}"
+	description: "{typeomega.quest.7228C9E72EA25D5D.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "DIAMOND"
+	parent: "45F4D3FA62FDF280"
+	positionX: -160
+	positionY: -1120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7228C9E72EA25D5D.subtitle}"
+	optional: true
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "45F4D3FA62FDF280"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:61FCDB3BCD0F4618"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

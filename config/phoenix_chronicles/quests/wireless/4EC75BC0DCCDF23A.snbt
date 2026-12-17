@@ -1,0 +1,32 @@
+{
+	id: "4EC75BC0DCCDF23A"
+	title: "{typeomega.quest.4EC75BC0DCCDF23A.title}"
+	description: "{typeomega.quest.4EC75BC0DCCDF23A.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "63AEBFBFB432C5DD"
+	positionX: -160
+	positionY: 180
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4EC75BC0DCCDF23A.subtitle}"
+	icon_item: "gtceu:energy_detector_cover"
+	prerequisites: [
+		{
+			id: "63AEBFBFB432C5DD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5E66E1B5B63B3FAF"
+			optional: false
+			type: "item"
+			item: "gtceu:energy_detector_cover"
+			count: 1
+			consume: true
+		}
+	]
+}

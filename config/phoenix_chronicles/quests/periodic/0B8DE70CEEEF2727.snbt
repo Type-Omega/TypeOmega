@@ -1,0 +1,27 @@
+{
+	id: "0B8DE70CEEEF2727"
+	title: "{typeomega.quest.0B8DE70CEEEF2727.title}"
+	description: "{typeomega.quest.0B8DE70CEEEF2727.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -900
+	positionY: 240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0B8DE70CEEEF2727.subtitle}"
+	optional: true
+	icon_item: "gtceu:beryllium_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:5E3034C24D3DE742"
+			optional: false
+			type: "item"
+			item: "gtceu:beryllium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,60 @@
+{
+	id: "79E4712146E67EC8"
+	title: "{typeomega.quest.79E4712146E67EC8.title}"
+	description: "{typeomega.quest.79E4712146E67EC8.desc.0}\n\n{typeomega.quest.79E4712146E67EC8.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "GEAR"
+	parent: "3A0C3C18538F954C"
+	positionX: -320
+	positionY: 1200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.79E4712146E67EC8.subtitle}"
+	icon_item: "typeomega:tokamak_hv"
+	prerequisites: [
+		{
+			id: "3A0C3C18538F954C"
+			required: true
+		}
+		{
+			id: "057171B430001709"
+			required: true
+		}
+		{
+			id: "19F8B4730DCE70ED"
+			required: true
+		}
+		{
+			id: "0883B63ECAD7BC52"
+			required: true
+		}
+		{
+			id: "3C08B93BCA111DB2"
+			required: true
+		}
+		{
+			id: "4FE58E52746FFAF9"
+			required: true
+		}
+		{
+			id: "71DB35961425AB92"
+			required: true
+		}
+		{
+			id: "27938C3E79F8D5CB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:667D30374B90EC1F"
+			optional: false
+			type: "item"
+			item: "typeomega:tokamak_hv"
+			count: 1
+			consume: true
+		}
+	]
+}

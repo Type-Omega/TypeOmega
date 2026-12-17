@@ -1,0 +1,40 @@
+{
+	id: "336F0789AE0BA4D1"
+	title: "{typeomega.quest.336F0789AE0BA4D1.title}"
+	description: "{typeomega.quest.336F0789AE0BA4D1.desc.0}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "GEAR"
+	parent: "0128ABAEBE252D60"
+	positionX: 160
+	positionY: 400
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.336F0789AE0BA4D1.subtitle}"
+	icon_item: "typeomega:processing_plus"
+	prerequisites: [
+		{
+			id: "0128ABAEBE252D60"
+			required: true
+		}
+		{
+			id: "7977D689BD41C031"
+			required: true
+		}
+		{
+			id: "267C6E35C250AD66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6791491C587FC399"
+			optional: false
+			type: "item"
+			item: "typeomega:processing_plus"
+			count: 1
+			consume: true
+		}
+	]
+}

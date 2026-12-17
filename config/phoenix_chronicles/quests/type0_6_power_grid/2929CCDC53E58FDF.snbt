@@ -1,0 +1,40 @@
+{
+	id: "2929CCDC53E58FDF"
+	title: "{typeomega.quest.2929CCDC53E58FDF.title}"
+	description: "{typeomega.quest.2929CCDC53E58FDF.desc.0}\n\n{typeomega.quest.2929CCDC53E58FDF.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "3A61F8B357B47A39"
+	positionX: -640
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2929CCDC53E58FDF.subtitle}"
+	icon_item: "gtceu:blue_alloy_ingot"
+	prerequisites: [
+		{
+			id: "3A61F8B357B47A39"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:620FF332D4472D80"
+			optional: false
+			type: "item"
+			item: "gtceu:blue_alloy_ingot"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:4E9ADB037C986053"
+			optional: false
+			type: "item"
+			item: "gtceu:blue_alloy_bolt"
+			count: 1
+			consume: true
+		}
+	]
+}

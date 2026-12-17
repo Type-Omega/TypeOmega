@@ -1,0 +1,36 @@
+{
+	id: "024D3AC3B1F1CDE3"
+	title: "{typeomega.quest.024D3AC3B1F1CDE3.title}"
+	description: "{typeomega.quest.024D3AC3B1F1CDE3.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "38405D3C982D41BD"
+	positionX: -600
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.024D3AC3B1F1CDE3.subtitle}"
+	icon_item: "gtceu:lv_sifter"
+	prerequisites: [
+		{
+			id: "38405D3C982D41BD"
+			required: true
+		}
+		{
+			id: "7397E7E5E0BCA611"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0AFA8C282DF88075"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_sifter"
+			count: 1
+			consume: true
+		}
+	]
+}

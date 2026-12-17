@@ -1,0 +1,40 @@
+{
+	id: "33F9D7724A1C1FB1"
+	title: "{block.gtna.assembler_module}"
+	description: "\n{typeomega.quest.33F9D7724A1C1FB1.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2000
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.33F9D7724A1C1FB1.subtitle}"
+	optional: true
+	icon_item: "gtna:assembler_module"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:31DC0AA0268B484D"
+			optional: false
+			type: "item"
+			item: "gtna:assembler_module"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

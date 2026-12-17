@@ -1,0 +1,40 @@
+{
+	id: "47FFFDB05D6C2121"
+	title: "{block.typeomega.national_dispatch_center}"
+	description: "{typeomega.machine.national_dispatch_center.tooltip.gate}\n{typeomega.machine.national_dispatch_center.tooltip.humor}\n{typeomega.machine.national_dispatch_center.tooltip.purpose}\n{typeomega.machine.national_dispatch_center.tooltip.recipe}\n{typeomega.machine.national_dispatch_center.tooltip.transponder}\n\n{typeomega.quest.47FFFDB05D6C2121.desc.6}"
+	chapter: "MULTIBLOCKS"
+	shape: "GEAR"
+	parent: "7083ACEA5E57DB44"
+	positionX: 4300
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.47FFFDB05D6C2121.subtitle}"
+	optional: true
+	icon_item: "typeomega:national_dispatch_center"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:126B56877E6F8AA7"
+			optional: false
+			type: "item"
+			item: "typeomega:national_dispatch_center"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

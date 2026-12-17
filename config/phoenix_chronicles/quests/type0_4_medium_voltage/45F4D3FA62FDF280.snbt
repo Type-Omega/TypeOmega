@@ -1,0 +1,29 @@
+{
+	id: "45F4D3FA62FDF280"
+	title: "{typeomega.quest.45F4D3FA62FDF280.title}"
+	description: "{typeomega.quest.45F4D3FA62FDF280.desc.0}\n\n{typeomega.quest.45F4D3FA62FDF280.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "GEAR"
+	parent: "15564BF91174FB74"
+	positionX: 0
+	positionY: -1120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.45F4D3FA62FDF280.subtitle}"
+	icon_item: "gtceu:mv_machine_casing"
+	prerequisites: [
+		{
+			id: "15564BF91174FB74"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0EA2FC6C22D02FEC"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

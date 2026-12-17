@@ -1,0 +1,30 @@
+{
+	id: "02FD70AB6F28F4E7"
+	title: "{typeomega.quest.02FD70AB6F28F4E7.title}"
+	description: "{typeomega.quest.02FD70AB6F28F4E7.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "1CB84FA42582CCBA"
+	positionX: 700
+	positionY: 4000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.02FD70AB6F28F4E7.subtitle}"
+	optional: true
+	icon_item: "gtceu:hydro_cracked_butene_bucket"
+	prerequisites: [
+		{
+			id: "1CB84FA42582CCBA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3475E9B65AC59CEC"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

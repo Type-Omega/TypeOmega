@@ -1,0 +1,34 @@
+{
+	id: "5605589C601751C6"
+	title: "{typeomega.quest.5605589C601751C6.title}"
+	description: "{typeomega.quest.5605589C601751C6.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7027978B1A41559C"
+	positionX: 3160
+	positionY: 860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5605589C601751C6.subtitle}"
+	optional: true
+	icon_item: "gtceu:diluted_sulfuric_acid_bucket"
+	prerequisites: [
+		{
+			id: "7027978B1A41559C"
+			required: true
+		}
+		{
+			id: "351F45CF5C07767F"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:21E6F8ACB88E19A4"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	id: "12BBF5924D6C5E16"
+	title: "{typeomega.quest.12BBF5924D6C5E16.title}"
+	description: "{typeomega.quest.12BBF5924D6C5E16.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "5AEEAD9416369E09"
+	positionX: 1200
+	positionY: 1900
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.12BBF5924D6C5E16.subtitle}"
+	optional: true
+	icon_item: "gtceu:sulfuric_light_fuel_bucket"
+	prerequisites: [
+		{
+			id: "5AEEAD9416369E09"
+			required: true
+		}
+		{
+			id: "09F174EFD13D02AF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5BB10BA41D6DCE3A"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

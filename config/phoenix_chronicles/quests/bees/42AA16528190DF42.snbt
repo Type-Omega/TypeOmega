@@ -1,0 +1,32 @@
+{
+	id: "42AA16528190DF42"
+	title: "{typeomega.quest.42AA16528190DF42.title}"
+	description: "{typeomega.quest.42AA16528190DF42.desc.0}"
+	chapter: "BEES"
+	shape: "SQUARE"
+	parent: "573571971D99A31B"
+	positionX: 1040
+	positionY: -320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.42AA16528190DF42.subtitle}"
+	icon_item: "gtceu:sticky_resin"
+	prerequisites: [
+		{
+			id: "573571971D99A31B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:60426B0B95A0297A"
+			optional: false
+			type: "item"
+			item: "gtceu:sticky_resin"
+			count: 8
+			consume: true
+		}
+	]
+}

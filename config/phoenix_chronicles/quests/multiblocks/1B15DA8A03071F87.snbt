@@ -1,0 +1,40 @@
+{
+	id: "1B15DA8A03071F87"
+	title: "{block.gtceu.large_solidifier}"
+	description: "\n{typeomega.quest.1B15DA8A03071F87.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 2000
+	positionY: 2700
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1B15DA8A03071F87.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_solidifier"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:63C9ABFBBB569DE4"
+			optional: false
+			type: "item"
+			item: "gtceu:large_solidifier"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

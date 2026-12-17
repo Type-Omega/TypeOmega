@@ -1,0 +1,30 @@
+{
+	id: "0D53D556166D2C0E"
+	title: "{typeomega.quest.0D53D556166D2C0E.title}"
+	description: "{typeomega.quest.0D53D556166D2C0E.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "55B9E4A1217B219A"
+	positionX: 3160
+	positionY: 760
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0D53D556166D2C0E.subtitle}"
+	optional: true
+	icon_item: "gtceu:zincite_dust"
+	prerequisites: [
+		{
+			id: "55B9E4A1217B219A"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:58F395AFAF80801F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

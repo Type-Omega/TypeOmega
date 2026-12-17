@@ -1,0 +1,27 @@
+{
+	id: "5EE9004C294C4B73"
+	title: "{typeomega.quest.5EE9004C294C4B73.title}"
+	description: "{typeomega.quest.5EE9004C294C4B73.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 180
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5EE9004C294C4B73.subtitle}"
+	optional: true
+	icon_item: "minecraft:gold_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:2D1584500E42D7B1"
+			optional: false
+			type: "item"
+			item: "minecraft:gold_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

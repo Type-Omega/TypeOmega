@@ -1,0 +1,36 @@
+{
+	id: "6325F31622384BBB"
+	title: "{typeomega.quest.6325F31622384BBB.title}"
+	description: "{typeomega.quest.6325F31622384BBB.desc.0}\n\n{typeomega.quest.6325F31622384BBB.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "PENTAGON"
+	parent: "262094AD2EA75BC3"
+	positionX: -480
+	positionY: -280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6325F31622384BBB.subtitle}"
+	icon_item: "gtceu:stainless_steel_ingot"
+	prerequisites: [
+		{
+			id: "262094AD2EA75BC3"
+			required: true
+		}
+		{
+			id: "1BC5E406FFE40EE3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:570CCBCE0302151A"
+			optional: false
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

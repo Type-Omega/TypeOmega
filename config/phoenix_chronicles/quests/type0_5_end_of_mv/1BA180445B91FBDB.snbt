@@ -1,0 +1,40 @@
+{
+	id: "1BA180445B91FBDB"
+	title: "{typeomega.quest.1BA180445B91FBDB.title}"
+	description: "{typeomega.quest.1BA180445B91FBDB.desc.0}\n\n{typeomega.quest.1BA180445B91FBDB.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "118F870F9DD21D0B"
+	positionX: -160
+	positionY: 320
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1BA180445B91FBDB.subtitle}"
+	icon_item: "gtceu:ram_wafer"
+	prerequisites: [
+		{
+			id: "118F870F9DD21D0B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2012FAFCE2A50707"
+			optional: false
+			type: "item"
+			item: "gtceu:ram_wafer"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:1B1102E102E40D2A"
+			optional: false
+			type: "item"
+			item: "gtceu:ram_chip"
+			count: 1
+			consume: true
+		}
+	]
+}

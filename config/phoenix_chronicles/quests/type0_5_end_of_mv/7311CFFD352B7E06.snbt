@@ -1,0 +1,32 @@
+{
+	id: "7311CFFD352B7E06"
+	title: "{typeomega.quest.7311CFFD352B7E06.title}"
+	description: "{typeomega.quest.7311CFFD352B7E06.desc.0}\n\n{typeomega.quest.7311CFFD352B7E06.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "206EE8B00185A295"
+	positionX: -520
+	positionY: 400
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7311CFFD352B7E06.subtitle}"
+	icon_item: "gtceu:plastic_printed_circuit_board"
+	prerequisites: [
+		{
+			id: "206EE8B00185A295"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3AD4CF414170D6D9"
+			optional: false
+			type: "item"
+			item: "gtceu:plastic_printed_circuit_board"
+			count: 1
+			consume: true
+		}
+	]
+}

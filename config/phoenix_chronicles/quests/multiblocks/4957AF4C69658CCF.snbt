@@ -1,0 +1,40 @@
+{
+	id: "4957AF4C69658CCF"
+	title: "{block.gtceu.large_extruder}"
+	description: "\n{typeomega.quest.4957AF4C69658CCF.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 2200
+	positionY: 2600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4957AF4C69658CCF.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_extruder"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7C2BB18C29D7FBF7"
+			optional: false
+			type: "item"
+			item: "gtceu:large_extruder"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

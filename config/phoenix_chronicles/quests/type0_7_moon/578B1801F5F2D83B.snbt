@@ -1,0 +1,30 @@
+{
+	id: "578B1801F5F2D83B"
+	title: "{typeomega.quest.578B1801F5F2D83B.title}"
+	description: "{typeomega.quest.578B1801F5F2D83B.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "DIAMOND"
+	parent: "0C09B9342F8E9FBE"
+	positionX: -160
+	positionY: 1120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.578B1801F5F2D83B.subtitle}"
+	optional: true
+	icon_item: "ad_astra:earth_globe"
+	prerequisites: [
+		{
+			id: "0C09B9342F8E9FBE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0BE4B9E3114EE8F5"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

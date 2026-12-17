@@ -1,0 +1,32 @@
+{
+	id: "4D4EDD4BB607C236"
+	title: "{typeomega.quest.4D4EDD4BB607C236.title}"
+	description: "{typeomega.quest.4D4EDD4BB607C236.desc.0}\n\n{typeomega.quest.4D4EDD4BB607C236.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "708E39004F892C66"
+	positionX: 320
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4D4EDD4BB607C236.subtitle}"
+	icon_item: "typeomega:boric_acid_dust"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7C989087A03F5F74"
+			optional: false
+			type: "item"
+			item: "typeomega:boric_acid_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "7797C45E8479B7BD"
+	title: "{typeomega.quest.7797C45E8479B7BD.title}"
+	description: "{typeomega.quest.7797C45E8479B7BD.desc.0}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "7D9973D7A8A90315"
+	positionX: -120
+	positionY: -280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7797C45E8479B7BD.subtitle}"
+	icon_item: "gtna:manganese_universal_pipe"
+	prerequisites: [
+		{
+			id: "7D9973D7A8A90315"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:76F48183A3EC0B24"
+			optional: false
+			type: "item"
+			item: "gtna:manganese_universal_pipe"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	id: "37EA97DC81413FBD"
+	title: "{typeomega.quest.37EA97DC81413FBD.title}"
+	description: "{typeomega.quest.37EA97DC81413FBD.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "36E9D256DB3E6C1C"
+	positionX: 700
+	positionY: 2480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.37EA97DC81413FBD.subtitle}"
+	optional: true
+	icon_item: "typeomega:aluminium_hydroxide_dust"
+	prerequisites: [
+		{
+			id: "36E9D256DB3E6C1C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:55F2D284583CE80A"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

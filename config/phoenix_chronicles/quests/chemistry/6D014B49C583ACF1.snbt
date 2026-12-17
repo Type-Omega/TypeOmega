@@ -1,0 +1,38 @@
+{
+	id: "6D014B49C583ACF1"
+	title: "{typeomega.quest.6D014B49C583ACF1.title}"
+	description: "{typeomega.quest.6D014B49C583ACF1.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "78D9E2F0372F0EF4"
+	positionX: 2960
+	positionY: 2660
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6D014B49C583ACF1.subtitle}"
+	optional: true
+	icon_item: "gtceu:rhodium_sulfate_bucket"
+	prerequisites: [
+		{
+			id: "78D9E2F0372F0EF4"
+			required: true
+		}
+		{
+			id: "7027978B1A41559C"
+			required: true
+		}
+		{
+			id: "5477184F53F22640"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:17CD376FB6A14C11"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	id: "049F0A4117FD5051"
+	title: "{typeomega.quest.049F0A4117FD5051.title}"
+	description: "{typeomega.quest.049F0A4117FD5051.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -60
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.049F0A4117FD5051.subtitle}"
+	optional: true
+	icon_item: "gtceu:iridium_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:094EBFC4C786894A"
+			optional: false
+			type: "item"
+			item: "gtceu:iridium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

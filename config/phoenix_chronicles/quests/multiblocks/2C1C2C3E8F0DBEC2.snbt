@@ -1,0 +1,40 @@
+{
+	id: "2C1C2C3E8F0DBEC2"
+	title: "{block.gtna.bec_io_node}"
+	description: "\n{typeomega.quest.2C1C2C3E8F0DBEC2.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 4500
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2C1C2C3E8F0DBEC2.subtitle}"
+	optional: true
+	icon_item: "gtna:bec_io_node"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:109BAC2248D7EDAF"
+			optional: false
+			type: "item"
+			item: "gtna:bec_io_node"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

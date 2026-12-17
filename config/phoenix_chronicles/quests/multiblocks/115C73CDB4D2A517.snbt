@@ -1,0 +1,36 @@
+{
+	id: "115C73CDB4D2A517"
+	title: "{typeomega.quest.115C73CDB4D2A517.title}"
+	description: "{typeomega.quest.115C73CDB4D2A517.desc.0}"
+	chapter: "MULTIBLOCKS"
+	shape: "SQUARE"
+	parent: "3C08B93BCA111DB2"
+	positionX: -200
+	positionY: 2600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.115C73CDB4D2A517.subtitle}"
+	icon_item: "gtceu:iv_machine_hull"
+	prerequisites: [
+		{
+			id: "3C08B93BCA111DB2"
+			required: true
+		}
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:255AB254DC2B9BC2"
+			optional: false
+			type: "item"
+			item: "gtceu:iv_machine_hull"
+			count: 1
+			consume: true
+		}
+	]
+}

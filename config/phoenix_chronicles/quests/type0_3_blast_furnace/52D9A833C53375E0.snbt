@@ -1,0 +1,36 @@
+{
+	id: "52D9A833C53375E0"
+	title: "{typeomega.quest.52D9A833C53375E0.title}"
+	description: "{typeomega.quest.52D9A833C53375E0.desc.0}\n\n{typeomega.quest.52D9A833C53375E0.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "CIRCLE"
+	parent: "2A6D82D83872C430"
+	positionX: -240
+	positionY: 240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.52D9A833C53375E0.subtitle}"
+	icon_item: "gtceu:cupronickel_double_wire"
+	prerequisites: [
+		{
+			id: "2A6D82D83872C430"
+			required: true
+		}
+		{
+			id: "1152F3AEC309C8C8"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1BF5963E218E25E2"
+			optional: false
+			type: "item"
+			item: "gtceu:cupronickel_double_wire"
+			count: 1
+			consume: true
+		}
+	]
+}

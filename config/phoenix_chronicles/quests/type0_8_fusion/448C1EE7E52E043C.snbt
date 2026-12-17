@@ -1,0 +1,32 @@
+{
+	id: "448C1EE7E52E043C"
+	title: "{typeomega.quest.448C1EE7E52E043C.title}"
+	description: "{typeomega.quest.448C1EE7E52E043C.desc.0}\n\n{typeomega.quest.448C1EE7E52E043C.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "450B0254D2EBDB01"
+	positionX: 800
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.448C1EE7E52E043C.subtitle}"
+	icon_item: "gtceu:data_orb"
+	prerequisites: [
+		{
+			id: "450B0254D2EBDB01"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2F4B7CB72C00A7FF"
+			optional: false
+			type: "item"
+			item: "gtceu:data_orb"
+			count: 1
+			consume: true
+		}
+	]
+}

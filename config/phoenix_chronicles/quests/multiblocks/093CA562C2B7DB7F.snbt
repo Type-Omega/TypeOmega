@@ -1,0 +1,40 @@
+{
+	id: "093CA562C2B7DB7F"
+	title: "{block.gtna.steam_cobbler}"
+	description: "\n{typeomega.quest.093CA562C2B7DB7F.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 100
+	positionY: 600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.093CA562C2B7DB7F.subtitle}"
+	optional: true
+	icon_item: "gtna:steam_cobbler"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7C316CD2E1CA7956"
+			optional: false
+			type: "item"
+			item: "gtna:steam_cobbler"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

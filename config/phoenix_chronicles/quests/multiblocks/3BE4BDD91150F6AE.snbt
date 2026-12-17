@@ -1,0 +1,40 @@
+{
+	id: "3BE4BDD91150F6AE"
+	title: "{block.gtceu.large_centrifuge}"
+	description: "\n{typeomega.quest.3BE4BDD91150F6AE.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 1200
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3BE4BDD91150F6AE.subtitle}"
+	optional: true
+	icon_item: "gtceu:large_centrifuge"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4E512297A1458CB1"
+			optional: false
+			type: "item"
+			item: "gtceu:large_centrifuge"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	id: "06295F0F5ED68026"
+	title: "{typeomega.quest.06295F0F5ED68026.title}"
+	description: "{typeomega.quest.06295F0F5ED68026.desc.0}\n\n{typeomega.quest.06295F0F5ED68026.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "0DD4B553E5ACF7A6"
+	positionX: 320
+	positionY: -160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.06295F0F5ED68026.subtitle}"
+	icon_item: "gtceu:ruby_lens"
+	prerequisites: [
+		{
+			id: "0DD4B553E5ACF7A6"
+			required: true
+		}
+		{
+			id: "024D3AC3B1F1CDE3"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5A4CFBC2DDCE3EEB"
+			optional: false
+			type: "item"
+			item: "gtceu:ruby_lens"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,48 @@
+{
+	id: "61F656C6F75044AF"
+	title: "{typeomega.quest.61F656C6F75044AF.title}"
+	description: "{typeomega.quest.61F656C6F75044AF.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "4E58E598E246108B"
+	positionX: 720
+	positionY: 1360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.61F656C6F75044AF.subtitle}"
+	icon_item: "gtceu:raw_neodymium"
+	prerequisites: [
+		{
+			id: "4E58E598E246108B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:65AE7D2C79B77CEB"
+			optional: false
+			type: "item"
+			item: "gtceu:moon_stone_neodymium_ore"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:3BD87394C0E46EC7"
+			optional: false
+			type: "item"
+			item: "gtceu:moon_stone_bastnasite_ore"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:69DCF43264E1FE6D"
+			optional: false
+			type: "item"
+			item: "gtceu:raw_neodymium"
+			count: 1
+			consume: true
+		}
+	]
+}

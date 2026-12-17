@@ -1,0 +1,40 @@
+{
+	id: "72FE32572D480743"
+	title: "{block.gtceu.zpm_fusion_reactor}"
+	description: "{gtceu.multiblock.zpm_fusion_reactor.description}\n\n{typeomega.quest.72FE32572D480743.desc.2}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "629451595D51E47B"
+	positionX: 2500
+	positionY: 3280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.72FE32572D480743.subtitle}"
+	optional: true
+	icon_item: "gtceu:zpm_fusion_reactor"
+	prerequisites: [
+		{
+			id: "629451595D51E47B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2B7B7A4092AE45FA"
+			optional: false
+			type: "item"
+			item: "gtceu:zpm_fusion_reactor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:naquadah_alloy_ingot"
+			count: 2
+		}
+	]
+}

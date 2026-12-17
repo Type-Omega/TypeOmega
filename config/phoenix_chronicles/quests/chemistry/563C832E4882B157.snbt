@@ -1,0 +1,34 @@
+{
+	id: "563C832E4882B157"
+	title: "{typeomega.quest.563C832E4882B157.title}"
+	description: "{typeomega.quest.563C832E4882B157.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "1B8B382DCF94B9BB"
+	positionX: 1300
+	positionY: 2000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.563C832E4882B157.subtitle}"
+	optional: true
+	icon_item: "gtceu:lubricant_bucket"
+	prerequisites: [
+		{
+			id: "1B8B382DCF94B9BB"
+			required: true
+		}
+		{
+			id: "09F174EFD13D02AF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:24180E66F39BB37F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "4FE58E52746FFAF9"
+	title: "{typeomega.quest.4FE58E52746FFAF9.title}"
+	description: "{typeomega.quest.4FE58E52746FFAF9.desc.0}\n\n{typeomega.quest.4FE58E52746FFAF9.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "70D272C76EBE8615"
+	positionX: -160
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4FE58E52746FFAF9.subtitle}"
+	icon_item: "gtceu:ev_electric_pump"
+	prerequisites: [
+		{
+			id: "70D272C76EBE8615"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4189343C358FDA68"
+			optional: false
+			type: "item"
+			item: "gtceu:ev_electric_pump"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	id: "689BA4B009DA0CE6"
+	title: "{typeomega.quest.689BA4B009DA0CE6.title}"
+	description: "{typeomega.quest.689BA4B009DA0CE6.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "79DD0A69F6D9022C"
+	positionX: 2960
+	positionY: 1340
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.689BA4B009DA0CE6.subtitle}"
+	optional: true
+	icon_item: "gtceu:diethylenetriamine_bucket"
+	prerequisites: [
+		{
+			id: "79DD0A69F6D9022C"
+			required: true
+		}
+		{
+			id: "749EF62113EFDF34"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3D6C14AC4183FB5F"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

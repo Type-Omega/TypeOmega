@@ -1,0 +1,32 @@
+{
+	id: "490287490D718C9C"
+	title: "{typeomega.quest.490287490D718C9C.title}"
+	description: "{typeomega.quest.490287490D718C9C.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "755B95BF33ADA47C"
+	positionX: 600
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.490287490D718C9C.subtitle}"
+	icon_item: "gtna:nexus_capacitor_uhv"
+	prerequisites: [
+		{
+			id: "755B95BF33ADA47C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1ADB56E5BC297ED6"
+			optional: false
+			type: "item"
+			item: "gtna:nexus_capacitor_uhv"
+			count: 1
+			consume: true
+		}
+	]
+}

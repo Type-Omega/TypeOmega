@@ -1,0 +1,36 @@
+{
+	id: "506D6B98AAAA7B93"
+	title: "{typeomega.quest.506D6B98AAAA7B93.title}"
+	description: "{typeomega.quest.506D6B98AAAA7B93.desc.0}\n\n{typeomega.quest.506D6B98AAAA7B93.desc.2}"
+	chapter: "TYPE0_5_END_OF_MV"
+	shape: "CIRCLE"
+	parent: "130C5B9AD18D33C1"
+	positionX: 0
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.506D6B98AAAA7B93.subtitle}"
+	icon_item: "gtceu:hv_machine_casing"
+	prerequisites: [
+		{
+			id: "130C5B9AD18D33C1"
+			required: true
+		}
+		{
+			id: "6325F31622384BBB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0A04D6F1DC08A8A9"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_machine_casing"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "740E3A110547B980"
+	title: "{typeomega.quest.740E3A110547B980.title}"
+	description: "{typeomega.quest.740E3A110547B980.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "16F19291A7B3F214"
+	positionX: 240
+	positionY: 800
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.740E3A110547B980.subtitle}"
+	icon_item: "gtceu:uhv_ultimate_battery"
+	prerequisites: [
+		{
+			id: "16F19291A7B3F214"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7DC3FB4D5E01438B"
+			optional: false
+			type: "item"
+			item: "gtceu:uhv_ultimate_battery"
+			count: 1
+			consume: true
+		}
+	]
+}

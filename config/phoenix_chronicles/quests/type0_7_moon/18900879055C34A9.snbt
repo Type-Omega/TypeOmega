@@ -1,0 +1,29 @@
+{
+	id: "18900879055C34A9"
+	title: "{typeomega.quest.18900879055C34A9.title}"
+	description: "{typeomega.quest.18900879055C34A9.desc.0}\n\n{typeomega.quest.18900879055C34A9.desc.2}"
+	chapter: "TYPE0_7_MOON"
+	shape: "OCTAGON"
+	parent: "5338B6CDEA75CE2D"
+	positionX: 160
+	positionY: 160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.18900879055C34A9.subtitle}"
+	icon_item: "gtceu:methanol_bucket"
+	prerequisites: [
+		{
+			id: "5338B6CDEA75CE2D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6C96A7C2EEF97F17"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "3C4AFDDBE94B05B6"
+	title: "{typeomega.quest.3C4AFDDBE94B05B6.title}"
+	description: "{typeomega.quest.3C4AFDDBE94B05B6.desc.0}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "DIAMOND"
+	parent: "63096A79570D839C"
+	positionX: 1680
+	positionY: 100
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3C4AFDDBE94B05B6.subtitle}"
+	icon_item: "gtna:large_steam_solar_boiler"
+	prerequisites: [
+		{
+			id: "63096A79570D839C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:595CC505DB090AF6"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_solar_boiler"
+			count: 1
+			consume: true
+		}
+	]
+}

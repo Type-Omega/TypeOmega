@@ -1,0 +1,32 @@
+{
+	id: "090DC22A81505E6B"
+	title: "{typeomega.quest.090DC22A81505E6B.title}"
+	description: "{typeomega.quest.090DC22A81505E6B.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "3F49FDFF1C73BE50"
+	positionX: 960
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.090DC22A81505E6B.subtitle}"
+	icon_item: "typeomega:rare_earth_sulfate_dust"
+	prerequisites: [
+		{
+			id: "3F49FDFF1C73BE50"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:07A7D7A7DADEE3FC"
+			optional: false
+			type: "item"
+			item: "typeomega:rare_earth_sulfate_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	id: "0F87772EC04565D9"
+	title: "{typeomega.quest.0F87772EC04565D9.title}"
+	description: "{typeomega.quest.0F87772EC04565D9.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "HEXAGON"
+	parent: "788FBA4D18E8D159"
+	positionX: 120
+	positionY: 2120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0F87772EC04565D9.subtitle}"
+	icon_item: "typeomega:kardashev_meter"
+	prerequisites: [
+		{
+			id: "788FBA4D18E8D159"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:293716DFE88B5260"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "trofers:large_pillar"
+			nbt: {BlockEntityTag:{Trophy:"typeomega:kardashev_1"}}
+			count: 1
+		}
+	]
+}

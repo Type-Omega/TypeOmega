@@ -1,0 +1,32 @@
+{
+	id: "57A6FBE224B5D911"
+	title: "{typeomega.quest.57A6FBE224B5D911.title}"
+	description: "{typeomega.quest.57A6FBE224B5D911.desc.0}"
+	chapter: "BEES"
+	shape: "SQUARE"
+	parent: "219D196510C59DB9"
+	positionX: 600
+	positionY: -600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.57A6FBE224B5D911.subtitle}"
+	icon_item: "minecraft:honey_bottle"
+	prerequisites: [
+		{
+			id: "219D196510C59DB9"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3FC62628B04E0141"
+			optional: false
+			type: "item"
+			item: "minecraft:honey_bottle"
+			count: 1
+			consume: true
+		}
+	]
+}

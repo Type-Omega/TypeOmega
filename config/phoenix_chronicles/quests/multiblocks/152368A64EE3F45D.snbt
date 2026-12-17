@@ -1,0 +1,40 @@
+{
+	id: "152368A64EE3F45D"
+	title: "{block.gtna.dyson_sphere_launch_silo}"
+	description: "\n{typeomega.quest.152368A64EE3F45D.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 3800
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.152368A64EE3F45D.subtitle}"
+	optional: true
+	icon_item: "gtna:dyson_sphere_launch_silo"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:76913682D5300F18"
+			optional: false
+			type: "item"
+			item: "gtna:dyson_sphere_launch_silo"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	id: "268DEADC8B5E530C"
+	title: "{typeomega.quest.268DEADC8B5E530C.title}"
+	description: "{typeomega.quest.268DEADC8B5E530C.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "GEAR"
+	parent: "7B1319AA86A6DC20"
+	positionX: -640
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.268DEADC8B5E530C.subtitle}"
+	icon_item: "gtceu:cracker"
+	prerequisites: [
+		{
+			id: "7B1319AA86A6DC20"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5508E1A714CD4E26"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

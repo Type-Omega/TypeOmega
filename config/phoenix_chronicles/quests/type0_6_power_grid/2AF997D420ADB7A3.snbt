@@ -1,0 +1,40 @@
+{
+	id: "2AF997D420ADB7A3"
+	title: "{typeomega.quest.2AF997D420ADB7A3.title}"
+	description: "{typeomega.quest.2AF997D420ADB7A3.desc.0}\n\n{typeomega.quest.2AF997D420ADB7A3.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "HEXAGON"
+	parent: "70447F5D8E3A371E"
+	positionX: 320
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2AF997D420ADB7A3.subtitle}"
+	icon_item: "gtceu:hv_chemical_bath"
+	prerequisites: [
+		{
+			id: "70447F5D8E3A371E"
+			required: true
+		}
+		{
+			id: "2A7BE8CDAAA15AC7"
+			required: true
+		}
+		{
+			id: "478C815972B678DE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:12A1CA862BC53951"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_chemical_bath"
+			count: 1
+			consume: true
+		}
+	]
+}

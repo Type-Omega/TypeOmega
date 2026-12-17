@@ -1,0 +1,40 @@
+{
+	id: "7B469111041CBF0A"
+	title: "{block.gtceu.mega_vacuum_freezer}"
+	description: "\n{typeomega.quest.7B469111041CBF0A.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "629451595D51E47B"
+	positionX: 600
+	positionY: 3280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7B469111041CBF0A.subtitle}"
+	optional: true
+	icon_item: "gtceu:mega_vacuum_freezer"
+	prerequisites: [
+		{
+			id: "629451595D51E47B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4512E976EE2E56D0"
+			optional: false
+			type: "item"
+			item: "gtceu:mega_vacuum_freezer"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:naquadah_alloy_ingot"
+			count: 2
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	id: "0AA712814BEE783A"
+	title: "{typeomega.quest.0AA712814BEE783A.title}"
+	description: "{typeomega.quest.0AA712814BEE783A.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "4E58E598E246108B"
+	positionX: 2600
+	positionY: 2660
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0AA712814BEE783A.subtitle}"
+	optional: true
+	icon_item: "gtceu:ilmenite_dust"
+	prerequisites: [
+		{
+			id: "4E58E598E246108B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7F7515F5CE1900D0"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

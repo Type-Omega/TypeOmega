@@ -1,0 +1,30 @@
+{
+	id: "351F45CF5C07767F"
+	title: "{typeomega.quest.351F45CF5C07767F.title}"
+	description: "{typeomega.quest.351F45CF5C07767F.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "309047CEFADD3D2C"
+	positionX: 1300
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.351F45CF5C07767F.subtitle}"
+	optional: true
+	icon_item: "gtceu:acetic_acid_bucket"
+	prerequisites: [
+		{
+			id: "309047CEFADD3D2C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5AC4BE062CF5C4D6"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

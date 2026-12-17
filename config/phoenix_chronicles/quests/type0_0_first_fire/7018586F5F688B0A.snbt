@@ -1,0 +1,36 @@
+{
+	id: "7018586F5F688B0A"
+	title: "{typeomega.quest.7018586F5F688B0A.title}"
+	description: "{typeomega.quest.7018586F5F688B0A.desc.0}\n\n{typeomega.quest.7018586F5F688B0A.desc.2}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "384381BB85B9D608"
+	positionX: -180
+	positionY: 1420
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7018586F5F688B0A.subtitle}"
+	icon_item: "gtceu:bronze_plate"
+	prerequisites: [
+		{
+			id: "384381BB85B9D608"
+			required: true
+		}
+		{
+			id: "1E8B2B8F9D36A6DF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2E3D669A154E5F0A"
+			optional: false
+			type: "item"
+			item: "gtceu:bronze_plate"
+			count: 1
+			consume: true
+		}
+	]
+}

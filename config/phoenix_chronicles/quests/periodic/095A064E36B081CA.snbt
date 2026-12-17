@@ -1,0 +1,27 @@
+{
+	id: "095A064E36B081CA"
+	title: "{typeomega.quest.095A064E36B081CA.title}"
+	description: "{typeomega.quest.095A064E36B081CA.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 780
+	positionY: 600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.095A064E36B081CA.subtitle}"
+	optional: true
+	icon_item: "gtceu:tellurium_dust"
+	tasks: [
+		{
+			task_id: "typeomega:7CCD9BBA9F8E09D3"
+			optional: false
+			type: "item"
+			item: "gtceu:tellurium_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

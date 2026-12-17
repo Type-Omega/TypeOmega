@@ -1,0 +1,32 @@
+{
+	id: "4346B72442CBDAC2"
+	title: "{typeomega.quest.4346B72442CBDAC2.title}"
+	description: "{typeomega.quest.4346B72442CBDAC2.desc.0}\n\n{typeomega.quest.4346B72442CBDAC2.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "6DD3FF83516104EC"
+	positionX: 660
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4346B72442CBDAC2.subtitle}"
+	icon_item: "gtceu:fireclay_dust"
+	prerequisites: [
+		{
+			id: "6DD3FF83516104EC"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2B9C0E021EA3F488"
+			optional: false
+			type: "item"
+			item: "gtceu:fireclay_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

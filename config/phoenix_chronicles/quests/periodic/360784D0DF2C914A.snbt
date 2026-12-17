@@ -1,0 +1,27 @@
+{
+	id: "360784D0DF2C914A"
+	title: "{typeomega.quest.360784D0DF2C914A.title}"
+	description: "{typeomega.quest.360784D0DF2C914A.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: 900
+	positionY: 600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.360784D0DF2C914A.subtitle}"
+	optional: true
+	icon_item: "gtceu:iodine_dust"
+	tasks: [
+		{
+			task_id: "typeomega:4240F28C2F3F8B76"
+			optional: false
+			type: "item"
+			item: "gtceu:iodine_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

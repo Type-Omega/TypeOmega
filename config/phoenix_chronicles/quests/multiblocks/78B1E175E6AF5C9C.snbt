@@ -1,0 +1,40 @@
+{
+	id: "78B1E175E6AF5C9C"
+	title: "{block.gtna.hyper_pressure_reactor}"
+	description: "\n{typeomega.quest.78B1E175E6AF5C9C.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 2100
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.78B1E175E6AF5C9C.subtitle}"
+	optional: true
+	icon_item: "gtna:hyper_pressure_reactor"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:73CF1556468D505B"
+			optional: false
+			type: "item"
+			item: "gtna:hyper_pressure_reactor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

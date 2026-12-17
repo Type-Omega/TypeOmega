@@ -1,0 +1,27 @@
+{
+	id: "5A5105F9B9C9280F"
+	title: "{typeomega.quest.5A5105F9B9C9280F.title}"
+	description: "{typeomega.quest.5A5105F9B9C9280F.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -180
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5A5105F9B9C9280F.subtitle}"
+	optional: true
+	icon_item: "gtceu:osmium_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:1EF1999E4BFAE402"
+			optional: false
+			type: "item"
+			item: "gtceu:osmium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "22398646CB17727A"
+	title: "{block.gtna.giant_sintering_array}"
+	description: "\n{typeomega.quest.22398646CB17727A.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 700
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.22398646CB17727A.subtitle}"
+	optional: true
+	icon_item: "gtna:giant_sintering_array"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3652C20C6EAD1FE3"
+			optional: false
+			type: "item"
+			item: "gtna:giant_sintering_array"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

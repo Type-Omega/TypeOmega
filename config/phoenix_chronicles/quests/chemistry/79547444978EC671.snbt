@@ -1,0 +1,30 @@
+{
+	id: "79547444978EC671"
+	title: "{typeomega.quest.79547444978EC671.title}"
+	description: "{typeomega.quest.79547444978EC671.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "15564BF91174FB74"
+	positionX: 1200
+	positionY: 2660
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.79547444978EC671.subtitle}"
+	optional: true
+	icon_item: "gtceu:rutile_dust"
+	prerequisites: [
+		{
+			id: "15564BF91174FB74"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:40EE86421826D5B1"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

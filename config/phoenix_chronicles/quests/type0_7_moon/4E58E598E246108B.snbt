@@ -1,0 +1,46 @@
+{
+	id: "4E58E598E246108B"
+	title: "{typeomega.quest.4E58E598E246108B.title}"
+	description: "{typeomega.quest.4E58E598E246108B.desc.0}"
+	chapter: "TYPE0_7_MOON"
+	shape: "GEAR"
+	parent: "0C09B9342F8E9FBE"
+	positionX: 400
+	positionY: 1160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4E58E598E246108B.subtitle}"
+	icon_item: "ad_astra:moon_stone"
+	prerequisites: [
+		{
+			id: "0C09B9342F8E9FBE"
+			required: true
+		}
+		{
+			id: "34FEAE83F6629032"
+			required: true
+		}
+		{
+			id: "765A32A74435676D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:20E3431A3E73BD0C"
+			optional: false
+			type: "dimension"
+			dimension: "ad_astra:moon"
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "trofers:large_pillar"
+			nbt: {BlockEntityTag:{Trophy:"typeomega:first_landing"}}
+			count: 1
+		}
+	]
+}

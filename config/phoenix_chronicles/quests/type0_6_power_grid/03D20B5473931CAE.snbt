@@ -1,0 +1,30 @@
+{
+	id: "03D20B5473931CAE"
+	title: "{typeomega.quest.03D20B5473931CAE.title}"
+	description: "{typeomega.quest.03D20B5473931CAE.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "DIAMOND"
+	parent: "1F7510E76EBAA11D"
+	positionX: 0
+	positionY: 1480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.03D20B5473931CAE.subtitle}"
+	optional: true
+	icon_item: "typeomega:national_dispatch_center"
+	prerequisites: [
+		{
+			id: "1F7510E76EBAA11D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:39EE198BADE31633"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "53C51543C6CFA02F"
+	title: "{typeomega.quest.53C51543C6CFA02F.title}"
+	description: "{typeomega.quest.53C51543C6CFA02F.desc.0}\n\n{typeomega.quest.53C51543C6CFA02F.desc.2}"
+	chapter: "WIRELESS"
+	shape: "HEXAGON"
+	parent: "7B344CA714EE44DC"
+	positionX: 140
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.53C51543C6CFA02F.subtitle}"
+	icon_item: "gtceu:power_substation"
+	prerequisites: [
+		{
+			id: "7B344CA714EE44DC"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0779C410272AA537"
+			optional: false
+			type: "item"
+			item: "gtceu:power_substation"
+			count: 1
+			consume: true
+		}
+	]
+}

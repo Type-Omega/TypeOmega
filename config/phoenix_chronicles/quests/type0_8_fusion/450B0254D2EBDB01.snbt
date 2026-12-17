@@ -1,0 +1,36 @@
+{
+	id: "450B0254D2EBDB01"
+	title: "{typeomega.quest.450B0254D2EBDB01.title}"
+	description: "{typeomega.quest.450B0254D2EBDB01.desc.0}\n\n{typeomega.quest.450B0254D2EBDB01.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "71DB35961425AB92"
+	positionX: 640
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.450B0254D2EBDB01.subtitle}"
+	icon_item: "gtceu:nano_processor_computer"
+	prerequisites: [
+		{
+			id: "71DB35961425AB92"
+			required: true
+		}
+		{
+			id: "2D882016A9576909"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3B78011F17A597F5"
+			optional: false
+			type: "item"
+			item: "gtceu:nano_processor_computer"
+			count: 1
+			consume: true
+		}
+	]
+}

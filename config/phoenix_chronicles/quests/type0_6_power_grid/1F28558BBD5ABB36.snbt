@@ -1,0 +1,48 @@
+{
+	id: "1F28558BBD5ABB36"
+	title: "{typeomega.quest.1F28558BBD5ABB36.title}"
+	description: "{typeomega.quest.1F28558BBD5ABB36.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "HEXAGON"
+	parent: "478C815972B678DE"
+	positionX: -320
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1F28558BBD5ABB36.subtitle}"
+	icon_item: "gtceu:hv_macerator"
+	prerequisites: [
+		{
+			id: "478C815972B678DE"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1093D9D16A995111"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_macerator"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:4BF3FE515C0B3560"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_centrifuge"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:6BEDE2C9D440C4E1"
+			optional: false
+			type: "item"
+			item: "gtceu:hv_electrolyzer"
+			count: 1
+			consume: true
+		}
+	]
+}

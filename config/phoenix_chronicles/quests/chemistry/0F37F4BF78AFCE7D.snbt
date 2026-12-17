@@ -1,0 +1,30 @@
+{
+	id: "0F37F4BF78AFCE7D"
+	title: "{typeomega.quest.0F37F4BF78AFCE7D.title}"
+	description: "{typeomega.quest.0F37F4BF78AFCE7D.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "51202C890BCEB811"
+	positionX: 3360
+	positionY: 2000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0F37F4BF78AFCE7D.subtitle}"
+	optional: true
+	icon_item: "gtceu:severely_hydro_cracked_light_fuel_bucket"
+	prerequisites: [
+		{
+			id: "51202C890BCEB811"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0A84C808A98C7C5D"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

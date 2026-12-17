@@ -1,0 +1,30 @@
+{
+	id: "29750E037AA714CC"
+	title: "{typeomega.quest.29750E037AA714CC.title}"
+	description: "{typeomega.quest.29750E037AA714CC.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "DIAMOND"
+	parent: "58BAAEA01A76B3B1"
+	positionX: 220
+	positionY: 140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.29750E037AA714CC.subtitle}"
+	optional: true
+	icon_item: "minecraft:iron_pickaxe"
+	prerequisites: [
+		{
+			id: "58BAAEA01A76B3B1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4B72C39AC24B2933"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

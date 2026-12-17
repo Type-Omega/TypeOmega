@@ -1,0 +1,36 @@
+{
+	id: "675852E9FEC00322"
+	title: "{typeomega.quest.675852E9FEC00322.title}"
+	description: "{typeomega.quest.675852E9FEC00322.desc.0}\n\n{typeomega.quest.675852E9FEC00322.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "0C279A952A81DC96"
+	positionX: 1840
+	positionY: -300
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.675852E9FEC00322.subtitle}"
+	icon_item: "gtna:hydraulic_conveyor"
+	prerequisites: [
+		{
+			id: "0C279A952A81DC96"
+			required: true
+		}
+		{
+			id: "534EC8CA832BE653"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:65DD2BC07DB6D5F3"
+			optional: false
+			type: "item"
+			item: "gtna:hydraulic_conveyor"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	id: "1BC5E406FFE40EE3"
+	title: "{typeomega.quest.1BC5E406FFE40EE3.title}"
+	description: "{typeomega.quest.1BC5E406FFE40EE3.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "5BCE2F7940101209"
+	positionX: 640
+	positionY: -160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1BC5E406FFE40EE3.subtitle}"
+	icon_item: "gtceu:mv_energy_input_hatch"
+	prerequisites: [
+		{
+			id: "5BCE2F7940101209"
+			required: true
+		}
+		{
+			id: "3A00FC9C8FF31646"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:28AFFBFCA4A6AB89"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_energy_input_hatch"
+			count: 1
+			consume: true
+		}
+	]
+}

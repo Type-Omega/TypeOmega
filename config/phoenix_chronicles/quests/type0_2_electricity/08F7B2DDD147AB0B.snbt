@@ -1,0 +1,44 @@
+{
+	id: "08F7B2DDD147AB0B"
+	title: "{typeomega.quest.08F7B2DDD147AB0B.title}"
+	description: "{typeomega.quest.08F7B2DDD147AB0B.desc.0}\n\n{typeomega.quest.08F7B2DDD147AB0B.desc.2}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "CIRCLE"
+	parent: "38405D3C982D41BD"
+	positionX: 480
+	positionY: 600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.08F7B2DDD147AB0B.subtitle}"
+	icon_item: "gtceu:soldering_alloy_dust"
+	prerequisites: [
+		{
+			id: "38405D3C982D41BD"
+			required: true
+		}
+		{
+			id: "0894BE8B2745C3C5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:07C24D0204BCF4C4"
+			optional: false
+			type: "item"
+			item: "gtceu:soldering_alloy_dust"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:22489B91B276C374"
+			optional: false
+			type: "item"
+			item: "gtceu:battery_alloy_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

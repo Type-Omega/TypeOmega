@@ -1,0 +1,32 @@
+{
+	id: "271FB50E6BD49FFB"
+	title: "{typeomega.quest.271FB50E6BD49FFB.title}"
+	description: "{typeomega.quest.271FB50E6BD49FFB.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "3D846861B6F60FAF"
+	positionX: 40
+	positionY: 800
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.271FB50E6BD49FFB.subtitle}"
+	icon_item: "gtceu:zpm_lapotronic_battery"
+	prerequisites: [
+		{
+			id: "3D846861B6F60FAF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:304FC6BF56C8555F"
+			optional: false
+			type: "item"
+			item: "gtceu:zpm_lapotronic_battery"
+			count: 1
+			consume: true
+		}
+	]
+}

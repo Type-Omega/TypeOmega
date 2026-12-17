@@ -1,0 +1,40 @@
+{
+	id: "3578E8AB08691260"
+	title: "{block.gtna.compact_hyper_pressure_reactor}"
+	description: "\n{typeomega.quest.3578E8AB08691260.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "49C023B9BBA75B98"
+	positionX: 2100
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3578E8AB08691260.subtitle}"
+	optional: true
+	icon_item: "gtna:compact_hyper_pressure_reactor"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:425B47DDCE20B32C"
+			optional: false
+			type: "item"
+			item: "gtna:compact_hyper_pressure_reactor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

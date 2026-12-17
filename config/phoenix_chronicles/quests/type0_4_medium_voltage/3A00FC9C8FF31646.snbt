@@ -1,0 +1,32 @@
+{
+	id: "3A00FC9C8FF31646"
+	title: "{typeomega.quest.3A00FC9C8FF31646.title}"
+	description: "{typeomega.quest.3A00FC9C8FF31646.desc.0}\n\n{typeomega.quest.3A00FC9C8FF31646.desc.2}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "CIRCLE"
+	parent: "6A00F56C2B42C8CB"
+	positionX: -480
+	positionY: -680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3A00FC9C8FF31646.subtitle}"
+	icon_item: "gtceu:mv_voltage_coil"
+	prerequisites: [
+		{
+			id: "6A00F56C2B42C8CB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1EC742000C2269E5"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_voltage_coil"
+			count: 1
+			consume: true
+		}
+	]
+}

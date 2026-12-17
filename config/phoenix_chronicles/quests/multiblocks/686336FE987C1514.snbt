@@ -1,0 +1,40 @@
+{
+	id: "686336FE987C1514"
+	title: "{block.gtceu.steel_large_boiler}"
+	description: "\n{typeomega.quest.686336FE987C1514.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "7083ACEA5E57DB44"
+	positionX: 2500
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.686336FE987C1514.subtitle}"
+	optional: true
+	icon_item: "gtceu:steel_large_boiler"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4E60629AC0DDDFFD"
+			optional: false
+			type: "item"
+			item: "gtceu:steel_large_boiler"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "3B06C43385FB73D9"
+	title: "{block.gtna.thermal_power_pump}"
+	description: "\n{typeomega.quest.3B06C43385FB73D9.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 4300
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3B06C43385FB73D9.subtitle}"
+	optional: true
+	icon_item: "gtna:thermal_power_pump"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:26444F7EF4BD52DD"
+			optional: false
+			type: "item"
+			item: "gtna:thermal_power_pump"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

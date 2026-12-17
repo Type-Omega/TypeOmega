@@ -1,0 +1,32 @@
+{
+	id: "7C7C1ADB9251966D"
+	title: "{typeomega.quest.7C7C1ADB9251966D.title}"
+	description: "{typeomega.quest.7C7C1ADB9251966D.desc.0}\n\n{typeomega.quest.7C7C1ADB9251966D.desc.2}\n\n{typeomega.quest.7C7C1ADB9251966D.desc.4}\n\n{typeomega.quest.7C7C1ADB9251966D.desc.6}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "2CDCA02402FF66EA"
+	positionX: 0
+	positionY: 720
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7C7C1ADB9251966D.subtitle}"
+	icon_item: "gtceu:lv_steam_turbine"
+	prerequisites: [
+		{
+			id: "2CDCA02402FF66EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6E7550EE87D66AEF"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_steam_turbine"
+			count: 1
+			consume: true
+		}
+	]
+}

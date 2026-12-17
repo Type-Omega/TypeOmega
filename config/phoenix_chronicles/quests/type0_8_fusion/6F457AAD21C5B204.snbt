@@ -1,0 +1,37 @@
+{
+	id: "6F457AAD21C5B204"
+	title: "{typeomega.quest.6F457AAD21C5B204.title}"
+	description: "{typeomega.quest.6F457AAD21C5B204.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "511227EBD602283C"
+	positionX: 160
+	positionY: 680
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6F457AAD21C5B204.subtitle}"
+	optional: true
+	icon_item: "gtceu:titanium_rotor"
+	prerequisites: [
+		{
+			id: "511227EBD602283C"
+			required: true
+		}
+		{
+			id: "1A411E44EE338918"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:39E77FC233324D7B"
+			optional: false
+			type: "item"
+			item: "gtceu:titanium_rotor"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	id: "55BF53252E807E67"
+	title: "{typeomega.quest.55BF53252E807E67.title}"
+	description: "{typeomega.quest.55BF53252E807E67.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "3CFB839E8248694E"
+	positionX: 700
+	positionY: 1140
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.55BF53252E807E67.subtitle}"
+	optional: true
+	icon_item: "gtceu:hypochlorous_acid_bucket"
+	prerequisites: [
+		{
+			id: "3CFB839E8248694E"
+			required: true
+		}
+		{
+			id: "11B1D953F675D865"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:17502DE2A42B847C"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

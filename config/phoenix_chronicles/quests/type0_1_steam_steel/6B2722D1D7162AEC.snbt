@@ -1,0 +1,36 @@
+{
+	id: "6B2722D1D7162AEC"
+	title: "{typeomega.quest.6B2722D1D7162AEC.title}"
+	description: "{typeomega.quest.6B2722D1D7162AEC.desc.0}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "DIAMOND"
+	parent: "38C765ED930DB32A"
+	positionX: 1000
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6B2722D1D7162AEC.subtitle}"
+	icon_item: "gtna:large_steam_crusher"
+	prerequisites: [
+		{
+			id: "38C765ED930DB32A"
+			required: true
+		}
+		{
+			id: "63096A79570D839C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:60A985ED301CCC1B"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_crusher"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "731EC2164C9362FD"
+	title: "{typeomega.quest.731EC2164C9362FD.title}"
+	description: "{typeomega.quest.731EC2164C9362FD.desc.0}\n\n{typeomega.quest.731EC2164C9362FD.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "164B4BE647B71EEA"
+	positionX: 1320
+	positionY: 820
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.731EC2164C9362FD.subtitle}"
+	icon_item: "gtceu:sticky_resin"
+	prerequisites: [
+		{
+			id: "164B4BE647B71EEA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0BF0467BF2320965"
+			optional: false
+			type: "item"
+			item: "gtceu:sticky_resin"
+			count: 1
+			consume: true
+		}
+	]
+}

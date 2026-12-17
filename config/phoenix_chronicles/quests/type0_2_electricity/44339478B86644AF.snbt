@@ -1,0 +1,37 @@
+{
+	id: "44339478B86644AF"
+	title: "{typeomega.quest.44339478B86644AF.title}"
+	description: "{typeomega.quest.44339478B86644AF.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "7B17CB0E5D619DA8"
+	positionX: 240
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.44339478B86644AF.subtitle}"
+	optional: true
+	icon_item: "gtceu:lv_combustion"
+	prerequisites: [
+		{
+			id: "7B17CB0E5D619DA8"
+			required: true
+		}
+		{
+			id: "20425703BC1DAA69"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:300D0EE69D76270C"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_combustion"
+			count: 1
+			consume: true
+		}
+	]
+}

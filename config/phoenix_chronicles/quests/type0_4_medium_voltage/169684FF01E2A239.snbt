@@ -1,0 +1,36 @@
+{
+	id: "169684FF01E2A239"
+	title: "{typeomega.quest.169684FF01E2A239.title}"
+	description: "{typeomega.quest.169684FF01E2A239.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "HEXAGON"
+	parent: "7245CCE887F37092"
+	positionX: 160
+	positionY: -400
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.169684FF01E2A239.subtitle}"
+	icon_item: "gtceu:mv_cutter"
+	prerequisites: [
+		{
+			id: "7245CCE887F37092"
+			required: true
+		}
+		{
+			id: "7DEA308487795A64"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:11A29B8F3EC3E201"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_cutter"
+			count: 1
+			consume: true
+		}
+	]
+}

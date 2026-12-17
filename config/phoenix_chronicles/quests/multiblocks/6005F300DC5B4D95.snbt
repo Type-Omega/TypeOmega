@@ -1,0 +1,40 @@
+{
+	id: "6005F300DC5B4D95"
+	title: "{block.gtna.fishing_ground}"
+	description: "\n{typeomega.quest.6005F300DC5B4D95.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "49C023B9BBA75B98"
+	positionX: 3000
+	positionY: 2260
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6005F300DC5B4D95.subtitle}"
+	optional: true
+	icon_item: "gtna:fishing_ground"
+	prerequisites: [
+		{
+			id: "49C023B9BBA75B98"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:60E6C87D326D4A2F"
+			optional: false
+			type: "item"
+			item: "gtna:fishing_ground"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 4
+		}
+	]
+}

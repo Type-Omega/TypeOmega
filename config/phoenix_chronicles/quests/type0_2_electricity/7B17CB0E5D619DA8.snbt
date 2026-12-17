@@ -1,0 +1,29 @@
+{
+	id: "7B17CB0E5D619DA8"
+	title: "{typeomega.quest.7B17CB0E5D619DA8.title}"
+	description: "{typeomega.quest.7B17CB0E5D619DA8.desc.0}\n\n{typeomega.quest.7B17CB0E5D619DA8.desc.2}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "OCTAGON"
+	parent: "395D2A907E599190"
+	positionX: 360
+	positionY: 1080
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7B17CB0E5D619DA8.subtitle}"
+	icon_item: "gtceu:ethanol_bucket"
+	prerequisites: [
+		{
+			id: "395D2A907E599190"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:79048C19C33EC5D4"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

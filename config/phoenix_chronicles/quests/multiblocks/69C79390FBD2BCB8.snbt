@@ -1,0 +1,40 @@
+{
+	id: "69C79390FBD2BCB8"
+	title: "{block.gtna.steam_elevator_entity_crusher_module_ii}"
+	description: "\n{typeomega.quest.69C79390FBD2BCB8.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "0FB6866EFDE3AE94"
+	positionX: 0
+	positionY: 1580
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.69C79390FBD2BCB8.subtitle}"
+	optional: true
+	icon_item: "gtna:steam_elevator_entity_crusher_module_ii"
+	prerequisites: [
+		{
+			id: "0FB6866EFDE3AE94"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7AFE71CB046B01DC"
+			optional: false
+			type: "item"
+			item: "gtna:steam_elevator_entity_crusher_module_ii"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:aluminium_ingot"
+			count: 4
+		}
+	]
+}

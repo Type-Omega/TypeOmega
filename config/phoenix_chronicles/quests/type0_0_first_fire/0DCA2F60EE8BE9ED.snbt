@@ -1,0 +1,44 @@
+{
+	id: "0DCA2F60EE8BE9ED"
+	title: "{typeomega.quest.0DCA2F60EE8BE9ED.title}"
+	description: "{typeomega.quest.0DCA2F60EE8BE9ED.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "1E8B2B8F9D36A6DF"
+	positionX: 240
+	positionY: 1280
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0DCA2F60EE8BE9ED.subtitle}"
+	icon_item: "gtceu:iron_screwdriver"
+	prerequisites: [
+		{
+			id: "1E8B2B8F9D36A6DF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:452916C02B8D2544"
+			optional: false
+			type: "item"
+			item: "gtceu:iron_screwdriver"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/typeomega subsidiary give screwdriver"
+		}
+		{
+			type: "item"
+			item: "gtceu:iron_screwdriver"
+			nbt: {Unbreakable:1b}
+			count: 1
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	id: "4514A79F58C6115F"
+	title: "{typeomega.quest.4514A79F58C6115F.title}"
+	description: "{typeomega.quest.4514A79F58C6115F.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "7C7C1ADB9251966D"
+	positionX: 120
+	positionY: 840
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4514A79F58C6115F.subtitle}"
+	optional: true
+	icon_item: "gtceu:lv_battery_buffer_4x"
+	prerequisites: [
+		{
+			id: "7C7C1ADB9251966D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3B84802096A32A36"
+			optional: false
+			type: "item"
+			item: "gtceu:lv_battery_buffer_4x"
+			count: 1
+			consume: true
+		}
+	]
+}

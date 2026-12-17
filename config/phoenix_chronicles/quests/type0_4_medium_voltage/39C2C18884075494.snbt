@@ -1,0 +1,32 @@
+{
+	id: "39C2C18884075494"
+	title: "{typeomega.quest.39C2C18884075494.title}"
+	description: "{typeomega.quest.39C2C18884075494.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "HEXAGON"
+	parent: "64DBD22A0E2B2663"
+	positionX: 160
+	positionY: -800
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.39C2C18884075494.subtitle}"
+	icon_item: "gtceu:mv_steam_turbine"
+	prerequisites: [
+		{
+			id: "64DBD22A0E2B2663"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:077D51E99C5705EB"
+			optional: false
+			type: "item"
+			item: "gtceu:mv_steam_turbine"
+			count: 1
+			consume: true
+		}
+	]
+}

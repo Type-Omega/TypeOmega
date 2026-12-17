@@ -1,0 +1,40 @@
+{
+	id: "0979068380A421F3"
+	title: "{block.gtceu.network_switch}"
+	description: "{gtceu.multiblock.network_switch.description}\n{gtceu.machine.network_switch.tooltip.0}\n{gtceu.machine.network_switch.tooltip.1}\n{gtceu.machine.network_switch.tooltip.2}\n{gtceu.machine.network_switch.tooltip.3}\n\n{typeomega.quest.0979068380A421F3.desc.6}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "1EAE745962F21944"
+	positionX: 3300
+	positionY: 3620
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0979068380A421F3.subtitle}"
+	optional: true
+	icon_item: "gtceu:network_switch"
+	prerequisites: [
+		{
+			id: "1EAE745962F21944"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7DB70B062A1F7523"
+			optional: false
+			type: "item"
+			item: "gtceu:network_switch"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:darmstadtium_ingot"
+			count: 2
+		}
+	]
+}

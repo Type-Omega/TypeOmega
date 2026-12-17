@@ -1,0 +1,40 @@
+{
+	id: "20C8E2796070AE49"
+	title: "{typeomega.quest.20C8E2796070AE49.title}"
+	description: "{typeomega.quest.20C8E2796070AE49.desc.0}\n\n{typeomega.quest.20C8E2796070AE49.desc.2}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "3A61F8B357B47A39"
+	positionX: 640
+	positionY: 520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.20C8E2796070AE49.subtitle}"
+	icon_item: "gtceu:red_steel_ingot"
+	prerequisites: [
+		{
+			id: "3A61F8B357B47A39"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:70F58C22CEDE25F8"
+			optional: false
+			type: "item"
+			item: "gtceu:red_steel_ingot"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:25B47E5E4EC57AFF"
+			optional: false
+			type: "item"
+			item: "gtceu:red_steel_buzz_saw_blade"
+			count: 1
+			consume: true
+		}
+	]
+}

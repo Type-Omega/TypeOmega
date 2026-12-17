@@ -1,0 +1,30 @@
+{
+	id: "507C05D569D966B0"
+	title: "{typeomega.quest.507C05D569D966B0.title}"
+	description: "{typeomega.quest.507C05D569D966B0.desc.0}\n\n{typeomega.quest.507C05D569D966B0.desc.2}"
+	chapter: "BEES"
+	shape: "DIAMOND"
+	parent: "3D8102E26BB79B9D"
+	positionX: 1000
+	positionY: -120
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.507C05D569D966B0.subtitle}"
+	optional: true
+	icon_item: "gtceu:chemical_reactor"
+	prerequisites: [
+		{
+			id: "3D8102E26BB79B9D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:1D54BB90239A4851"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

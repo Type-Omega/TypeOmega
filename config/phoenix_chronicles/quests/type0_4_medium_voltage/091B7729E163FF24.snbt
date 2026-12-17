@@ -1,0 +1,40 @@
+{
+	id: "091B7729E163FF24"
+	title: "{typeomega.quest.091B7729E163FF24.title}"
+	description: "{typeomega.quest.091B7729E163FF24.desc.0}"
+	chapter: "TYPE0_4_MEDIUM_VOLTAGE"
+	shape: "GEAR"
+	parent: "2B4BC5E6AEDC1E44"
+	positionX: 0
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.091B7729E163FF24.subtitle}"
+	icon_item: "gtceu:kanthal_coil_block"
+	prerequisites: [
+		{
+			id: "2B4BC5E6AEDC1E44"
+			required: true
+		}
+		{
+			id: "023E8B6341875EE0"
+			required: true
+		}
+		{
+			id: "3ABE61227DE2448E"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3A9968B28875CD6A"
+			optional: false
+			type: "item"
+			item: "gtceu:kanthal_coil_block"
+			count: 1
+			consume: true
+		}
+	]
+}

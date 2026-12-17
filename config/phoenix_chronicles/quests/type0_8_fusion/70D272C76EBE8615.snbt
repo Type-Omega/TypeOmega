@@ -1,0 +1,36 @@
+{
+	id: "70D272C76EBE8615"
+	title: "{typeomega.quest.70D272C76EBE8615.title}"
+	description: "{typeomega.quest.70D272C76EBE8615.desc.0}\n\n{typeomega.quest.70D272C76EBE8615.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "PENTAGON"
+	parent: "533BF48C6C81C7D9"
+	positionX: 0
+	positionY: 1000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.70D272C76EBE8615.subtitle}"
+	icon_item: "gtceu:ev_electric_motor"
+	prerequisites: [
+		{
+			id: "533BF48C6C81C7D9"
+			required: true
+		}
+		{
+			id: "511227EBD602283C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2548A8C5AC148A8B"
+			optional: false
+			type: "item"
+			item: "gtceu:ev_electric_motor"
+			count: 1
+			consume: true
+		}
+	]
+}

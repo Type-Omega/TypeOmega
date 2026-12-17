@@ -1,0 +1,40 @@
+{
+	id: "7049BE3A56117B77"
+	title: "{block.gtceu.charcoal_pile_igniter}"
+	description: "\n{typeomega.quest.7049BE3A56117B77.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 500
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7049BE3A56117B77.subtitle}"
+	optional: true
+	icon_item: "gtceu:charcoal_pile_igniter"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0D84B488C56FAF79"
+			optional: false
+			type: "item"
+			item: "gtceu:charcoal_pile_igniter"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

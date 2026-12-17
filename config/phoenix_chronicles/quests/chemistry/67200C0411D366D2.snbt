@@ -1,0 +1,30 @@
+{
+	id: "67200C0411D366D2"
+	title: "{typeomega.quest.67200C0411D366D2.title}"
+	description: "{typeomega.quest.67200C0411D366D2.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "583190C72827A2CB"
+	positionX: 800
+	positionY: 4000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.67200C0411D366D2.subtitle}"
+	optional: true
+	icon_item: "gtceu:hydro_cracked_ethane_bucket"
+	prerequisites: [
+		{
+			id: "583190C72827A2CB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5B116C442B1D1676"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

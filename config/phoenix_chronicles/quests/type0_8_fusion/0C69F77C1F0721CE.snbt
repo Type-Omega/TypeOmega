@@ -1,0 +1,36 @@
+{
+	id: "0C69F77C1F0721CE"
+	title: "{typeomega.quest.0C69F77C1F0721CE.title}"
+	description: "{typeomega.quest.0C69F77C1F0721CE.desc.0}\n\n{typeomega.quest.0C69F77C1F0721CE.desc.2}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "CIRCLE"
+	parent: "708E39004F892C66"
+	positionX: 320
+	positionY: 200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0C69F77C1F0721CE.subtitle}"
+	icon_item: "gtceu:epoxy_plate"
+	prerequisites: [
+		{
+			id: "708E39004F892C66"
+			required: true
+		}
+		{
+			id: "3119FCD7CC24A3FB"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:30CC18D9B90BA8D4"
+			optional: false
+			type: "item"
+			item: "gtceu:epoxy_plate"
+			count: 1
+			consume: true
+		}
+	]
+}

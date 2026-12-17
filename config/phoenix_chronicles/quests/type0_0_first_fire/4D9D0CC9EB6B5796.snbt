@@ -1,0 +1,40 @@
+{
+	id: "4D9D0CC9EB6B5796"
+	title: "{typeomega.quest.4D9D0CC9EB6B5796.title}"
+	description: "{typeomega.quest.4D9D0CC9EB6B5796.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "77C098D4A3FFFC38"
+	positionX: -100
+	positionY: 940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4D9D0CC9EB6B5796.subtitle}"
+	icon_item: "gtceu:tin_ingot"
+	prerequisites: [
+		{
+			id: "77C098D4A3FFFC38"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:05CD7AC6F2353078"
+			optional: false
+			type: "item"
+			item: "gtceu:tin_ingot"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:4DF711EFCD2A55D8"
+			optional: false
+			type: "item"
+			item: "itemfilters:tag"
+			count: 1
+			consume: true
+		}
+	]
+}

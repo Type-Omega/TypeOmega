@@ -1,0 +1,40 @@
+{
+	id: "31FA198449168374"
+	title: "{block.gtna.cold_ice_freezer}"
+	description: "\n{typeomega.quest.31FA198449168374.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "115C73CDB4D2A517"
+	positionX: 800
+	positionY: 2500
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.31FA198449168374.subtitle}"
+	optional: true
+	icon_item: "gtna:cold_ice_freezer"
+	prerequisites: [
+		{
+			id: "115C73CDB4D2A517"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:75655EF452C7C546"
+			optional: false
+			type: "item"
+			item: "gtna:cold_ice_freezer"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:tungsten_steel_ingot"
+			count: 4
+		}
+	]
+}

@@ -16,7 +16,7 @@ We only polish a tier after the previous one has been played.
 ## Foundation
 
 - [x] TypeOmega Core as its own mod, with GTNA required on client and server, checked by GameTests.
-- [x] Phase Matrix ore and the Steam route to Pulsating and Conductive Alloy, approved in-game.
+- [x] Steam route to Pulsating and Conductive Alloy, approved in-game (Phase Matrix ore removed in D-537).
 - [x] Reproducible pack: mods locked with SHA-256 (`manifest/full.lock.json`). `tools/pack.py` builds a clean instance and `tools/server_smoke.py` boots a server with it.
 - [x] Mod management on packwiz (`tools/packwiz_sync.py`).
 - [x] Quest tooling: `questgen.py` generates the book and `check` fails if a quest or reward isn't reachable at that point.
@@ -39,7 +39,7 @@ We only polish a tier after the previous one has been played.
 - [ ] **TO-08 · MV chapter:** built, untested (75 quests). Covers gems and laser engraving, silicon and chips, stainless steel and Kanthal (cooled in the Chemical Bath). Exits at Advanced Integrated Circuit + HV hull.
 - [ ] **TO-09 · MV chemistry:** built, untested. Bayer, Hall-Héroult (EBF), Contact, Haber-Bosch and Solvay as recipes in the Chemical Reactor and the EBF.
 - [ ] **TO-10 · GTNA infrastructure by tier.** The Component Assembler at the end of LV, the Universal Factory in mid MV, Flux Matrix wireless energy in HV with losses.
-- [ ] **TO-11 · AE2:** storage and first automation in MV, refinement (ExtendedAE Assembler Matrix) in HV. We also need to audit AE2 recipes that could skip progression.
+- [ ] **TO-11 · AE2:** storage and first automation in MV, refinement (ExtendedAE Assembler Matrix) in HV. HV Assembler gates for AE2 refinement blocks are merged in `core/`; in-game playthrough pending.
 - [ ] **TO-12 · HV chapter:** built, untested (109 quests): distillation, cracking, plastics, the Cleanroom, the circuit ladder up to the EV circuit, and the Moon as the HV capstone.
 - [ ] **TO-20 · MV/HV chemistry 2:** built, untested. Ostwald (MV), Claus, Kroll and Siemens (HV) as Chemical Reactor recipes.
 - [ ] **TO-21 · Organs:** built, untested. Organ Modifier, four organ tiers, three wings; an optional bonus, never a gate.

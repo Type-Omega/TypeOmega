@@ -1,0 +1,33 @@
+{
+	id: "1B5EE4B6946333F2"
+	title: "{typeomega.quest.1B5EE4B6946333F2.title}"
+	description: "{typeomega.quest.1B5EE4B6946333F2.desc.0}"
+	chapter: "TYPE0_6_POWER_GRID"
+	shape: "CIRCLE"
+	parent: "40A07F7EAA8622EA"
+	positionX: -840
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1B5EE4B6946333F2.subtitle}"
+	optional: true
+	icon_item: "gtceu:borosilicate_glass_dust"
+	prerequisites: [
+		{
+			id: "40A07F7EAA8622EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7E040D7A09318486"
+			optional: false
+			type: "item"
+			item: "gtceu:borosilicate_glass_dust"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,48 @@
+{
+	id: "7A9D8C5F700415DC"
+	title: "{typeomega.quest.7A9D8C5F700415DC.title}"
+	description: "{typeomega.quest.7A9D8C5F700415DC.desc.0}\n\n{typeomega.quest.7A9D8C5F700415DC.desc.2}"
+	chapter: "TYPE0_7_MOON"
+	shape: "CIRCLE"
+	parent: "3B00BF68C7ECAF16"
+	positionX: -480
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.7A9D8C5F700415DC.subtitle}"
+	icon_item: "gtceu:nand_memory_chip"
+	prerequisites: [
+		{
+			id: "3B00BF68C7ECAF16"
+			required: true
+		}
+		{
+			id: "79988A0480906738"
+			required: true
+		}
+		{
+			id: "492971F68B4C807D"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:23982F950E17859C"
+			optional: false
+			type: "item"
+			item: "gtceu:nand_memory_chip"
+			count: 1
+			consume: true
+		}
+		{
+			task_id: "typeomega:0957AB3D353673E1"
+			optional: false
+			type: "item"
+			item: "gtceu:nor_memory_chip"
+			count: 1
+			consume: true
+		}
+	]
+}

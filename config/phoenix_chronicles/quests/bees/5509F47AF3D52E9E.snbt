@@ -1,0 +1,30 @@
+{
+	id: "5509F47AF3D52E9E"
+	title: "{typeomega.quest.5509F47AF3D52E9E.title}"
+	description: "{typeomega.quest.5509F47AF3D52E9E.desc.0}\n\n{typeomega.quest.5509F47AF3D52E9E.desc.2}"
+	chapter: "BEES"
+	shape: "DIAMOND"
+	parent: "1136E33E3FD99DE1"
+	positionX: 1400
+	positionY: -760
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5509F47AF3D52E9E.subtitle}"
+	optional: true
+	icon_item: "productivebees:wax"
+	prerequisites: [
+		{
+			id: "1136E33E3FD99DE1"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:505B84327AA590DA"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

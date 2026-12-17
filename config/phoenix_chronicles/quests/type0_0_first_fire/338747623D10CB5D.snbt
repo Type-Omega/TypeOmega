@@ -1,0 +1,32 @@
+{
+	id: "338747623D10CB5D"
+	title: "{typeomega.quest.338747623D10CB5D.title}"
+	description: "{typeomega.quest.338747623D10CB5D.desc.0}"
+	chapter: "TYPE0_0_FIRST_FIRE"
+	shape: "CIRCLE"
+	parent: "2B6173DF6A342CF8"
+	positionX: -320
+	positionY: 640
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.338747623D10CB5D.subtitle}"
+	icon_item: "toolbelt:belt"
+	prerequisites: [
+		{
+			id: "2B6173DF6A342CF8"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:594D2AD0330BA5A8"
+			optional: false
+			type: "item"
+			item: "toolbelt:belt"
+			count: 1
+			consume: true
+		}
+	]
+}

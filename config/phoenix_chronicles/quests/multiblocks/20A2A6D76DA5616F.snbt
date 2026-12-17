@@ -1,0 +1,40 @@
+{
+	id: "20A2A6D76DA5616F"
+	title: "{block.gtna.resource_collection_module}"
+	description: "\n{typeomega.quest.20A2A6D76DA5616F.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 1800
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.20A2A6D76DA5616F.subtitle}"
+	optional: true
+	icon_item: "gtna:resource_collection_module"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:237DC1327B422D89"
+			optional: false
+			type: "item"
+			item: "gtna:resource_collection_module"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

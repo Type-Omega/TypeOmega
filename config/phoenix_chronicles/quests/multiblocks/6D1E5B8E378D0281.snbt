@@ -1,0 +1,40 @@
+{
+	id: "6D1E5B8E378D0281"
+	title: "{block.gtceu.steam_oven}"
+	description: "{gtceu.multiblock.steam_oven.description}\n{gtceu.machine.steam_oven.tooltip}\n\n{typeomega.quest.6D1E5B8E378D0281.desc.3}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 0
+	positionY: 100
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6D1E5B8E378D0281.subtitle}"
+	optional: true
+	icon_item: "gtceu:steam_oven"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:53ED2CAD03A11FE5"
+			optional: false
+			type: "item"
+			item: "gtceu:steam_oven"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

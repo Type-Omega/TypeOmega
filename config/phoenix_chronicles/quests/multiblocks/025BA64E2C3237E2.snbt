@@ -1,0 +1,40 @@
+{
+	id: "025BA64E2C3237E2"
+	title: "{block.gtna.large_steam_centrifuge}"
+	description: "\n{typeomega.quest.025BA64E2C3237E2.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "4209FD70FEF1AA25"
+	positionX: 0
+	positionY: 200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.025BA64E2C3237E2.subtitle}"
+	optional: true
+	icon_item: "gtna:large_steam_centrifuge"
+	prerequisites: [
+		{
+			id: "4209FD70FEF1AA25"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:614A9BDD68A420A0"
+			optional: false
+			type: "item"
+			item: "gtna:large_steam_centrifuge"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:bronze_ingot"
+			count: 4
+		}
+	]
+}

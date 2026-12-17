@@ -1,0 +1,40 @@
+{
+	id: "6A68AC95E91DFCD8"
+	title: "{block.gtna.superconducting_electromagnetism}"
+	description: "\n{typeomega.quest.6A68AC95E91DFCD8.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2000
+	positionY: 4160
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6A68AC95E91DFCD8.subtitle}"
+	optional: true
+	icon_item: "gtna:superconducting_electromagnetism"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:06C7DE3E4A0305E1"
+			optional: false
+			type: "item"
+			item: "gtna:superconducting_electromagnetism"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

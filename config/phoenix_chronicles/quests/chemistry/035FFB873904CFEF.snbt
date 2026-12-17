@@ -1,0 +1,38 @@
+{
+	id: "035FFB873904CFEF"
+	title: "{typeomega.quest.035FFB873904CFEF.title}"
+	description: "{typeomega.quest.035FFB873904CFEF.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "3D01E2A0E2618D0C"
+	positionX: 2200
+	positionY: 2760
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.035FFB873904CFEF.subtitle}"
+	optional: true
+	icon_item: "gtceu:palladium_raw_dust"
+	prerequisites: [
+		{
+			id: "3D01E2A0E2618D0C"
+			required: true
+		}
+		{
+			id: "1EE3AF8ED80D00CD"
+			required: true
+		}
+		{
+			id: "1A9F964CF9703EDD"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:40C8596CA4841486"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	id: "11A4518FF9D8B18F"
+	title: "{typeomega.quest.11A4518FF9D8B18F.title}"
+	description: "{typeomega.quest.11A4518FF9D8B18F.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7C516ACFFEF8B426"
+	positionX: 200
+	positionY: 100
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.11A4518FF9D8B18F.subtitle}"
+	optional: true
+	icon_item: "gtceu:creosote_bucket"
+	prerequisites: [
+		{
+			id: "7C516ACFFEF8B426"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:465E215002A47C18"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

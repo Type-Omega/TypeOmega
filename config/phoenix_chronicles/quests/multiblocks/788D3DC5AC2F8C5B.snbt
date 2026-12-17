@@ -1,0 +1,40 @@
+{
+	id: "788D3DC5AC2F8C5B"
+	title: "{block.gtna.steam_elevator_flight_module_iii}"
+	description: "\n{typeomega.quest.788D3DC5AC2F8C5B.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "7083ACEA5E57DB44"
+	positionX: 200
+	positionY: 1920
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.788D3DC5AC2F8C5B.subtitle}"
+	optional: true
+	icon_item: "gtna:steam_elevator_flight_module_iii"
+	prerequisites: [
+		{
+			id: "7083ACEA5E57DB44"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:3BF5144658684D93"
+			optional: false
+			type: "item"
+			item: "gtna:steam_elevator_flight_module_iii"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:stainless_steel_ingot"
+			count: 4
+		}
+	]
+}

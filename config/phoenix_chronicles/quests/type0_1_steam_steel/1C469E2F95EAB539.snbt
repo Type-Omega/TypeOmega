@@ -1,0 +1,32 @@
+{
+	id: "1C469E2F95EAB539"
+	title: "{typeomega.quest.1C469E2F95EAB539.title}"
+	description: "{typeomega.quest.1C469E2F95EAB539.desc.0}\n\n{typeomega.quest.1C469E2F95EAB539.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "0FD19E08FEFEAFB6"
+	positionX: 1420
+	positionY: -600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1C469E2F95EAB539.subtitle}"
+	icon_item: "gtceu:red_alloy_ingot"
+	prerequisites: [
+		{
+			id: "0FD19E08FEFEAFB6"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:64A64AADE074C58B"
+			optional: false
+			type: "item"
+			item: "gtceu:red_alloy_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

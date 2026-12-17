@@ -1,0 +1,30 @@
+{
+	id: "2B5D2BF69C92171D"
+	title: "{typeomega.quest.2B5D2BF69C92171D.title}"
+	description: "{typeomega.quest.2B5D2BF69C92171D.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "7930A3583808AAA7"
+	positionX: 3260
+	positionY: 2000
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.2B5D2BF69C92171D.subtitle}"
+	optional: true
+	icon_item: "gtceu:propane_bucket"
+	prerequisites: [
+		{
+			id: "7930A3583808AAA7"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:0DC67A83F38E6672"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

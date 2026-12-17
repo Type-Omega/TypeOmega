@@ -1,0 +1,38 @@
+{
+	id: "45E51BA819F3D751"
+	title: "{typeomega.quest.45E51BA819F3D751.title}"
+	description: "{typeomega.quest.45E51BA819F3D751.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "4B5A7E52334D0102"
+	positionX: 2600
+	positionY: 1520
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.45E51BA819F3D751.subtitle}"
+	optional: true
+	icon_item: "gtceu:styrene_butadiene_rubber_bucket"
+	prerequisites: [
+		{
+			id: "4B5A7E52334D0102"
+			required: true
+		}
+		{
+			id: "5A4BFDE06FF6D43B"
+			required: true
+		}
+		{
+			id: "4E58E598E246108B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:57FED354EC440F43"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

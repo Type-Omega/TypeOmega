@@ -1,0 +1,32 @@
+{
+	id: "066B268E1BEDCDDA"
+	title: "{typeomega.quest.066B268E1BEDCDDA.title}"
+	description: "{typeomega.quest.066B268E1BEDCDDA.desc.0}"
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "3BDDFA84D793BA78"
+	positionX: 880
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.066B268E1BEDCDDA.subtitle}"
+	icon_item: "gtna:wireless_dynamo_hatch_1a_luv"
+	prerequisites: [
+		{
+			id: "3BDDFA84D793BA78"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:7EF3DE3B7CE9B3B9"
+			optional: false
+			type: "item"
+			item: "gtna:wireless_dynamo_hatch_1a_luv"
+			count: 1
+			consume: true
+		}
+	]
+}

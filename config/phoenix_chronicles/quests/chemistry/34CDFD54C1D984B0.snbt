@@ -1,0 +1,38 @@
+{
+	id: "34CDFD54C1D984B0"
+	title: "{typeomega.quest.34CDFD54C1D984B0.title}"
+	description: "{typeomega.quest.34CDFD54C1D984B0.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "2B09657C9EE75C74"
+	positionX: 1700
+	positionY: 3240
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.34CDFD54C1D984B0.subtitle}"
+	optional: true
+	icon_item: "typeomega:sodium_hydride_dust"
+	prerequisites: [
+		{
+			id: "2B09657C9EE75C74"
+			required: true
+		}
+		{
+			id: "3362263A843796EA"
+			required: true
+		}
+		{
+			id: "78A463FA8CC55202"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2C83F115417DBB83"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

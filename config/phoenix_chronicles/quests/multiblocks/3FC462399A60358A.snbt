@@ -1,0 +1,40 @@
+{
+	id: "3FC462399A60358A"
+	title: "{block.gtna.hyperdimensional_plasma_fusion_core}"
+	description: "\n{typeomega.quest.3FC462399A60358A.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2500
+	positionY: 3960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3FC462399A60358A.subtitle}"
+	optional: true
+	icon_item: "gtna:hyperdimensional_plasma_fusion_core"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:38B5CF4AA95DF81B"
+			optional: false
+			type: "item"
+			item: "gtna:hyperdimensional_plasma_fusion_core"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

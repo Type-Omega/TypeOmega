@@ -1,0 +1,32 @@
+{
+	id: "1B29C4CBED16529E"
+	title: "{typeomega.quest.1B29C4CBED16529E.title}"
+	description: "{typeomega.quest.1B29C4CBED16529E.desc.0}\n\n{typeomega.quest.1B29C4CBED16529E.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "50EF7B4DD553FCF4"
+	positionX: 520
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.1B29C4CBED16529E.subtitle}"
+	icon_item: "gtceu:lp_steam_macerator"
+	prerequisites: [
+		{
+			id: "50EF7B4DD553FCF4"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:17313AC3C1017914"
+			optional: false
+			type: "item"
+			item: "gtceu:lp_steam_macerator"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	id: "22AA7749D48C8148"
+	title: "{typeomega.quest.22AA7749D48C8148.title}"
+	description: "{typeomega.quest.22AA7749D48C8148.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -60
+	positionY: 1200
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.22AA7749D48C8148.subtitle}"
+	optional: true
+	icon_item: "gtceu:americium_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:52F2B6DACAA92B8C"
+			optional: false
+			type: "item"
+			item: "gtceu:americium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

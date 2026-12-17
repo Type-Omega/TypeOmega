@@ -1,0 +1,30 @@
+{
+	id: "48C0B7F3BDED52D5"
+	title: "{typeomega.quest.48C0B7F3BDED52D5.title}"
+	description: "{typeomega.quest.48C0B7F3BDED52D5.desc.0}"
+	chapter: "TYPE0_8_FUSION"
+	shape: "DIAMOND"
+	parent: "3326879713EB2348"
+	positionX: 160
+	positionY: 360
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.48C0B7F3BDED52D5.subtitle}"
+	optional: true
+	icon_item: "gtceu:magnesium_chloride_dust"
+	prerequisites: [
+		{
+			id: "3326879713EB2348"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:79D951C72FFB23F7"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	id: "4C19D9F1710A1CE7"
+	title: "{typeomega.quest.4C19D9F1710A1CE7.title}"
+	description: "{typeomega.quest.4C19D9F1710A1CE7.desc.0}"
+	chapter: "TYPE0_2_ELECTRICITY"
+	shape: "HEXAGON"
+	parent: "2CDCA02402FF66EA"
+	positionX: -240
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4C19D9F1710A1CE7.subtitle}"
+	icon_item: "typeomega:lv_thermal_hull"
+	prerequisites: [
+		{
+			id: "2CDCA02402FF66EA"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:4E2B97AAEA208DE9"
+			optional: false
+			type: "item"
+			item: "typeomega:lv_thermal_hull"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	id: "4EE9B513059F9224"
+	title: "{block.gtceu.luv_fusion_reactor}"
+	description: "{gtceu.multiblock.luv_fusion_reactor.description}\n\n{typeomega.quest.4EE9B513059F9224.desc.2}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "29709A919A32319C"
+	positionX: 2700
+	positionY: 2940
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4EE9B513059F9224.subtitle}"
+	optional: true
+	icon_item: "gtceu:luv_fusion_reactor"
+	prerequisites: [
+		{
+			id: "29709A919A32319C"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6DB5F62328246111"
+			optional: false
+			type: "item"
+			item: "gtceu:luv_fusion_reactor"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:rhodium_plated_palladium_ingot"
+			count: 2
+		}
+	]
+}

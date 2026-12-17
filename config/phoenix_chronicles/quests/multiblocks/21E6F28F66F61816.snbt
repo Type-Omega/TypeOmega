@@ -1,0 +1,40 @@
+{
+	id: "21E6F28F66F61816"
+	title: "{block.gtna.godforge_plasma_module}"
+	description: "\n{typeomega.quest.21E6F28F66F61816.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 2800
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.21E6F28F66F61816.subtitle}"
+	optional: true
+	icon_item: "gtna:godforge_plasma_module"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:43B470BEACF77FEE"
+			optional: false
+			type: "item"
+			item: "gtna:godforge_plasma_module"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

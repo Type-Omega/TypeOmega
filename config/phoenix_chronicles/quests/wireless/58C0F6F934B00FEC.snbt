@@ -1,0 +1,32 @@
+{
+	id: "58C0F6F934B00FEC"
+	title: "{typeomega.quest.58C0F6F934B00FEC.title}"
+	description: ""
+	chapter: "WIRELESS"
+	shape: "CIRCLE"
+	parent: "5EF174AA6785D554"
+	positionX: -360
+	positionY: 300
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.58C0F6F934B00FEC.subtitle}"
+	icon_item: "gtceu:wireless_transmitter_cover"
+	prerequisites: [
+		{
+			id: "5EF174AA6785D554"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:2C36D4D3A8371947"
+			optional: false
+			type: "item"
+			item: "gtceu:wireless_transmitter_cover"
+			count: 1
+			consume: true
+		}
+	]
+}

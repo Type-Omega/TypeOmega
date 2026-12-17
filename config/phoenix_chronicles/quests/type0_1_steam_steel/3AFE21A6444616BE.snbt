@@ -1,0 +1,32 @@
+{
+	id: "3AFE21A6444616BE"
+	title: "{typeomega.quest.3AFE21A6444616BE.title}"
+	description: "{typeomega.quest.3AFE21A6444616BE.desc.0}\n\n{typeomega.quest.3AFE21A6444616BE.desc.2}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "CIRCLE"
+	parent: "1C469E2F95EAB539"
+	positionX: 1540
+	positionY: -600
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.3AFE21A6444616BE.subtitle}"
+	icon_item: "gtceu:red_alloy_single_wire"
+	prerequisites: [
+		{
+			id: "1C469E2F95EAB539"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:362C3CC9A2EB8BC5"
+			optional: false
+			type: "item"
+			item: "gtceu:red_alloy_single_wire"
+			count: 1
+			consume: true
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	id: "6B9902DC868BE798"
+	title: "{typeomega.quest.6B9902DC868BE798.title}"
+	description: "{typeomega.quest.6B9902DC868BE798.desc.0}"
+	chapter: "TYPE0_1_STEAM_STEEL"
+	shape: "OCTAGON"
+	parent: "534EC8CA832BE653"
+	positionX: 1640
+	positionY: 440
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.6B9902DC868BE798.subtitle}"
+	icon_item: "gtceu:rubber_plate"
+	prerequisites: [
+		{
+			id: "534EC8CA832BE653"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:5052102DA53F4B4E"
+			optional: false
+			type: "checkmark"
+		}
+	]
+	rewards: [
+		{
+			type: "command"
+			command: "/typeomega subsidiary give rubber"
+		}
+	]
+}

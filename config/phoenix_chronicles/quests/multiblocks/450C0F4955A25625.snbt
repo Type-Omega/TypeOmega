@@ -1,0 +1,40 @@
+{
+	id: "450C0F4955A25625"
+	title: "{block.gtna.data_center}"
+	description: "\n{typeomega.quest.450C0F4955A25625.desc.1}"
+	chapter: "MULTIBLOCKS"
+	shape: "HEXAGON"
+	parent: "487D50379431F8D5"
+	positionX: 3400
+	positionY: 3860
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.450C0F4955A25625.subtitle}"
+	optional: true
+	icon_item: "gtna:data_center"
+	prerequisites: [
+		{
+			id: "487D50379431F8D5"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:39BCFD7751F63A1E"
+			optional: false
+			type: "item"
+			item: "gtna:data_center"
+			count: 1
+			consume: true
+		}
+	]
+	rewards: [
+		{
+			type: "item"
+			item: "gtceu:neutronium_ingot"
+			count: 1
+		}
+	]
+}

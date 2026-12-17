@@ -1,0 +1,32 @@
+{
+	id: "4D5FE0F95AD07F5E"
+	title: "{typeomega.quest.4D5FE0F95AD07F5E.title}"
+	description: "{typeomega.quest.4D5FE0F95AD07F5E.desc.0}\n\n{typeomega.quest.4D5FE0F95AD07F5E.desc.2}"
+	chapter: "BEES"
+	shape: "HEXAGON"
+	parent: "6FEFBE79DB5DC4C4"
+	positionX: 800
+	positionY: -440
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.4D5FE0F95AD07F5E.subtitle}"
+	icon_item: "typeomega:lv_mutation_chamber"
+	prerequisites: [
+		{
+			id: "6FEFBE79DB5DC4C4"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:136880B9674E73A3"
+			optional: false
+			type: "item"
+			item: "typeomega:lv_mutation_chamber"
+			count: 1
+			consume: true
+		}
+	]
+}

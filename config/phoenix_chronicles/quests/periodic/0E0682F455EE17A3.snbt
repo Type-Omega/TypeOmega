@@ -1,0 +1,27 @@
+{
+	id: "0E0682F455EE17A3"
+	title: "{typeomega.quest.0E0682F455EE17A3.title}"
+	description: "{typeomega.quest.0E0682F455EE17A3.desc.0}"
+	chapter: "PERIODIC"
+	shape: "CIRCLE"
+	parent: "none"
+	positionX: -660
+	positionY: 480
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0E0682F455EE17A3.subtitle}"
+	optional: true
+	icon_item: "gtceu:titanium_ingot"
+	tasks: [
+		{
+			task_id: "typeomega:24772CAA31E37FC4"
+			optional: false
+			type: "item"
+			item: "gtceu:titanium_ingot"
+			count: 1
+			consume: true
+		}
+	]
+}

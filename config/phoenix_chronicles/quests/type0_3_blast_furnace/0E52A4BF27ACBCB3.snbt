@@ -1,0 +1,40 @@
+{
+	id: "0E52A4BF27ACBCB3"
+	title: "{typeomega.quest.0E52A4BF27ACBCB3.title}"
+	description: "{typeomega.quest.0E52A4BF27ACBCB3.desc.0}\n\n{typeomega.quest.0E52A4BF27ACBCB3.desc.2}"
+	chapter: "TYPE0_3_BLAST_FURNACE"
+	shape: "HEXAGON"
+	parent: "56843E7E67B8F88B"
+	positionX: -240
+	positionY: 960
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.0E52A4BF27ACBCB3.subtitle}"
+	icon_item: "gtceu:good_electronic_circuit"
+	prerequisites: [
+		{
+			id: "56843E7E67B8F88B"
+			required: true
+		}
+		{
+			id: "4A8EB48685AF515F"
+			required: true
+		}
+		{
+			id: "08F7B2DDD147AB0B"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:02359A75753D8071"
+			optional: false
+			type: "item"
+			item: "gtceu:good_electronic_circuit"
+			count: 1
+			consume: true
+		}
+	]
+}

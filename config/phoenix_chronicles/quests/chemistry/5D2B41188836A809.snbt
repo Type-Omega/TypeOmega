@@ -1,0 +1,34 @@
+{
+	id: "5D2B41188836A809"
+	title: "{typeomega.quest.5D2B41188836A809.title}"
+	description: "{typeomega.quest.5D2B41188836A809.desc.0}"
+	chapter: "CHEMISTRY"
+	shape: "DIAMOND"
+	parent: "6C0E51F0D90272DC"
+	positionX: 1200
+	positionY: 0
+	position_is_center: true
+	visibility: "VISIBLE"
+	repeat_mode: "NONE"
+	repeat_cooldown_hours: 0
+	subtitle: "{typeomega.quest.5D2B41188836A809.subtitle}"
+	optional: true
+	icon_item: "gtceu:wood_tar_bucket"
+	prerequisites: [
+		{
+			id: "6C0E51F0D90272DC"
+			required: true
+		}
+		{
+			id: "09F174EFD13D02AF"
+			required: true
+		}
+	]
+	tasks: [
+		{
+			task_id: "typeomega:6500B192A9B21377"
+			optional: false
+			type: "checkmark"
+		}
+	]
+}
