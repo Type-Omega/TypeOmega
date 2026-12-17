@@ -24,7 +24,7 @@
   },
   "rendering": {
     "particleCulling": "SPHERE",
-    "gpuAcceleration": true,
+    "gpuAcceleration": false,
     "appendNewParticlesToRenderer": true,
     "computeExecutionStage": "LEVEL_RENDERING",
     "tickRendererOnMainThread": false,
