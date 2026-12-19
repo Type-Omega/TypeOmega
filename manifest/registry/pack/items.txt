@@ -16849,6 +16849,7 @@ typeomega:crude_aluminium_dust
 typeomega:crude_aluminium_ingot
 typeomega:crude_aluminium_nugget
 typeomega:cryolite_dust
+typeomega:cryo_fissile_reactor
 typeomega:dense_desh_plate
 typeomega:desh_dust
 typeomega:deshaborane_bucket
