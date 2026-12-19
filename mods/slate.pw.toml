@@ -1,0 +1,13 @@
+name = "Slate"
+filename = "slate-core-forge-1.20.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e2e4531413a7c64466dd509466f6eeaa7b7b03e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9186988
+project-id = 1733211

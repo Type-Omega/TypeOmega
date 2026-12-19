@@ -1140,17 +1140,29 @@ def write_languages(english: dict[str, str]) -> None:
             if missing else (LANG_SRC / f"{lang}.missing.json").unlink(missing_ok=True)
 
 
-def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
+def write_phoenix_chronicles(chapters: dict, groups: dict, english: dict[str, str]) -> None:
     """Emit Phoenix Chronicles categories/*.yml, quests/<chapter>/<id>.snbt, and lang pack."""
     if PHOENIX_OUT.exists():
         shutil.rmtree(PHOENIX_OUT)
+
+    def resolve_text(text: str, lang_map: dict[str, str]) -> str:
+        return re.sub(
+            r"\{([A-Za-z0-9_.-]+)\}",
+            lambda m: lang_map.get(m.group(1), english.get(m.group(1), m.group(0))),
+            text,
+        )
+
     cat_dir = PHOENIX_OUT / "categories"
     cat_dir.mkdir(parents=True, exist_ok=True)
-    group_chapters: dict[str, list[str]] = {g["id"]: [] for g in groups["chapter_groups"]}
+    group_chapters: dict[str, list[tuple[int, str]]] = {g["id"]: [] for g in groups["chapter_groups"]}
     for file, data in chapters.items():
         gid = data.get("group", "")
         if gid in group_chapters:
-            group_chapters[gid].append(file.upper())
+            order_val = data.get("order_index", 0)
+            order_num = int(str(order_val))
+            group_chapters[gid].append((order_num, file.upper()))
+    for gid in group_chapters:
+        group_chapters[gid].sort(key=lambda pair: pair[0])
     group_styles = {
         "148BC844BA1B4853": ("gtceu:lv_machine_hull", "0x2E86AB", "0xFFFFFF"),
         "390D444A6AEBE3D2": ("gtceu:chemical_reactor", "0x3A9D23", "0xFFFFFF"),
@@ -1160,18 +1172,20 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
     }
     for g in groups["chapter_groups"]:
         gid = g["id"]
+        gid_lower = gid.lower()
+        display_name = resolve_text(g["title"], english).replace('"', '\\"')
         icon, color, name_color = group_styles.get(gid, ("minecraft:book", "0x4A90E2", "0xFFFFFF"))
         lines = [
-            f"id: {gid}",
-            f"display_name: \"{g['title']}\"",
+            f"id: {gid_lower}",
+            f"display_name: \"{display_name}\"",
             f"icon: \"{icon}\"",
             f"color: \"{color}\"",
             f"name_color: \"{name_color}\"",
             "chapters:",
         ]
-        for ch in group_chapters.get(gid, []):
+        for _, ch in group_chapters.get(gid, []):
             lines.append(f"  - {ch}")
-        (cat_dir / f"{gid}.yml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        (cat_dir / f"{gid_lower}.yml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     # Copy/generate Phoenix Chronicles lang pack structure (QuestLangRegistry)
     (PHOENIX_OUT / "pack.mcmeta").write_text(
@@ -1183,7 +1197,19 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
     src_lang_dir = PACK / "resourcepacks" / "typeomega-quests-lang" / "assets" / "typeomega" / "lang"
     if src_lang_dir.exists():
         for lang_file in src_lang_dir.glob("*.json"):
-            shutil.copy2(lang_file, pc_lang_dir / lang_file.name)
+            loc_map = json.loads(lang_file.read_text(encoding="utf-8"))
+            pc_lang = dict(loc_map)
+            for file, data in chapters.items():
+                pc_lang[f"phoenix_chronicles.chapter.{file.lower()}"] = resolve_text(data.get("title", file), loc_map)
+                for q in data.get("quests", []):
+                    ql = q["id"].lower()
+                    pc_lang[f"phoenix_chronicles.quest.{ql}.title"] = resolve_text(q.get("title", ql), loc_map)
+                    if q.get("subtitle"):
+                        pc_lang[f"phoenix_chronicles.quest.{ql}.subtitle"] = resolve_text(q["subtitle"], loc_map)
+                    desc_raw = "\n".join(q.get("description", [])) if isinstance(q.get("description"), list) else str(q.get("description", ""))
+                    if desc_raw:
+                        pc_lang[f"phoenix_chronicles.quest.{ql}.description"] = resolve_text(desc_raw, loc_map)
+            (pc_lang_dir / lang_file.name).write_text(json.dumps(pc_lang, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     quests_root = PHOENIX_OUT / "quests"
     total_quests = 0
@@ -1192,28 +1218,29 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
         ch_dir.mkdir(parents=True, exist_ok=True)
         for q in data.get("quests", []):
             qid = q["id"]
-            deps = q.get("dependencies", [])
-            parent = deps[0] if deps else "none"
+            qid_lower = qid.lower()
+            deps_lower = [d.lower() for d in q.get("dependencies", [])]
+            parent = deps_lower[0] if deps_lower else "none"
             desc_raw = "\n".join(q.get("description", [])) if isinstance(q.get("description"), list) else str(q.get("description", ""))
             size_val = float(str(q.get("size", "1.0d")).rstrip("dDfF"))
             pc_quest: dict = {
-                "id": qid,
-                "title": q.get("title", qid),
-                "description": desc_raw,
+                "id": qid_lower,
+                "title": resolve_text(q.get("title", qid), english),
+                "description": resolve_text(desc_raw, english),
                 "chapter": file.upper(),
                 "shape": str(q.get("shape", "SQUARE")).upper(),
                 "parent": parent,
                 "positionX": snbt.Raw(str(int(round(float(str(q.get("x", 0)).rstrip("dDfF")) * 80)))),
                 "positionY": snbt.Raw(str(int(round(float(str(q.get("y", 0)).rstrip("dDfF")) * 80)))),
                 "position_is_center": True,
-                "visibility": "VISIBLE",
+                "visibility": "NORMAL",
                 "repeat_mode": "NONE",
                 "repeat_cooldown_hours": snbt.Raw("0"),
             }
             if size_val >= 1.5:
                 pc_quest["node_size"] = "LARGE"
             if q.get("subtitle"):
-                pc_quest["subtitle"] = q["subtitle"]
+                pc_quest["subtitle"] = resolve_text(q["subtitle"], english)
             if q.get("optional"):
                 pc_quest["optional"] = True
             icon = q.get("icon")
@@ -1221,12 +1248,12 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
                 pc_quest["icon_item"] = icon
             elif isinstance(icon, dict) and icon.get("id"):
                 pc_quest["icon_item"] = icon["id"]
-            if deps:
-                pc_quest["prerequisites"] = [{"id": d, "required": True} for d in deps]
+            if deps_lower:
+                pc_quest["prerequisites"] = [{"id": d, "required": True} for d in deps_lower]
             tasks_out = []
             for t in q.get("tasks", []):
                 ttype = t.get("type", "item")
-                t_out: dict = {"task_id": f"typeomega:{t.get('id', qid)}", "optional": bool(t.get("optional", False))}
+                t_out: dict = {"task_id": f"typeomega:{str(t.get('id', qid)).lower()}", "optional": bool(t.get("optional", False))}
                 if ttype == "item":
                     item_val = t.get("item", "")
                     tag_filter = None
@@ -1287,7 +1314,7 @@ def write_phoenix_chronicles(chapters: dict, groups: dict) -> None:
                 rewards_out.append(r_out)
             if rewards_out:
                 pc_quest["rewards"] = rewards_out
-            (ch_dir / f"{qid}.snbt").write_text(snbt.dumps(pc_quest), encoding="utf-8")
+            (ch_dir / f"{qid_lower}.snbt").write_text(snbt.dumps(pc_quest, commas=True), encoding="utf-8")
             total_quests += 1
     print(f"wrote phoenix_chronicles: {len(chapters)} chapters, {total_quests} quests -> {PHOENIX_OUT.relative_to(PACK)}")
 
@@ -1316,7 +1343,7 @@ def cmd_build() -> int:
         f'\t\t{{ id: "{g["id"]}", title: "{g["title"]}" }}' for g in groups["chapter_groups"]) + "\n\t]\n}\n"
     (OUT / "chapter_groups.snbt").write_text(text, encoding="utf-8")
     print(f"wrote chapter_groups.snbt ({len(groups['chapter_groups'])} groups)")
-    write_phoenix_chronicles(chapters, groups)
+    write_phoenix_chronicles(chapters, groups, english)
     return cmd_check()
 
 

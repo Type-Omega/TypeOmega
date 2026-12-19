@@ -104,9 +104,10 @@ def _quote(s: str) -> str:
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"'
 
 
-def _write(value, depth: int) -> str:
+def _write(value, depth: int, commas: bool = False) -> str:
     pad = "\t" * depth
     inner = "\t" * (depth + 1)
+    sep = ",\n" if commas else "\n"
     if isinstance(value, Raw):
         return str(value)
     if isinstance(value, str):
@@ -116,15 +117,15 @@ def _write(value, depth: int) -> str:
     if isinstance(value, dict):
         if not value:
             return "{ }"
-        lines = [f"{inner}{key}: {_write(item, depth + 1)}" for key, item in value.items()]
-        return "{\n" + "\n".join(lines) + "\n" + pad + "}"
+        lines = [f"{inner}{key}: {_write(item, depth + 1, commas)}" for key, item in value.items()]
+        return "{\n" + sep.join(lines) + "\n" + pad + "}"
     if isinstance(value, list):
         if not value:
             return "[ ]"
-        lines = [f"{inner}{_write(item, depth + 1)}" for item in value]
-        return "[\n" + "\n".join(lines) + "\n" + pad + "]"
+        lines = [f"{inner}{_write(item, depth + 1, commas)}" for item in value]
+        return "[\n" + sep.join(lines) + "\n" + pad + "]"
     raise TypeError(f"cannot write {type(value).__name__}")
 
 
-def dumps(value) -> str:
-    return _write(value, 0) + "\n"
+def dumps(value, *, commas: bool = False) -> str:
+    return _write(value, 0, commas) + "\n"

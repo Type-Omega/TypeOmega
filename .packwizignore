@@ -24,3 +24,6 @@
 .DS_Store
 __pycache__/
 **/.gitkeep
+
+/config/ftbquests/
+/config/phoenix_chronicles/

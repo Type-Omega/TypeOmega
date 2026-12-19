@@ -1,0 +1,6625 @@
+{
+  "title": "{typeomega.quest.chapter.61DC33A760252263}",
+  "icon": "texture:typeomega_quests:textures/quests/icons/chemistry.png",
+  "group": "typeomega_quest_group_64deeae00f8cccae",
+  "order": 20,
+  "quests": [
+    {
+      "id": "typeomega_quest_4fbac792d6e33075",
+      "title": "{typeomega.quest.4FBAC792D6E33075.title}",
+      "subtitle": "{typeomega.quest.4FBAC792D6E33075.subtitle}",
+      "description": [
+        "{typeomega.quest.4FBAC792D6E33075.desc.0}",
+        "{typeomega.quest.4FBAC792D6E33075.desc.2}"
+      ],
+      "icon": "gtceu:sulfuric_acid_bucket",
+      "x": -4.0,
+      "shape": "circle",
+      "size": 2.0,
+      "deps": [
+        "type0_0_first_fire/typeomega_quest_0f1792bb4f85d64c"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4FBAC792D6E33075.task.7D521B97469571C7}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_6c0e51f0d90272dc",
+      "title": "{typeomega.quest.6C0E51F0D90272DC.title}",
+      "subtitle": "{typeomega.quest.6C0E51F0D90272DC.subtitle}",
+      "description": [
+        "{typeomega.quest.6C0E51F0D90272DC.desc.0}"
+      ],
+      "icon": "gtceu:charcoal_byproducts_bucket",
+      "x": 2.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_7c516acffef8b426"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6C0E51F0D90272DC.task.75EAFCE6C47035F4}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_11a4518ff9d8b18f",
+      "title": "{typeomega.quest.11A4518FF9D8B18F.title}",
+      "subtitle": "{typeomega.quest.11A4518FF9D8B18F.subtitle}",
+      "description": [
+        "{typeomega.quest.11A4518FF9D8B18F.desc.0}"
+      ],
+      "icon": "gtceu:creosote_bucket",
+      "x": 2.5,
+      "y": 1.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_7c516acffef8b426"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.11A4518FF9D8B18F.task.465E215002A47C18}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5d2b41188836a809",
+      "title": "{typeomega.quest.5D2B41188836A809.title}",
+      "subtitle": "{typeomega.quest.5D2B41188836A809.subtitle}",
+      "description": [
+        "{typeomega.quest.5D2B41188836A809.desc.0}"
+      ],
+      "icon": "gtceu:wood_tar_bucket",
+      "x": 15.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6c0e51f0d90272dc",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5D2B41188836A809.task.6500B192A9B21377}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_309047cefadd3d2c",
+      "title": "{typeomega.quest.309047CEFADD3D2C.title}",
+      "subtitle": "{typeomega.quest.309047CEFADD3D2C.subtitle}",
+      "description": [
+        "{typeomega.quest.309047CEFADD3D2C.desc.0}"
+      ],
+      "icon": "gtceu:wood_vinegar_bucket",
+      "x": 15.0,
+      "y": 1.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6c0e51f0d90272dc",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.309047CEFADD3D2C.task.0C0C12AF8F253519}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_394f8fe7556fb8d7",
+      "title": "{typeomega.quest.394F8FE7556FB8D7.title}",
+      "subtitle": "{typeomega.quest.394F8FE7556FB8D7.subtitle}",
+      "description": [
+        "{typeomega.quest.394F8FE7556FB8D7.desc.0}"
+      ],
+      "icon": "gtceu:wood_gas_bucket",
+      "x": 34.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6c0e51f0d90272dc",
+        "type0_8_fusion/typeomega_quest_788fba4d18e8d159"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.394F8FE7556FB8D7.task.43A18EC1EE53B9CC}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_537a81eb222f2d76",
+      "title": "{typeomega.quest.537A81EB222F2D76.title}",
+      "subtitle": "{typeomega.quest.537A81EB222F2D76.subtitle}",
+      "description": [
+        "{typeomega.quest.537A81EB222F2D76.desc.0}"
+      ],
+      "icon": "gtceu:methanol_bucket",
+      "x": 15.0,
+      "y": 2.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_309047cefadd3d2c"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.537A81EB222F2D76.task.2BBA8CEBA2CD5B6B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_351f45cf5c07767f",
+      "title": "{typeomega.quest.351F45CF5C07767F.title}",
+      "subtitle": "{typeomega.quest.351F45CF5C07767F.subtitle}",
+      "description": [
+        "{typeomega.quest.351F45CF5C07767F.desc.0}"
+      ],
+      "icon": "gtceu:acetic_acid_bucket",
+      "x": 16.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_309047cefadd3d2c"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.351F45CF5C07767F.task.5AC4BE062CF5C4D6}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_2bbb9f00ada6dc59",
+      "title": "{typeomega.quest.2BBB9F00ADA6DC59.title}",
+      "subtitle": "{typeomega.quest.2BBB9F00ADA6DC59.subtitle}",
+      "description": [
+        "{typeomega.quest.2BBB9F00ADA6DC59.desc.0}"
+      ],
+      "icon": "gtceu:acetone_bucket",
+      "x": 21.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_309047cefadd3d2c",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2BBB9F00ADA6DC59.task.64919EEB79CE4DAF}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_63f90017e3bf42a8",
+      "title": "{typeomega.quest.63F90017E3BF42A8.title}",
+      "subtitle": "{typeomega.quest.63F90017E3BF42A8.subtitle}",
+      "description": [
+        "{typeomega.quest.63F90017E3BF42A8.desc.0}"
+      ],
+      "icon": "gtceu:glue_bucket",
+      "x": 2.5,
+      "y": 2.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_08f5d8266b7d69ef"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.63F90017E3BF42A8.task.6D7FD5D92B9038E4}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4c442cdaee9655b1",
+      "title": "{typeomega.quest.4C442CDAEE9655B1.title}",
+      "subtitle": "{typeomega.quest.4C442CDAEE9655B1.subtitle}",
+      "description": [
+        "{typeomega.quest.4C442CDAEE9655B1.desc.0}"
+      ],
+      "icon": "gtceu:raw_rubber_dust",
+      "x": 3.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_08f5d8266b7d69ef"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4C442CDAEE9655B1.task.6338BF8EE553FE54}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_6274fcfb4a5b1165",
+      "title": "{typeomega.quest.6274FCFB4A5B1165.title}",
+      "subtitle": "{typeomega.quest.6274FCFB4A5B1165.subtitle}",
+      "description": [
+        "{typeomega.quest.6274FCFB4A5B1165.desc.0}"
+      ],
+      "icon": "gtceu:rubber_bucket",
+      "x": 8.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4c442cdaee9655b1",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6274FCFB4A5B1165.task.2D82E9AE1B87B6FF}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_7827d741e783dfc6",
+      "title": "{typeomega.quest.7827D741E783DFC6.title}",
+      "subtitle": "{typeomega.quest.7827D741E783DFC6.subtitle}",
+      "description": [
+        "{typeomega.quest.7827D741E783DFC6.desc.0}"
+      ],
+      "icon": "gtceu:biomass_bucket",
+      "x": 27.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_395d2a907e599190"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7827D741E783DFC6.task.5EF54BE25F55B5C1}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_3362263a843796ea",
+      "title": "{typeomega.quest.3362263A843796EA.title}",
+      "subtitle": "{typeomega.quest.3362263A843796EA.subtitle}",
+      "description": [
+        "{typeomega.quest.3362263A843796EA.desc.0}"
+      ],
+      "icon": "gtceu:hydrogen_bucket",
+      "x": 8.75,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_5fcc9b4c8cc08783"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3362263A843796EA.task.4FDBF33A6FB79D4D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_79b35c7911caf955",
+      "title": "{typeomega.quest.79B35C7911CAF955.title}",
+      "subtitle": "{typeomega.quest.79B35C7911CAF955.subtitle}",
+      "description": [
+        "{typeomega.quest.79B35C7911CAF955.desc.0}"
+      ],
+      "icon": "gtceu:oxygen_bucket",
+      "x": 8.75,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_5fcc9b4c8cc08783"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.79B35C7911CAF955.task.4CEA15FE8FA53408}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_22f7bd7591c6c651",
+      "title": "{typeomega.quest.22F7BD7591C6C651.title}",
+      "subtitle": "{typeomega.quest.22F7BD7591C6C651.subtitle}",
+      "description": [
+        "{typeomega.quest.22F7BD7591C6C651.desc.0}"
+      ],
+      "icon": "gtceu:air_bucket",
+      "x": 8.75,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_7762d8b3a833fdf0"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.22F7BD7591C6C651.task.2CAD865249CF8148}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_409279432fb9f991",
+      "title": "{typeomega.quest.409279432FB9F991.title}",
+      "subtitle": "{typeomega.quest.409279432FB9F991.subtitle}",
+      "description": [
+        "{typeomega.quest.409279432FB9F991.desc.0}"
+      ],
+      "icon": "gtceu:nitrogen_bucket",
+      "x": 10.0,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_22f7bd7591c6c651",
+        "type0_1_steam_steel/typeomega_quest_08f5d8266b7d69ef"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.409279432FB9F991.task.3921A233D766F616}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7b29e13ae0cdcf19",
+      "title": "{typeomega.quest.7B29E13AE0CDCF19.title}",
+      "subtitle": "{typeomega.quest.7B29E13AE0CDCF19.subtitle}",
+      "description": [
+        "{typeomega.quest.7B29E13AE0CDCF19.desc.0}"
+      ],
+      "icon": "gtceu:carbon_dioxide_bucket",
+      "x": 10.0,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_79b35c7911caf955",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7B29E13AE0CDCF19.task.52A21542BB2DE423}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4568fe31c18e4429",
+      "title": "{typeomega.quest.4568FE31C18E4429.title}",
+      "subtitle": "{typeomega.quest.4568FE31C18E4429.subtitle}",
+      "description": [
+        "{typeomega.quest.4568FE31C18E4429.desc.0}"
+      ],
+      "icon": "gtceu:salt_water_bucket",
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4fbac792d6e33075"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4568FE31C18E4429.task.1F85CE1FD457BA7C}"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_3cfb839e8248694e",
+      "title": "{typeomega.quest.3CFB839E8248694E.title}",
+      "subtitle": "{typeomega.quest.3CFB839E8248694E.subtitle}",
+      "description": [
+        "{typeomega.quest.3CFB839E8248694E.desc.0}",
+        "{typeomega.quest.3CFB839E8248694E.desc.2}"
+      ],
+      "icon": "gtceu:chlorine_bucket",
+      "x": 10.0,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4568fe31c18e4429",
+        "type0_2_electricity/typeomega_quest_5fcc9b4c8cc08783"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3CFB839E8248694E.task.009E0FE705D2DA2D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2ab2b191a8ecf499",
+      "title": "{typeomega.quest.2AB2B191A8ECF499.title}",
+      "subtitle": "{typeomega.quest.2AB2B191A8ECF499.subtitle}",
+      "description": [
+        "{typeomega.quest.2AB2B191A8ECF499.desc.0}"
+      ],
+      "icon": "typeomega:cell_liquor_bucket",
+      "x": 11.25,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4568fe31c18e4429",
+        "type0_2_electricity/typeomega_quest_5fcc9b4c8cc08783"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2AB2B191A8ECF499.task.20DB8E1CF8974240}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0503b52aa0a5ea02",
+      "title": "{typeomega.quest.0503B52AA0A5EA02.title}",
+      "subtitle": "{typeomega.quest.0503B52AA0A5EA02.subtitle}",
+      "description": [
+        "{typeomega.quest.0503B52AA0A5EA02.desc.0}"
+      ],
+      "icon": "gtceu:sodium_hydroxide_dust",
+      "x": 11.25,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2ab2b191a8ecf499",
+        "type0_1_steam_steel/typeomega_quest_08f5d8266b7d69ef"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0503B52AA0A5EA02.task.0966502B38DE64AC}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2b09657c9ee75c74",
+      "title": "{typeomega.quest.2B09657C9EE75C74.title}",
+      "subtitle": "{typeomega.quest.2B09657C9EE75C74.subtitle}",
+      "description": [
+        "{typeomega.quest.2B09657C9EE75C74.desc.0}"
+      ],
+      "icon": "gtceu:sodium_dust",
+      "x": 11.25,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0503b52aa0a5ea02"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2B09657C9EE75C74.task.0C40088E5052E435}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2deb10f0c4abe055",
+      "title": "{typeomega.quest.2DEB10F0C4ABE055.title}",
+      "subtitle": "{typeomega.quest.2DEB10F0C4ABE055.subtitle}",
+      "description": [
+        "{typeomega.quest.2DEB10F0C4ABE055.desc.0}"
+      ],
+      "icon": "gtceu:hydrochloric_acid_bucket",
+      "x": 12.5,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3cfb839e8248694e",
+        "typeomega_quest_3362263a843796ea",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2DEB10F0C4ABE055.task.44F2DD91C56FF900}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_27034817cceca63d",
+      "title": "{typeomega.quest.27034817CCECA63D.title}",
+      "subtitle": "{typeomega.quest.27034817CCECA63D.subtitle}",
+      "description": [
+        "{typeomega.quest.27034817CCECA63D.desc.0}"
+      ],
+      "icon": "gtceu:distilled_water_bucket",
+      "x": 15.0,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.27034817CCECA63D.task.2C09DA5F42284DA2}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_128b817894b80f24",
+      "title": "{typeomega.quest.128B817894B80F24.title}",
+      "subtitle": "{typeomega.quest.128B817894B80F24.subtitle}",
+      "description": [
+        "{typeomega.quest.128B817894B80F24.desc.0}"
+      ],
+      "icon": "gtceu:methane_bucket",
+      "x": 21.25,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3362263a843796ea",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.128B817894B80F24.task.6972BEBFF9AEEDD8}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7cf7328ba1c24675",
+      "title": "{typeomega.quest.7CF7328BA1C24675.title}",
+      "subtitle": "{typeomega.quest.7CF7328BA1C24675.subtitle}",
+      "description": [
+        "{typeomega.quest.7CF7328BA1C24675.desc.0}"
+      ],
+      "icon": "gtceu:sulfur_dust",
+      "x": 2.5,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_1b29c4cbed16529e"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7CF7328BA1C24675.task.02E5B68750066E7E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4c35e407a46aae88",
+      "title": "{typeomega.quest.4C35E407A46AAE88.title}",
+      "subtitle": "{typeomega.quest.4C35E407A46AAE88.subtitle}",
+      "description": [
+        "{typeomega.quest.4C35E407A46AAE88.desc.0}"
+      ],
+      "icon": "gtceu:sulfur_dioxide_bucket",
+      "x": 8.75,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7cf7328ba1c24675",
+        "typeomega_quest_79b35c7911caf955",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4C35E407A46AAE88.task.159A29484E6759A7}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_679c941b88ea71fc",
+      "title": "{typeomega.quest.679C941B88EA71FC.title}",
+      "subtitle": "{typeomega.quest.679C941B88EA71FC.subtitle}",
+      "description": [
+        "{typeomega.quest.679C941B88EA71FC.desc.0}"
+      ],
+      "icon": "gtceu:sulfur_trioxide_bucket",
+      "x": 8.75,
+      "y": 10.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4c35e407a46aae88"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.679C941B88EA71FC.task.7159F2152B18BA4A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7027978b1a41559c",
+      "title": "{typeomega.quest.7027978B1A41559C.title}",
+      "subtitle": "{typeomega.quest.7027978B1A41559C.subtitle}",
+      "description": [
+        "{typeomega.quest.7027978B1A41559C.desc.0}",
+        "{typeomega.quest.7027978B1A41559C.desc.2}"
+      ],
+      "icon": "gtceu:sulfuric_acid_bucket",
+      "x": 21.25,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_679c941b88ea71fc",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7027978B1A41559C.task.58D5BF9AFE14FEFE}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4fa3473b422007a8",
+      "title": "{typeomega.quest.4FA3473B422007A8.title}",
+      "subtitle": "{typeomega.quest.4FA3473B422007A8.subtitle}",
+      "description": [
+        "{typeomega.quest.4FA3473B422007A8.desc.0}"
+      ],
+      "icon": "gtceu:phosphoric_acid_bucket",
+      "x": 21.25,
+      "y": 10.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4FA3473B422007A8.task.35F9D5ED8CAC0737}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_11eb42d9deb62037",
+      "title": "{typeomega.quest.11EB42D9DEB62037.title}",
+      "subtitle": "{typeomega.quest.11EB42D9DEB62037.subtitle}",
+      "description": [
+        "{typeomega.quest.11EB42D9DEB62037.desc.0}"
+      ],
+      "icon": "gtceu:hydrogen_sulfide_bucket",
+      "x": 8.75,
+      "y": 12.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7cf7328ba1c24675",
+        "typeomega_quest_3362263a843796ea",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.11EB42D9DEB62037.task.6B00013004632506}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_55b9e4a1217b219a",
+      "title": "{typeomega.quest.55B9E4A1217B219A.title}",
+      "subtitle": "{typeomega.quest.55B9E4A1217B219A.subtitle}",
+      "description": [
+        "{typeomega.quest.55B9E4A1217B219A.desc.0}"
+      ],
+      "icon": "gtceu:sodium_persulfate_bucket",
+      "x": 21.25,
+      "y": 12.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "typeomega_quest_2b09657c9ee75c74"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.55B9E4A1217B219A.task.4A18E7683AFB957B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5610b2ca5c0d8428",
+      "title": "{typeomega.quest.5610B2CA5C0D8428.title}",
+      "subtitle": "{typeomega.quest.5610B2CA5C0D8428.subtitle}",
+      "description": [
+        "{typeomega.quest.5610B2CA5C0D8428.desc.0}"
+      ],
+      "icon": "gtceu:iron_iii_chloride_bucket",
+      "x": 10.0,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2deb10f0c4abe055"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5610B2CA5C0D8428.task.7FF3B8A980742F5E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2f95c7544758b0db",
+      "title": "{typeomega.quest.2F95C7544758B0DB.title}",
+      "subtitle": "{typeomega.quest.2F95C7544758B0DB.subtitle}",
+      "description": [
+        "{typeomega.quest.2F95C7544758B0DB.desc.0}"
+      ],
+      "icon": "gtceu:fluorine_bucket",
+      "x": 10.0,
+      "y": 10.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_5fcc9b4c8cc08783"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2F95C7544758B0DB.task.79992BCFF05B3618}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_13ba9f8fc84f2fd3",
+      "title": "{typeomega.quest.13BA9F8FC84F2FD3.title}",
+      "subtitle": "{typeomega.quest.13BA9F8FC84F2FD3.subtitle}",
+      "description": [
+        "{typeomega.quest.13BA9F8FC84F2FD3.desc.0}"
+      ],
+      "icon": "gtceu:hydrofluoric_acid_bucket",
+      "x": 10.0,
+      "y": 12.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3362263a843796ea",
+        "typeomega_quest_2f95c7544758b0db",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.13BA9F8FC84F2FD3.task.02CAF8C1BA0D349E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_749ef62113efdf34",
+      "title": "{typeomega.quest.749EF62113EFDF34.title}",
+      "subtitle": "{typeomega.quest.749EF62113EFDF34.subtitle}",
+      "description": [
+        "{typeomega.quest.749EF62113EFDF34.desc.0}",
+        "{typeomega.quest.749EF62113EFDF34.desc.2}"
+      ],
+      "icon": "gtceu:ammonia_bucket",
+      "x": 21.25,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_409279432fb9f991",
+        "typeomega_quest_3362263a843796ea",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.749EF62113EFDF34.task.1D91C9AF53F8E409}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_19e4805ea563e6a0",
+      "title": "{typeomega.quest.19E4805EA563E6A0.title}",
+      "subtitle": "{typeomega.quest.19E4805EA563E6A0.subtitle}",
+      "description": [
+        "{typeomega.quest.19E4805EA563E6A0.desc.0}"
+      ],
+      "icon": "gtceu:nitric_oxide_bucket",
+      "x": 21.25,
+      "y": 15.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_749ef62113efdf34",
+        "typeomega_quest_79b35c7911caf955"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.19E4805EA563E6A0.task.6A2CC2C697259383}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1a159f02de6dd205",
+      "title": "{typeomega.quest.1A159F02DE6DD205.title}",
+      "subtitle": "{typeomega.quest.1A159F02DE6DD205.subtitle}",
+      "description": [
+        "{typeomega.quest.1A159F02DE6DD205.desc.0}"
+      ],
+      "icon": "gtceu:nitrogen_dioxide_bucket",
+      "x": 21.25,
+      "y": 16.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_19e4805ea563e6a0"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1A159F02DE6DD205.task.0099BE407D736FFD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_085963f78f9d6e45",
+      "title": "{typeomega.quest.085963F78F9D6E45.title}",
+      "subtitle": "{typeomega.quest.085963F78F9D6E45.subtitle}",
+      "description": [
+        "{typeomega.quest.085963F78F9D6E45.desc.0}",
+        "{typeomega.quest.085963F78F9D6E45.desc.2}"
+      ],
+      "icon": "gtceu:nitric_acid_bucket",
+      "x": 22.5,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1a159f02de6dd205"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.085963F78F9D6E45.task.6384C9277072C857}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5b8b89790447d531",
+      "title": "{typeomega.quest.5B8B89790447D531.title}",
+      "subtitle": "{typeomega.quest.5B8B89790447D531.subtitle}",
+      "description": [
+        "{typeomega.quest.5B8B89790447D531.desc.0}"
+      ],
+      "icon": "gtceu:dinitrogen_tetroxide_bucket",
+      "x": 22.5,
+      "y": 15.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1a159f02de6dd205"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5B8B89790447D531.task.2263153688055D23}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_13755f153c8aedf1",
+      "title": "{typeomega.quest.13755F153C8AEDF1.title}",
+      "subtitle": "{typeomega.quest.13755F153C8AEDF1.subtitle}",
+      "description": [
+        "{typeomega.quest.13755F153C8AEDF1.desc.0}"
+      ],
+      "icon": "gtceu:ammonium_chloride_dust",
+      "x": 22.5,
+      "y": 16.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_749ef62113efdf34",
+        "typeomega_quest_7b29e13ae0cdcf19"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.13755F153C8AEDF1.task.64CBE2AF73C8967A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_554947e12e7e2c5b",
+      "title": "{typeomega.quest.554947E12E7E2C5B.title}",
+      "subtitle": "{typeomega.quest.554947E12E7E2C5B.subtitle}",
+      "description": [
+        "{typeomega.quest.554947E12E7E2C5B.desc.0}"
+      ],
+      "icon": "gtceu:sodium_bicarbonate_dust",
+      "x": 23.75,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_13755f153c8aedf1"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.554947E12E7E2C5B.task.66E0A3799A7CE6B6}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5beec17142399804",
+      "title": "{typeomega.quest.5BEEC17142399804.title}",
+      "subtitle": "{typeomega.quest.5BEEC17142399804.subtitle}",
+      "description": [
+        "{typeomega.quest.5BEEC17142399804.desc.0}",
+        "{typeomega.quest.5BEEC17142399804.desc.2}"
+      ],
+      "icon": "gtceu:soda_ash_dust",
+      "x": 23.75,
+      "y": 15.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_554947e12e7e2c5b",
+        "type0_4_medium_voltage/typeomega_quest_469bc29d567529a4"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5BEEC17142399804.task.6A640DF54C81B1C0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_55bf53252e807e67",
+      "title": "{typeomega.quest.55BF53252E807E67.title}",
+      "subtitle": "{typeomega.quest.55BF53252E807E67.subtitle}",
+      "description": [
+        "{typeomega.quest.55BF53252E807E67.desc.0}"
+      ],
+      "icon": "gtceu:hypochlorous_acid_bucket",
+      "x": 8.75,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3cfb839e8248694e",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.55BF53252E807E67.task.17502DE2A42B847C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6cca636214b6fca4",
+      "title": "{typeomega.quest.6CCA636214B6FCA4.title}",
+      "subtitle": "{typeomega.quest.6CCA636214B6FCA4.subtitle}",
+      "description": [
+        "{typeomega.quest.6CCA636214B6FCA4.desc.0}"
+      ],
+      "icon": "gtceu:monochloramine_bucket",
+      "x": 23.75,
+      "y": 16.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_749ef62113efdf34",
+        "typeomega_quest_55bf53252e807e67"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6CCA636214B6FCA4.task.5E06D4122D88832E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7cf00560326d2d0f",
+      "title": "{typeomega.quest.7CF00560326D2D0F.title}",
+      "subtitle": "{typeomega.quest.7CF00560326D2D0F.subtitle}",
+      "description": [
+        "{typeomega.quest.7CF00560326D2D0F.desc.0}"
+      ],
+      "icon": "gtceu:dimethylamine_bucket",
+      "x": 25.0,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_749ef62113efdf34",
+        "typeomega_quest_537a81eb222f2d76"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7CF00560326D2D0F.task.4C222AA0A99CBE6B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_32ddc1ff582bfffa",
+      "title": "{typeomega.quest.32DDC1FF582BFFFA.title}",
+      "subtitle": "{typeomega.quest.32DDC1FF582BFFFA.subtitle}",
+      "description": [
+        "{typeomega.quest.32DDC1FF582BFFFA.desc.0}"
+      ],
+      "icon": "gtceu:dimethylhydrazine_bucket",
+      "x": 30.0,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7cf00560326d2d0f",
+        "typeomega_quest_6cca636214b6fca4",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.32DDC1FF582BFFFA.task.59CFE34AE96B92CB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0dc984e02a99755f",
+      "title": "{typeomega.quest.0DC984E02A99755F.title}",
+      "subtitle": "{typeomega.quest.0DC984E02A99755F.subtitle}",
+      "description": [
+        "{typeomega.quest.0DC984E02A99755F.desc.0}"
+      ],
+      "icon": "gtceu:rocket_fuel_bucket",
+      "x": 30.0,
+      "y": 15.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_32ddc1ff582bfffa",
+        "typeomega_quest_5b8b89790447d531"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0DC984E02A99755F.task.361E05D531A2D2DA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_09be074206f5722f",
+      "title": "{typeomega.quest.09BE074206F5722F.title}",
+      "subtitle": "{typeomega.quest.09BE074206F5722F.subtitle}",
+      "description": [
+        "{typeomega.quest.09BE074206F5722F.desc.0}"
+      ],
+      "icon": "gtceu:saltpeter_dust",
+      "x": 15.0,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.09BE074206F5722F.task.425FC5CB3CA86A77}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6582fbef40604e70",
+      "title": "{typeomega.quest.6582FBEF40604E70.title}",
+      "subtitle": "{typeomega.quest.6582FBEF40604E70.subtitle}",
+      "description": [
+        "{typeomega.quest.6582FBEF40604E70.desc.0}"
+      ],
+      "icon": "gtceu:ethanol_bucket",
+      "x": 8.75,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_395d2a907e599190"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6582FBEF40604E70.task.3245077FA470238A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2a93e58e2e54716b",
+      "title": "{typeomega.quest.2A93E58E2E54716B.title}",
+      "subtitle": "{typeomega.quest.2A93E58E2E54716B.subtitle}",
+      "description": [
+        "{typeomega.quest.2A93E58E2E54716B.desc.0}"
+      ],
+      "icon": "gtceu:ethylene_bucket",
+      "x": 21.25,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6582fbef40604e70",
+        "typeomega_quest_7027978b1a41559c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2A93E58E2E54716B.task.75A66B0AE7F1D40D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_58d2d895973cfb35",
+      "title": "{typeomega.quest.58D2D895973CFB35.title}",
+      "subtitle": "{typeomega.quest.58D2D895973CFB35.subtitle}",
+      "description": [
+        "{typeomega.quest.58D2D895973CFB35.desc.0}"
+      ],
+      "icon": "gtceu:polyethylene_bucket",
+      "x": 21.25,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2a93e58e2e54716b"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.58D2D895973CFB35.task.55485C3405B26D77}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0b67edc979861eef",
+      "title": "{typeomega.quest.0B67EDC979861EEF.title}",
+      "subtitle": "{typeomega.quest.0B67EDC979861EEF.subtitle}",
+      "description": [
+        "{typeomega.quest.0B67EDC979861EEF.desc.0}"
+      ],
+      "icon": "gtceu:vinyl_chloride_bucket",
+      "x": 21.25,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2a93e58e2e54716b",
+        "typeomega_quest_3cfb839e8248694e"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0B67EDC979861EEF.task.250C5255D0C2D155}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1620cf0b941a9af7",
+      "title": "{typeomega.quest.1620CF0B941A9AF7.title}",
+      "subtitle": "{typeomega.quest.1620CF0B941A9AF7.subtitle}",
+      "description": [
+        "{typeomega.quest.1620CF0B941A9AF7.desc.0}"
+      ],
+      "icon": "gtceu:polyvinyl_chloride_bucket",
+      "x": 22.5,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0b67edc979861eef"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1620CF0B941A9AF7.task.433276AACA0C7AAB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4d7c84a970ccf92a",
+      "title": "{typeomega.quest.4D7C84A970CCF92A.title}",
+      "subtitle": "{typeomega.quest.4D7C84A970CCF92A.subtitle}",
+      "description": [
+        "{typeomega.quest.4D7C84A970CCF92A.desc.0}"
+      ],
+      "icon": "gtceu:chloromethane_bucket",
+      "x": 22.5,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_128b817894b80f24",
+        "typeomega_quest_3cfb839e8248694e"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4D7C84A970CCF92A.task.2F1FD56634B15274}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3790f9a570e74cfa",
+      "title": "{typeomega.quest.3790F9A570E74CFA.title}",
+      "subtitle": "{typeomega.quest.3790F9A570E74CFA.subtitle}",
+      "description": [
+        "{typeomega.quest.3790F9A570E74CFA.desc.0}"
+      ],
+      "icon": "gtceu:chloroform_bucket",
+      "x": 22.5,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_128b817894b80f24",
+        "typeomega_quest_3cfb839e8248694e"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3790F9A570E74CFA.task.0089D9AC3AC5A8BD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_558fabdf948b0856",
+      "title": "{typeomega.quest.558FABDF948B0856.title}",
+      "subtitle": "{typeomega.quest.558FABDF948B0856.subtitle}",
+      "description": [
+        "{typeomega.quest.558FABDF948B0856.desc.0}"
+      ],
+      "icon": "gtceu:tetrafluoroethylene_bucket",
+      "x": 30.0,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3790f9a570e74cfa",
+        "typeomega_quest_13ba9f8fc84f2fd3",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.558FABDF948B0856.task.24C0EA552F5628BD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7997de11f53a08fe",
+      "title": "{typeomega.quest.7997DE11F53A08FE.title}",
+      "subtitle": "{typeomega.quest.7997DE11F53A08FE.subtitle}",
+      "description": [
+        "{typeomega.quest.7997DE11F53A08FE.desc.0}"
+      ],
+      "icon": "gtceu:polytetrafluoroethylene_bucket",
+      "x": 30.0,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_558fabdf948b0856"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7997DE11F53A08FE.task.653A243E9DC5057E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_33a0f406926c65b1",
+      "title": "{typeomega.quest.33A0F406926C65B1.title}",
+      "subtitle": "{typeomega.quest.33A0F406926C65B1.subtitle}",
+      "description": [
+        "{typeomega.quest.33A0F406926C65B1.desc.0}"
+      ],
+      "icon": "gtceu:benzene_bucket",
+      "x": 23.75,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.33A0F406926C65B1.task.2C075D33AB44FD02}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_350be37353d0abfe",
+      "title": "{typeomega.quest.350BE37353D0ABFE.title}",
+      "subtitle": "{typeomega.quest.350BE37353D0ABFE.subtitle}",
+      "description": [
+        "{typeomega.quest.350BE37353D0ABFE.desc.0}"
+      ],
+      "icon": "gtceu:propene_bucket",
+      "x": 23.75,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.350BE37353D0ABFE.task.2FD7AB50BA746B08}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_34709f31729c8e88",
+      "title": "{typeomega.quest.34709F31729C8E88.title}",
+      "subtitle": "{typeomega.quest.34709F31729C8E88.subtitle}",
+      "description": [
+        "{typeomega.quest.34709F31729C8E88.desc.0}"
+      ],
+      "icon": "gtceu:cumene_bucket",
+      "x": 23.75,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_33a0f406926c65b1",
+        "typeomega_quest_350be37353d0abfe",
+        "typeomega_quest_4fa3473b422007a8"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.34709F31729C8E88.task.0A238ED52941DCCD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5335e4596a319b78",
+      "title": "{typeomega.quest.5335E4596A319B78.title}",
+      "subtitle": "{typeomega.quest.5335E4596A319B78.subtitle}",
+      "description": [
+        "{typeomega.quest.5335E4596A319B78.desc.0}"
+      ],
+      "icon": "gtceu:phenol_bucket",
+      "x": 25.0,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_34709f31729c8e88"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5335E4596A319B78.task.3F1951D6FB9162F0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_74149d1229c0ba3f",
+      "title": "{typeomega.quest.74149D1229C0BA3F.title}",
+      "subtitle": "{typeomega.quest.74149D1229C0BA3F.subtitle}",
+      "description": [
+        "{typeomega.quest.74149D1229C0BA3F.desc.0}"
+      ],
+      "icon": "gtceu:bisphenol_a_bucket",
+      "x": 25.0,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5335e4596a319b78",
+        "typeomega_quest_2bbb9f00ada6dc59"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.74149D1229C0BA3F.task.4AA1A6DB36CA10D9}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3703b503f79fd247",
+      "title": "{typeomega.quest.3703B503F79FD247.title}",
+      "subtitle": "{typeomega.quest.3703B503F79FD247.subtitle}",
+      "description": [
+        "{typeomega.quest.3703B503F79FD247.desc.0}"
+      ],
+      "icon": "gtceu:glycerol_bucket",
+      "x": 15.0,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3703B503F79FD247.task.56D753CB7ACBC399}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3388750632081921",
+      "title": "{typeomega.quest.3388750632081921.title}",
+      "subtitle": "{typeomega.quest.3388750632081921.subtitle}",
+      "description": [
+        "{typeomega.quest.3388750632081921.desc.0}"
+      ],
+      "icon": "gtceu:epichlorohydrin_bucket",
+      "x": 30.0,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3703b503f79fd247",
+        "typeomega_quest_2deb10f0c4abe055",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3388750632081921.task.1651CE85B701354E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_40308944ba0342f3",
+      "title": "{typeomega.quest.40308944BA0342F3.title}",
+      "subtitle": "{typeomega.quest.40308944BA0342F3.subtitle}",
+      "description": [
+        "{typeomega.quest.40308944BA0342F3.desc.0}"
+      ],
+      "icon": "gtceu:epoxy_bucket",
+      "x": 31.25,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_74149d1229c0ba3f",
+        "typeomega_quest_3388750632081921"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.40308944BA0342F3.task.18DAE41D1F2109BB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4b5a7e52334d0102",
+      "title": "{typeomega.quest.4B5A7E52334D0102.title}",
+      "subtitle": "{typeomega.quest.4B5A7E52334D0102.subtitle}",
+      "description": [
+        "{typeomega.quest.4B5A7E52334D0102.desc.0}"
+      ],
+      "icon": "gtceu:styrene_bucket",
+      "x": 25.0,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_33a0f406926c65b1",
+        "typeomega_quest_2a93e58e2e54716b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4B5A7E52334D0102.task.0F428DEA62CB3EC4}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5a4bfde06ff6d43b",
+      "title": "{typeomega.quest.5A4BFDE06FF6D43B.title}",
+      "subtitle": "{typeomega.quest.5A4BFDE06FF6D43B.subtitle}",
+      "description": [
+        "{typeomega.quest.5A4BFDE06FF6D43B.desc.0}"
+      ],
+      "icon": "gtceu:butadiene_bucket",
+      "x": 26.25,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_4_medium_voltage/typeomega_quest_469bc29d567529a4"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5A4BFDE06FF6D43B.task.19C7645F95575C57}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_45e51ba819f3d751",
+      "title": "{typeomega.quest.45E51BA819F3D751.title}",
+      "subtitle": "{typeomega.quest.45E51BA819F3D751.subtitle}",
+      "description": [
+        "{typeomega.quest.45E51BA819F3D751.desc.0}"
+      ],
+      "icon": "gtceu:styrene_butadiene_rubber_bucket",
+      "x": 32.5,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4b5a7e52334d0102",
+        "typeomega_quest_5a4bfde06ff6d43b",
+        "type0_7_moon/typeomega_quest_4e58e598e246108b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.45E51BA819F3D751.task.57FED354EC440F43}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5b4bf22e9ab278a7",
+      "title": "{typeomega.quest.5B4BF22E9AB278A7.title}",
+      "subtitle": "{typeomega.quest.5B4BF22E9AB278A7.subtitle}",
+      "description": [
+        "{typeomega.quest.5B4BF22E9AB278A7.desc.0}",
+        "{typeomega.quest.5B4BF22E9AB278A7.desc.2}"
+      ],
+      "icon": "gtceu:silicon_dust",
+      "x": 8.75,
+      "y": 28.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5B4BF22E9AB278A7.task.4EC6C7824FAD6C08}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_174757cf7c22e607",
+      "title": "{typeomega.quest.174757CF7C22E607.title}",
+      "subtitle": "{typeomega.quest.174757CF7C22E607.subtitle}",
+      "description": [
+        "{typeomega.quest.174757CF7C22E607.desc.0}"
+      ],
+      "icon": "gtceu:dimethyldichlorosilane_bucket",
+      "x": 26.25,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4d7c84a970ccf92a",
+        "typeomega_quest_5b4bf22e9ab278a7",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.174757CF7C22E607.task.38A71A7D5819FD57}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7fca5f47bd955342",
+      "title": "{typeomega.quest.7FCA5F47BD955342.title}",
+      "subtitle": "{typeomega.quest.7FCA5F47BD955342.subtitle}",
+      "description": [
+        "{typeomega.quest.7FCA5F47BD955342.desc.0}"
+      ],
+      "icon": "gtceu:silicone_rubber_bucket",
+      "x": 26.25,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_174757cf7c22e607"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7FCA5F47BD955342.task.40EB452AD1DD73B1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5aeead9416369e09",
+      "title": "{typeomega.quest.5AEEAD9416369E09.title}",
+      "subtitle": "{typeomega.quest.5AEEAD9416369E09.subtitle}",
+      "description": [
+        "{typeomega.quest.5AEEAD9416369E09.desc.0}"
+      ],
+      "icon": "gtceu:oil_bucket",
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4fbac792d6e33075"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5AEEAD9416369E09.task.47AD142BF9D169E0}"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_1b8b382dcf94b9bb",
+      "title": "{typeomega.quest.1B8B382DCF94B9BB.title}",
+      "subtitle": "{typeomega.quest.1B8B382DCF94B9BB.subtitle}",
+      "description": [
+        "{typeomega.quest.1B8B382DCF94B9BB.desc.0}"
+      ],
+      "icon": "gtceu:oil_heavy_bucket",
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4fbac792d6e33075"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1B8B382DCF94B9BB.task.5CEC79CAD880AF18}"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_15f8e4f8e28dd98e",
+      "title": "{typeomega.quest.15F8E4F8E28DD98E.title}",
+      "subtitle": "{typeomega.quest.15F8E4F8E28DD98E.subtitle}",
+      "description": [
+        "{typeomega.quest.15F8E4F8E28DD98E.desc.0}"
+      ],
+      "icon": "gtceu:oil_light_bucket",
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4fbac792d6e33075"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.15F8E4F8E28DD98E.task.21F8D7B1FD8FE7A7}"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_12bbf5924d6c5e16",
+      "title": "{typeomega.quest.12BBF5924D6C5E16.title}",
+      "subtitle": "{typeomega.quest.12BBF5924D6C5E16.subtitle}",
+      "description": [
+        "{typeomega.quest.12BBF5924D6C5E16.desc.0}"
+      ],
+      "icon": "gtceu:sulfuric_light_fuel_bucket",
+      "x": 15.0,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5aeead9416369e09",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.12BBF5924D6C5E16.task.5BB10BA41D6DCE3A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4dbd41c8e96dd070",
+      "title": "{typeomega.quest.4DBD41C8E96DD070.title}",
+      "subtitle": "{typeomega.quest.4DBD41C8E96DD070.subtitle}",
+      "description": [
+        "{typeomega.quest.4DBD41C8E96DD070.desc.0}"
+      ],
+      "icon": "gtceu:sulfuric_heavy_fuel_bucket",
+      "x": 15.0,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5aeead9416369e09",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4DBD41C8E96DD070.task.707E826183801256}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4af68d69894d6b5b",
+      "title": "{typeomega.quest.4AF68D69894D6B5B.title}",
+      "subtitle": "{typeomega.quest.4AF68D69894D6B5B.subtitle}",
+      "description": [
+        "{typeomega.quest.4AF68D69894D6B5B.desc.0}"
+      ],
+      "icon": "gtceu:sulfuric_naphtha_bucket",
+      "x": 15.0,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5aeead9416369e09",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4AF68D69894D6B5B.task.096DB2FBE73F2D27}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1e1658feaf33f5f4",
+      "title": "{typeomega.quest.1E1658FEAF33F5F4.title}",
+      "subtitle": "{typeomega.quest.1E1658FEAF33F5F4.subtitle}",
+      "description": [
+        "{typeomega.quest.1E1658FEAF33F5F4.desc.0}"
+      ],
+      "icon": "gtceu:sulfuric_gas_bucket",
+      "x": 16.25,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5aeead9416369e09",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1E1658FEAF33F5F4.task.1EA5F023821BD289}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_51202c890bceb811",
+      "title": "{typeomega.quest.51202C890BCEB811.title}",
+      "subtitle": "{typeomega.quest.51202C890BCEB811.subtitle}",
+      "description": [
+        "{typeomega.quest.51202C890BCEB811.desc.0}"
+      ],
+      "icon": "gtceu:light_fuel_bucket",
+      "x": 21.25,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_12bbf5924d6c5e16",
+        "typeomega_quest_3362263a843796ea",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.51202C890BCEB811.task.77363C714EF36AF6}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_45c0cf619f8d3fa3",
+      "title": "{typeomega.quest.45C0CF619F8D3FA3.title}",
+      "subtitle": "{typeomega.quest.45C0CF619F8D3FA3.subtitle}",
+      "description": [
+        "{typeomega.quest.45C0CF619F8D3FA3.desc.0}"
+      ],
+      "icon": "gtceu:heavy_fuel_bucket",
+      "x": 21.25,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4dbd41c8e96dd070",
+        "typeomega_quest_3362263a843796ea",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.45C0CF619F8D3FA3.task.7417A94C80D5329C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3ed56e5f33e1c32c",
+      "title": "{typeomega.quest.3ED56E5F33E1C32C.title}",
+      "subtitle": "{typeomega.quest.3ED56E5F33E1C32C.subtitle}",
+      "description": [
+        "{typeomega.quest.3ED56E5F33E1C32C.desc.0}"
+      ],
+      "icon": "gtceu:naphtha_bucket",
+      "x": 21.25,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4af68d69894d6b5b",
+        "typeomega_quest_3362263a843796ea",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3ED56E5F33E1C32C.task.5C9A1BF325EC0166}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7930a3583808aaa7",
+      "title": "{typeomega.quest.7930A3583808AAA7.title}",
+      "subtitle": "{typeomega.quest.7930A3583808AAA7.subtitle}",
+      "description": [
+        "{typeomega.quest.7930A3583808AAA7.desc.0}"
+      ],
+      "icon": "gtceu:refinery_gas_bucket",
+      "x": 22.5,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1e1658feaf33f5f4",
+        "typeomega_quest_3362263a843796ea",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7930A3583808AAA7.task.659E5D21E084CC3A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1599bede7ef8a5ae",
+      "title": "{typeomega.quest.1599BEDE7EF8A5AE.title}",
+      "subtitle": "{typeomega.quest.1599BEDE7EF8A5AE.subtitle}",
+      "description": [
+        "{typeomega.quest.1599BEDE7EF8A5AE.desc.0}"
+      ],
+      "icon": "gtceu:diesel_bucket",
+      "x": 22.5,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_51202c890bceb811",
+        "typeomega_quest_45c0cf619f8d3fa3"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1599BEDE7EF8A5AE.task.38F35EF2B3FAD4DD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7a4bd38da95e0ff9",
+      "title": "{typeomega.quest.7A4BD38DA95E0FF9.title}",
+      "subtitle": "{typeomega.quest.7A4BD38DA95E0FF9.subtitle}",
+      "description": [
+        "{typeomega.quest.7A4BD38DA95E0FF9.desc.0}"
+      ],
+      "icon": "gtceu:octane_bucket",
+      "x": 22.5,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7A4BD38DA95E0FF9.task.54F3D4FBEC92926D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_563c832e4882b157",
+      "title": "{typeomega.quest.563C832E4882B157.title}",
+      "subtitle": "{typeomega.quest.563C832E4882B157.subtitle}",
+      "description": [
+        "{typeomega.quest.563C832E4882B157.desc.0}"
+      ],
+      "icon": "gtceu:lubricant_bucket",
+      "x": 16.25,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1b8b382dcf94b9bb",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.563C832E4882B157.task.24180E66F39BB37F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_34f7bb4b9ee4f1ac",
+      "title": "{typeomega.quest.34F7BB4B9EE4F1AC.title}",
+      "subtitle": "{typeomega.quest.34F7BB4B9EE4F1AC.subtitle}",
+      "description": [
+        "{typeomega.quest.34F7BB4B9EE4F1AC.desc.0}"
+      ],
+      "icon": "gtceu:natural_gas_bucket",
+      "x": 1.25,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4fbac792d6e33075"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.34F7BB4B9EE4F1AC.task.0EBE6181D7A0C90A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_11dae5a6e4932193",
+      "title": "{typeomega.quest.11DAE5A6E4932193.title}",
+      "subtitle": "{typeomega.quest.11DAE5A6E4932193.subtitle}",
+      "description": [
+        "{typeomega.quest.11DAE5A6E4932193.desc.0}"
+      ],
+      "icon": "gtceu:bauxite_dust",
+      "x": 2.5,
+      "y": 28.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_1b29c4cbed16529e"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.11DAE5A6E4932193.task.3DB6A78390F43029}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_36e9d256db3e6c1c",
+      "title": "{typeomega.quest.36E9D256DB3E6C1C.title}",
+      "subtitle": "{typeomega.quest.36E9D256DB3E6C1C.subtitle}",
+      "description": [
+        "{typeomega.quest.36E9D256DB3E6C1C.desc.0}"
+      ],
+      "icon": "typeomega:sodium_aluminate_bucket",
+      "x": 8.75,
+      "y": 29.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_11dae5a6e4932193",
+        "typeomega_quest_0503b52aa0a5ea02",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.36E9D256DB3E6C1C.task.2A5EA9F0B991F8E0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_37ea97dc81413fbd",
+      "title": "{typeomega.quest.37EA97DC81413FBD.title}",
+      "subtitle": "{typeomega.quest.37EA97DC81413FBD.subtitle}",
+      "description": [
+        "{typeomega.quest.37EA97DC81413FBD.desc.0}"
+      ],
+      "icon": "typeomega:aluminium_hydroxide_dust",
+      "x": 8.75,
+      "y": 31.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_36e9d256db3e6c1c"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.37EA97DC81413FBD.task.55F2D284583CE80A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_396cb92788d4edd4",
+      "title": "{typeomega.quest.396CB92788D4EDD4.title}",
+      "subtitle": "{typeomega.quest.396CB92788D4EDD4.subtitle}",
+      "description": [
+        "{typeomega.quest.396CB92788D4EDD4.desc.0}",
+        "{typeomega.quest.396CB92788D4EDD4.desc.2}"
+      ],
+      "icon": "typeomega:alumina_dust",
+      "x": 10.0,
+      "y": 28.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_37ea97dc81413fbd"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.396CB92788D4EDD4.task.3A4ABACD92E7B411}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_356f7eacb577e14d",
+      "title": "{typeomega.quest.356F7EACB577E14D.title}",
+      "subtitle": "{typeomega.quest.356F7EACB577E14D.subtitle}",
+      "description": [
+        "{typeomega.quest.356F7EACB577E14D.desc.0}"
+      ],
+      "icon": "typeomega:cryolite_dust",
+      "x": 10.0,
+      "y": 29.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_13ba9f8fc84f2fd3",
+        "typeomega_quest_0503b52aa0a5ea02"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.356F7EACB577E14D.task.421B11E9A6C7EC45}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3daa9e351958e05d",
+      "title": "{typeomega.quest.3DAA9E351958E05D.title}",
+      "subtitle": "{typeomega.quest.3DAA9E351958E05D.subtitle}",
+      "description": [
+        "{typeomega.quest.3DAA9E351958E05D.desc.0}"
+      ],
+      "icon": "typeomega:carbon_anode",
+      "x": 10.0,
+      "y": 31.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3DAA9E351958E05D.task.64C1483B35828D72}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_69de23dae08b0828",
+      "title": "{typeomega.quest.69DE23DAE08B0828.title}",
+      "subtitle": "{typeomega.quest.69DE23DAE08B0828.subtitle}",
+      "description": [
+        "{typeomega.quest.69DE23DAE08B0828.desc.0}",
+        "{typeomega.quest.69DE23DAE08B0828.desc.2}"
+      ],
+      "icon": "gtceu:aluminium_ingot",
+      "x": 15.0,
+      "y": 28.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_396cb92788d4edd4",
+        "typeomega_quest_356f7eacb577e14d",
+        "typeomega_quest_3daa9e351958e05d"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.69DE23DAE08B0828.task.5DE7C8EC46F95C30}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_257c1e601955b776",
+      "title": "{typeomega.quest.257C1E601955B776.title}",
+      "subtitle": "{typeomega.quest.257C1E601955B776.subtitle}",
+      "description": [
+        "{typeomega.quest.257C1E601955B776.desc.0}"
+      ],
+      "icon": "typeomega:trichlorosilane_bucket",
+      "x": 30.0,
+      "y": 28.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5b4bf22e9ab278a7",
+        "typeomega_quest_2deb10f0c4abe055",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.257C1E601955B776.task.2E3FD15982540510}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_35288b0741388e00",
+      "title": "{typeomega.quest.35288B0741388E00.title}",
+      "subtitle": "{typeomega.quest.35288B0741388E00.subtitle}",
+      "description": [
+        "{typeomega.quest.35288B0741388E00.desc.0}"
+      ],
+      "icon": "typeomega:polysilicon_dust",
+      "x": 30.0,
+      "y": 29.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_257c1e601955b776"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.35288B0741388E00.task.2DBF51CC5C6B9951}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_220e22e9c657051c",
+      "title": "{typeomega.quest.220E22E9C657051C.title}",
+      "subtitle": "{typeomega.quest.220E22E9C657051C.subtitle}",
+      "description": [
+        "{typeomega.quest.220E22E9C657051C.desc.0}"
+      ],
+      "icon": "gtceu:gallium_dust",
+      "x": 15.0,
+      "y": 29.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.220E22E9C657051C.task.5CA2F81500176EDF}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1bdb526413f01066",
+      "title": "{typeomega.quest.1BDB526413F01066.title}",
+      "subtitle": "{typeomega.quest.1BDB526413F01066.subtitle}",
+      "description": [
+        "{typeomega.quest.1BDB526413F01066.desc.0}"
+      ],
+      "icon": "gtceu:arsenic_dust",
+      "x": 15.0,
+      "y": 31.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1BDB526413F01066.task.23BD3CB786C105F9}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1819dc0f40dfbec6",
+      "title": "{typeomega.quest.1819DC0F40DFBEC6.title}",
+      "subtitle": "{typeomega.quest.1819DC0F40DFBEC6.subtitle}",
+      "description": [
+        "{typeomega.quest.1819DC0F40DFBEC6.desc.0}"
+      ],
+      "icon": "gtceu:gallium_arsenide_dust",
+      "x": 16.25,
+      "y": 28.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_220e22e9c657051c",
+        "typeomega_quest_1bdb526413f01066"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1819DC0F40DFBEC6.task.557352F97CBFD6EB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_79547444978ec671",
+      "title": "{typeomega.quest.79547444978EC671.title}",
+      "subtitle": "{typeomega.quest.79547444978EC671.subtitle}",
+      "description": [
+        "{typeomega.quest.79547444978EC671.desc.0}"
+      ],
+      "icon": "gtceu:rutile_dust",
+      "x": 15.0,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.79547444978EC671.task.40EE86421826D5B1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0aa712814bee783a",
+      "title": "{typeomega.quest.0AA712814BEE783A.title}",
+      "subtitle": "{typeomega.quest.0AA712814BEE783A.subtitle}",
+      "description": [
+        "{typeomega.quest.0AA712814BEE783A.desc.0}"
+      ],
+      "icon": "gtceu:ilmenite_dust",
+      "x": 32.5,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_7_moon/typeomega_quest_4e58e598e246108b"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0AA712814BEE783A.task.7F7515F5CE1900D0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_46509e11cea7c3c2",
+      "title": "{typeomega.quest.46509E11CEA7C3C2.title}",
+      "subtitle": "{typeomega.quest.46509E11CEA7C3C2.subtitle}",
+      "description": [
+        "{typeomega.quest.46509E11CEA7C3C2.desc.0}"
+      ],
+      "icon": "gtceu:titanium_tetrachloride_bucket",
+      "x": 30.0,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_79547444978ec671",
+        "typeomega_quest_3cfb839e8248694e",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.46509E11CEA7C3C2.task.3E9A11CBEE190A61}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_38dd806816d70b46",
+      "title": "{typeomega.quest.38DD806816D70B46.title}",
+      "subtitle": "{typeomega.quest.38DD806816D70B46.subtitle}",
+      "description": [
+        "{typeomega.quest.38DD806816D70B46.desc.0}"
+      ],
+      "icon": "gtceu:magnesium_dust",
+      "x": 2.5,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_1b29c4cbed16529e"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.38DD806816D70B46.task.5AD354BACD077D32}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5b5949bf1c8a28ca",
+      "title": "{typeomega.quest.5B5949BF1C8A28CA.title}",
+      "subtitle": "{typeomega.quest.5B5949BF1C8A28CA.subtitle}",
+      "description": [
+        "{typeomega.quest.5B5949BF1C8A28CA.desc.0}"
+      ],
+      "icon": "gtceu:magnesium_chloride_dust",
+      "x": 34.75,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_46509e11cea7c3c2",
+        "typeomega_quest_38dd806816d70b46",
+        "type0_8_fusion/typeomega_quest_788fba4d18e8d159"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5B5949BF1C8A28CA.task.6E04DC9E73E34A02}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3c3df6bced3413e9",
+      "title": "{typeomega.quest.3C3DF6BCED3413E9.title}",
+      "subtitle": "{typeomega.quest.3C3DF6BCED3413E9.subtitle}",
+      "description": [
+        "{typeomega.quest.3C3DF6BCED3413E9.desc.0}",
+        "{typeomega.quest.3C3DF6BCED3413E9.desc.2}"
+      ],
+      "icon": "gtceu:titanium_dust",
+      "x": 34.75,
+      "y": 34.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_46509e11cea7c3c2",
+        "typeomega_quest_38dd806816d70b46",
+        "type0_8_fusion/typeomega_quest_788fba4d18e8d159"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3C3DF6BCED3413E9.task.7C2AA8E43E2EA7A5}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1ee3af8ed80d00cd",
+      "title": "{typeomega.quest.1EE3AF8ED80D00CD.title}",
+      "subtitle": "{typeomega.quest.1EE3AF8ED80D00CD.subtitle}",
+      "description": [
+        "{typeomega.quest.1EE3AF8ED80D00CD.desc.0}"
+      ],
+      "icon": "gtceu:aqua_regia_bucket",
+      "x": 21.25,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_085963f78f9d6e45",
+        "typeomega_quest_2deb10f0c4abe055"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1EE3AF8ED80D00CD.task.51AD828AF0598118}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3d01e2a0e2618d0c",
+      "title": "{typeomega.quest.3D01E2A0E2618D0C.title}",
+      "subtitle": "{typeomega.quest.3D01E2A0E2618D0C.subtitle}",
+      "description": [
+        "{typeomega.quest.3D01E2A0E2618D0C.desc.0}"
+      ],
+      "icon": "gtceu:platinum_group_sludge_dust",
+      "x": 21.25,
+      "y": 34.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_085963f78f9d6e45"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3D01E2A0E2618D0C.task.29F67E3242222B1F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1d0de319dd20249e",
+      "title": "{typeomega.quest.1D0DE319DD20249E.title}",
+      "subtitle": "{typeomega.quest.1D0DE319DD20249E.subtitle}",
+      "description": [
+        "{typeomega.quest.1D0DE319DD20249E.desc.0}"
+      ],
+      "icon": "gtceu:platinum_raw_dust",
+      "x": 27.5,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3d01e2a0e2618d0c",
+        "typeomega_quest_1ee3af8ed80d00cd",
+        "type0_5_end_of_mv/typeomega_quest_1a9f964cf9703edd"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1D0DE319DD20249E.task.756426A187FA419B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_035ffb873904cfef",
+      "title": "{typeomega.quest.035FFB873904CFEF.title}",
+      "subtitle": "{typeomega.quest.035FFB873904CFEF.subtitle}",
+      "description": [
+        "{typeomega.quest.035FFB873904CFEF.desc.0}"
+      ],
+      "icon": "gtceu:palladium_raw_dust",
+      "x": 27.5,
+      "y": 34.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3d01e2a0e2618d0c",
+        "typeomega_quest_1ee3af8ed80d00cd",
+        "type0_5_end_of_mv/typeomega_quest_1a9f964cf9703edd"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.035FFB873904CFEF.task.40C8596CA4841486}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_05f1ff8c448aa204",
+      "title": "{typeomega.quest.05F1FF8C448AA204.title}",
+      "subtitle": "{typeomega.quest.05F1FF8C448AA204.subtitle}",
+      "description": [
+        "{typeomega.quest.05F1FF8C448AA204.desc.0}"
+      ],
+      "icon": "gtceu:platinum_dust",
+      "x": 27.5,
+      "y": 35.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1d0de319dd20249e"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.05F1FF8C448AA204.task.5BC8957BB798DE25}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_78d9e2f0372f0ef4",
+      "title": "{typeomega.quest.78D9E2F0372F0EF4.title}",
+      "subtitle": "{typeomega.quest.78D9E2F0372F0EF4.subtitle}",
+      "description": [
+        "{typeomega.quest.78D9E2F0372F0EF4.desc.0}"
+      ],
+      "icon": "gtceu:inert_metal_mixture_dust",
+      "x": 28.75,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3d01e2a0e2618d0c",
+        "typeomega_quest_1ee3af8ed80d00cd",
+        "type0_5_end_of_mv/typeomega_quest_1a9f964cf9703edd"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.78D9E2F0372F0EF4.task.4FA20AE3881EF14D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7c6d1db8671d4ddf",
+      "title": "{typeomega.quest.7C6D1DB8671D4DDF.title}",
+      "subtitle": "{typeomega.quest.7C6D1DB8671D4DDF.subtitle}",
+      "description": [
+        "{typeomega.quest.7C6D1DB8671D4DDF.desc.0}"
+      ],
+      "icon": "gtceu:borax_dust",
+      "x": 15.0,
+      "y": 38.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_15564bf91174fb74"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7C6D1DB8671D4DDF.task.492083695084D82E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_61c86473e99fcce1",
+      "title": "{typeomega.quest.61C86473E99FCCE1.title}",
+      "subtitle": "{typeomega.quest.61C86473E99FCCE1.subtitle}",
+      "description": [
+        "{typeomega.quest.61C86473E99FCCE1.desc.0}"
+      ],
+      "icon": "typeomega:boric_acid_dust",
+      "x": 21.25,
+      "y": 38.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7c6d1db8671d4ddf",
+        "typeomega_quest_7027978b1a41559c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.61C86473E99FCCE1.task.67C7EFCB6B105BDF}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_71b2ffe80fef331b",
+      "title": "{typeomega.quest.71B2FFE80FEF331B.title}",
+      "subtitle": "{typeomega.quest.71B2FFE80FEF331B.subtitle}",
+      "description": [
+        "{typeomega.quest.71B2FFE80FEF331B.desc.0}"
+      ],
+      "icon": "typeomega:trimethyl_borate_bucket",
+      "x": 21.25,
+      "y": 39.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_61c86473e99fcce1",
+        "typeomega_quest_537a81eb222f2d76"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.71B2FFE80FEF331B.task.34374A247FBF4AC6}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_34cdfd54c1d984b0",
+      "title": "{typeomega.quest.34CDFD54C1D984B0.title}",
+      "subtitle": "{typeomega.quest.34CDFD54C1D984B0.subtitle}",
+      "description": [
+        "{typeomega.quest.34CDFD54C1D984B0.desc.0}"
+      ],
+      "icon": "typeomega:sodium_hydride_dust",
+      "x": 21.25,
+      "y": 40.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2b09657c9ee75c74",
+        "typeomega_quest_3362263a843796ea",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.34CDFD54C1D984B0.task.2C83F115417DBB83}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0819ff26305b02ee",
+      "title": "{typeomega.quest.0819FF26305B02EE.title}",
+      "subtitle": "{typeomega.quest.0819FF26305B02EE.subtitle}",
+      "description": [
+        "{typeomega.quest.0819FF26305B02EE.desc.0}"
+      ],
+      "icon": "typeomega:sodium_borohydride_dust",
+      "x": 30.0,
+      "y": 38.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_71b2ffe80fef331b",
+        "typeomega_quest_34cdfd54c1d984b0",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0819FF26305B02EE.task.05F30CAD5790B006}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_419c48c7cdc6302c",
+      "title": "{typeomega.quest.419C48C7CDC6302C.title}",
+      "subtitle": "{typeomega.quest.419C48C7CDC6302C.subtitle}",
+      "description": [
+        "{typeomega.quest.419C48C7CDC6302C.desc.0}"
+      ],
+      "icon": "typeomega:boron_trifluoride_bucket",
+      "x": 30.0,
+      "y": 39.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_61c86473e99fcce1",
+        "typeomega_quest_13ba9f8fc84f2fd3",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.419C48C7CDC6302C.task.24761B22A29E391C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_631aadc57979d998",
+      "title": "{typeomega.quest.631AADC57979D998.title}",
+      "subtitle": "{typeomega.quest.631AADC57979D998.subtitle}",
+      "description": [
+        "{typeomega.quest.631AADC57979D998.desc.0}"
+      ],
+      "icon": "typeomega:diborane_bucket",
+      "x": 30.0,
+      "y": 40.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0819ff26305b02ee",
+        "typeomega_quest_419c48c7cdc6302c",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.631AADC57979D998.task.36C442383A835AC9}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0848000906402b37",
+      "title": "{typeomega.quest.0848000906402B37.title}",
+      "subtitle": "{typeomega.quest.0848000906402B37.subtitle}",
+      "description": [
+        "{typeomega.quest.0848000906402B37.desc.0}"
+      ],
+      "icon": "typeomega:deshaborane_bucket",
+      "x": 34.75,
+      "y": 38.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_631aadc57979d998",
+        "type0_8_fusion/typeomega_quest_788fba4d18e8d159"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0848000906402B37.task.07AD75E599423254}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_36d10e570ccf6474",
+      "title": "{typeomega.quest.36D10E570CCF6474.title}",
+      "subtitle": "{typeomega.quest.36D10E570CCF6474.subtitle}",
+      "description": [
+        "{typeomega.quest.36D10E570CCF6474.desc.0}"
+      ],
+      "icon": "typeomega:zip_d_rocket_fuel_bucket",
+      "x": 34.75,
+      "y": 39.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0848000906402b37"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.36D10E570CCF6474.task.1B5D704CBD921620}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_23c7c8b90e03d6fb",
+      "title": "{typeomega.quest.23C7C8B90E03D6FB.title}",
+      "subtitle": "{typeomega.quest.23C7C8B90E03D6FB.subtitle}",
+      "description": [
+        "{typeomega.quest.23C7C8B90E03D6FB.desc.0}"
+      ],
+      "icon": "typeomega:heavy_water_bucket",
+      "x": 30.0,
+      "y": 42.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_27034817cceca63d",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.23C7C8B90E03D6FB.task.6BA149A287ADA491}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_77bae92a73fcc029",
+      "title": "{typeomega.quest.77BAE92A73FCC029.title}",
+      "subtitle": "{typeomega.quest.77BAE92A73FCC029.subtitle}",
+      "description": [
+        "{typeomega.quest.77BAE92A73FCC029.desc.0}"
+      ],
+      "icon": "gtceu:deuterium_bucket",
+      "x": 30.0,
+      "y": 44.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_23c7c8b90e03d6fb"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.77BAE92A73FCC029.task.4D9EDA8BBA0697DD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_60dae74a0f5e00c0",
+      "title": "{typeomega.quest.60DAE74A0F5E00C0.title}",
+      "subtitle": "{typeomega.quest.60DAE74A0F5E00C0.subtitle}",
+      "description": [
+        "{typeomega.quest.60DAE74A0F5E00C0.desc.0}",
+        "{typeomega.quest.60DAE74A0F5E00C0.desc.2}"
+      ],
+      "icon": "gtceu:lithium_dust",
+      "x": 2.5,
+      "y": 42.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_1b29c4cbed16529e"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.60DAE74A0F5E00C0.task.378FC7CE0B6FE3DB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_15d0939cbdbab9f1",
+      "title": "{typeomega.quest.15D0939CBDBAB9F1.title}",
+      "subtitle": "{typeomega.quest.15D0939CBDBAB9F1.subtitle}",
+      "description": [
+        "{typeomega.quest.15D0939CBDBAB9F1.desc.0}"
+      ],
+      "icon": "gtceu:tritium_bucket",
+      "x": 30.0,
+      "y": 45.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_77bae92a73fcc029",
+        "type0_5_end_of_mv/typeomega_quest_52cda7e7f26ced23"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.15D0939CBDBAB9F1.task.27137142887570EB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_72d99226f30ed00e",
+      "title": "{typeomega.quest.72D99226F30ED00E.title}",
+      "subtitle": "{typeomega.quest.72D99226F30ED00E.subtitle}",
+      "description": [
+        "{typeomega.quest.72D99226F30ED00E.desc.0}"
+      ],
+      "icon": "gtceu:helium_bucket",
+      "x": 21.25,
+      "y": 42.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.72D99226F30ED00E.task.49BD77E7D6AD1268}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_12b6ae12dffd2522",
+      "title": "{typeomega.quest.12B6AE12DFFD2522.title}",
+      "subtitle": "{typeomega.quest.12B6AE12DFFD2522.subtitle}",
+      "description": [
+        "{typeomega.quest.12B6AE12DFFD2522.desc.0}",
+        "{typeomega.quest.12B6AE12DFFD2522.desc.2}"
+      ],
+      "icon": "gtceu:argon_bucket",
+      "x": 32.5,
+      "y": 42.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_28d1ebb3f762158f",
+        "type0_6_power_grid/typeomega_quest_28218ebe936f9c83"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.12B6AE12DFFD2522.task.689EA7606303E60B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_28d1ebb3f762158f",
+      "title": "{typeomega.quest.28D1EBB3F762158F.title}",
+      "subtitle": "{typeomega.quest.28D1EBB3F762158F.subtitle}",
+      "description": [
+        "{typeomega.quest.28D1EBB3F762158F.desc.0}"
+      ],
+      "icon": "gtceu:liquid_air_bucket",
+      "x": 31.25,
+      "y": 42.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_22f7bd7591c6c651",
+        "type0_6_power_grid/typeomega_quest_24b8509cc132f0e5"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.28D1EBB3F762158F.task.33F1204A9F19E4AD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_23ec4ba65149d5d9",
+      "title": "{typeomega.quest.23EC4BA65149D5D9.title}",
+      "subtitle": "{typeomega.quest.23EC4BA65149D5D9.subtitle}",
+      "description": [
+        "{typeomega.quest.23EC4BA65149D5D9.desc.0}"
+      ],
+      "icon": "gtceu:helium_3_bucket",
+      "x": 34.75,
+      "y": 42.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_788fba4d18e8d159"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.23EC4BA65149D5D9.task.5E950A476FC0E517}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_25b92a6fe0a84dc3",
+      "title": "{typeomega.quest.25B92A6FE0A84DC3.title}",
+      "subtitle": "{typeomega.quest.25B92A6FE0A84DC3.subtitle}",
+      "description": [
+        "{typeomega.quest.25B92A6FE0A84DC3.desc.0}"
+      ],
+      "icon": "typeomega:blister_copper_ingot",
+      "x": 8.75,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_79b35c7911caf955",
+        "type0_4_medium_voltage/typeomega_quest_45f4d3fa62fdf280"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.25B92A6FE0A84DC3.task.067F8D24715EEEEE}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_53493f3d25e37c36",
+      "title": "{typeomega.quest.53493F3D25E37C36.title}",
+      "subtitle": "{typeomega.quest.53493F3D25E37C36.subtitle}",
+      "description": [
+        "{typeomega.quest.53493F3D25E37C36.desc.0}",
+        "{typeomega.quest.53493F3D25E37C36.desc.2}"
+      ],
+      "icon": "minecraft:copper_ingot",
+      "x": 10.0,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_25b92a6fe0a84dc3",
+        "typeomega_quest_7027978b1a41559c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.53493F3D25E37C36.task.21182933455C6BC3}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4e7e9528cbf86ebc",
+      "title": "{typeomega.quest.4E7E9528CBF86EBC.title}",
+      "subtitle": "{typeomega.quest.4E7E9528CBF86EBC.subtitle}",
+      "description": [
+        "{typeomega.quest.4E7E9528CBF86EBC.desc.0}"
+      ],
+      "icon": "typeomega:anode_slime_dust",
+      "x": 11.25,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_53493f3d25e37c36"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4E7E9528CBF86EBC.task.75114305FCF82FFE}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_64bbe927692763a3",
+      "title": "{typeomega.quest.64BBE927692763A3.title}",
+      "subtitle": "{typeomega.quest.64BBE927692763A3.subtitle}",
+      "description": [
+        "{typeomega.quest.64BBE927692763A3.desc.0}"
+      ],
+      "icon": "typeomega:lithium_sulfate_bucket",
+      "x": 15.0,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.64BBE927692763A3.task.5A213DB00884EBDF}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7e2829a294045980",
+      "title": "{typeomega.quest.7E2829A294045980.title}",
+      "subtitle": "{typeomega.quest.7E2829A294045980.subtitle}",
+      "description": [
+        "{typeomega.quest.7E2829A294045980.desc.0}"
+      ],
+      "icon": "typeomega:lithium_carbonate_dust",
+      "x": 16.25,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_64bbe927692763a3",
+        "typeomega_quest_5beec17142399804"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7E2829A294045980.task.036FA02868D01674}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6fd8324835bfe04e",
+      "title": "{typeomega.quest.6FD8324835BFE04E.title}",
+      "subtitle": "{typeomega.quest.6FD8324835BFE04E.subtitle}",
+      "description": [
+        "{typeomega.quest.6FD8324835BFE04E.desc.0}"
+      ],
+      "icon": "gtceu:lithium_chloride_dust",
+      "x": 17.5,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7e2829a294045980",
+        "typeomega_quest_2deb10f0c4abe055"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6FD8324835BFE04E.task.3806D3715D8F956C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5a116308bd67636d",
+      "title": "{typeomega.quest.5A116308BD67636D.title}",
+      "subtitle": "{typeomega.quest.5A116308BD67636D.subtitle}",
+      "description": [
+        "{typeomega.quest.5A116308BD67636D.desc.0}",
+        "{typeomega.quest.5A116308BD67636D.desc.2}"
+      ],
+      "icon": "gtceu:stainless_steel_ingot",
+      "x": 22.5,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_12b6ae12dffd2522",
+        "typeomega_quest_79b35c7911caf955"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5A116308BD67636D.task.5FCC266B425CF743}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7dc3eac6c1b282d1",
+      "title": "{typeomega.quest.7DC3EAC6C1B282D1.title}",
+      "subtitle": "{typeomega.quest.7DC3EAC6C1B282D1.subtitle}",
+      "description": [
+        "{typeomega.quest.7DC3EAC6C1B282D1.desc.0}",
+        "{typeomega.quest.7DC3EAC6C1B282D1.desc.2}"
+      ],
+      "icon": "gtceu:borosilicate_glass_dust",
+      "x": 26.25,
+      "y": 46.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_61c86473e99fcce1",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7DC3EAC6C1B282D1.task.09266D7DA7F7DFF3}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6440c07710f96a63",
+      "title": "{typeomega.quest.6440C07710F96A63.title}",
+      "subtitle": "{typeomega.quest.6440C07710F96A63.subtitle}",
+      "description": [
+        "{typeomega.quest.6440C07710F96A63.desc.0}"
+      ],
+      "icon": "typeomega:rare_earth_leach_bucket",
+      "x": 8.75,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "type0_7_moon/typeomega_quest_4e58e598e246108b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6440C07710F96A63.task.09236433455C2CC0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_110fe798854d4d04",
+      "title": "{typeomega.quest.110FE798854D4D04.title}",
+      "subtitle": "{typeomega.quest.110FE798854D4D04.subtitle}",
+      "description": [
+        "{typeomega.quest.110FE798854D4D04.desc.0}"
+      ],
+      "icon": "typeomega:rare_earth_sulfate_dust",
+      "x": 10.0,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6440c07710f96a63"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.110FE798854D4D04.task.7BEBFD01E0C41C64}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4441903b4309c993",
+      "title": "{typeomega.quest.4441903B4309C993.title}",
+      "subtitle": "{typeomega.quest.4441903B4309C993.subtitle}",
+      "description": [
+        "{typeomega.quest.4441903B4309C993.desc.0}"
+      ],
+      "icon": "typeomega:rare_earth_oxalate_dust",
+      "x": 11.25,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_110fe798854d4d04",
+        "typeomega_quest_085963f78f9d6e45"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4441903B4309C993.task.636813B4CE9DFCE2}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6c0fc9491854a09a",
+      "title": "{typeomega.quest.6C0FC9491854A09A.title}",
+      "subtitle": "{typeomega.quest.6C0FC9491854A09A.subtitle}",
+      "description": [
+        "{typeomega.quest.6C0FC9491854A09A.desc.0}"
+      ],
+      "icon": "typeomega:rare_earth_oxide_dust",
+      "x": 12.5,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4441903b4309c993"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6C0FC9491854A09A.task.73B713FC8D6555D6}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_467d971eaf8cfb2f",
+      "title": "{typeomega.quest.467D971EAF8CFB2F.title}",
+      "subtitle": "{typeomega.quest.467D971EAF8CFB2F.subtitle}",
+      "description": [
+        "{typeomega.quest.467D971EAF8CFB2F.desc.0}",
+        "{typeomega.quest.467D971EAF8CFB2F.desc.2}"
+      ],
+      "icon": "gtceu:neodymium_dust",
+      "x": 13.75,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6c0fc9491854a09a"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.467D971EAF8CFB2F.task.4A62E5E185FDDE3C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6e03fe93afc9f595",
+      "title": "{typeomega.quest.6E03FE93AFC9F595.title}",
+      "subtitle": "{typeomega.quest.6E03FE93AFC9F595.subtitle}",
+      "description": [
+        "{typeomega.quest.6E03FE93AFC9F595.desc.0}"
+      ],
+      "icon": "typeomega:sodium_tungstate_bucket",
+      "x": 17.5,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5beec17142399804",
+        "type0_8_fusion/typeomega_quest_708e39004f892c66"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6E03FE93AFC9F595.task.364108D15654D61F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5c7e8ab3afdb732c",
+      "title": "{typeomega.quest.5C7E8AB3AFDB732C.title}",
+      "subtitle": "{typeomega.quest.5C7E8AB3AFDB732C.subtitle}",
+      "description": [
+        "{typeomega.quest.5C7E8AB3AFDB732C.desc.0}"
+      ],
+      "icon": "typeomega:ammonium_paratungstate_dust",
+      "x": 18.75,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6e03fe93afc9f595"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5C7E8AB3AFDB732C.task.0B3683DAC0BA5610}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_585ff9b12738c0e7",
+      "title": "{typeomega.quest.585FF9B12738C0E7.title}",
+      "subtitle": "{typeomega.quest.585FF9B12738C0E7.subtitle}",
+      "description": [
+        "{typeomega.quest.585FF9B12738C0E7.desc.0}"
+      ],
+      "icon": "typeomega:tungsten_trioxide_dust",
+      "x": 20.0,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5c7e8ab3afdb732c"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.585FF9B12738C0E7.task.153D7A1FA9426903}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_13cefa9facdd873e",
+      "title": "{typeomega.quest.13CEFA9FACDD873E.title}",
+      "subtitle": "{typeomega.quest.13CEFA9FACDD873E.subtitle}",
+      "description": [
+        "{typeomega.quest.13CEFA9FACDD873E.desc.0}",
+        "{typeomega.quest.13CEFA9FACDD873E.desc.2}"
+      ],
+      "icon": "gtceu:tungsten_dust",
+      "x": 21.25,
+      "y": 47.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_585ff9b12738c0e7"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.13CEFA9FACDD873E.task.77D69A6157EE0D96}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_372bee9839cded54",
+      "title": "{typeomega.quest.372BEE9839CDED54.title}",
+      "subtitle": "{typeomega.quest.372BEE9839CDED54.subtitle}",
+      "description": [
+        "{typeomega.quest.372BEE9839CDED54.desc.0}"
+      ],
+      "icon": "gtceu:allyl_chloride_bucket",
+      "x": 37.0,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_350be37353d0abfe",
+        "typeomega_quest_3cfb839e8248694e"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.372BEE9839CDED54.task.0692AAB670C9963A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_602ba459904cbe9d",
+      "title": "{typeomega.quest.602BA459904CBE9D.title}",
+      "subtitle": "{typeomega.quest.602BA459904CBE9D.subtitle}",
+      "description": [
+        "{typeomega.quest.602BA459904CBE9D.desc.0}"
+      ],
+      "icon": "gtceu:aminophenol_bucket",
+      "x": 37.0,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5335e4596a319b78"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.602BA459904CBE9D.task.5936600CD80F0767}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1925a8dd9da0e1d5",
+      "title": "{typeomega.quest.1925A8DD9DA0E1D5.title}",
+      "subtitle": "{typeomega.quest.1925A8DD9DA0E1D5.subtitle}",
+      "description": [
+        "{typeomega.quest.1925A8DD9DA0E1D5.desc.0}"
+      ],
+      "icon": "gtceu:antimony_trifluoride_dust",
+      "x": 37.0,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3eaf36768aa0b731",
+        "typeomega_quest_13ba9f8fc84f2fd3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1925A8DD9DA0E1D5.task.7E0B0A2847D1C61C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3eaf36768aa0b731",
+      "title": "{typeomega.quest.3EAF36768AA0B731.title}",
+      "subtitle": "{typeomega.quest.3EAF36768AA0B731.subtitle}",
+      "description": [
+        "{typeomega.quest.3EAF36768AA0B731.desc.0}"
+      ],
+      "icon": "gtceu:antimony_trioxide_dust",
+      "x": 2.5,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3EAF36768AA0B731.task.4556624B12C6770F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_224fea3fa0ee02a5",
+      "title": "{typeomega.quest.224FEA3FA0EE02A5.title}",
+      "subtitle": "{typeomega.quest.224FEA3FA0EE02A5.subtitle}",
+      "description": [
+        "{typeomega.quest.224FEA3FA0EE02A5.desc.0}"
+      ],
+      "icon": "gtceu:bio_diesel_bucket",
+      "x": 37.0,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0503b52aa0a5ea02",
+        "typeomega_quest_6582fbef40604e70",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.224FEA3FA0EE02A5.task.43A192920E4A255C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_35204d1163e03df5",
+      "title": "{typeomega.quest.35204D1163E03DF5.title}",
+      "subtitle": "{typeomega.quest.35204D1163E03DF5.subtitle}",
+      "description": [
+        "{typeomega.quest.35204D1163E03DF5.desc.0}"
+      ],
+      "icon": "gtceu:butane_bucket",
+      "x": 37.0,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7930a3583808aaa7"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.35204D1163E03DF5.task.347173C1CA2A5386}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1cb84fa42582ccba",
+      "title": "{typeomega.quest.1CB84FA42582CCBA.title}",
+      "subtitle": "{typeomega.quest.1CB84FA42582CCBA.subtitle}",
+      "description": [
+        "{typeomega.quest.1CB84FA42582CCBA.desc.0}"
+      ],
+      "icon": "gtceu:butene_bucket",
+      "x": 3.75,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4ddafb0091458ec9",
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1CB84FA42582CCBA.task.61978B80FC306C22}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2a83dd866ca37992",
+      "title": "{typeomega.quest.2A83DD866CA37992.title}",
+      "subtitle": "{typeomega.quest.2A83DD866CA37992.subtitle}",
+      "description": [
+        "{typeomega.quest.2A83DD866CA37992.desc.0}"
+      ],
+      "icon": "gtceu:calcite_dust",
+      "x": 37.0,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3efcefd54354e2e1",
+        "typeomega_quest_7b29e13ae0cdcf19"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2A83DD866CA37992.task.6402BFE613F8E495}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3721c580fccd2496",
+      "title": "{typeomega.quest.3721C580FCCD2496.title}",
+      "subtitle": "{typeomega.quest.3721C580FCCD2496.subtitle}",
+      "description": [
+        "{typeomega.quest.3721C580FCCD2496.desc.0}"
+      ],
+      "icon": "gtceu:chlorobenzene_bucket",
+      "x": 37.0,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3cfb839e8248694e",
+        "typeomega_quest_33a0f406926c65b1"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3721C580FCCD2496.task.75D6F9CDFEF1A12B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0bdb5dce08a2c97c",
+      "title": "{typeomega.quest.0BDB5DCE08A2C97C.title}",
+      "subtitle": "{typeomega.quest.0BDB5DCE08A2C97C.subtitle}",
+      "description": [
+        "{typeomega.quest.0BDB5DCE08A2C97C.desc.0}"
+      ],
+      "icon": "gtceu:cinnabar_dust",
+      "x": 37.0,
+      "y": 10.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_55b9e4a1217b219a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0BDB5DCE08A2C97C.task.4C761ACD391AD207}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_63394eb11d0bc3d3",
+      "title": "{typeomega.quest.63394EB11D0BC3D3.title}",
+      "subtitle": "{typeomega.quest.63394EB11D0BC3D3.subtitle}",
+      "description": [
+        "{typeomega.quest.63394EB11D0BC3D3.desc.0}"
+      ],
+      "icon": "gtceu:cobalt_oxide_dust",
+      "x": 37.0,
+      "y": 12.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_55b9e4a1217b219a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.63394EB11D0BC3D3.task.1F2304612E02B08C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1c2cef5fa4d9907d",
+      "title": "{typeomega.quest.1C2CEF5FA4D9907D.title}",
+      "subtitle": "{typeomega.quest.1C2CEF5FA4D9907D.subtitle}",
+      "description": [
+        "{typeomega.quest.1C2CEF5FA4D9907D.desc.0}"
+      ],
+      "icon": "gtceu:cobaltite_dust",
+      "x": 38.25,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_55b9e4a1217b219a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1C2CEF5FA4D9907D.task.13DDA98AA847C176}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_30ddf32e37cde0b9",
+      "title": "{typeomega.quest.30DDF32E37CDE0B9.title}",
+      "subtitle": "{typeomega.quest.30DDF32E37CDE0B9.subtitle}",
+      "description": [
+        "{typeomega.quest.30DDF32E37CDE0B9.desc.0}"
+      ],
+      "icon": "gtceu:coke_dust",
+      "x": 5.0,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.30DDF32E37CDE0B9.task.643E41C2666D48DB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_19d2089d8c89290e",
+      "title": "{typeomega.quest.19D2089D8C89290E.title}",
+      "subtitle": "{typeomega.quest.19D2089D8C89290E.subtitle}",
+      "description": [
+        "{typeomega.quest.19D2089D8C89290E.desc.0}"
+      ],
+      "icon": "gtceu:dichlorobenzene_bucket",
+      "x": 38.25,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3cfb839e8248694e",
+        "typeomega_quest_33a0f406926c65b1"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.19D2089D8C89290E.task.11154BAD7B886FCA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7b9b301fa2d204bc",
+      "title": "{typeomega.quest.7B9B301FA2D204BC.title}",
+      "subtitle": "{typeomega.quest.7B9B301FA2D204BC.subtitle}",
+      "description": [
+        "{typeomega.quest.7B9B301FA2D204BC.desc.0}"
+      ],
+      "icon": "gtceu:diluted_hydrochloric_acid_bucket",
+      "x": 38.25,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2deb10f0c4abe055",
+        "typeomega_quest_2bbb9f00ada6dc59",
+        "typeomega_quest_5335e4596a319b78"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7B9B301FA2D204BC.task.79C24C2D3165C886}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_583190c72827a2cb",
+      "title": "{typeomega.quest.583190C72827A2CB.title}",
+      "subtitle": "{typeomega.quest.583190C72827A2CB.subtitle}",
+      "description": [
+        "{typeomega.quest.583190C72827A2CB.desc.0}"
+      ],
+      "icon": "gtceu:ethane_bucket",
+      "x": 37.0,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7930a3583808aaa7"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.583190C72827A2CB.task.2A9A3971369A3397}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6a54d97b2b3a56c3",
+      "title": "{typeomega.quest.6A54D97B2B3A56C3.title}",
+      "subtitle": "{typeomega.quest.6A54D97B2B3A56C3.subtitle}",
+      "description": [
+        "{typeomega.quest.6A54D97B2B3A56C3.desc.0}"
+      ],
+      "icon": "gtceu:fermented_biomass_bucket",
+      "x": 6.25,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_5_end_of_mv/typeomega_quest_251a4cce03c598dd"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6A54D97B2B3A56C3.task.54785C91AAAB1B4B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0d5b4b9243ebef42",
+      "title": "{typeomega.quest.0D5B4B9243EBEF42.title}",
+      "subtitle": "{typeomega.quest.0D5B4B9243EBEF42.subtitle}",
+      "description": [
+        "{typeomega.quest.0D5B4B9243EBEF42.desc.0}"
+      ],
+      "icon": "gtceu:gypsum_dust",
+      "x": 38.25,
+      "y": 10.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0D5B4B9243EBEF42.task.41958A15D30B992F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4ddafb0091458ec9",
+      "title": "{typeomega.quest.4DDAFB0091458EC9.title}",
+      "subtitle": "{typeomega.quest.4DDAFB0091458EC9.subtitle}",
+      "description": [
+        "{typeomega.quest.4DDAFB0091458EC9.desc.0}"
+      ],
+      "icon": "gtceu:hydro_cracked_butadiene_bucket",
+      "x": 37.0,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5a4bfde06ff6d43b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4DDAFB0091458EC9.task.03279B2E184FAF74}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0929c717020c85ec",
+      "title": "{typeomega.quest.0929C717020C85EC.title}",
+      "subtitle": "{typeomega.quest.0929C717020C85EC.subtitle}",
+      "description": [
+        "{typeomega.quest.0929C717020C85EC.desc.0}"
+      ],
+      "icon": "gtceu:hydro_cracked_butane_bucket",
+      "x": 7.5,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_35204d1163e03df5"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0929C717020C85EC.task.1578B3FCA5D742C0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_02fd70ab6f28f4e7",
+      "title": "{typeomega.quest.02FD70AB6F28F4E7.title}",
+      "subtitle": "{typeomega.quest.02FD70AB6F28F4E7.subtitle}",
+      "description": [
+        "{typeomega.quest.02FD70AB6F28F4E7.desc.0}"
+      ],
+      "icon": "gtceu:hydro_cracked_butene_bucket",
+      "x": 8.75,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1cb84fa42582ccba"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.02FD70AB6F28F4E7.task.3475E9B65AC59CEC}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_67200c0411d366d2",
+      "title": "{typeomega.quest.67200C0411D366D2.title}",
+      "subtitle": "{typeomega.quest.67200C0411D366D2.subtitle}",
+      "description": [
+        "{typeomega.quest.67200C0411D366D2.desc.0}"
+      ],
+      "icon": "gtceu:hydro_cracked_ethane_bucket",
+      "x": 10.0,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_583190c72827a2cb"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.67200C0411D366D2.task.5B116C442B1D1676}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_54166269cd90fa4d",
+      "title": "{typeomega.quest.54166269CD90FA4D.title}",
+      "subtitle": "{typeomega.quest.54166269CD90FA4D.subtitle}",
+      "description": [
+        "{typeomega.quest.54166269CD90FA4D.desc.0}"
+      ],
+      "icon": "gtceu:hydro_cracked_ethylene_bucket",
+      "x": 38.25,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2a93e58e2e54716b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.54166269CD90FA4D.task.4CB1A774770EE5EA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0d54a27199728612",
+      "title": "{typeomega.quest.0D54A27199728612.title}",
+      "subtitle": "{typeomega.quest.0D54A27199728612.subtitle}",
+      "description": [
+        "{typeomega.quest.0D54A27199728612.desc.0}"
+      ],
+      "icon": "gtceu:hydro_cracked_propane_bucket",
+      "x": 11.25,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2b5d2bf69c92171d"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0D54A27199728612.task.318D0DD7E0F9F445}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_60b8fdea36633c51",
+      "title": "{typeomega.quest.60B8FDEA36633C51.title}",
+      "subtitle": "{typeomega.quest.60B8FDEA36633C51.subtitle}",
+      "description": [
+        "{typeomega.quest.60B8FDEA36633C51.desc.0}"
+      ],
+      "icon": "gtceu:hydro_cracked_propene_bucket",
+      "x": 38.25,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_350be37353d0abfe"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.60B8FDEA36633C51.task.4B1BE22F1364DB89}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_50cc25cd4b0eb554",
+      "title": "{typeomega.quest.50CC25CD4B0EB554.title}",
+      "subtitle": "{typeomega.quest.50CC25CD4B0EB554.subtitle}",
+      "description": [
+        "{typeomega.quest.50CC25CD4B0EB554.desc.0}"
+      ],
+      "icon": "gtceu:isoprene_bucket",
+      "x": 38.25,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_350be37353d0abfe"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.50CC25CD4B0EB554.task.62B4067C20126094}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3c5a622e69103df1",
+      "title": "{typeomega.quest.3C5A622E69103DF1.title}",
+      "subtitle": "{typeomega.quest.3C5A622E69103DF1.subtitle}",
+      "description": [
+        "{typeomega.quest.3C5A622E69103DF1.desc.0}"
+      ],
+      "icon": "gtceu:lightly_hydro_cracked_gas_bucket",
+      "x": 37.0,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7930a3583808aaa7"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3C5A622E69103DF1.task.6D99B1D52C6331A2}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7968e66f2fed327f",
+      "title": "{typeomega.quest.7968E66F2FED327F.title}",
+      "subtitle": "{typeomega.quest.7968E66F2FED327F.subtitle}",
+      "description": [
+        "{typeomega.quest.7968E66F2FED327F.desc.0}"
+      ],
+      "icon": "gtceu:lightly_hydro_cracked_heavy_fuel_bucket",
+      "x": 38.25,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_45c0cf619f8d3fa3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7968E66F2FED327F.task.7683196FF01EA2F4}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_070fc10cab16094c",
+      "title": "{typeomega.quest.070FC10CAB16094C.title}",
+      "subtitle": "{typeomega.quest.070FC10CAB16094C.subtitle}",
+      "description": [
+        "{typeomega.quest.070FC10CAB16094C.desc.0}"
+      ],
+      "icon": "gtceu:lightly_hydro_cracked_light_fuel_bucket",
+      "x": 38.25,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_51202c890bceb811"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.070FC10CAB16094C.task.40F4897D29FF248F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6f9edebab9196468",
+      "title": "{typeomega.quest.6F9EDEBAB9196468.title}",
+      "subtitle": "{typeomega.quest.6F9EDEBAB9196468.subtitle}",
+      "description": [
+        "{typeomega.quest.6F9EDEBAB9196468.desc.0}"
+      ],
+      "icon": "gtceu:lightly_hydro_cracked_naphtha_bucket",
+      "x": 38.25,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3ed56e5f33e1c32c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6F9EDEBAB9196468.task.0DA1327553D7773F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_723f2ff31c259c6d",
+      "title": "{typeomega.quest.723F2FF31C259C6D.title}",
+      "subtitle": "{typeomega.quest.723F2FF31C259C6D.subtitle}",
+      "description": [
+        "{typeomega.quest.723F2FF31C259C6D.desc.0}"
+      ],
+      "icon": "gtceu:lightly_steam_cracked_gas_bucket",
+      "x": 39.5,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7930a3583808aaa7"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.723F2FF31C259C6D.task.057209A88550CFEA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4429394008be97a0",
+      "title": "{typeomega.quest.4429394008BE97A0.title}",
+      "subtitle": "{typeomega.quest.4429394008BE97A0.subtitle}",
+      "description": [
+        "{typeomega.quest.4429394008BE97A0.desc.0}"
+      ],
+      "icon": "gtceu:lightly_steam_cracked_heavy_fuel_bucket",
+      "x": 39.5,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_45c0cf619f8d3fa3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4429394008BE97A0.task.0FFDB42D5869AD33}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_72c113eb6688196f",
+      "title": "{typeomega.quest.72C113EB6688196F.title}",
+      "subtitle": "{typeomega.quest.72C113EB6688196F.subtitle}",
+      "description": [
+        "{typeomega.quest.72C113EB6688196F.desc.0}"
+      ],
+      "icon": "gtceu:lightly_steam_cracked_light_fuel_bucket",
+      "x": 39.5,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_51202c890bceb811"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.72C113EB6688196F.task.3669FA35187FCF41}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2b7fb1b1742bafa9",
+      "title": "{typeomega.quest.2B7FB1B1742BAFA9.title}",
+      "subtitle": "{typeomega.quest.2B7FB1B1742BAFA9.subtitle}",
+      "description": [
+        "{typeomega.quest.2B7FB1B1742BAFA9.desc.0}"
+      ],
+      "icon": "gtceu:lightly_steam_cracked_naphtha_bucket",
+      "x": 40.75,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3ed56e5f33e1c32c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2B7FB1B1742BAFA9.task.3BB82B684C07ECFF}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6c269d0dafec5371",
+      "title": "{typeomega.quest.6C269D0DAFEC5371.title}",
+      "subtitle": "{typeomega.quest.6C269D0DAFEC5371.subtitle}",
+      "description": [
+        "{typeomega.quest.6C269D0DAFEC5371.desc.0}"
+      ],
+      "icon": "gtceu:nitrosyl_chloride_bucket",
+      "x": 38.25,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3cfb839e8248694e",
+        "typeomega_quest_19e4805ea563e6a0"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6C269D0DAFEC5371.task.4F31A0DF3032AEC6}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_46ab4c8faf6fb3a6",
+      "title": "{typeomega.quest.46AB4C8FAF6FB3A6.title}",
+      "subtitle": "{typeomega.quest.46AB4C8FAF6FB3A6.subtitle}",
+      "description": [
+        "{typeomega.quest.46AB4C8FAF6FB3A6.desc.0}"
+      ],
+      "icon": "gtceu:paracetamol_dust",
+      "x": 12.5,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_602ba459904cbe9d"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.46AB4C8FAF6FB3A6.task.0AD0CB7731B56B1F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7ff40bef3b704bc4",
+      "title": "{typeomega.quest.7FF40BEF3B704BC4.title}",
+      "subtitle": "{typeomega.quest.7FF40BEF3B704BC4.subtitle}",
+      "description": [
+        "{typeomega.quest.7FF40BEF3B704BC4.desc.0}"
+      ],
+      "icon": "gtceu:phthalic_acid_bucket",
+      "x": 38.25,
+      "y": 12.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7FF40BEF3B704BC4.task.5AAEB4F453F4141C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1fcabfa7986f1349",
+      "title": "{typeomega.quest.1FCABFA7986F1349.title}",
+      "subtitle": "{typeomega.quest.1FCABFA7986F1349.subtitle}",
+      "description": [
+        "{typeomega.quest.1FCABFA7986F1349.desc.0}"
+      ],
+      "icon": "gtceu:polyvinyl_acetate_bucket",
+      "x": 39.5,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_543facf342e9c6a8",
+        "typeomega_quest_22f7bd7591c6c651"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1FCABFA7986F1349.task.4861009598D6065E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2b5d2bf69c92171d",
+      "title": "{typeomega.quest.2B5D2BF69C92171D.title}",
+      "subtitle": "{typeomega.quest.2B5D2BF69C92171D.subtitle}",
+      "description": [
+        "{typeomega.quest.2B5D2BF69C92171D.desc.0}"
+      ],
+      "icon": "gtceu:propane_bucket",
+      "x": 40.75,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7930a3583808aaa7"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2B5D2BF69C92171D.task.0DC67A83F38E6672}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3efcefd54354e2e1",
+      "title": "{typeomega.quest.3EFCEFD54354E2E1.title}",
+      "subtitle": "{typeomega.quest.3EFCEFD54354E2E1.subtitle}",
+      "description": [
+        "{typeomega.quest.3EFCEFD54354E2E1.desc.0}"
+      ],
+      "icon": "gtceu:quicklime_dust",
+      "x": 13.75,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_3_blast_furnace/typeomega_quest_09f174efd13d02af"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3EFCEFD54354E2E1.task.18B0289F084F16D1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0547450e2b762403",
+      "title": "{typeomega.quest.0547450E2B762403.title}",
+      "subtitle": "{typeomega.quest.0547450E2B762403.subtitle}",
+      "description": [
+        "{typeomega.quest.0547450E2B762403.desc.0}"
+      ],
+      "icon": "gtceu:salt_dust",
+      "x": 39.5,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_58924e6415175fe6",
+        "typeomega_quest_3cfb839e8248694e",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0547450E2B762403.task.5CA80076D8E0C9DF}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4c287165f12fc536",
+      "title": "{typeomega.quest.4C287165F12FC536.title}",
+      "subtitle": "{typeomega.quest.4C287165F12FC536.subtitle}",
+      "description": [
+        "{typeomega.quest.4C287165F12FC536.desc.0}"
+      ],
+      "icon": "gtceu:severely_hydro_cracked_gas_bucket",
+      "x": 40.75,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7930a3583808aaa7"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4C287165F12FC536.task.323324E35286D539}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_72b9dd1b446aa152",
+      "title": "{typeomega.quest.72B9DD1B446AA152.title}",
+      "subtitle": "{typeomega.quest.72B9DD1B446AA152.subtitle}",
+      "description": [
+        "{typeomega.quest.72B9DD1B446AA152.desc.0}"
+      ],
+      "icon": "gtceu:severely_hydro_cracked_heavy_fuel_bucket",
+      "x": 42.0,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_45c0cf619f8d3fa3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.72B9DD1B446AA152.task.250C68837EF1EB24}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0f37f4bf78afce7d",
+      "title": "{typeomega.quest.0F37F4BF78AFCE7D.title}",
+      "subtitle": "{typeomega.quest.0F37F4BF78AFCE7D.subtitle}",
+      "description": [
+        "{typeomega.quest.0F37F4BF78AFCE7D.desc.0}"
+      ],
+      "icon": "gtceu:severely_hydro_cracked_light_fuel_bucket",
+      "x": 42.0,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_51202c890bceb811"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0F37F4BF78AFCE7D.task.0A84C808A98C7C5D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_12f752dc0cc2f6b1",
+      "title": "{typeomega.quest.12F752DC0CC2F6B1.title}",
+      "subtitle": "{typeomega.quest.12F752DC0CC2F6B1.subtitle}",
+      "description": [
+        "{typeomega.quest.12F752DC0CC2F6B1.desc.0}"
+      ],
+      "icon": "gtceu:severely_hydro_cracked_naphtha_bucket",
+      "x": 42.0,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3ed56e5f33e1c32c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.12F752DC0CC2F6B1.task.2CA018D53D795440}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1261d5dc9d8ff80a",
+      "title": "{typeomega.quest.1261D5DC9D8FF80A.title}",
+      "subtitle": "{typeomega.quest.1261D5DC9D8FF80A.subtitle}",
+      "description": [
+        "{typeomega.quest.1261D5DC9D8FF80A.desc.0}"
+      ],
+      "icon": "gtceu:severely_steam_cracked_gas_bucket",
+      "x": 43.25,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7930a3583808aaa7"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1261D5DC9D8FF80A.task.79CEEA98C7633673}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4d868620dd62d307",
+      "title": "{typeomega.quest.4D868620DD62D307.title}",
+      "subtitle": "{typeomega.quest.4D868620DD62D307.subtitle}",
+      "description": [
+        "{typeomega.quest.4D868620DD62D307.desc.0}"
+      ],
+      "icon": "gtceu:severely_steam_cracked_heavy_fuel_bucket",
+      "x": 43.25,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_45c0cf619f8d3fa3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4D868620DD62D307.task.107E830EDA3FF931}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0b926847f62f9df2",
+      "title": "{typeomega.quest.0B926847F62F9DF2.title}",
+      "subtitle": "{typeomega.quest.0B926847F62F9DF2.subtitle}",
+      "description": [
+        "{typeomega.quest.0B926847F62F9DF2.desc.0}"
+      ],
+      "icon": "gtceu:severely_steam_cracked_light_fuel_bucket",
+      "x": 43.25,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_51202c890bceb811"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0B926847F62F9DF2.task.67E313AA391BE291}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7da0af8bba5e211a",
+      "title": "{typeomega.quest.7DA0AF8BBA5E211A.title}",
+      "subtitle": "{typeomega.quest.7DA0AF8BBA5E211A.subtitle}",
+      "description": [
+        "{typeomega.quest.7DA0AF8BBA5E211A.desc.0}"
+      ],
+      "icon": "gtceu:severely_steam_cracked_naphtha_bucket",
+      "x": 44.5,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3ed56e5f33e1c32c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7DA0AF8BBA5E211A.task.6057CE4781EC49B6}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0b747aec595b364b",
+      "title": "{typeomega.quest.0B747AEC595B364B.title}",
+      "subtitle": "{typeomega.quest.0B747AEC595B364B.subtitle}",
+      "description": [
+        "{typeomega.quest.0B747AEC595B364B.desc.0}"
+      ],
+      "icon": "gtceu:silicon_dioxide_dust",
+      "x": 15.0,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_2_electricity/typeomega_quest_5fcc9b4c8cc08783"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0B747AEC595B364B.task.1970C68A6F33BE74}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2743deb5261e8abf",
+      "title": "{typeomega.quest.2743DEB5261E8ABF.title}",
+      "subtitle": "{typeomega.quest.2743DEB5261E8ABF.subtitle}",
+      "description": [
+        "{typeomega.quest.2743DEB5261E8ABF.desc.0}"
+      ],
+      "icon": "gtceu:sodium_bisulfate_dust",
+      "x": 39.5,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0503b52aa0a5ea02",
+        "typeomega_quest_7027978b1a41559c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2743DEB5261E8ABF.task.4E72317A2510E2D7}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1d139fe794fc9044",
+      "title": "{typeomega.quest.1D139FE794FC9044.title}",
+      "subtitle": "{typeomega.quest.1D139FE794FC9044.subtitle}",
+      "description": [
+        "{typeomega.quest.1D139FE794FC9044.desc.0}"
+      ],
+      "icon": "gtceu:steam_cracked_butadiene_bucket",
+      "x": 39.5,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5a4bfde06ff6d43b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1D139FE794FC9044.task.3E5A8DE20529CA40}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2c1c0991809425a0",
+      "title": "{typeomega.quest.2C1C0991809425A0.title}",
+      "subtitle": "{typeomega.quest.2C1C0991809425A0.subtitle}",
+      "description": [
+        "{typeomega.quest.2C1C0991809425A0.desc.0}"
+      ],
+      "icon": "gtceu:steam_cracked_butane_bucket",
+      "x": 16.25,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_35204d1163e03df5"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2C1C0991809425A0.task.7E6BAB8639B56FAC}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5c090779cb17919b",
+      "title": "{typeomega.quest.5C090779CB17919B.title}",
+      "subtitle": "{typeomega.quest.5C090779CB17919B.subtitle}",
+      "description": [
+        "{typeomega.quest.5C090779CB17919B.desc.0}"
+      ],
+      "icon": "gtceu:steam_cracked_butene_bucket",
+      "x": 17.5,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1cb84fa42582ccba"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5C090779CB17919B.task.3799CB28C9C9F131}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0623940196c83fb3",
+      "title": "{typeomega.quest.0623940196C83FB3.title}",
+      "subtitle": "{typeomega.quest.0623940196C83FB3.subtitle}",
+      "description": [
+        "{typeomega.quest.0623940196C83FB3.desc.0}"
+      ],
+      "icon": "gtceu:steam_cracked_ethane_bucket",
+      "x": 18.75,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_583190c72827a2cb"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0623940196C83FB3.task.2D91083D071A0BD0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4422dfcf65d69b20",
+      "title": "{typeomega.quest.4422DFCF65D69B20.title}",
+      "subtitle": "{typeomega.quest.4422DFCF65D69B20.subtitle}",
+      "description": [
+        "{typeomega.quest.4422DFCF65D69B20.desc.0}"
+      ],
+      "icon": "gtceu:steam_cracked_ethylene_bucket",
+      "x": 39.5,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2a93e58e2e54716b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4422DFCF65D69B20.task.0AF7E007FAC8CA3C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_231114e009176fea",
+      "title": "{typeomega.quest.231114E009176FEA.title}",
+      "subtitle": "{typeomega.quest.231114E009176FEA.subtitle}",
+      "description": [
+        "{typeomega.quest.231114E009176FEA.desc.0}"
+      ],
+      "icon": "gtceu:steam_cracked_propane_bucket",
+      "x": 20.0,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2b5d2bf69c92171d"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.231114E009176FEA.task.5452B8DF02A1DBAE}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_481ce16d1f1d243d",
+      "title": "{typeomega.quest.481CE16D1F1D243D.title}",
+      "subtitle": "{typeomega.quest.481CE16D1F1D243D.subtitle}",
+      "description": [
+        "{typeomega.quest.481CE16D1F1D243D.desc.0}"
+      ],
+      "icon": "gtceu:steam_cracked_propene_bucket",
+      "x": 39.5,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_350be37353d0abfe"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.481CE16D1F1D243D.task.44339D7F444D509C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5a473f1b2ed13ba5",
+      "title": "{typeomega.quest.5A473F1B2ED13BA5.title}",
+      "subtitle": "{typeomega.quest.5A473F1B2ED13BA5.subtitle}",
+      "description": [
+        "{typeomega.quest.5A473F1B2ED13BA5.desc.0}"
+      ],
+      "icon": "gtceu:sulfuric_copper_solution_bucket",
+      "x": 21.25,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_40b4cc410c4481f3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5A473F1B2ED13BA5.task.39AAFB8B766F4E2F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2114505f4719ca53",
+      "title": "{typeomega.quest.2114505F4719CA53.title}",
+      "subtitle": "{typeomega.quest.2114505F4719CA53.subtitle}",
+      "description": [
+        "{typeomega.quest.2114505F4719CA53.desc.0}"
+      ],
+      "icon": "gtceu:sulfuric_nickel_solution_bucket",
+      "x": 22.5,
+      "y": 50.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_40b4cc410c4481f3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2114505F4719CA53.task.45580CCB08265577}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_27d8fc0c245e59c8",
+      "title": "{typeomega.quest.27D8FC0C245E59C8.title}",
+      "subtitle": "{typeomega.quest.27D8FC0C245E59C8.subtitle}",
+      "description": [
+        "{typeomega.quest.27D8FC0C245E59C8.desc.0}"
+      ],
+      "icon": "gtceu:toluene_bucket",
+      "x": 44.5,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_45c0cf619f8d3fa3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.27D8FC0C245E59C8.task.1F73D9C2A068F90C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_543facf342e9c6a8",
+      "title": "{typeomega.quest.543FACF342E9C6A8.title}",
+      "subtitle": "{typeomega.quest.543FACF342E9C6A8.subtitle}",
+      "description": [
+        "{typeomega.quest.543FACF342E9C6A8.desc.0}"
+      ],
+      "icon": "gtceu:vinyl_acetate_bucket",
+      "x": 37.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_351f45cf5c07767f",
+        "typeomega_quest_2a93e58e2e54716b"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.543FACF342E9C6A8.task.235F74BCD76CC82C}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_0d53d556166d2c0e",
+      "title": "{typeomega.quest.0D53D556166D2C0E.title}",
+      "subtitle": "{typeomega.quest.0D53D556166D2C0E.subtitle}",
+      "description": [
+        "{typeomega.quest.0D53D556166D2C0E.desc.0}"
+      ],
+      "icon": "gtceu:zincite_dust",
+      "x": 39.5,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_55b9e4a1217b219a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0D53D556166D2C0E.task.58F395AFAF80801F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_350e64c1dea5166b",
+      "title": "{typeomega.quest.350E64C1DEA5166B.title}",
+      "subtitle": "{typeomega.quest.350E64C1DEA5166B.subtitle}",
+      "description": [
+        "{typeomega.quest.350E64C1DEA5166B.desc.0}"
+      ],
+      "icon": "gtna:polystyrene_bucket",
+      "x": 40.75,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4b5a7e52334d0102"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.350E64C1DEA5166B.task.08D23BEEC0BB3B80}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_25d97b29e8981e85",
+      "title": "{typeomega.quest.25D97B29E8981E85.title}",
+      "subtitle": "{typeomega.quest.25D97B29E8981E85.subtitle}",
+      "description": [
+        "{typeomega.quest.25D97B29E8981E85.desc.0}"
+      ],
+      "icon": "gtceu:activated_carbon_dust",
+      "x": 40.75,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_409279432fb9f991",
+        "type0_5_end_of_mv/typeomega_quest_7284e0a8148e6967"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.25D97B29E8981E85.task.0E3EFB7B9D2AC9F1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_572cfbe0729fab30",
+      "title": "{typeomega.quest.572CFBE0729FAB30.title}",
+      "subtitle": "{typeomega.quest.572CFBE0729FAB30.subtitle}",
+      "description": [
+        "{typeomega.quest.572CFBE0729FAB30.desc.0}"
+      ],
+      "icon": "gtceu:ammonium_formate_bucket",
+      "x": 37.0,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_749ef62113efdf34"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.572CFBE0729FAB30.task.4B6A72E154C54D1A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3fcaa964c49b4a84",
+      "title": "{typeomega.quest.3FCAA964C49B4A84.title}",
+      "subtitle": "{typeomega.quest.3FCAA964C49B4A84.subtitle}",
+      "description": [
+        "{typeomega.quest.3FCAA964C49B4A84.desc.0}"
+      ],
+      "icon": "gtceu:calcium_chloride_dust",
+      "x": 37.0,
+      "y": 15.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_13755f153c8aedf1"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3FCAA964C49B4A84.task.2B30FF86316E7824}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1c9230a35736bde9",
+      "title": "{typeomega.quest.1C9230A35736BDE9.title}",
+      "subtitle": "{typeomega.quest.1C9230A35736BDE9.subtitle}",
+      "description": [
+        "{typeomega.quest.1C9230A35736BDE9.desc.0}"
+      ],
+      "icon": "gtceu:calcium_hydroxide_dust",
+      "x": 2.5,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1C9230A35736BDE9.task.5882570DC190285E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7c80be228b000ea3",
+      "title": "{typeomega.quest.7C80BE228B000EA3.title}",
+      "subtitle": "{typeomega.quest.7C80BE228B000EA3.subtitle}",
+      "description": [
+        "{typeomega.quest.7C80BE228B000EA3.desc.0}"
+      ],
+      "icon": "gtceu:chromium_trioxide_dust",
+      "x": 3.75,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_4_medium_voltage/typeomega_quest_127cb69452e4e28a",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7C80BE228B000EA3.task.3588F9A40F5296DA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_42ee0d6c1ab79720",
+      "title": "{typeomega.quest.42EE0D6C1AB79720.title}",
+      "subtitle": "{typeomega.quest.42EE0D6C1AB79720.subtitle}",
+      "description": [
+        "{typeomega.quest.42EE0D6C1AB79720.desc.0}"
+      ],
+      "icon": "gtceu:coal_gas_bucket",
+      "x": 5.0,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_5_end_of_mv/typeomega_quest_7284e0a8148e6967"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.42EE0D6C1AB79720.task.3A46A81DBB9D6305}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_58b43106037d26b4",
+      "title": "{typeomega.quest.58B43106037D26B4.title}",
+      "subtitle": "{typeomega.quest.58B43106037D26B4.subtitle}",
+      "description": [
+        "{typeomega.quest.58B43106037D26B4.desc.0}"
+      ],
+      "icon": "gtceu:coal_tar_bucket",
+      "x": 6.25,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_5_end_of_mv/typeomega_quest_7284e0a8148e6967"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.58B43106037D26B4.task.0268ADB712D656A4}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_79dd0a69f6d9022c",
+      "title": "{typeomega.quest.79DD0A69F6D9022C.title}",
+      "subtitle": "{typeomega.quest.79DD0A69F6D9022C.subtitle}",
+      "description": [
+        "{typeomega.quest.79DD0A69F6D9022C.desc.0}"
+      ],
+      "icon": "gtceu:dichloroethane_bucket",
+      "x": 40.75,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2a93e58e2e54716b",
+        "typeomega_quest_3cfb839e8248694e",
+        "type0_8_fusion/typeomega_quest_39b9fc08f6e0b7e6"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.79DD0A69F6D9022C.task.4778EB5C4EE04250}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_689ba4b009da0ce6",
+      "title": "{typeomega.quest.689BA4B009DA0CE6.title}",
+      "subtitle": "{typeomega.quest.689BA4B009DA0CE6.subtitle}",
+      "description": [
+        "{typeomega.quest.689BA4B009DA0CE6.desc.0}"
+      ],
+      "icon": "gtceu:diethylenetriamine_bucket",
+      "x": 37.0,
+      "y": 16.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_79dd0a69f6d9022c",
+        "typeomega_quest_749ef62113efdf34"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.689BA4B009DA0CE6.task.3D6C14AC4183FB5F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5605589c601751c6",
+      "title": "{typeomega.quest.5605589C601751C6.title}",
+      "subtitle": "{typeomega.quest.5605589C601751C6.subtitle}",
+      "description": [
+        "{typeomega.quest.5605589C601751C6.desc.0}"
+      ],
+      "icon": "gtceu:diluted_sulfuric_acid_bucket",
+      "x": 39.5,
+      "y": 10.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "typeomega_quest_351f45cf5c07767f"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5605589C601751C6.task.21E6F8ACB88E19A4}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2cfe3351895bbaa0",
+      "title": "{typeomega.quest.2CFE3351895BBAA0.title}",
+      "subtitle": "{typeomega.quest.2CFE3351895BBAA0.subtitle}",
+      "description": [
+        "{typeomega.quest.2CFE3351895BBAA0.desc.0}"
+      ],
+      "icon": "gtceu:dimethylbenzene_bucket",
+      "x": 40.75,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_128b817894b80f24",
+        "typeomega_quest_33a0f406926c65b1",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2CFE3351895BBAA0.task.3E41D26A527B5C9D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4ca30448c0806979",
+      "title": "{typeomega.quest.4CA30448C0806979.title}",
+      "subtitle": "{typeomega.quest.4CA30448C0806979.subtitle}",
+      "description": [
+        "{typeomega.quest.4CA30448C0806979.desc.0}"
+      ],
+      "icon": "gtceu:dissolved_calcium_acetate_bucket",
+      "x": 37.0,
+      "y": 1.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_351f45cf5c07767f",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4CA30448C0806979.task.634DEF6CA83E6259}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6dc67c6be4f84c4b",
+      "title": "{typeomega.quest.6DC67C6BE4F84C4B.title}",
+      "subtitle": "{typeomega.quest.6DC67C6BE4F84C4B.subtitle}",
+      "description": [
+        "{typeomega.quest.6DC67C6BE4F84C4B.desc.0}"
+      ],
+      "icon": "gtceu:ethenone_bucket",
+      "x": 39.5,
+      "y": 12.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "typeomega_quest_351f45cf5c07767f"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6DC67C6BE4F84C4B.task.736D3DB71A7C8E14}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3ee4f0ee234e2306",
+      "title": "{typeomega.quest.3EE4F0EE234E2306.title}",
+      "subtitle": "{typeomega.quest.3EE4F0EE234E2306.subtitle}",
+      "description": [
+        "{typeomega.quest.3EE4F0EE234E2306.desc.0}"
+      ],
+      "icon": "gtceu:iron_ii_chloride_bucket",
+      "x": 7.5,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_39b9fc08f6e0b7e6"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3EE4F0EE234E2306.task.73BD4295E15CECD4}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1456fa74d880de73",
+      "title": "{typeomega.quest.1456FA74D880DE73.title}",
+      "subtitle": "{typeomega.quest.1456FA74D880DE73.subtitle}",
+      "description": [
+        "{typeomega.quest.1456FA74D880DE73.desc.0}"
+      ],
+      "icon": "gtceu:polydimethylsiloxane_dust",
+      "x": 40.75,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_4_medium_voltage/typeomega_quest_2d26f88e46690ecf",
+        "typeomega_quest_2deb10f0c4abe055",
+        "typeomega_quest_537a81eb222f2d76",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1456FA74D880DE73.task.618FF479CA529191}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4720f43bdf1ad269",
+      "title": "{typeomega.quest.4720F43BDF1AD269.title}",
+      "subtitle": "{typeomega.quest.4720F43BDF1AD269.subtitle}",
+      "description": [
+        "{typeomega.quest.4720F43BDF1AD269.desc.0}"
+      ],
+      "icon": "gtceu:potassium_carbonate_dust",
+      "x": 42.0,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1837ffd8e81928f3",
+        "typeomega_quest_7b29e13ae0cdcf19"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4720F43BDF1AD269.task.61B0B31C767EE2FF}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1837ffd8e81928f3",
+      "title": "{typeomega.quest.1837FFD8E81928F3.title}",
+      "subtitle": "{typeomega.quest.1837FFD8E81928F3.subtitle}",
+      "description": [
+        "{typeomega.quest.1837FFD8E81928F3.desc.0}"
+      ],
+      "icon": "gtceu:potassium_hydroxide_dust",
+      "x": 8.75,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1837FFD8E81928F3.task.66D155820F19C0B6}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2570f744f73ad4ad",
+      "title": "{typeomega.quest.2570F744F73AD4AD.title}",
+      "subtitle": "{typeomega.quest.2570F744F73AD4AD.subtitle}",
+      "description": [
+        "{typeomega.quest.2570F744F73AD4AD.desc.0}"
+      ],
+      "icon": "gtceu:tetranitromethane_bucket",
+      "x": 10.0,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6dc67c6be4f84c4b",
+        "type0_8_fusion/typeomega_quest_40b4cc410c4481f3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2570F744F73AD4AD.task.37833DF44D79C294}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_21b1c8c0190b805f",
+      "title": "{typeomega.quest.21B1C8C0190B805F.title}",
+      "subtitle": "{typeomega.quest.21B1C8C0190B805F.subtitle}",
+      "description": [
+        "{typeomega.quest.21B1C8C0190B805F.desc.0}"
+      ],
+      "icon": "gtna:acrylonitrile_bucket",
+      "x": 38.25,
+      "y": 14.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_4f7448a960f24520",
+        "typeomega_quest_749ef62113efdf34",
+        "typeomega_quest_350be37353d0abfe"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.21B1C8C0190B805F.task.75000A25D276C6BE}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7bb4c7de61881a47",
+      "title": "{typeomega.quest.7BB4C7DE61881A47.title}",
+      "subtitle": "{typeomega.quest.7BB4C7DE61881A47.subtitle}",
+      "description": [
+        "{typeomega.quest.7BB4C7DE61881A47.desc.0}"
+      ],
+      "icon": "gtna:cobalt_oxide_dust",
+      "x": 11.25,
+      "y": 52.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7BB4C7DE61881A47.task.44E6167378934578}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4cad700f7968b59a",
+      "title": "{typeomega.quest.4CAD700F7968B59A.title}",
+      "subtitle": "{typeomega.quest.4CAD700F7968B59A.subtitle}",
+      "description": [
+        "{typeomega.quest.4CAD700F7968B59A.desc.0}"
+      ],
+      "icon": "gtna:lithium_oxide_dust",
+      "x": 37.0,
+      "y": 42.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_60dae74a0f5e00c0",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4CAD700F7968B59A.task.0A6F1A58117F92B3}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2d3215f4ddae5f1d",
+      "title": "{typeomega.quest.2D3215F4DDAE5F1D.title}",
+      "subtitle": "{typeomega.quest.2D3215F4DDAE5F1D.subtitle}",
+      "description": [
+        "{typeomega.quest.2D3215F4DDAE5F1D.desc.0}"
+      ],
+      "icon": "typeomega:boron_trichloride_bucket",
+      "x": 42.0,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3cfb839e8248694e",
+        "type0_4_medium_voltage/typeomega_quest_78a463fa8cc55202"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2D3215F4DDAE5F1D.task.32A5ACABDECCE8EF}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4af5842a96b96480",
+      "title": "{typeomega.quest.4AF5842A96B96480.title}",
+      "subtitle": "{typeomega.quest.4AF5842A96B96480.subtitle}",
+      "description": [
+        "{typeomega.quest.4AF5842A96B96480.desc.0}"
+      ],
+      "icon": "gtceu:biphenyl_dust",
+      "x": 40.75,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_33a0f406926c65b1",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4AF5842A96B96480.task.5C2AC5F0D76DBE61}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_55ae3ab9a04a648d",
+      "title": "{typeomega.quest.55AE3AB9A04A648D.title}",
+      "subtitle": "{typeomega.quest.55AE3AB9A04A648D.subtitle}",
+      "description": [
+        "{typeomega.quest.55AE3AB9A04A648D.desc.0}"
+      ],
+      "icon": "gtceu:butyraldehyde_bucket",
+      "x": 42.0,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_788996902c8e6aab",
+        "typeomega_quest_350be37353d0abfe",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.55AE3AB9A04A648D.task.2B17DE0E25E2A0E0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4aed0a87429b623e",
+      "title": "{typeomega.quest.4AED0A87429B623E.title}",
+      "subtitle": "{typeomega.quest.4AED0A87429B623E.subtitle}",
+      "description": [
+        "{typeomega.quest.4AED0A87429B623E.desc.0}"
+      ],
+      "icon": "gtceu:calcium_ferrocyanide_dust",
+      "x": 2.5,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3303c8b8b0598e2c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4AED0A87429B623E.task.0F4FB8F78C0A3BF5}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6953e9cbc62b8cd5",
+      "title": "{typeomega.quest.6953E9CBC62B8CD5.title}",
+      "subtitle": "{typeomega.quest.6953E9CBC62B8CD5.subtitle}",
+      "description": [
+        "{typeomega.quest.6953E9CBC62B8CD5.desc.0}"
+      ],
+      "icon": "gtceu:caprolactam_dust",
+      "x": 40.75,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6953E9CBC62B8CD5.task.4BB7BF3B33FB6439}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_788996902c8e6aab",
+      "title": "{typeomega.quest.788996902C8E6AAB.title}",
+      "subtitle": "{typeomega.quest.788996902C8E6AAB.subtitle}",
+      "description": [
+        "{typeomega.quest.788996902C8E6AAB.desc.0}"
+      ],
+      "icon": "gtceu:carbon_monoxide_bucket",
+      "x": 3.75,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_5_end_of_mv/typeomega_quest_251a4cce03c598dd",
+        "type0_6_power_grid/typeomega_quest_28218ebe936f9c83"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.788996902C8E6AAB.task.1F9B1071E9964374}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_393c12a6a6e7d213",
+      "title": "{typeomega.quest.393C12A6A6E7D213.title}",
+      "subtitle": "{typeomega.quest.393C12A6A6E7D213.subtitle}",
+      "description": [
+        "{typeomega.quest.393C12A6A6E7D213.desc.0}"
+      ],
+      "icon": "gtceu:cetane_boosted_diesel_bucket",
+      "x": 44.5,
+      "y": 26.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1599bede7ef8a5ae",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.393C12A6A6E7D213.task.6C4CDAF9AD340184}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_11036a7768b59e26",
+      "title": "{typeomega.quest.11036A7768B59E26.title}",
+      "subtitle": "{typeomega.quest.11036A7768B59E26.subtitle}",
+      "description": [
+        "{typeomega.quest.11036A7768B59E26.desc.0}"
+      ],
+      "icon": "gtceu:charcoal_dust",
+      "x": 37.0,
+      "y": 2.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6c0e51f0d90272dc",
+        "type0_6_power_grid/typeomega_quest_28218ebe936f9c83"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.11036A7768B59E26.task.653C6C2B6411F41A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0ca7ad573d67c4db",
+      "title": "{typeomega.quest.0CA7AD573D67C4DB.title}",
+      "subtitle": "{typeomega.quest.0CA7AD573D67C4DB.subtitle}",
+      "description": [
+        "{typeomega.quest.0CA7AD573D67C4DB.desc.0}"
+      ],
+      "icon": "gtceu:collagen_dust",
+      "x": 40.75,
+      "y": 10.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0CA7AD573D67C4DB.task.348A2B5CBDFB1CE3}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4073ef3179f0d5de",
+      "title": "{typeomega.quest.4073EF3179F0D5DE.title}",
+      "subtitle": "{typeomega.quest.4073EF3179F0D5DE.subtitle}",
+      "description": [
+        "{typeomega.quest.4073EF3179F0D5DE.desc.0}"
+      ],
+      "icon": "gtceu:cyclohexane_bucket",
+      "x": 42.0,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_33a0f406926c65b1",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4073EF3179F0D5DE.task.18A13174C82535DE}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_078cc1dbe918516f",
+      "title": "{typeomega.quest.078CC1DBE918516F.title}",
+      "subtitle": "{typeomega.quest.078CC1DBE918516F.subtitle}",
+      "description": [
+        "{typeomega.quest.078CC1DBE918516F.desc.0}"
+      ],
+      "icon": "gtceu:diethylenetriamine_pentaacetonitrile_bucket",
+      "x": 5.0,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.078CC1DBE918516F.task.3EB97E80B1F7BD6D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_19d59f5f6dac35c0",
+      "title": "{typeomega.quest.19D59F5F6DAC35C0.title}",
+      "subtitle": "{typeomega.quest.19D59F5F6DAC35C0.subtitle}",
+      "description": [
+        "{typeomega.quest.19D59F5F6DAC35C0.desc.0}"
+      ],
+      "icon": "gtceu:ethyl_tertbutyl_ether_bucket",
+      "x": 42.0,
+      "y": 21.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_6582fbef40604e70",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.19D59F5F6DAC35C0.task.77D1D75B1F6FA9A5}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_465e1dd14e97891e",
+      "title": "{typeomega.quest.465E1DD14E97891E.title}",
+      "subtitle": "{typeomega.quest.465E1DD14E97891E.subtitle}",
+      "description": [
+        "{typeomega.quest.465E1DD14E97891E.desc.0}"
+      ],
+      "icon": "gtceu:fluoroantimonic_acid_bucket",
+      "x": 40.75,
+      "y": 12.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_13ba9f8fc84f2fd3",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.465E1DD14E97891E.task.07AFE49F9582003F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2faa16e35c7836ad",
+      "title": "{typeomega.quest.2FAA16E35C7836AD.title}",
+      "subtitle": "{typeomega.quest.2FAA16E35C7836AD.subtitle}",
+      "description": [
+        "{typeomega.quest.2FAA16E35C7836AD.desc.0}"
+      ],
+      "icon": "gtceu:formaldehyde_bucket",
+      "x": 38.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_537a81eb222f2d76",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2FAA16E35C7836AD.task.64B6D984EFF157FD}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_3303c8b8b0598e2c",
+      "title": "{typeomega.quest.3303C8B8B0598E2C.title}",
+      "subtitle": "{typeomega.quest.3303C8B8B0598E2C.subtitle}",
+      "description": [
+        "{typeomega.quest.3303C8B8B0598E2C.desc.0}"
+      ],
+      "icon": "gtceu:hydrogen_cyanide_bucket",
+      "x": 42.0,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_4f7448a960f24520",
+        "typeomega_quest_128b817894b80f24",
+        "typeomega_quest_749ef62113efdf34"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3303C8B8B0598E2C.task.7B0581767911BE38}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_036c20840d4478c9",
+      "title": "{typeomega.quest.036C20840D4478C9.title}",
+      "subtitle": "{typeomega.quest.036C20840D4478C9.subtitle}",
+      "description": [
+        "{typeomega.quest.036C20840D4478C9.desc.0}"
+      ],
+      "icon": "gtceu:hydrogen_peroxide_bucket",
+      "x": 6.25,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.036C20840D4478C9.task.6210FB39EBD0A4C3}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0549f368be96e783",
+      "title": "{typeomega.quest.0549F368BE96E783.title}",
+      "subtitle": "{typeomega.quest.0549F368BE96E783.subtitle}",
+      "description": [
+        "{typeomega.quest.0549F368BE96E783.desc.0}"
+      ],
+      "icon": "gtceu:ice_dust",
+      "x": 37.0,
+      "y": 44.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_28d1ebb3f762158f",
+        "type0_6_power_grid/typeomega_quest_28218ebe936f9c83"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.0549F368BE96E783.task.1F2B12A9CB5C4321}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_62880711d37d1073",
+      "title": "{typeomega.quest.62880711D37D1073.title}",
+      "subtitle": "{typeomega.quest.62880711D37D1073.subtitle}",
+      "description": [
+        "{typeomega.quest.62880711D37D1073.desc.0}"
+      ],
+      "icon": "gtceu:lithium_chloride_dust",
+      "x": 43.25,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2deb10f0c4abe055",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.62880711D37D1073.task.7848B4E32B33B532}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_56e71f3dbb714285",
+      "title": "{typeomega.quest.56E71F3DBB714285.title}",
+      "subtitle": "{typeomega.quest.56E71F3DBB714285.subtitle}",
+      "description": [
+        "{typeomega.quest.56E71F3DBB714285.desc.0}"
+      ],
+      "icon": "gtceu:niobium_nitride_dust",
+      "x": 43.25,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_409279432fb9f991",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.56E71F3DBB714285.task.3142F9B5349A10C7}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_06e09b4d1558d3f7",
+      "title": "{typeomega.quest.06E09B4D1558D3F7.title}",
+      "subtitle": "{typeomega.quest.06E09B4D1558D3F7.subtitle}",
+      "description": [
+        "{typeomega.quest.06E09B4D1558D3F7.desc.0}"
+      ],
+      "icon": "gtceu:nitrobenzene_bucket",
+      "x": 43.25,
+      "y": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_33a0f406926c65b1",
+        "typeomega_quest_27034817cceca63d",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.06E09B4D1558D3F7.task.63D3A6A9A37DA06F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_219c74491ada3ced",
+      "title": "{typeomega.quest.219C74491ADA3CED.title}",
+      "subtitle": "{typeomega.quest.219C74491ADA3CED.subtitle}",
+      "description": [
+        "{typeomega.quest.219C74491ADA3CED.desc.0}"
+      ],
+      "icon": "gtceu:nitrochlorobenzene_bucket",
+      "x": 7.5,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.219C74491ADA3CED.task.5CC3DCB115E653AD}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_314ae7b09a604bd1",
+      "title": "{typeomega.quest.314AE7B09A604BD1.title}",
+      "subtitle": "{typeomega.quest.314AE7B09A604BD1.subtitle}",
+      "description": [
+        "{typeomega.quest.314AE7B09A604BD1.desc.0}"
+      ],
+      "icon": "gtceu:phosphate_dust",
+      "x": 42.0,
+      "y": 9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7027978b1a41559c",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.314AE7B09A604BD1.task.6682FBA7CC5729D1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7e8542ed4d710e74",
+      "title": "{typeomega.quest.7E8542ED4D710E74.title}",
+      "subtitle": "{typeomega.quest.7E8542ED4D710E74.subtitle}",
+      "description": [
+        "{typeomega.quest.7E8542ED4D710E74.desc.0}"
+      ],
+      "icon": "gtceu:polychlorinated_biphenyl_bucket",
+      "x": 43.25,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4af5842a96b96480",
+        "typeomega_quest_3cfb839e8248694e"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7E8542ED4D710E74.task.1AFF25FEB75764E8}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7a7ebd59000c00dc",
+      "title": "{typeomega.quest.7A7EBD59000C00DC.title}",
+      "subtitle": "{typeomega.quest.7A7EBD59000C00DC.subtitle}",
+      "description": [
+        "{typeomega.quest.7A7EBD59000C00DC.desc.0}"
+      ],
+      "icon": "gtceu:polyphenylene_sulfide_bucket",
+      "x": 44.5,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_22f7bd7591c6c651",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7A7EBD59000C00DC.task.6E435CA1BB8D385B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_01b1699cab638b4a",
+      "title": "{typeomega.quest.01B1699CAB638B4A.title}",
+      "subtitle": "{typeomega.quest.01B1699CAB638B4A.subtitle}",
+      "description": [
+        "{typeomega.quest.01B1699CAB638B4A.desc.0}"
+      ],
+      "icon": "gtceu:polyvinyl_butyral_bucket",
+      "x": 8.75,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_55ae3ab9a04a648d"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.01B1699CAB638B4A.task.7FE741D583BBAC0C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_63c4834606a037ac",
+      "title": "{typeomega.quest.63C4834606A037AC.title}",
+      "subtitle": "{typeomega.quest.63C4834606A037AC.subtitle}",
+      "description": [
+        "{typeomega.quest.63C4834606A037AC.desc.0}"
+      ],
+      "icon": "gtceu:potassium_dichromate_dust",
+      "x": 38.25,
+      "y": 15.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_09be074206f5722f",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.63C4834606A037AC.task.57F7A1D48D899B38}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_32da824910bc3b24",
+      "title": "{typeomega.quest.32DA824910BC3B24.title}",
+      "subtitle": "{typeomega.quest.32DA824910BC3B24.subtitle}",
+      "description": [
+        "{typeomega.quest.32DA824910BC3B24.desc.0}"
+      ],
+      "icon": "gtceu:potassium_ferrocyanide_dust",
+      "x": 10.0,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4aed0a87429b623e",
+        "typeomega_quest_77b394962f12188a"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.32DA824910BC3B24.task.1A9E524352AD8646}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3c0b2f9ada94334d",
+      "title": "{typeomega.quest.3C0B2F9ADA94334D.title}",
+      "subtitle": "{typeomega.quest.3C0B2F9ADA94334D.subtitle}",
+      "description": [
+        "{typeomega.quest.3C0B2F9ADA94334D.desc.0}"
+      ],
+      "icon": "gtceu:prussian_blue_dust",
+      "x": 11.25,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_32da824910bc3b24"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3C0B2F9ADA94334D.task.5643BA9705BD6796}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_77b394962f12188a",
+      "title": "{typeomega.quest.77B394962F12188A.title}",
+      "subtitle": "{typeomega.quest.77B394962F12188A.subtitle}",
+      "description": [
+        "{typeomega.quest.77B394962F12188A.desc.0}"
+      ],
+      "icon": "gtceu:rock_salt_dust",
+      "x": 12.5,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_39b9fc08f6e0b7e6"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.77B394962F12188A.task.20097E69EE732078}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_544991230bcb02d0",
+      "title": "{typeomega.quest.544991230BCB02D0.title}",
+      "subtitle": "{typeomega.quest.544991230BCB02D0.subtitle}",
+      "description": [
+        "{typeomega.quest.544991230BCB02D0.desc.0}"
+      ],
+      "icon": "gtceu:wood_dust",
+      "x": 13.75,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_5_end_of_mv/typeomega_quest_251a4cce03c598dd",
+        "type0_6_power_grid/typeomega_quest_28218ebe936f9c83"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.544991230BCB02D0.task.2F13530E5D93411F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_62ba2d07c7f9f736",
+      "title": "{typeomega.quest.62BA2D07C7F9F736.title}",
+      "subtitle": "{typeomega.quest.62BA2D07C7F9F736.subtitle}",
+      "description": [
+        "{typeomega.quest.62BA2D07C7F9F736.desc.0}"
+      ],
+      "icon": "gtna:abs_bucket",
+      "x": 43.25,
+      "y": 20.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5a4bfde06ff6d43b",
+        "typeomega_quest_4b5a7e52334d0102",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.62BA2D07C7F9F736.task.45C7E381DA22A0E3}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4695a4aba15ecbac",
+      "title": "{typeomega.quest.4695A4ABA15ECBAC.title}",
+      "subtitle": "{typeomega.quest.4695A4ABA15ECBAC.subtitle}",
+      "description": [
+        "{typeomega.quest.4695A4ABA15ECBAC.desc.0}"
+      ],
+      "icon": "gtna:leached_turpentine_bucket",
+      "x": 45.75,
+      "y": 23.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3ed56e5f33e1c32c",
+        "type0_6_power_grid/typeomega_quest_2af997d420adb7a3"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4695A4ABA15ECBAC.task.3D28F31B4D7AEF5A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3e4bf4e3e8707612",
+      "title": "{typeomega.quest.3E4BF4E3E8707612.title}",
+      "subtitle": "{typeomega.quest.3E4BF4E3E8707612.subtitle}",
+      "description": [
+        "{typeomega.quest.3E4BF4E3E8707612.desc.0}"
+      ],
+      "icon": "gtna:steam_cracked_turpentine_bucket",
+      "x": 15.0,
+      "y": 54.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_4695a4aba15ecbac",
+        "type0_6_power_grid/typeomega_quest_268deadc8b5e530c"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3E4BF4E3E8707612.task.640177537D0A67EC}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2d7dada45fee7ca6",
+      "title": "{typeomega.quest.2D7DADA45FEE7CA6.title}",
+      "subtitle": "{typeomega.quest.2D7DADA45FEE7CA6.subtitle}",
+      "description": [
+        "{typeomega.quest.2D7DADA45FEE7CA6.desc.0}"
+      ],
+      "icon": "typeomega:silica_aerogel_dust",
+      "x": 44.5,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7b29e13ae0cdcf19",
+        "type0_6_power_grid/typeomega_quest_4271881e64e8d6f1"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2D7DADA45FEE7CA6.task.4AC1D7ED78B1E3A1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6cc3d163abd0cb60",
+      "title": "{typeomega.quest.6CC3D163ABD0CB60.title}",
+      "subtitle": "{typeomega.quest.6CC3D163ABD0CB60.subtitle}",
+      "description": [
+        "{typeomega.quest.6CC3D163ABD0CB60.desc.0}"
+      ],
+      "icon": "typeomega:sodium_methoxide_dust",
+      "x": 37.0,
+      "y": 38.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_34cdfd54c1d984b0",
+        "typeomega_quest_71b2ffe80fef331b",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6CC3D163ABD0CB60.task.3CF2D34215AEC55F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2fa07e275e197444",
+      "title": "{typeomega.quest.2FA07E275E197444.title}",
+      "subtitle": "{typeomega.quest.2FA07E275E197444.subtitle}",
+      "description": [
+        "{typeomega.quest.2FA07E275E197444.desc.0}"
+      ],
+      "icon": "typeomega:sodium_tetrafluoroborate_dust",
+      "x": 37.0,
+      "y": 45.25,
+      "shape": "diamond",
+      "deps": [
+        "type0_8_fusion/typeomega_quest_56ceeeb42e4cd2bd",
+        "type0_8_fusion/typeomega_quest_17bac4416a7b99af",
+        "typeomega_quest_12b6ae12dffd2522"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2FA07E275E197444.task.40D9ED51BFCAABA1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3ea7eb784375b4ea",
+      "title": "{typeomega.quest.3EA7EB784375B4EA.title}",
+      "subtitle": "{typeomega.quest.3EA7EB784375B4EA.subtitle}",
+      "description": [
+        "{typeomega.quest.3EA7EB784375B4EA.desc.0}"
+      ],
+      "icon": "gtceu:dichlorobenzidine_bucket",
+      "x": 2.5,
+      "y": 56.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3EA7EB784375B4EA.task.5E65B4CE339CD0B2}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_22ac64a8f1993191",
+      "title": "{typeomega.quest.22AC64A8F1993191.title}",
+      "subtitle": "{typeomega.quest.22AC64A8F1993191.subtitle}",
+      "description": [
+        "{typeomega.quest.22AC64A8F1993191.desc.0}"
+      ],
+      "icon": "gtceu:diethylenetriaminepentaacetic_acid_dust",
+      "x": 44.5,
+      "y": 7.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0503b52aa0a5ea02",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.22AC64A8F1993191.task.0E0FF779940FEAB1}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1f1df48a7a397b57",
+      "title": "{typeomega.quest.1F1DF48A7A397B57.title}",
+      "subtitle": "{typeomega.quest.1F1DF48A7A397B57.subtitle}",
+      "description": [
+        "{typeomega.quest.1F1DF48A7A397B57.desc.0}"
+      ],
+      "icon": "gtceu:ender_pearl_dust",
+      "x": 3.75,
+      "y": 56.75,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_28218ebe936f9c83"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1F1DF48A7A397B57.task.17BC7350BB807053}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7d4aaf5df2e0459c",
+      "title": "{typeomega.quest.7D4AAF5DF2E0459C.title}",
+      "subtitle": "{typeomega.quest.7D4AAF5DF2E0459C.subtitle}",
+      "description": [
+        "{typeomega.quest.7D4AAF5DF2E0459C.desc.0}"
+      ],
+      "icon": "gtceu:high_octane_gasoline_bucket",
+      "x": 45.75,
+      "y": 25.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_7a4bd38da95e0ff9",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.7D4AAF5DF2E0459C.task.5B3522FA69D53CA2}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6d014b49c583acf1",
+      "title": "{typeomega.quest.6D014B49C583ACF1.title}",
+      "subtitle": "{typeomega.quest.6D014B49C583ACF1.subtitle}",
+      "description": [
+        "{typeomega.quest.6D014B49C583ACF1.desc.0}"
+      ],
+      "icon": "gtceu:rhodium_sulfate_bucket",
+      "x": 37.0,
+      "y": 33.25,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_78d9e2f0372f0ef4",
+        "typeomega_quest_7027978b1a41559c",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6D014B49C583ACF1.task.17CD376FB6A14C11}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_17cf6a78511d3700",
+      "title": "{typeomega.quest.17CF6A78511D3700.title}",
+      "subtitle": "{typeomega.quest.17CF6A78511D3700.subtitle}",
+      "description": [
+        "{typeomega.quest.17CF6A78511D3700.desc.0}"
+      ],
+      "icon": "gtceu:ruthenium_tetroxide_dust",
+      "x": 37.0,
+      "y": 34.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_78d9e2f0372f0ef4",
+        "typeomega_quest_7027978b1a41559c",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.17CF6A78511D3700.task.6022A6CF0C5B1267}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_18d50b3a3c398f24",
+      "title": "{typeomega.quest.18D50B3A3C398F24.title}",
+      "subtitle": "{typeomega.quest.18D50B3A3C398F24.subtitle}",
+      "description": [
+        "{typeomega.quest.18D50B3A3C398F24.desc.0}"
+      ],
+      "icon": "gtceu:sodium_nitrite_dust",
+      "x": 45.75,
+      "y": 4.75,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0503b52aa0a5ea02",
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.18D50B3A3C398F24.task.1B3E941DD84BC6BC}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_232faffcf7c9c83e",
+      "title": "{typeomega.quest.232FAFFCF7C9C83E.title}",
+      "subtitle": "{typeomega.quest.232FAFFCF7C9C83E.subtitle}",
+      "description": [
+        "{typeomega.quest.232FAFFCF7C9C83E.desc.0}"
+      ],
+      "icon": "typeomega:optical_silica_dust",
+      "x": 48.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.232FAFFCF7C9C83E.task.6E88C880ECD373F3}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_4cab0d41bbc8a07a",
+      "title": "{typeomega.quest.4CAB0D41BBC8A07A.title}",
+      "subtitle": "{typeomega.quest.4CAB0D41BBC8A07A.subtitle}",
+      "description": [
+        "{typeomega.quest.4CAB0D41BBC8A07A.desc.0}"
+      ],
+      "icon": "gtceu:diesel_bucket",
+      "x": 48.0,
+      "y": 1.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4CAB0D41BBC8A07A.task.3FA0905552F12145}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4e1317bd4705c606",
+      "title": "{typeomega.quest.4E1317BD4705C606.title}",
+      "subtitle": "{typeomega.quest.4E1317BD4705C606.subtitle}",
+      "description": [
+        "{typeomega.quest.4E1317BD4705C606.desc.0}"
+      ],
+      "icon": "typeomega:zircaloy_ingot",
+      "x": 48.0,
+      "y": 3.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4E1317BD4705C606.task.67FC9FAD7618720D}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6bf81481c7a135b3",
+      "title": "{typeomega.quest.6BF81481C7A135B3.title}",
+      "subtitle": "{typeomega.quest.6BF81481C7A135B3.subtitle}",
+      "description": [
+        "{typeomega.quest.6BF81481C7A135B3.desc.0}"
+      ],
+      "icon": "typeomega:pt_re_catalyst",
+      "x": 48.0,
+      "y": 4.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6BF81481C7A135B3.task.417ADEDC66CACB3A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_17bfb47d4f82ad47",
+      "title": "{typeomega.quest.17BFB47D4F82AD47.title}",
+      "subtitle": "{typeomega.quest.17BFB47D4F82AD47.subtitle}",
+      "description": [
+        "{typeomega.quest.17BFB47D4F82AD47.desc.0}"
+      ],
+      "icon": "typeomega:silicon_germanium_ingot",
+      "x": 48.0,
+      "y": 6.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.17BFB47D4F82AD47.task.5F327E4D1CE8E1FA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_124b0ee9b859d94c",
+      "title": "{typeomega.quest.124B0EE9B859D94C.title}",
+      "subtitle": "{typeomega.quest.124B0EE9B859D94C.subtitle}",
+      "description": [
+        "{typeomega.quest.124B0EE9B859D94C.desc.0}"
+      ],
+      "icon": "gtceu:platinum_dust",
+      "x": 48.0,
+      "y": 7.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.124B0EE9B859D94C.task.397A5F79E7AC11F8}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4a84e1c516d49991",
+      "title": "{typeomega.quest.4A84E1C516D49991.title}",
+      "subtitle": "{typeomega.quest.4A84E1C516D49991.subtitle}",
+      "description": [
+        "{typeomega.quest.4A84E1C516D49991.desc.0}"
+      ],
+      "icon": "typeomega:photonic_processor",
+      "x": 48.0,
+      "y": 9.0,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4A84E1C516D49991.task.2723FE717F08AF3F}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1747ef00733dbc40",
+      "title": "{typeomega.quest.1747EF00733DBC40.title}",
+      "subtitle": "{typeomega.quest.1747EF00733DBC40.subtitle}",
+      "description": [
+        "{typeomega.quest.1747EF00733DBC40.desc.0}"
+      ],
+      "icon": "typeomega:astralium_ingot",
+      "x": 48.0,
+      "y": 10.5,
+      "shape": "diamond",
+      "deps": [
+        "type0_6_power_grid/typeomega_quest_5477184f53f22640"
+      ],
+      "hideLines": true,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1747EF00733DBC40.task.5EAE21FD0AB79AF9}"
+        }
+      ]
+    }
+  ]
+}

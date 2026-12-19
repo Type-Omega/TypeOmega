@@ -1,0 +1,430 @@
+{
+  "title": "{typeomega.quest.chapter.0215D27F91E7C457}",
+  "icon": "minecraft:grass_block",
+  "group": "typeomega_quest_group_5cdba930bf6993c3",
+  "quests": [
+    {
+      "id": "typeomega_quest_1c80807b0037b387",
+      "title": "{typeomega.quest.1C80807B0037B387.title}",
+      "subtitle": "{typeomega.quest.1C80807B0037B387.subtitle}",
+      "description": [
+        "{typeomega.quest.1C80807B0037B387.desc.0}",
+        "{typeomega.quest.1C80807B0037B387.desc.2}",
+        "{typeomega.quest.1C80807B0037B387.desc.4}"
+      ],
+      "icon": "minecraft:map",
+      "x": -3.0,
+      "y": -2.0,
+      "shape": "pentagon",
+      "deps": [
+        "typeomega_quest_48ed4f35eccfd529"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1C80807B0037B387.task.1E84DFB212F83727}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4eb24270abddbeb7",
+      "title": "{typeomega.quest.4EB24270ABDDBEB7.title}",
+      "subtitle": "{typeomega.quest.4EB24270ABDDBEB7.subtitle}",
+      "description": [
+        "{typeomega.quest.4EB24270ABDDBEB7.desc.0}",
+        "{typeomega.quest.4EB24270ABDDBEB7.desc.2}",
+        "{typeomega.quest.4EB24270ABDDBEB7.desc.4}"
+      ],
+      "icon": "minecraft:crafting_table",
+      "x": -3.0,
+      "shape": "pentagon",
+      "deps": [
+        "typeomega_quest_48ed4f35eccfd529"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4EB24270ABDDBEB7.task.440DFD89CD363167}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_13b25d31a4a94152",
+      "title": "{typeomega.quest.13B25D31A4A94152.title}",
+      "subtitle": "{typeomega.quest.13B25D31A4A94152.subtitle}",
+      "description": [
+        "{typeomega.quest.13B25D31A4A94152.desc.0}",
+        "{typeomega.quest.13B25D31A4A94152.desc.2}",
+        "{typeomega.quest.13B25D31A4A94152.desc.4}"
+      ],
+      "icon": "minecraft:book",
+      "x": -3.0,
+      "y": 2.0,
+      "shape": "pentagon",
+      "deps": [
+        "typeomega_quest_48ed4f35eccfd529"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.13B25D31A4A94152.task.007997840AD396E0}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_48ed4f35eccfd529",
+      "title": "{typeomega.quest.48ED4F35ECCFD529.title}",
+      "subtitle": "{typeomega.quest.48ED4F35ECCFD529.subtitle}",
+      "description": [
+        "{typeomega.quest.48ED4F35ECCFD529.desc.0}",
+        "{typeomega.quest.48ED4F35ECCFD529.desc.2}",
+        "{typeomega.quest.48ED4F35ECCFD529.desc.4}"
+      ],
+      "icon": "minecraft:grass_block",
+      "shape": "gear",
+      "size": 2.0,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.48ED4F35ECCFD529.task.38A38D1CE31408C3}"
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_290d8f8d57b5fa44",
+      "title": "{typeomega.quest.290D8F8D57B5FA44.title}",
+      "subtitle": "{typeomega.quest.290D8F8D57B5FA44.subtitle}",
+      "description": [
+        "{typeomega.quest.290D8F8D57B5FA44.desc.0}",
+        "{typeomega.quest.290D8F8D57B5FA44.desc.2}",
+        "{typeomega.quest.290D8F8D57B5FA44.desc.4}"
+      ],
+      "icon": "industrial_platform:platform_builder",
+      "x": 3.0,
+      "shape": "hexagon",
+      "deps": [
+        "typeomega_quest_48ed4f35eccfd529"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.290D8F8D57B5FA44.task.2B3F7B039A5B79C1}"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "industrial_platform:platform_builder"
+        },
+        {
+          "type": "item",
+          "item": "industrial_platform:industrial_platform"
+        },
+        {
+          "type": "item",
+          "item": "constructionwand:infinity_wand{wand_options:{}}"
+        },
+        {
+          "type": "item",
+          "item": "constructionwand:core_angel"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_79f9d0a994cf9edb",
+      "title": "{typeomega.quest.79F9D0A994CF9EDB.title}",
+      "subtitle": "{typeomega.quest.79F9D0A994CF9EDB.subtitle}",
+      "description": [
+        "{typeomega.quest.79F9D0A994CF9EDB.desc.0}",
+        "{typeomega.quest.79F9D0A994CF9EDB.desc.2}"
+      ],
+      "icon": "minecraft:clock",
+      "x": 5.0,
+      "y": -1.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_290d8f8d57b5fa44"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.79F9D0A994CF9EDB.task.5096CBC8A0297816}"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "title": "{typeomega.quest.79F9D0A994CF9EDB.reward.53F0D8D6CD3DE540}",
+          "command": "gamerule doDaylightCycle false",
+          "level": 4
+        }
+      ],
+      "repeatable": true
+    },
+    {
+      "id": "typeomega_quest_4b0f76331f09e588",
+      "title": "{typeomega.quest.4B0F76331F09E588.title}",
+      "subtitle": "{typeomega.quest.4B0F76331F09E588.subtitle}",
+      "description": [
+        "{typeomega.quest.4B0F76331F09E588.desc.0}",
+        "{typeomega.quest.4B0F76331F09E588.desc.2}"
+      ],
+      "icon": "minecraft:sunflower",
+      "x": 5.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_290d8f8d57b5fa44"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4B0F76331F09E588.task.035D14259BEFAAB1}"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "title": "{typeomega.quest.4B0F76331F09E588.reward.4BB20BB3B16E53A5}",
+          "command": "gamerule doWeatherCycle false",
+          "level": 4
+        }
+      ],
+      "repeatable": true,
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_75f8535e4b2326ce",
+      "title": "{typeomega.quest.75F8535E4B2326CE.title}",
+      "subtitle": "{typeomega.quest.75F8535E4B2326CE.subtitle}",
+      "description": [
+        "{typeomega.quest.75F8535E4B2326CE.desc.0}",
+        "{typeomega.quest.75F8535E4B2326CE.desc.2}"
+      ],
+      "icon": "minecraft:golden_carrot",
+      "x": 5.0,
+      "y": 1.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_290d8f8d57b5fa44"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.75F8535E4B2326CE.task.13A362E087AE314C}"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "title": "{typeomega.quest.75F8535E4B2326CE.reward.0E8AC86CAA830365}",
+          "command": "effect give @s minecraft:night_vision infinite 0 true",
+          "level": 4
+        }
+      ],
+      "repeatable": true
+    },
+    {
+      "id": "typeomega_quest_4c58c4cd61d5370d",
+      "title": "{typeomega.quest.4C58C4CD61D5370D.title}",
+      "subtitle": "{typeomega.quest.4C58C4CD61D5370D.subtitle}",
+      "description": [
+        "{typeomega.quest.4C58C4CD61D5370D.desc.0}",
+        "&6[https://discord.gg/TW5vugknk5](https://discord.gg/TW5vugknk5)&r",
+        "{typeomega.quest.4C58C4CD61D5370D.desc.4}"
+      ],
+      "icon": "minecraft:bell",
+      "y": 3.0,
+      "shape": "pentagon",
+      "deps": [
+        "typeomega_quest_48ed4f35eccfd529"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4C58C4CD61D5370D.task.2B594345D19AE8CC}"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_76593a77a7ceb2f3",
+      "title": "{typeomega.quest.76593A77A7CEB2F3.title}",
+      "subtitle": "{typeomega.quest.76593A77A7CEB2F3.subtitle}",
+      "description": [
+        "{typeomega.quest.76593A77A7CEB2F3.desc.0}"
+      ],
+      "icon": "minecraft:oak_sapling",
+      "x": 7.5,
+      "shape": "gear",
+      "size": 2.0,
+      "deps": [
+        "typeomega_quest_290d8f8d57b5fa44"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.76593A77A7CEB2F3.task.684810DB627C4E91}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_097b60d5955d7cf7",
+      "title": "{typeomega.quest.097B60D5955D7CF7.title}",
+      "subtitle": "{typeomega.quest.097B60D5955D7CF7.subtitle}",
+      "description": [
+        "{typeomega.quest.097B60D5955D7CF7.desc.0}",
+        "{typeomega.quest.097B60D5955D7CF7.desc.2}"
+      ],
+      "icon": "minecraft:knowledge_book",
+      "x": -5.5,
+      "y": -1.0,
+      "shape": "pentagon",
+      "deps": [
+        "typeomega_quest_1c80807b0037b387"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.097B60D5955D7CF7.task.3C3BBCFC921D282E}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1f33fd31ac3a4f22",
+      "title": "{typeomega.quest.1F33FD31AC3A4F22.title}",
+      "subtitle": "{typeomega.quest.1F33FD31AC3A4F22.subtitle}",
+      "description": [
+        "{typeomega.quest.1F33FD31AC3A4F22.desc.0}",
+        "{typeomega.quest.1F33FD31AC3A4F22.desc.2}"
+      ],
+      "icon": "minecraft:crafting_table",
+      "x": -5.5,
+      "y": 1.0,
+      "shape": "pentagon",
+      "deps": [
+        "typeomega_quest_097b60d5955d7cf7"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1F33FD31AC3A4F22.task.342610EC0CE20637}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_79c83bfb96453d45",
+      "title": "{typeomega.quest.79C83BFB96453D45.title}",
+      "subtitle": "{typeomega.quest.79C83BFB96453D45.subtitle}",
+      "description": [
+        "{typeomega.quest.79C83BFB96453D45.desc.0}",
+        "{typeomega.quest.79C83BFB96453D45.desc.2}",
+        "{typeomega.quest.79C83BFB96453D45.desc.4}"
+      ],
+      "icon": "minecraft:filled_map",
+      "x": 2.5,
+      "y": 3.0,
+      "shape": "pentagon",
+      "deps": [
+        "typeomega_quest_48ed4f35eccfd529"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.79C83BFB96453D45.task.1C4CD5C77AF99827}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4ab61b15543297e5",
+      "title": "{typeomega.quest.4AB61B15543297E5.title}",
+      "subtitle": "{typeomega.quest.4AB61B15543297E5.subtitle}",
+      "description": [
+        "{typeomega.quest.4AB61B15543297E5.desc.0}"
+      ],
+      "icon": "gtceu:steel_axe",
+      "x": 2.5,
+      "y": -2.25,
+      "shape": "diamond",
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4AB61B15543297E5.task.2E7B0E3C5EB58C9C}"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "gtceu:steel_axe"
+        },
+        {
+          "type": "item",
+          "item": "gtceu:steel_pickaxe"
+        },
+        {
+          "type": "item",
+          "item": "gtceu:steel_shovel"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4fd105eee01075da",
+      "title": "{typeomega.quest.4FD105EEE01075DA.title}",
+      "subtitle": "{typeomega.quest.4FD105EEE01075DA.subtitle}",
+      "description": [
+        "{typeomega.quest.4FD105EEE01075DA.desc.0}"
+      ],
+      "icon": "gtceu:steel_pickaxe",
+      "x": 3.75,
+      "y": -2.25,
+      "shape": "diamond",
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4FD105EEE01075DA.task.7DC519C211C79C3D}"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "gtceu:steel_pickaxe{Enchantments:[{id:\"minecraft:fortune\",lvl:3s},{id:\"minecraft:unbreaking\",lvl:3s},{id:\"minecraft:efficiency\",lvl:3s}]}"
+        },
+        {
+          "type": "item",
+          "item": "gtceu:steel_mining_hammer"
+        }
+      ]
+    },
+    {
+      "id": "link_typeomega_quest_58baaea01a76b3b1",
+      "title": "{typeomega.quest.58BAAEA01A76B3B1.title}",
+      "icon": "minecraft:campfire",
+      "x": 10.0,
+      "shape": "gear",
+      "size": 1.5,
+      "optional": true,
+      "tasks": [
+        {
+          "type": "quest",
+          "quest": "type0_0_first_fire/typeomega_quest_58baaea01a76b3b1"
+        }
+      ],
+      "silent": true,
+      "y": 0.0
+    }
+  ]
+}

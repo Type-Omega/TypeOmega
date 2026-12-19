@@ -1,0 +1,13 @@
+name = "Better Sky"
+filename = "bettersky-forge-1.20.1-1.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2546ae75114fd65a010dc5f945771d1d40863a8b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10155498
+project-id = 1733703

@@ -47,12 +47,12 @@ BUILT_IN = {"forge", "minecraft"}
 
 # Released jars kept in the archive; point TYPEOMEGA_JAR, GTNA_JAR, ... at a fresh build to test it.
 LOCAL_BUILDS = {
-    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-17-option3/typeomega-0.1.0.jar")),
+    "typeomega": Path(os.environ.get("TYPEOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-18-star-lifter/typeomega-0.1.0.jar")),
     "gtna": Path(os.environ.get(
         "GTNA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-16-bees-textures/gtna-0.6.15.jar")),
     # Shared library of the org's mods (D-262); TypeOmega Core and GTNA require it.
     "typeomegalib": Path(os.environ.get(
-        "TYPEOMEGALIB_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-lib-0.9.16.jar")),
+        "TYPEOMEGALIB_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-18-star-lifter/typeomega-lib-0.9.17.jar")),
     # Measured performance fixes (D-263).
     "ascopt": Path(os.environ.get(
         "ASCOPT_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-14-releases/ascopt-0.4.0.jar")),
@@ -66,10 +66,6 @@ LOCAL_BUILDS = {
     # The org's planner (PlanOmega) and Better Quest Popup, shipped as release jars.
     "planomega": Path(os.environ.get(
         "PLANOMEGA_JAR", ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-10-releases/planomega-0.1.5.jar")),
-    # Phoenix Chronicles (with bundled PhoenixWiki via JarInJar), replaces FTB Quests (D-563).
-    "phoenix_chronicles": Path(os.environ.get(
-        "PHOENIXCHRONICLES_JAR",
-        ROOT.parent / "GTIA-arquivo/jar-backups/2026-12-17-phoenix/phoenix_chronicles-10.0.1.jar")),
 }
 
 
@@ -305,7 +301,7 @@ def cmd_instance(args) -> int:
 def cmd_sync(args) -> int:
     """Refresh an instance with the project's own config. Saves, options and mods are left alone.
 
-    Before replacing a file that differs, the instance's whole `config/ftbquests` is copied to
+    Before replacing a file that differs, the instance's whole `config/slate/quests` is copied to
     GTIA-arquivo/config-backups, because quests can be edited in the game and those edits would be lost.
     """
     name = args.instance or PROFILE["instance"]
@@ -315,17 +311,17 @@ def cmd_sync(args) -> int:
         return 1
     changes = []
     for source in sorted((PACK / "config").rglob("*")):
-        if source.is_file() and source.name != ".gitkeep":
+        if source.is_file() and source.name != ".gitkeep" and source.relative_to(PACK / "config").parts[0] not in {"ftbquests", "phoenix_chronicles"}:
             destination = target / "config" / source.relative_to(PACK / "config")
             if not destination.exists() or sha256(destination) != sha256(source):
                 changes.append((source, destination))
     if not changes:
         print(f"{name} is already up to date")
         return 0
-    quests = target / "config" / "phoenix_chronicles"
+    quests = target / "config" / "slate" / "quests"
     if quests.exists():
         stamp = time.strftime("%Y%m%d-%H%M%S")
-        backup = Path.home() / "MineProjects" / "GTIA-arquivo" / "config-backups" / f"{name}-{stamp}" / "phoenix_chronicles"
+        backup = Path.home() / "MineProjects" / "GTIA-arquivo" / "config-backups" / f"{name}-{stamp}" / "slate-quests"
         shutil.copytree(quests, backup)
         print(f"backup of the instance's quests: {backup}")
     for source, destination in changes:

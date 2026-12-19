@@ -1,0 +1,517 @@
+{
+  "title": "{typeomega.quest.chapter.74EBC0E1247808F5}",
+  "icon": "ae2:controller",
+  "group": "typeomega_quest_group_3fdc799cf6961510",
+  "order": 25,
+  "quests": [
+    {
+      "id": "typeomega_quest_46c5080d4506f37b",
+      "title": "{typeomega.quest.46C5080D4506F37B.title}",
+      "subtitle": "{typeomega.quest.46C5080D4506F37B.subtitle}",
+      "description": [
+        "{typeomega.quest.46C5080D4506F37B.desc.0}"
+      ],
+      "icon": "ae2:controller",
+      "y": 2.0,
+      "shape": "gear",
+      "size": 2.0,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.46C5080D4506F37B.task.3EE3940511CC21DE}"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_7081d5fbe88cf8be",
+      "title": "{typeomega.quest.7081D5FBE88CF8BE.title}",
+      "subtitle": "{typeomega.quest.7081D5FBE88CF8BE.subtitle}",
+      "description": [
+        "{typeomega.quest.7081D5FBE88CF8BE.desc.0}"
+      ],
+      "icon": "ae2:certus_quartz_crystal",
+      "shape": "square",
+      "size": 1.25,
+      "tasks": [
+        {
+          "type": "item",
+          "count": 8,
+          "item": "ae2:certus_quartz_crystal"
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_7eaf12c9197372ac",
+      "title": "{typeomega.quest.7EAF12C9197372AC.title}",
+      "subtitle": "{typeomega.quest.7EAF12C9197372AC.subtitle}",
+      "description": [
+        "{typeomega.quest.7EAF12C9197372AC.desc.0}"
+      ],
+      "icon": "ae2:charged_certus_quartz_crystal",
+      "x": 2.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_7081d5fbe88cf8be"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 4,
+          "item": "ae2:charged_certus_quartz_crystal"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_3fdffd83b3c5eaa9",
+      "title": "{typeomega.quest.3FDFFD83B3C5EAA9.title}",
+      "subtitle": "{typeomega.quest.3FDFFD83B3C5EAA9.subtitle}",
+      "description": [
+        "{typeomega.quest.3FDFFD83B3C5EAA9.desc.0}"
+      ],
+      "icon": "ae2:fluix_crystal",
+      "x": 4.0,
+      "shape": "hexagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_7eaf12c9197372ac"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 16,
+          "item": "ae2:fluix_crystal"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_0ebb10034415d9c3",
+      "title": "{typeomega.quest.0EBB10034415D9C3.title}",
+      "subtitle": "{typeomega.quest.0EBB10034415D9C3.subtitle}",
+      "description": [
+        "{typeomega.quest.0EBB10034415D9C3.desc.0}"
+      ],
+      "icon": "ae2:inscriber",
+      "x": 6.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_3fdffd83b3c5eaa9"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:inscriber"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_04096f3f311c8176",
+      "title": "{typeomega.quest.04096F3F311C8176.title}",
+      "subtitle": "{typeomega.quest.04096F3F311C8176.subtitle}",
+      "description": [
+        "{typeomega.quest.04096F3F311C8176.desc.0}"
+      ],
+      "icon": "ae2:engineering_processor",
+      "x": 8.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_0ebb10034415d9c3"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 4,
+          "item": "ae2:logic_processor"
+        },
+        {
+          "type": "item",
+          "count": 4,
+          "item": "ae2:calculation_processor"
+        },
+        {
+          "type": "item",
+          "count": 4,
+          "item": "ae2:engineering_processor"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_450d7f518298696f",
+      "title": "{typeomega.quest.450D7F518298696F.title}",
+      "subtitle": "{typeomega.quest.450D7F518298696F.subtitle}",
+      "description": [
+        "{typeomega.quest.450D7F518298696F.desc.0}"
+      ],
+      "icon": "ae2:energy_acceptor",
+      "x": 4.0,
+      "y": 2.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_3fdffd83b3c5eaa9"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:energy_acceptor"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_09fbe7ee77261bf6",
+      "title": "{typeomega.quest.09FBE7EE77261BF6.title}",
+      "subtitle": "{typeomega.quest.09FBE7EE77261BF6.subtitle}",
+      "description": [
+        "{typeomega.quest.09FBE7EE77261BF6.desc.0}"
+      ],
+      "icon": "ae2:controller",
+      "x": 8.0,
+      "y": 2.5,
+      "shape": "hexagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_04096f3f311c8176",
+        "typeomega_quest_450d7f518298696f"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:controller"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_044865908f3c59d7",
+      "title": "{typeomega.quest.044865908F3C59D7.title}",
+      "subtitle": "{typeomega.quest.044865908F3C59D7.subtitle}",
+      "description": [
+        "{typeomega.quest.044865908F3C59D7.desc.0}"
+      ],
+      "icon": "ae2:drive",
+      "x": 10.5,
+      "y": 2.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_09fbe7ee77261bf6"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:drive"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4c17d2ac33c7c02d",
+      "title": "{typeomega.quest.4C17D2AC33C7C02D.title}",
+      "subtitle": "{typeomega.quest.4C17D2AC33C7C02D.subtitle}",
+      "description": [
+        "{typeomega.quest.4C17D2AC33C7C02D.desc.0}"
+      ],
+      "icon": "ae2:item_storage_cell_1k",
+      "x": 12.5,
+      "y": 1.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_044865908f3c59d7"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:item_storage_cell_1k"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6d4eb0cd20c2686d",
+      "title": "{typeomega.quest.6D4EB0CD20C2686D.title}",
+      "subtitle": "{typeomega.quest.6D4EB0CD20C2686D.subtitle}",
+      "description": [
+        "{typeomega.quest.6D4EB0CD20C2686D.desc.0}"
+      ],
+      "icon": "ae2:item_storage_cell_256k",
+      "x": 14.5,
+      "y": 1.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_4c17d2ac33c7c02d"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:item_storage_cell_256k"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_03cb8576065fdc62",
+      "title": "{typeomega.quest.03CB8576065FDC62.title}",
+      "subtitle": "{typeomega.quest.03CB8576065FDC62.subtitle}",
+      "description": [
+        "{typeomega.quest.03CB8576065FDC62.desc.0}"
+      ],
+      "icon": "ae2:crafting_terminal",
+      "x": 12.5,
+      "y": 3.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_044865908f3c59d7"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:crafting_terminal"
+        },
+        {
+          "type": "item",
+          "item": "ae2:pattern_encoding_terminal"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_25e651947359a181",
+      "title": "{typeomega.quest.25E651947359A181.title}",
+      "subtitle": "{typeomega.quest.25E651947359A181.subtitle}",
+      "description": [
+        "{typeomega.quest.25E651947359A181.desc.0}"
+      ],
+      "icon": "ae2:blank_pattern",
+      "x": 14.5,
+      "y": 3.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_03cb8576065fdc62"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 16,
+          "item": "ae2:blank_pattern"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_54889eb105fc0840",
+      "title": "{typeomega.quest.54889EB105FC0840.title}",
+      "subtitle": "{typeomega.quest.54889EB105FC0840.subtitle}",
+      "description": [
+        "{typeomega.quest.54889EB105FC0840.desc.0}"
+      ],
+      "icon": "ae2:pattern_provider",
+      "x": 16.5,
+      "y": 3.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_25e651947359a181"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:pattern_provider"
+        },
+        {
+          "type": "item",
+          "item": "ae2:molecular_assembler"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_28c8b4f4e37155e8",
+      "title": "{typeomega.quest.28C8B4F4E37155E8.title}",
+      "subtitle": "{typeomega.quest.28C8B4F4E37155E8.subtitle}",
+      "description": [
+        "{typeomega.quest.28C8B4F4E37155E8.desc.0}"
+      ],
+      "icon": "ae2:1k_crafting_storage",
+      "x": 18.5,
+      "y": 3.5,
+      "shape": "hexagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_54889eb105fc0840"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:1k_crafting_storage"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5ad90848f45fe8a7",
+      "title": "{typeomega.quest.5AD90848F45FE8A7.title}",
+      "subtitle": "{typeomega.quest.5AD90848F45FE8A7.subtitle}",
+      "description": [
+        "{typeomega.quest.5AD90848F45FE8A7.desc.0}"
+      ],
+      "icon": "gtna:nexus_me_hypercore",
+      "x": 20.5,
+      "y": 2.5,
+      "shape": "octagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_28c8b4f4e37155e8"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_me_hypercore"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_71f2250cfd1a4ee9",
+      "title": "{typeomega.quest.71F2250CFD1A4EE9.title}",
+      "subtitle": "{typeomega.quest.71F2250CFD1A4EE9.subtitle}",
+      "description": [
+        "{typeomega.quest.71F2250CFD1A4EE9.desc.0}"
+      ],
+      "icon": "gtna:me_storage",
+      "x": 20.5,
+      "y": 4.5,
+      "shape": "octagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_6d4eb0cd20c2686d",
+        "typeomega_quest_28c8b4f4e37155e8"
+      ],
+      "hideLines": true,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:me_storage"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3a3e81f73c69de33",
+      "title": "{typeomega.quest.3A3E81F73C69DE33.title}",
+      "subtitle": "{typeomega.quest.3A3E81F73C69DE33.subtitle}",
+      "description": [
+        "{typeomega.quest.3A3E81F73C69DE33.desc.0}"
+      ],
+      "icon": "ae2:storage_bus",
+      "x": 8.0,
+      "y": 5.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_09fbe7ee77261bf6"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:import_bus"
+        },
+        {
+          "type": "item",
+          "item": "ae2:export_bus"
+        },
+        {
+          "type": "item",
+          "item": "ae2:storage_bus"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2024910a69e5d153",
+      "title": "{typeomega.quest.2024910A69E5D153.title}",
+      "subtitle": "{typeomega.quest.2024910A69E5D153.subtitle}",
+      "description": [
+        "{typeomega.quest.2024910A69E5D153.desc.0}"
+      ],
+      "icon": "ae2:fluix_smart_dense_cable",
+      "x": 10.5,
+      "y": 5.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_09fbe7ee77261bf6"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 8,
+          "item": "ae2:fluix_smart_cable"
+        },
+        {
+          "type": "item",
+          "count": 8,
+          "item": "ae2:fluix_smart_dense_cable"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7a5407279b07004e",
+      "title": "{typeomega.quest.7A5407279B07004E.title}",
+      "subtitle": "{typeomega.quest.7A5407279B07004E.subtitle}",
+      "description": [
+        "{typeomega.quest.7A5407279B07004E.desc.0}"
+      ],
+      "icon": "ae2:me_p2p_tunnel",
+      "x": 12.5,
+      "y": 5.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_2024910a69e5d153"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 2,
+          "item": "ae2:me_p2p_tunnel"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6bbb495b92cf3994",
+      "title": "{typeomega.quest.6BBB495B92CF3994.title}",
+      "subtitle": "{typeomega.quest.6BBB495B92CF3994.subtitle}",
+      "description": [
+        "{typeomega.quest.6BBB495B92CF3994.desc.0}"
+      ],
+      "icon": "ae2:wireless_access_point",
+      "x": 14.5,
+      "y": 5.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_7a5407279b07004e"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "ae2:wireless_access_point"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5006a639bda91c56",
+      "title": "{typeomega.quest.5006A639BDA91C56.title}",
+      "subtitle": "{typeomega.quest.5006A639BDA91C56.subtitle}",
+      "description": [
+        "{typeomega.quest.5006A639BDA91C56.desc.0}"
+      ],
+      "icon": "expatternprovider:ex_pattern_provider",
+      "x": 18.5,
+      "y": 1.5,
+      "shape": "square",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_54889eb105fc0840"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "expatternprovider:ex_pattern_provider"
+        },
+        {
+          "type": "item",
+          "item": "expatternprovider:ex_molecular_assembler"
+        }
+      ]
+    }
+  ]
+}

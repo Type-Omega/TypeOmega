@@ -1,0 +1,1439 @@
+{
+  "title": "{typeomega.quest.chapter.487DBCBE771EF57D}",
+  "icon": "texture:typeomega_quests:textures/quests/icons/wireless.png",
+  "group": "typeomega_quest_group_3fdc799cf6961510",
+  "order": 11,
+  "quests": [
+    {
+      "id": "typeomega_quest_5c019b5e2846b9d4",
+      "title": "{typeomega.quest.5C019B5E2846B9D4.title}",
+      "subtitle": "{typeomega.quest.5C019B5E2846B9D4.subtitle}",
+      "description": [
+        "{typeomega.quest.5C019B5E2846B9D4.desc.0}",
+        "{typeomega.quest.5C019B5E2846B9D4.desc.2}"
+      ],
+      "icon": "gtna:nexus_flux_matrix",
+      "shape": "gear",
+      "size": 2.0,
+      "deps": [
+        "type0_1_steam_steel/typeomega_quest_6a90aebf0c438f0f"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5C019B5E2846B9D4.task.5FCC10EC91343010}"
+        }
+      ],
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_5ef174aa6785d554",
+      "title": "{typeomega.quest.5EF174AA6785D554.title}",
+      "subtitle": "{typeomega.quest.5EF174AA6785D554.subtitle}",
+      "description": [
+        "{typeomega.quest.5EF174AA6785D554.desc.0}"
+      ],
+      "icon": "gtceu:machine_controller_cover",
+      "x": -4.5,
+      "y": 2.25,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_63aebfbfb432c5dd"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:machine_controller_cover"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_58c0f6f934b00fec",
+      "title": "{typeomega.quest.58C0F6F934B00FEC.title}",
+      "subtitle": "{typeomega.quest.58C0F6F934B00FEC.subtitle}",
+      "icon": "gtceu:wireless_transmitter_cover",
+      "x": -4.5,
+      "y": 3.75,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5ef174aa6785d554"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:wireless_transmitter_cover"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_63aebfbfb432c5dd",
+      "title": "{typeomega.quest.63AEBFBFB432C5DD.title}",
+      "subtitle": "{typeomega.quest.63AEBFBFB432C5DD.subtitle}",
+      "description": [
+        "{typeomega.quest.63AEBFBFB432C5DD.desc.0}",
+        "{typeomega.quest.63AEBFBFB432C5DD.desc.2}"
+      ],
+      "icon": "gtceu:machine_controller_cover",
+      "x": -3.25,
+      "y": 3.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_5c019b5e2846b9d4",
+        "type0_5_end_of_mv/typeomega_quest_1d2312b21b27f74a"
+      ],
+      "hideLines": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.63AEBFBFB432C5DD.task.35CA1452DFB71568}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7b344ca714ee44dc",
+      "title": "{typeomega.quest.7B344CA714EE44DC.title}",
+      "subtitle": "{typeomega.quest.7B344CA714EE44DC.subtitle}",
+      "description": [
+        "{typeomega.quest.7B344CA714EE44DC.desc.0}",
+        "{typeomega.quest.7B344CA714EE44DC.desc.2}"
+      ],
+      "icon": "gtceu:hv_battery_buffer_4x",
+      "x": -2.0,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5c019b5e2846b9d4",
+        "type0_6_power_grid/typeomega_quest_776434f27dfaf2f4"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:hv_battery_buffer_4x"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_4ec75bc0dccdf23a",
+      "title": "{typeomega.quest.4EC75BC0DCCDF23A.title}",
+      "subtitle": "{typeomega.quest.4EC75BC0DCCDF23A.subtitle}",
+      "description": [
+        "{typeomega.quest.4EC75BC0DCCDF23A.desc.0}"
+      ],
+      "icon": "gtceu:energy_detector_cover",
+      "x": -2.0,
+      "y": 2.25,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_63aebfbfb432c5dd"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:energy_detector_cover"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_512f6d7f3927cf30",
+      "title": "{typeomega.quest.512F6D7F3927CF30.title}",
+      "subtitle": "{typeomega.quest.512F6D7F3927CF30.subtitle}",
+      "icon": "gtceu:advanced_energy_detector_cover",
+      "x": -2.0,
+      "y": 3.75,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_4ec75bc0dccdf23a"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:advanced_energy_detector_cover"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_29b172050c2b733f",
+      "title": "{typeomega.quest.29B172050C2B733F.title}",
+      "subtitle": "{typeomega.quest.29B172050C2B733F.subtitle}",
+      "description": [
+        "{typeomega.quest.29B172050C2B733F.desc.0}"
+      ],
+      "icon": "gtna:extremely_ultimate_battery",
+      "y": 11.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_29b7d917478172ae"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:extremely_ultimate_battery"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_1bc08b2609e636b5",
+      "title": "{typeomega.quest.1BC08B2609E636B5.title}",
+      "subtitle": "{typeomega.quest.1BC08B2609E636B5.subtitle}",
+      "description": [
+        "{typeomega.quest.1BC08B2609E636B5.desc.0}",
+        "{typeomega.quest.1BC08B2609E636B5.desc.2}"
+      ],
+      "icon": "gtna:wireless_steam_output_hatch_steel",
+      "x": 0.5,
+      "y": 4.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_265ab5ca2dc90cf1"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_steam_output_hatch_steel"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3d846861b6f60faf",
+      "title": "{typeomega.quest.3D846861B6F60FAF.title}",
+      "subtitle": "{typeomega.quest.3D846861B6F60FAF.subtitle}",
+      "description": [
+        "{typeomega.quest.3D846861B6F60FAF.desc.0}"
+      ],
+      "icon": "gtceu:luv_lapotronic_battery",
+      "x": 0.5,
+      "y": 8.0,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_6980cea0b67e7bac"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:luv_lapotronic_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_271fb50e6bd49ffb",
+      "title": "{typeomega.quest.271FB50E6BD49FFB.title}",
+      "subtitle": "{typeomega.quest.271FB50E6BD49FFB.subtitle}",
+      "description": [
+        "{typeomega.quest.271FB50E6BD49FFB.desc.0}"
+      ],
+      "icon": "gtceu:zpm_lapotronic_battery",
+      "x": 0.5,
+      "y": 10.0,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_3d846861b6f60faf"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:zpm_lapotronic_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_29b7d917478172ae",
+      "title": "{typeomega.quest.29B7D917478172AE.title}",
+      "subtitle": "{typeomega.quest.29B7D917478172AE.subtitle}",
+      "description": [
+        "{typeomega.quest.29B7D917478172AE.desc.0}"
+      ],
+      "icon": "gtna:really_ultimate_battery",
+      "x": 1.25,
+      "y": 12.0,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_740e3a110547b980"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:really_ultimate_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_265ab5ca2dc90cf1",
+      "title": "{typeomega.quest.265AB5CA2DC90CF1.title}",
+      "subtitle": "{typeomega.quest.265AB5CA2DC90CF1.subtitle}",
+      "description": [
+        "{typeomega.quest.265AB5CA2DC90CF1.desc.0}",
+        "{typeomega.quest.265AB5CA2DC90CF1.desc.2}"
+      ],
+      "icon": "gtna:wireless_steam_input_hatch",
+      "x": 1.5,
+      "y": 2.75,
+      "shape": "hexagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_5c019b5e2846b9d4"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.265AB5CA2DC90CF1.task.3DCECCEF3D29941C}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6980cea0b67e7bac",
+      "title": "{typeomega.quest.6980CEA0B67E7BAC.title}",
+      "subtitle": "{typeomega.quest.6980CEA0B67E7BAC.subtitle}",
+      "description": [
+        "{typeomega.quest.6980CEA0B67E7BAC.desc.0}"
+      ],
+      "icon": "gtceu:iv_lapotronic_battery",
+      "x": 1.75,
+      "y": 7.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_7f62d852ca352d85"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:iv_lapotronic_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_53c51543c6cfa02f",
+      "title": "{typeomega.quest.53C51543C6CFA02F.title}",
+      "subtitle": "{typeomega.quest.53C51543C6CFA02F.subtitle}",
+      "description": [
+        "{typeomega.quest.53C51543C6CFA02F.desc.0}",
+        "{typeomega.quest.53C51543C6CFA02F.desc.2}"
+      ],
+      "icon": "gtceu:power_substation",
+      "x": 1.75,
+      "y": 9.0,
+      "shape": "hexagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_7b344ca714ee44dc"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:power_substation"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_16f19291a7b3f214",
+      "title": "{typeomega.quest.16F19291A7B3F214.title}",
+      "subtitle": "{typeomega.quest.16F19291A7B3F214.subtitle}",
+      "description": [
+        "{typeomega.quest.16F19291A7B3F214.desc.0}"
+      ],
+      "icon": "gtceu:uv_lapotronic_battery",
+      "x": 1.75,
+      "y": 10.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_271fb50e6bd49ffb"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:uv_lapotronic_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7b8274b5955a05a9",
+      "title": "{typeomega.quest.7B8274B5955A05A9.title}",
+      "subtitle": "{typeomega.quest.7B8274B5955A05A9.subtitle}",
+      "icon": "gtna:wireless_steam_input_hatch_steel",
+      "x": 2.5,
+      "y": 4.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_1bc08b2609e636b5"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_steam_input_hatch_steel"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2dda81a108f691c8",
+      "title": "{typeomega.quest.2DDA81A108F691C8.title}",
+      "subtitle": "{typeomega.quest.2DDA81A108F691C8.subtitle}",
+      "description": [
+        "{typeomega.quest.2DDA81A108F691C8.desc.0}"
+      ],
+      "icon": "gtna:insanely_ultimate_battery",
+      "x": 2.5,
+      "y": 12.0,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_29b172050c2b733f"
+      ],
+      "hideLines": true,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:insanely_ultimate_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_07885f79b626e296",
+      "title": "{typeomega.quest.07885F79B626E296.title}",
+      "subtitle": "{typeomega.quest.07885F79B626E296.subtitle}",
+      "description": [
+        "{typeomega.quest.07885F79B626E296.desc.0}",
+        "{typeomega.quest.07885F79B626E296.desc.2}"
+      ],
+      "icon": "typeomega:national_dispatch_center",
+      "x": 3.0,
+      "shape": "hexagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_5c019b5e2846b9d4",
+        "type0_6_power_grid/typeomega_quest_1f7510e76ebaa11d"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "typeomega:national_dispatch_center"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_7f62d852ca352d85",
+      "title": "{typeomega.quest.7F62D852CA352D85.title}",
+      "subtitle": "{typeomega.quest.7F62D852CA352D85.subtitle}",
+      "description": [
+        "{typeomega.quest.7F62D852CA352D85.desc.0}"
+      ],
+      "icon": "gtceu:ev_lapotronic_battery",
+      "x": 3.0,
+      "y": 8.0,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_53c51543c6cfa02f"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:ev_lapotronic_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_740e3a110547b980",
+      "title": "{typeomega.quest.740E3A110547B980.title}",
+      "subtitle": "{typeomega.quest.740E3A110547B980.subtitle}",
+      "description": [
+        "{typeomega.quest.740E3A110547B980.desc.0}"
+      ],
+      "icon": "gtceu:uhv_ultimate_battery",
+      "x": 3.0,
+      "y": 10.0,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_16f19291a7b3f214"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:uhv_ultimate_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1e60f8fcbf5b98eb",
+      "title": "{typeomega.quest.1E60F8FCBF5B98EB.title}",
+      "subtitle": "{typeomega.quest.1E60F8FCBF5B98EB.subtitle}",
+      "icon": "gtna:mega_ultimate_battery",
+      "x": 3.75,
+      "y": 11.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_2dda81a108f691c8"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:mega_ultimate_battery"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3e06d355867c6049",
+      "title": "{typeomega.quest.3E06D355867C6049.title}",
+      "subtitle": "{typeomega.quest.3E06D355867C6049.subtitle}",
+      "description": [
+        "{typeomega.quest.3E06D355867C6049.desc.0}",
+        "{typeomega.quest.3E06D355867C6049.desc.2}"
+      ],
+      "icon": "typeomega:grid_transponder",
+      "x": 5.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_07885f79b626e296"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "typeomega:grid_transponder"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_039b4aa36764e283",
+      "title": "{typeomega.quest.039B4AA36764E283.title}",
+      "subtitle": "{typeomega.quest.039B4AA36764E283.subtitle}",
+      "description": [
+        "{typeomega.quest.039B4AA36764E283.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_lv",
+      "x": 7.5,
+      "y": 2.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_7f89b86fff5727ff"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_lv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_63df0829c5ecbb9b",
+      "title": "{typeomega.quest.63DF0829C5ECBB9B.title}",
+      "subtitle": "{typeomega.quest.63DF0829C5ECBB9B.subtitle}",
+      "description": [
+        "{typeomega.quest.63DF0829C5ECBB9B.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_mv",
+      "x": 7.5,
+      "y": 3.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_039b4aa36764e283"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_mv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4c662fb600f09eea",
+      "title": "{typeomega.quest.4C662FB600F09EEA.title}",
+      "subtitle": "{typeomega.quest.4C662FB600F09EEA.subtitle}",
+      "description": [
+        "{typeomega.quest.4C662FB600F09EEA.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_hv",
+      "x": 7.5,
+      "y": 4.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_63df0829c5ecbb9b"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_hv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_13402b75888d354a",
+      "title": "{typeomega.quest.13402B75888D354A.title}",
+      "subtitle": "{typeomega.quest.13402B75888D354A.subtitle}",
+      "description": [
+        "{typeomega.quest.13402B75888D354A.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_ev",
+      "x": 7.5,
+      "y": 5.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_4c662fb600f09eea"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_ev"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6c92d7cdd7ab667f",
+      "title": "{typeomega.quest.6C92D7CDD7AB667F.title}",
+      "subtitle": "{typeomega.quest.6C92D7CDD7AB667F.subtitle}",
+      "description": [
+        "{typeomega.quest.6C92D7CDD7AB667F.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_iv",
+      "x": 7.5,
+      "y": 6.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_13402b75888d354a"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_iv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0e71abe72f6b728f",
+      "title": "{typeomega.quest.0E71ABE72F6B728F.title}",
+      "subtitle": "{typeomega.quest.0E71ABE72F6B728F.subtitle}",
+      "description": [
+        "{typeomega.quest.0E71ABE72F6B728F.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_luv",
+      "x": 7.5,
+      "y": 7.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_6c92d7cdd7ab667f"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_luv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3d4570a93369e827",
+      "title": "{typeomega.quest.3D4570A93369E827.title}",
+      "subtitle": "{typeomega.quest.3D4570A93369E827.subtitle}",
+      "description": [
+        "{typeomega.quest.3D4570A93369E827.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_zpm",
+      "x": 7.5,
+      "y": 8.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_0e71abe72f6b728f"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_zpm"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_755b95bf33ada47c",
+      "title": "{typeomega.quest.755B95BF33ADA47C.title}",
+      "subtitle": "{typeomega.quest.755B95BF33ADA47C.subtitle}",
+      "description": [
+        "{typeomega.quest.755B95BF33ADA47C.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_uv",
+      "x": 7.5,
+      "y": 9.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_3d4570a93369e827"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_uv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_490287490d718c9c",
+      "title": "{typeomega.quest.490287490D718C9C.title}",
+      "subtitle": "{typeomega.quest.490287490D718C9C.subtitle}",
+      "description": [
+        "{typeomega.quest.490287490D718C9C.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_uhv",
+      "x": 7.5,
+      "y": 10.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_755b95bf33ada47c"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_uhv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5d2eed57cd192729",
+      "title": "{typeomega.quest.5D2EED57CD192729.title}",
+      "subtitle": "{typeomega.quest.5D2EED57CD192729.subtitle}",
+      "description": [
+        "{typeomega.quest.5D2EED57CD192729.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_uev",
+      "x": 7.5,
+      "y": 11.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_490287490d718c9c"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_uev"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5e22afbf870bb5e6",
+      "title": "{typeomega.quest.5E22AFBF870BB5E6.title}",
+      "subtitle": "{typeomega.quest.5E22AFBF870BB5E6.subtitle}",
+      "description": [
+        "{typeomega.quest.5E22AFBF870BB5E6.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_uiv",
+      "x": 7.5,
+      "y": 12.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5d2eed57cd192729"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_uiv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_792b4deed6731cac",
+      "title": "{typeomega.quest.792B4DEED6731CAC.title}",
+      "subtitle": "{typeomega.quest.792B4DEED6731CAC.subtitle}",
+      "description": [
+        "{typeomega.quest.792B4DEED6731CAC.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_uxv",
+      "x": 7.5,
+      "y": 13.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5e22afbf870bb5e6"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_uxv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_69734e3841835d23",
+      "title": "{typeomega.quest.69734E3841835D23.title}",
+      "subtitle": "{typeomega.quest.69734E3841835D23.subtitle}",
+      "description": [
+        "{typeomega.quest.69734E3841835D23.desc.0}"
+      ],
+      "icon": "gtna:nexus_capacitor_opv",
+      "x": 7.5,
+      "y": 14.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_792b4deed6731cac"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_opv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_14174ff94b40a3c9",
+      "title": "{typeomega.quest.14174FF94B40A3C9.title}",
+      "subtitle": "{typeomega.quest.14174FF94B40A3C9.subtitle}",
+      "icon": "gtna:nexus_capacitor_max",
+      "x": 7.5,
+      "y": 15.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_69734e3841835d23"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_capacitor_max"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3de56f38ce450362",
+      "title": "{typeomega.quest.3DE56F38CE450362.title}",
+      "subtitle": "{typeomega.quest.3DE56F38CE450362.subtitle}",
+      "description": [
+        "{typeomega.quest.3DE56F38CE450362.desc.0}"
+      ],
+      "icon": "typeomega:kardashev_meter",
+      "x": 8.5,
+      "y": -2.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_7f89b86fff5727ff"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3DE56F38CE450362.task.07A5CFF626A18C38}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7f89b86fff5727ff",
+      "title": "{typeomega.quest.7F89B86FFF5727FF.title}",
+      "subtitle": "{typeomega.quest.7F89B86FFF5727FF.subtitle}",
+      "description": [
+        "{typeomega.quest.7F89B86FFF5727FF.desc.0}",
+        "{typeomega.quest.7F89B86FFF5727FF.desc.2}"
+      ],
+      "icon": "gtna:nexus_flux_matrix",
+      "x": 8.5,
+      "shape": "gear",
+      "size": 2.5,
+      "deps": [
+        "typeomega_quest_3e06d355867c6049"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_flux_matrix"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_743cbb040b47448d",
+      "title": "{typeomega.quest.743CBB040B47448D.title}",
+      "subtitle": "{typeomega.quest.743CBB040B47448D.subtitle}",
+      "description": [
+        "{typeomega.quest.743CBB040B47448D.desc.0}",
+        "{typeomega.quest.743CBB040B47448D.desc.2}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_ev",
+      "x": 9.5,
+      "y": 2.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5bdae697615bcbc7"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_ev"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2406d13b9cb1c081",
+      "title": "{typeomega.quest.2406D13B9CB1C081.title}",
+      "subtitle": "{typeomega.quest.2406D13B9CB1C081.subtitle}",
+      "description": [
+        "{typeomega.quest.2406D13B9CB1C081.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_iv",
+      "x": 9.5,
+      "y": 3.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_743cbb040b47448d"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_iv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0cdb48d6d59dd07b",
+      "title": "{typeomega.quest.0CDB48D6D59DD07B.title}",
+      "subtitle": "{typeomega.quest.0CDB48D6D59DD07B.subtitle}",
+      "description": [
+        "{typeomega.quest.0CDB48D6D59DD07B.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_luv",
+      "x": 9.5,
+      "y": 4.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_2406d13b9cb1c081"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_luv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_226fe74a92c83c06",
+      "title": "{typeomega.quest.226FE74A92C83C06.title}",
+      "subtitle": "{typeomega.quest.226FE74A92C83C06.subtitle}",
+      "description": [
+        "{typeomega.quest.226FE74A92C83C06.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_zpm",
+      "x": 9.5,
+      "y": 5.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_0cdb48d6d59dd07b"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_zpm"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7bde5826e407f3ce",
+      "title": "{typeomega.quest.7BDE5826E407F3CE.title}",
+      "subtitle": "{typeomega.quest.7BDE5826E407F3CE.subtitle}",
+      "description": [
+        "{typeomega.quest.7BDE5826E407F3CE.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_uv",
+      "x": 9.5,
+      "y": 6.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_226fe74a92c83c06"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_uv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0a168ef669c7cf44",
+      "title": "{typeomega.quest.0A168EF669C7CF44.title}",
+      "subtitle": "{typeomega.quest.0A168EF669C7CF44.subtitle}",
+      "description": [
+        "{typeomega.quest.0A168EF669C7CF44.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_uhv",
+      "x": 9.5,
+      "y": 7.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_7bde5826e407f3ce"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_uhv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7f5a956c2e59b9b6",
+      "title": "{typeomega.quest.7F5A956C2E59B9B6.title}",
+      "subtitle": "{typeomega.quest.7F5A956C2E59B9B6.subtitle}",
+      "description": [
+        "{typeomega.quest.7F5A956C2E59B9B6.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_uev",
+      "x": 9.5,
+      "y": 8.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_0a168ef669c7cf44"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_uev"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_7ec5a72f9963c610",
+      "title": "{typeomega.quest.7EC5A72F9963C610.title}",
+      "subtitle": "{typeomega.quest.7EC5A72F9963C610.subtitle}",
+      "description": [
+        "{typeomega.quest.7EC5A72F9963C610.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_uiv",
+      "x": 9.5,
+      "y": 9.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_7f5a956c2e59b9b6"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_uiv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_49805cefcace0599",
+      "title": "{typeomega.quest.49805CEFCACE0599.title}",
+      "subtitle": "{typeomega.quest.49805CEFCACE0599.subtitle}",
+      "description": [
+        "{typeomega.quest.49805CEFCACE0599.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_uxv",
+      "x": 9.5,
+      "y": 10.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_7ec5a72f9963c610"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_uxv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_121242b02e65b525",
+      "title": "{typeomega.quest.121242B02E65B525.title}",
+      "subtitle": "{typeomega.quest.121242B02E65B525.subtitle}",
+      "description": [
+        "{typeomega.quest.121242B02E65B525.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_1a_opv",
+      "x": 9.5,
+      "y": 11.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_49805cefcace0599"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_opv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_102cf96d4d44a38e",
+      "title": "{typeomega.quest.102CF96D4D44A38E.title}",
+      "subtitle": "{typeomega.quest.102CF96D4D44A38E.subtitle}",
+      "icon": "gtna:wireless_energy_hatch_1a_max",
+      "x": 9.5,
+      "y": 12.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_121242b02e65b525"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_1a_max"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_612a0483370092be",
+      "title": "{typeomega.quest.612A0483370092BE.title}",
+      "subtitle": "{typeomega.quest.612A0483370092BE.subtitle}",
+      "description": [
+        "{typeomega.quest.612A0483370092BE.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_network_input_terminal",
+      "x": 9.5,
+      "y": 15.5,
+      "shape": "hexagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_0a168ef669c7cf44"
+      ],
+      "hideLines": true,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_network_input_terminal"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5bdae697615bcbc7",
+      "title": "{typeomega.quest.5BDAE697615BCBC7.title}",
+      "subtitle": "{typeomega.quest.5BDAE697615BCBC7.subtitle}",
+      "description": [
+        "{typeomega.quest.5BDAE697615BCBC7.desc.0}",
+        "{typeomega.quest.5BDAE697615BCBC7.desc.2}"
+      ],
+      "icon": "gtna:nexus_linker",
+      "x": 11.0,
+      "shape": "circle",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_7f89b86fff5727ff"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:nexus_linker"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_4a86920e1dbf434a",
+      "title": "{typeomega.quest.4A86920E1DBF434A.title}",
+      "subtitle": "{typeomega.quest.4A86920E1DBF434A.subtitle}",
+      "description": [
+        "{typeomega.quest.4A86920E1DBF434A.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_ev",
+      "x": 11.0,
+      "y": 2.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5bdae697615bcbc7"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_ev"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3bddfa84d793ba78",
+      "title": "{typeomega.quest.3BDDFA84D793BA78.title}",
+      "subtitle": "{typeomega.quest.3BDDFA84D793BA78.subtitle}",
+      "description": [
+        "{typeomega.quest.3BDDFA84D793BA78.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_iv",
+      "x": 11.0,
+      "y": 3.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_4a86920e1dbf434a"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_iv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_066b268e1bedcdda",
+      "title": "{typeomega.quest.066B268E1BEDCDDA.title}",
+      "subtitle": "{typeomega.quest.066B268E1BEDCDDA.subtitle}",
+      "description": [
+        "{typeomega.quest.066B268E1BEDCDDA.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_luv",
+      "x": 11.0,
+      "y": 4.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_3bddfa84d793ba78"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_luv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2bb92df4b926d91e",
+      "title": "{typeomega.quest.2BB92DF4B926D91E.title}",
+      "subtitle": "{typeomega.quest.2BB92DF4B926D91E.subtitle}",
+      "description": [
+        "{typeomega.quest.2BB92DF4B926D91E.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_zpm",
+      "x": 11.0,
+      "y": 5.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_066b268e1bedcdda"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_zpm"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2027a68ce6fa62a2",
+      "title": "{typeomega.quest.2027A68CE6FA62A2.title}",
+      "subtitle": "{typeomega.quest.2027A68CE6FA62A2.subtitle}",
+      "description": [
+        "{typeomega.quest.2027A68CE6FA62A2.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_uv",
+      "x": 11.0,
+      "y": 6.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_2bb92df4b926d91e"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_uv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4988bc642d9e88d6",
+      "title": "{typeomega.quest.4988BC642D9E88D6.title}",
+      "subtitle": "{typeomega.quest.4988BC642D9E88D6.subtitle}",
+      "description": [
+        "{typeomega.quest.4988BC642D9E88D6.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_uhv",
+      "x": 11.0,
+      "y": 7.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_2027a68ce6fa62a2"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_uhv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4b6bba7b9b0a0715",
+      "title": "{typeomega.quest.4B6BBA7B9B0A0715.title}",
+      "subtitle": "{typeomega.quest.4B6BBA7B9B0A0715.subtitle}",
+      "description": [
+        "{typeomega.quest.4B6BBA7B9B0A0715.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_uev",
+      "x": 11.0,
+      "y": 8.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_4988bc642d9e88d6"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_uev"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3b633546f50d6d38",
+      "title": "{typeomega.quest.3B633546F50D6D38.title}",
+      "subtitle": "{typeomega.quest.3B633546F50D6D38.subtitle}",
+      "description": [
+        "{typeomega.quest.3B633546F50D6D38.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_uiv",
+      "x": 11.0,
+      "y": 9.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_4b6bba7b9b0a0715"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_uiv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_57dc4a861422e281",
+      "title": "{typeomega.quest.57DC4A861422E281.title}",
+      "subtitle": "{typeomega.quest.57DC4A861422E281.subtitle}",
+      "description": [
+        "{typeomega.quest.57DC4A861422E281.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_uxv",
+      "x": 11.0,
+      "y": 10.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_3b633546f50d6d38"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_uxv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4b5f7c25323284cc",
+      "title": "{typeomega.quest.4B5F7C25323284CC.title}",
+      "subtitle": "{typeomega.quest.4B5F7C25323284CC.subtitle}",
+      "description": [
+        "{typeomega.quest.4B5F7C25323284CC.desc.0}"
+      ],
+      "icon": "gtna:wireless_dynamo_hatch_1a_opv",
+      "x": 11.0,
+      "y": 11.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_57dc4a861422e281"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_opv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1bd746ddf4df60a8",
+      "title": "{typeomega.quest.1BD746DDF4DF60A8.title}",
+      "subtitle": "{typeomega.quest.1BD746DDF4DF60A8.subtitle}",
+      "icon": "gtna:wireless_dynamo_hatch_1a_max",
+      "x": 11.0,
+      "y": 12.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_4b5f7c25323284cc"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_dynamo_hatch_1a_max"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3c776cc343a812b1",
+      "title": "{typeomega.quest.3C776CC343A812B1.title}",
+      "subtitle": "{typeomega.quest.3C776CC343A812B1.subtitle}",
+      "description": [
+        "{typeomega.quest.3C776CC343A812B1.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_network_output_terminal",
+      "x": 11.0,
+      "y": 15.5,
+      "shape": "hexagon",
+      "size": 1.5,
+      "deps": [
+        "typeomega_quest_4988bc642d9e88d6"
+      ],
+      "hideLines": true,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_network_output_terminal"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_515e8fffed5f88c7",
+      "title": "{typeomega.quest.515E8FFFED5F88C7.title}",
+      "subtitle": "{typeomega.quest.515E8FFFED5F88C7.subtitle}",
+      "description": [
+        "{typeomega.quest.515E8FFFED5F88C7.desc.0}",
+        "{typeomega.quest.515E8FFFED5F88C7.desc.2}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_4a_hv",
+      "x": 13.0,
+      "y": 2.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5bdae697615bcbc7"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_4a_hv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5f70c6c20d696a28",
+      "title": "{typeomega.quest.5F70C6C20D696A28.title}",
+      "subtitle": "{typeomega.quest.5F70C6C20D696A28.subtitle}",
+      "description": [
+        "{typeomega.quest.5F70C6C20D696A28.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_16a_hv",
+      "x": 13.0,
+      "y": 3.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_515e8fffed5f88c7"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_16a_hv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_05357b4001b789a4",
+      "title": "{typeomega.quest.05357B4001B789A4.title}",
+      "subtitle": "{typeomega.quest.05357B4001B789A4.subtitle}",
+      "description": [
+        "{typeomega.quest.05357B4001B789A4.desc.0}"
+      ],
+      "icon": "gtna:wireless_energy_hatch_64a_hv",
+      "x": 13.0,
+      "y": 4.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_5f70c6c20d696a28"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_64a_hv"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4f37f06e67516b5a",
+      "title": "{typeomega.quest.4F37F06E67516B5A.title}",
+      "subtitle": "{typeomega.quest.4F37F06E67516B5A.subtitle}",
+      "icon": "gtna:wireless_energy_hatch_256a_hv",
+      "x": 13.0,
+      "y": 5.5,
+      "shape": "circle",
+      "deps": [
+        "typeomega_quest_05357b4001b789a4"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:wireless_energy_hatch_256a_hv"
+        }
+      ]
+    }
+  ]
+}

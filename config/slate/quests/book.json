@@ -1,0 +1,37 @@
+{
+  "title": "{slate_quests.title}",
+  "subtitle": "",
+  "groups": [
+    {
+      "id": "typeomega_quest_group_5cdba930bf6993c3",
+      "title": "{typeomega.quest.group.5CDBA930BF6993C3}",
+      "icon": ""
+    },
+    {
+      "id": "typeomega_quest_group_390d444a6aebe3d2",
+      "title": "{typeomega.quest.group.390D444A6AEBE3D2}",
+      "icon": ""
+    },
+    {
+      "id": "typeomega_quest_group_64deeae00f8cccae",
+      "title": "{typeomega.quest.group.64DEEAE00F8CCCAE}",
+      "icon": ""
+    },
+    {
+      "id": "typeomega_quest_group_3fdc799cf6961510",
+      "title": "{typeomega.quest.group.3FDC799CF6961510}",
+      "icon": ""
+    },
+    {
+      "id": "typeomega_quest_group_148bc844ba1b4853",
+      "title": "{typeomega.quest.group.148BC844BA1B4853}",
+      "icon": ""
+    }
+  ],
+  "advancements": true,
+  "source": "ftbquests",
+  "emergency": [],
+  "emergencyCooldownSeconds": 300,
+  "closed": false,
+  "revision": 0
+}

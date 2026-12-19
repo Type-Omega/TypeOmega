@@ -23,7 +23,7 @@ jobs:
         run: |
           python3 tools/questgen.py build
           python3 tools/questgen.py check
-          git diff --exit-code -- config/ftbquests \
+          git diff --exit-code -- config/openloader/resources/typeomega_quests quests-src/lang \
             || { echo "::error::Run 'python3 tools/questgen.py build' and commit the generated chapters"; exit 1; }
       - name: Book entry (Welcome and 0.0) is intact
         run: python3 tools/qa_start_quests.py

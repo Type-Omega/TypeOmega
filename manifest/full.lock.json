@@ -20,6 +20,7 @@
     "badoptimizations",
     "balm",
     "betterp2p",
+    "bettersky",
     "botarium",
     "buildinggadgets2",
     "certain_questing_additions",
@@ -118,7 +119,6 @@
     "oculus",
     "openloader",
     "particlerain",
-    "phoenix_chronicles",
     "pipez",
     "placebo",
     "planomega",
@@ -133,6 +133,8 @@
     "rubidium",
     "searchables",
     "shrink",
+    "slate",
+    "slate_quests",
     "sophisticatedbackpacks",
     "sophisticatedcore",
     "sophisticatedstorage",
@@ -141,6 +143,7 @@
     "supermartijn642configlib",
     "supermartijn642corelib",
     "terrablender",
+    "terralith",
     "titanium",
     "toofast",
     "toolbelt",
@@ -172,6 +175,8 @@
     "moldraw",
     "packmenu",
     "particlerain",
+    "phoenix_chronicles",
+    "phoenix_wiki",
     "sophisticatedbackpacks"
   ],
   "mods": [
@@ -343,6 +348,15 @@
         "architectury",
         "kotlinforforge"
       ]
+    },
+    {
+      "mod_id": "bettersky",
+      "filename": "bettersky-forge-1.20.1-1.0.6.jar",
+      "sha256": "817a9683e97f268239f9f689f1637480a201582d2545b1baea8067bbfcd95c70",
+      "source": "curseforge",
+      "project_id": 1733703,
+      "file_id": 10155498,
+      "requires": []
     },
     {
       "mod_id": "botarium",
@@ -1202,14 +1216,6 @@
       "requires": []
     },
     {
-      "mod_id": "phoenix_chronicles",
-      "filename": "phoenix_chronicles-10.0.1.jar",
-      "sha256": "8d2823c7a8aec15d1b383a820eab93c04690bc0a66d786e12b7c1138a7cffb28",
-      "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-phoenix/phoenix_chronicles-10.0.1.jar",
-      "requires": []
-    },
-    {
       "mod_id": "pipez",
       "filename": "pipez-forge-1.20.1-1.2.26.jar",
       "sha256": "f692b0a24c46c954358db8535248021deaf3399973c4e746ba1e3e115a8a48c9",
@@ -1330,6 +1336,26 @@
       "requires": []
     },
     {
+      "mod_id": "slate",
+      "filename": "slate-core-forge-1.20.1-1.1.0.jar",
+      "sha256": "3077f4e12c1d843fe4f8c8b8ac858643c9d4566c491fd1a0de25c65f59de4361",
+      "source": "curseforge",
+      "project_id": 1733211,
+      "file_id": 9186988,
+      "requires": []
+    },
+    {
+      "mod_id": "slate_quests",
+      "filename": "slate-quests-forge-1.20.1-1.1.0.jar",
+      "sha256": "fade86313eeafc9a643d4f5189425a3f7062dc53c4c466705c3ab4e34beba519",
+      "source": "curseforge",
+      "project_id": 1733232,
+      "file_id": 9187223,
+      "requires": [
+        "slate"
+      ]
+    },
+    {
       "mod_id": "sophisticatedcore",
       "filename": "sophisticatedcore-1.20.1-1.5.44.2519.jar",
       "sha256": "91adc102f8c1182ad4ecee674665c1283233731d18379723fcc20fccaa217075",
@@ -1394,6 +1420,15 @@
       "source": "curseforge",
       "project_id": 563928,
       "file_id": 6290448,
+      "requires": []
+    },
+    {
+      "mod_id": "terralith",
+      "filename": "Terralith_1.20.x_v2.5.4.jar",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+      "source": "curseforge",
+      "project_id": 513688,
+      "file_id": 5512076,
       "requires": []
     },
     {

@@ -15,7 +15,7 @@ shape = "circle"
 size = 2.5
 task = [{ checkmark = "Read and continue" }]
 text = """
-Needed for: Map (Xaero), Your Base (FTB Chunks), EMI: Recipes and Uses, Ultimine and Flint Mortar.
+Needed for: Map (Xaero), Your Base (FTB Chunks), EMI: Recipes and Uses, Ultimine and Wood.
 """
 
 [[quest]]
@@ -135,34 +135,17 @@ The choice holds for your whole team in this world: pick Normal or Easy, only th
 """
 
 [[quest]]
-key = "pederneira"
-title = "Flint Mortar"
+key = "madeira"
+title = "Wood"
 role = "side"
 deps = ["modo_normal", "modo_facil"]
 dep_mode = "one"
 subtitle = "Material"
-icon = "gtceu:flint_mortar"
+icon = "minecraft:oak_log"
 x = 0.0
 y = 2.75
 shape = "circle"
 size = 1.5
-task = [{ item = "gtceu:flint_mortar", consume = true }]
-reward = [{ item = "gtceu:flint_mortar", nbt = "{Unbreakable:1b}" }]
-text = """
-Needed for: Wood.
-"""
-
-[[quest]]
-key = "madeira"
-title = "Wood"
-role = "side"
-deps = ["pederneira"]
-subtitle = "Material"
-icon = "minecraft:oak_log"
-x = 0.0
-y = 4.75
-shape = "circle"
-size = 1.0
 task = [{ item = "minecraft:stick", count = 4 }]
 text = """
 Needed for: Crafting Station and Sticky Resin.
@@ -176,12 +159,29 @@ deps = ["madeira"]
 subtitle = "Machine"
 icon = "typeomega:crafting_station"
 x = 0.0
-y = 6.75
+y = 4.75
 shape = "hexagon"
 size = 2.0
 task = [{ item = "typeomega:crafting_station" }]
 text = """
-Needed for: Backpack, Tool Belt, Wooden Mallet and Time to Mine.
+Needed for: Flint Mortar, Backpack, Tool Belt, Wooden Mallet and Time to Mine.
+"""
+
+[[quest]]
+key = "pederneira"
+title = "Flint Mortar"
+role = "side"
+deps = ["bancada"]
+subtitle = "Material"
+icon = "gtceu:flint_mortar"
+x = 2.5
+y = 4.75
+shape = "circle"
+size = 1.25
+task = [{ item = "gtceu:flint_mortar", consume = true }]
+reward = [{ item = "gtceu:flint_mortar", nbt = "{Unbreakable:1b}" }]
+text = """
+Grind early dusts and clay by hand once you have a Crafting Station.
 """
 
 [[quest]]

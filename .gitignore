@@ -14,3 +14,7 @@ __pycache__/
 /packwiz
 .direnv
 manifest/registry/parity-result.json
+
+# Quest generator intermediates. Slate is the shipped book.
+/config/ftbquests/
+/config/phoenix_chronicles/

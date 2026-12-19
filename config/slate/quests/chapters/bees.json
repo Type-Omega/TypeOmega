@@ -1,0 +1,751 @@
+{
+  "title": "{typeomega.quest.chapter.6E798AA6D038ED8A}",
+  "icon": "texture:typeomega_quests:textures/quests/icons/bees.png",
+  "group": "typeomega_quest_group_3fdc799cf6961510",
+  "order": 12,
+  "quests": [
+    {
+      "id": "typeomega_quest_534ea0efefef196a",
+      "title": "{typeomega.quest.534EA0EFEFEF196A.title}",
+      "subtitle": "{typeomega.quest.534EA0EFEFEF196A.subtitle}",
+      "description": [
+        "{typeomega.quest.534EA0EFEFEF196A.desc.0}",
+        "{typeomega.quest.534EA0EFEFEF196A.desc.2}",
+        "{typeomega.quest.534EA0EFEFEF196A.desc.4}"
+      ],
+      "icon": "productivebees:bee_cage",
+      "y": -6.0,
+      "shape": "gear",
+      "size": 2.0,
+      "deps": [
+        "type0_2_electricity/typeomega_quest_6c4c8852eb3df733"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.534EA0EFEFEF196A.task.3575047373EEC194}"
+        }
+      ],
+      "x": 0.0
+    },
+    {
+      "id": "typeomega_quest_41bec28e3de99535",
+      "title": "{typeomega.quest.41BEC28E3DE99535.title}",
+      "subtitle": "{typeomega.quest.41BEC28E3DE99535.subtitle}",
+      "description": [
+        "{typeomega.quest.41BEC28E3DE99535.desc.0}"
+      ],
+      "icon": "productivebees:bee_cage",
+      "x": 2.5,
+      "y": -6.0,
+      "shape": "hexagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_534ea0efefef196a"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 2,
+          "item": "productivebees:bee_cage"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_219d196510c59db9",
+      "title": "{typeomega.quest.219D196510C59DB9.title}",
+      "subtitle": "{typeomega.quest.219D196510C59DB9.subtitle}",
+      "description": [
+        "{typeomega.quest.219D196510C59DB9.desc.0}"
+      ],
+      "icon": "minecraft:bee_nest",
+      "x": 5.0,
+      "y": -7.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_41bec28e3de99535"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.219D196510C59DB9.task.6286CC5208AADF9B}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_57a6fbe224b5d911",
+      "title": "{typeomega.quest.57A6FBE224B5D911.title}",
+      "subtitle": "{typeomega.quest.57A6FBE224B5D911.subtitle}",
+      "description": [
+        "{typeomega.quest.57A6FBE224B5D911.desc.0}"
+      ],
+      "icon": "minecraft:honey_bottle",
+      "x": 7.5,
+      "y": -7.5,
+      "shape": "square",
+      "size": 0.75,
+      "deps": [
+        "typeomega_quest_219d196510c59db9"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "minecraft:honey_bottle"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6c8989c00fb54110",
+      "title": "{typeomega.quest.6C8989C00FB54110.title}",
+      "subtitle": "{typeomega.quest.6C8989C00FB54110.subtitle}",
+      "description": [
+        "{typeomega.quest.6C8989C00FB54110.desc.0}",
+        "{typeomega.quest.6C8989C00FB54110.desc.2}",
+        "{typeomega.quest.6C8989C00FB54110.desc.4}"
+      ],
+      "icon": "typeomega:lv_industrial_apiary",
+      "x": 5.0,
+      "y": -5.0,
+      "shape": "hexagon",
+      "size": 1.75,
+      "deps": [
+        "typeomega_quest_41bec28e3de99535"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "typeomega:lv_industrial_apiary"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0283f4777ece4253",
+      "title": "{typeomega.quest.0283F4777ECE4253.title}",
+      "subtitle": "{typeomega.quest.0283F4777ECE4253.subtitle}",
+      "description": [
+        "{typeomega.quest.0283F4777ECE4253.desc.0}"
+      ],
+      "icon": "productivebees:honey_treat",
+      "x": 9.0,
+      "y": -7.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_57a6fbe224b5d911"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 4,
+          "item": "productivebees:honey_treat"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6fefbe79db5dc4c4",
+      "title": "{typeomega.quest.6FEFBE79DB5DC4C4.title}",
+      "subtitle": "{typeomega.quest.6FEFBE79DB5DC4C4.subtitle}",
+      "description": [
+        "{typeomega.quest.6FEFBE79DB5DC4C4.desc.0}",
+        "{typeomega.quest.6FEFBE79DB5DC4C4.desc.2}"
+      ],
+      "icon": "minecraft:clay",
+      "x": 7.5,
+      "y": -5.0,
+      "shape": "gear",
+      "size": 2.25,
+      "deps": [
+        "typeomega_quest_6c8989c00fb54110",
+        "type0_2_electricity/typeomega_quest_11b1d953f675d865"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.6FEFBE79DB5DC4C4.task.5C152F1D0D889A67}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4d5fe0f95ad07f5e",
+      "title": "{typeomega.quest.4D5FE0F95AD07F5E.title}",
+      "subtitle": "{typeomega.quest.4D5FE0F95AD07F5E.subtitle}",
+      "description": [
+        "{typeomega.quest.4D5FE0F95AD07F5E.desc.0}",
+        "{typeomega.quest.4D5FE0F95AD07F5E.desc.2}"
+      ],
+      "icon": "typeomega:lv_mutation_chamber",
+      "x": 10.0,
+      "y": -5.5,
+      "shape": "hexagon",
+      "size": 1.75,
+      "deps": [
+        "typeomega_quest_6fefbe79db5dc4c4"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "typeomega:lv_mutation_chamber"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1d7deead4be44447",
+      "title": "{typeomega.quest.1D7DEEAD4BE44447.title}",
+      "subtitle": "{typeomega.quest.1D7DEEAD4BE44447.subtitle}",
+      "description": [
+        "{typeomega.quest.1D7DEEAD4BE44447.desc.0}"
+      ],
+      "icon": "productivebees:configurable_honeycomb",
+      "x": 12.5,
+      "y": -6.5,
+      "shape": "hexagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_4d5fe0f95ad07f5e"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 8,
+          "item": "productivebees:configurable_honeycomb"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "productivebees:bee_cage"
+        },
+        {
+          "type": "item",
+          "item": "productivebees:honey_treat",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1136e33e3fd99de1",
+      "title": "{typeomega.quest.1136E33E3FD99DE1.title}",
+      "subtitle": "{typeomega.quest.1136E33E3FD99DE1.subtitle}",
+      "description": [
+        "{typeomega.quest.1136E33E3FD99DE1.desc.0}",
+        "{typeomega.quest.1136E33E3FD99DE1.desc.2}"
+      ],
+      "icon": "gtceu:copper_dust",
+      "x": 15.0,
+      "y": -9.5,
+      "shape": "pentagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_1d7deead4be44447"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1136E33E3FD99DE1.task.14862C83FBCB991A}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_21ad28d820dfecb8",
+      "title": "{typeomega.quest.21AD28D820DFECB8.title}",
+      "subtitle": "{typeomega.quest.21AD28D820DFECB8.subtitle}",
+      "description": [
+        "{typeomega.quest.21AD28D820DFECB8.desc.0}",
+        "{typeomega.quest.21AD28D820DFECB8.desc.2}"
+      ],
+      "icon": "gtceu:purified_copper_ore",
+      "x": 15.0,
+      "y": -7.0,
+      "shape": "gear",
+      "size": 2.25,
+      "deps": [
+        "typeomega_quest_1d7deead4be44447",
+        "type0_2_electricity/typeomega_quest_59557ba3e17b5a83"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 4,
+          "item": "gtceu:purified_copper_ore"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_4790d813c056ff96",
+      "title": "{typeomega.quest.4790D813C056FF96.title}",
+      "subtitle": "{typeomega.quest.4790D813C056FF96.subtitle}",
+      "description": [
+        "{typeomega.quest.4790D813C056FF96.desc.0}",
+        "{typeomega.quest.4790D813C056FF96.desc.2}"
+      ],
+      "icon": "gtceu:diluted_hydrochloric_acid_bucket",
+      "x": 17.5,
+      "y": -7.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_21ad28d820dfecb8"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.4790D813C056FF96.task.54254855C400A796}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_573571971d99a31b",
+      "title": "{typeomega.quest.573571971D99A31B.title}",
+      "subtitle": "{typeomega.quest.573571971D99A31B.subtitle}",
+      "description": [
+        "{typeomega.quest.573571971D99A31B.desc.0}",
+        "{typeomega.quest.573571971D99A31B.desc.2}"
+      ],
+      "icon": "minecraft:iron_block",
+      "x": 15.0,
+      "y": -4.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_1d7deead4be44447"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.573571971D99A31B.task.25DCCCFFCC3A6091}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_42aa16528190df42",
+      "title": "{typeomega.quest.42AA16528190DF42.title}",
+      "subtitle": "{typeomega.quest.42AA16528190DF42.subtitle}",
+      "description": [
+        "{typeomega.quest.42AA16528190DF42.desc.0}"
+      ],
+      "icon": "gtceu:sticky_resin",
+      "x": 15.0,
+      "y": -3.0,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_573571971d99a31b"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 8,
+          "item": "gtceu:sticky_resin"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_605f4673af1c8532",
+      "title": "{typeomega.quest.605F4673AF1C8532.title}",
+      "subtitle": "{typeomega.quest.605F4673AF1C8532.subtitle}",
+      "description": [
+        "{typeomega.quest.605F4673AF1C8532.desc.0}"
+      ],
+      "icon": "gtceu:steel_dust",
+      "x": 17.0,
+      "y": -4.5,
+      "shape": "pentagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_573571971d99a31b"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.605F4673AF1C8532.task.163C094A083AE4D7}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_0cdcc4fa08fefce3",
+      "title": "{typeomega.quest.0CDCC4FA08FEFCE3.title}",
+      "subtitle": "{typeomega.quest.0CDCC4FA08FEFCE3.subtitle}",
+      "description": [
+        "{typeomega.quest.0CDCC4FA08FEFCE3.desc.0}"
+      ],
+      "icon": "typeomega:mv_industrial_apiary",
+      "x": 2.5,
+      "y": -0.5,
+      "shape": "hexagon",
+      "size": 1.25,
+      "deps": [
+        "type0_5_end_of_mv/typeomega_quest_3b6c47eb4c94904e"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "typeomega:mv_industrial_apiary"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_6be78b92c43109e3",
+      "title": "{typeomega.quest.6BE78B92C43109E3.title}",
+      "subtitle": "{typeomega.quest.6BE78B92C43109E3.subtitle}",
+      "description": [
+        "{typeomega.quest.6BE78B92C43109E3.desc.0}",
+        "{typeomega.quest.6BE78B92C43109E3.desc.2}",
+        "{typeomega.quest.6BE78B92C43109E3.desc.4}"
+      ],
+      "icon": "gtceu:purified_gold_ore",
+      "x": 5.0,
+      "y": -2.0,
+      "shape": "gear",
+      "size": 2.25,
+      "deps": [
+        "typeomega_quest_0cdcc4fa08fefce3"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 4,
+          "item": "gtceu:purified_gold_ore"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_07e94c887dc61579",
+      "title": "{typeomega.quest.07E94C887DC61579.title}",
+      "subtitle": "{typeomega.quest.07E94C887DC61579.subtitle}",
+      "description": [
+        "{typeomega.quest.07E94C887DC61579.desc.0}"
+      ],
+      "icon": "gtceu:salt_dust",
+      "x": 2.5,
+      "y": -4.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_6be78b92c43109e3"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 16,
+          "item": "gtceu:salt_dust"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_31dd6ae311206bcd",
+      "title": "{typeomega.quest.31DD6AE311206BCD.title}",
+      "subtitle": "{typeomega.quest.31DD6AE311206BCD.subtitle}",
+      "description": [
+        "{typeomega.quest.31DD6AE311206BCD.desc.0}",
+        "{typeomega.quest.31DD6AE311206BCD.desc.2}"
+      ],
+      "icon": "minecraft:netherrack",
+      "x": 2.5,
+      "y": 1.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_0cdcc4fa08fefce3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.31DD6AE311206BCD.task.01FBCAFC986E13DB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2471c75583ed4404",
+      "title": "{typeomega.quest.2471C75583ED4404.title}",
+      "subtitle": "{typeomega.quest.2471C75583ED4404.subtitle}",
+      "description": [
+        "{typeomega.quest.2471C75583ED4404.desc.0}"
+      ],
+      "icon": "gtceu:oil_bucket",
+      "x": 2.5,
+      "y": -2.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_0cdcc4fa08fefce3"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtceu:oil_bucket"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_72953b603a2fa2b2",
+      "title": "{typeomega.quest.72953B603A2FA2B2.title}",
+      "subtitle": "{typeomega.quest.72953B603A2FA2B2.subtitle}",
+      "description": [
+        "{typeomega.quest.72953B603A2FA2B2.desc.0}",
+        "{typeomega.quest.72953B603A2FA2B2.desc.2}"
+      ],
+      "icon": "minecraft:diamond",
+      "x": 7.5,
+      "y": 0.5,
+      "shape": "square",
+      "deps": [
+        "typeomega_quest_6be78b92c43109e3"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.72953B603A2FA2B2.task.120F346FA36B41D9}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_367f3b42f20a7571",
+      "title": "{typeomega.quest.367F3B42F20A7571.title}",
+      "subtitle": "{typeomega.quest.367F3B42F20A7571.subtitle}",
+      "description": [
+        "{typeomega.quest.367F3B42F20A7571.desc.0}",
+        "{typeomega.quest.367F3B42F20A7571.desc.2}"
+      ],
+      "icon": "gtceu:purified_chromite_ore",
+      "x": 7.5,
+      "y": -1.5,
+      "shape": "hexagon",
+      "size": 1.75,
+      "deps": [
+        "typeomega_quest_6be78b92c43109e3",
+        "type0_6_power_grid/typeomega_quest_40a07f7eaa8622ea"
+      ],
+      "tasks": [
+        {
+          "type": "item",
+          "count": 4,
+          "item": "gtceu:purified_chromite_ore"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_51d8aab6238d516e",
+      "title": "{typeomega.quest.51D8AAB6238D516E.title}",
+      "subtitle": "{typeomega.quest.51D8AAB6238D516E.subtitle}",
+      "description": [
+        "{typeomega.quest.51D8AAB6238D516E.desc.0}"
+      ],
+      "icon": "gtceu:stainless_steel_dust",
+      "x": 11.0,
+      "y": -3.0,
+      "shape": "pentagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_367f3b42f20a7571"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.51D8AAB6238D516E.task.5BEA0DB9AEA625CB}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3d8102e26bb79b9d",
+      "title": "{typeomega.quest.3D8102E26BB79B9D.title}",
+      "subtitle": "{typeomega.quest.3D8102E26BB79B9D.subtitle}",
+      "description": [
+        "{typeomega.quest.3D8102E26BB79B9D.desc.0}",
+        "{typeomega.quest.3D8102E26BB79B9D.desc.2}"
+      ],
+      "icon": "gtceu:bacteria_bucket",
+      "x": 10.0,
+      "y": -1.0,
+      "shape": "pentagon",
+      "size": 1.25,
+      "deps": [
+        "typeomega_quest_367f3b42f20a7571"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3D8102E26BB79B9D.task.64DC61CE048A4387}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_5509f47af3d52e9e",
+      "title": "{typeomega.quest.5509F47AF3D52E9E.title}",
+      "subtitle": "{typeomega.quest.5509F47AF3D52E9E.subtitle}",
+      "description": [
+        "{typeomega.quest.5509F47AF3D52E9E.desc.0}",
+        "{typeomega.quest.5509F47AF3D52E9E.desc.2}"
+      ],
+      "icon": "productivebees:wax",
+      "x": 17.5,
+      "y": -9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1136e33e3fd99de1"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.5509F47AF3D52E9E.task.505B84327AA590DA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_69d7d56f7a7554cf",
+      "title": "{typeomega.quest.69D7D56F7A7554CF.title}",
+      "subtitle": "{typeomega.quest.69D7D56F7A7554CF.subtitle}",
+      "description": [
+        "{typeomega.quest.69D7D56F7A7554CF.desc.0}",
+        "{typeomega.quest.69D7D56F7A7554CF.desc.2}"
+      ],
+      "icon": "gtceu:steel_plate",
+      "x": 19.0,
+      "y": -9.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_5509f47af3d52e9e"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.69D7D56F7A7554CF.task.156C258D624A46EA}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_65bb5f1e3a49a0eb",
+      "title": "{typeomega.quest.65BB5F1E3A49A0EB.title}",
+      "subtitle": "{typeomega.quest.65BB5F1E3A49A0EB.subtitle}",
+      "description": [
+        "{typeomega.quest.65BB5F1E3A49A0EB.desc.0}",
+        "{typeomega.quest.65BB5F1E3A49A0EB.desc.2}"
+      ],
+      "icon": "minecraft:honey_block",
+      "x": 5.0,
+      "y": 1.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_0cdcc4fa08fefce3"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.65BB5F1E3A49A0EB.task.2A5E644432DEA110}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_3a013b69a818827f",
+      "title": "{typeomega.quest.3A013B69A818827F.title}",
+      "subtitle": "{typeomega.quest.3A013B69A818827F.subtitle}",
+      "description": [
+        "{typeomega.quest.3A013B69A818827F.desc.0}"
+      ],
+      "icon": "typeomega:mv_mutation_chamber",
+      "x": 5.0,
+      "y": 3.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_65bb5f1e3a49a0eb"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.3A013B69A818827F.task.668E637E392EFABE}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_507c05d569d966b0",
+      "title": "{typeomega.quest.507C05D569D966B0.title}",
+      "subtitle": "{typeomega.quest.507C05D569D966B0.subtitle}",
+      "description": [
+        "{typeomega.quest.507C05D569D966B0.desc.0}",
+        "{typeomega.quest.507C05D569D966B0.desc.2}"
+      ],
+      "icon": "gtceu:chemical_reactor",
+      "x": 12.5,
+      "y": -0.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_3d8102e26bb79b9d"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.507C05D569D966B0.task.1D54BB90239A4851}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_2535a718162cb2e2",
+      "title": "{typeomega.quest.2535A718162CB2E2.title}",
+      "subtitle": "{typeomega.quest.2535A718162CB2E2.subtitle}",
+      "description": [
+        "{typeomega.quest.2535A718162CB2E2.desc.0}",
+        "{typeomega.quest.2535A718162CB2E2.desc.2}"
+      ],
+      "icon": "gtceu:titanium_frame",
+      "x": 15.0,
+      "y": -0.5,
+      "shape": "gear",
+      "size": 2.25,
+      "deps": [
+        "typeomega_quest_507c05d569d966b0"
+      ],
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.2535A718162CB2E2.task.505C77643D75BE21}"
+        }
+      ]
+    },
+    {
+      "id": "typeomega_quest_1685811444ed85f7",
+      "title": "{typeomega.quest.1685811444ED85F7.title}",
+      "subtitle": "{typeomega.quest.1685811444ED85F7.subtitle}",
+      "description": [
+        "{typeomega.quest.1685811444ED85F7.desc.0}"
+      ],
+      "icon": "typeomega:lunar_zircon_dust",
+      "x": 17.5,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_2535a718162cb2e2"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1685811444ED85F7.task.1FCE63014E29F185}"
+        }
+      ],
+      "y": 0.0
+    },
+    {
+      "id": "typeomega_quest_1df436e3ebd604c7",
+      "title": "{typeomega.quest.1DF436E3EBD604C7.title}",
+      "subtitle": "{typeomega.quest.1DF436E3EBD604C7.subtitle}",
+      "description": [
+        "{typeomega.quest.1DF436E3EBD604C7.desc.0}"
+      ],
+      "icon": "typeomega:venus_survey_data",
+      "x": 19.0,
+      "shape": "diamond",
+      "deps": [
+        "typeomega_quest_1685811444ed85f7"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "checkmark",
+          "title": "{typeomega.quest.1DF436E3EBD604C7.task.2F8E7A3ED903F2B2}"
+        }
+      ],
+      "y": 0.0
+    }
+  ]
+}

@@ -43,7 +43,7 @@ def staged(version: str | None) -> Path:
     """A copy of the pack (without git or build output) with the requested version, refreshed."""
     work = Path(tempfile.mkdtemp(prefix="typeomega-release-"))
     shutil.copytree(PACK, work, dirs_exist_ok=True,
-                    ignore=shutil.ignore_patterns(".git", "__pycache__", "result", "server-result", "*.zip"))
+                    ignore=shutil.ignore_patterns(".git", "__pycache__", "ftbquests", "phoenix_chronicles", "result", "server-result", "*.zip"))
     if version:
         toml = work / "pack.toml"
         toml.write_text(re.sub(r'^version = ".*"$', f'version = "{version}"', toml.read_text(), count=1, flags=re.M))

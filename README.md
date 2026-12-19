@@ -112,7 +112,7 @@ Measured on the full pack inside a world (4 GB heap, 2 runs each, `tools/client_
 | Path | What it is |
 | --- | --- |
 | `pack.toml`, `index.toml`, `mods/` | The packwiz pack. One `.pw.toml` per CurseForge mod, plus the TypeOmega Core and GTNA jars |
-| `config/`, `defaultconfigs/`, `resourcepacks/` | Shipped with the pack (the quest book is generated into `config/ftbquests`) |
+| `config/`, `defaultconfigs/`, `resourcepacks/` | Shipped with the pack (the quest book is generated from `quests-src/` and shipped as a Slate Quests book in `config/slate/quests`) |
 | `quests-src/` | Quest book sources (TOML) and processing-line flowchart data |
 | `manifest/` | `full.lock.json` (mods with CurseForge ids and SHA-256), `client-only.txt`, recipe/item dumps for the quest checker |
 | `tools/` | Build and QA scripts |
