@@ -1,0 +1,52 @@
+{
+  "layout": "VANILLA",
+  "screens": {
+    "minecraft:disconnected": {
+      "layout": "CUSTOM"
+    },
+    "slate_quests:book": {
+      "layout": "CUSTOM"
+    }
+  },
+  "customLayout": false,
+  "layoutMigrated": true,
+  "setupDone": true,
+  "yieldToMenuMods": true,
+  "skin": "VANILLA",
+  "accent": "#8A1C1C",
+  "accentMigrated": true,
+  "motion": 1.0,
+  "headingFont": true,
+  "pixelFont": "pixeloid",
+  "transitions": true,
+  "containerOpen": "NONE",
+  "containerOpenMs": 0,
+  "quickActions": true,
+  "uiSounds": true,
+  "toasts": true,
+  "radius": 3,
+  "smoothCorners": false,
+  "cursor": "SYSTEM",
+  "blurInGame": true,
+  "translucentPanels": true,
+  "compactAutoScale": false,
+  "menuBackground": "title",
+  "startupScene": "factory",
+  "startupTimer": true,
+  "devMode": false,
+  "devGrid": true,
+  "devSnap": 4,
+  "devPencil": "BOTTOM_RIGHT",
+  "reskinScope": "ALLOWLIST",
+  "reskinAllowlist": [],
+  "reskinDenylist": [
+    "net.minecraft.",
+    "dev.fallingcloud.slate.core.client",
+    "de.keksuccino.fancymenu",
+    "mezz.jei",
+    "com.simibubi.create"
+  ],
+  "xaeroMigrated": true,
+  "reskinContainers": false,
+  "betterInventoryStyle": "SLATE"
+}

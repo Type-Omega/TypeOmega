@@ -106,7 +106,7 @@ hash = "219f01cfbc23255184f3e4f4de2f41656ae675324b829b27e0541a622f6b0f8e"
 
 [[files]]
 file = "config/doespotatotick-common.toml"
-hash = "c671ec9d2e7f8e552c87e4bff753f2bd0c399a3a3d6e20faa381f9b70154dfa3"
+hash = "5b2fd9a98a3de381a3832142243714f8938c72894eb94ef86c90f36dc1d47839"
 
 [[files]]
 file = "config/easy_villagers-client.toml"
@@ -122,7 +122,7 @@ hash = "51166b9251498023bec4fe2085140a32e4c6ac7a21b042a603a04f79a9d3e403"
 
 [[files]]
 file = "config/emi.css"
-hash = "92bc1228a990c9864ed7a6780d915c236c25c6d830a16148ab446c25145f2c54"
+hash = "ba3632169da0f9f674565eb658393b47bbbe0c89ebe587def044cb83a4b05e22"
 
 [[files]]
 file = "config/emi_ores-client.json"
@@ -186,7 +186,7 @@ hash = "e54fbdc24af20785e217ebe3a65cf07946c111ee1dbc2b8c7bf2b19a2102ac56"
 
 [[files]]
 file = "config/fml.toml"
-hash = "1ed9280977d03a3e6d0661ae5c7217b49a4c40e255c88c6811b12b1b28f69ea5"
+hash = "6264c3d439371f4d4983417553038c979f938b2ad76f9d64bf03107399420158"
 
 [[files]]
 file = "config/forge-client.toml"
@@ -317,6 +317,10 @@ file = "config/naturescompass-common.toml"
 hash = "d47de20a87c4c89bfe1caee87a1d81bcadac60142b934bd4af1c5715aba4c0b6"
 
 [[files]]
+file = "config/neiaddon-client.toml"
+hash = "1b67e574e2536fa1f88ef9f3b46b3cda3771aa52352cc9e3af0364b1dabb7bd1"
+
+[[files]]
 file = "config/nolijium.json5"
 hash = "835b5b27307830e2166517f505fd005f49967507fe03c5089f0a8384bead3a93"
 
@@ -358,15 +362,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "f969db9f8b5845690230d90a8637a659a628d00af529488f7ca2b053d56c5ea6"
+hash = "236c2e124edf22becda6cdb9bdd07ca02bd20a6616062f6650a3500b43974083"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "011bb329555191346f583b1c7b5feca38c816a4ba6cb6cc34fbf8eb22fa71cfa"
+hash = "6c9a8fd532dacd3d4018416657ccc5b969797275d7f01f346c159b608eb1c647"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "4d1bf26a278e51c547000accddb99c33401ea0b93b64ae3cd3573e5d35b6ec86"
+hash = "1e3bb494db380f9b3ff6d4d95e27bfdb134871fced495b653fadb9ea379c6d7c"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -525,12 +529,20 @@ file = "config/sidebar_buttons.json"
 hash = "27c681124ae380c434cc65ab1437f9472d67ac20536afef6c718c7cc808f0045"
 
 [[files]]
+file = "config/slate/core.json"
+hash = "f97f447cd31d7fb44c84406923bda72b3751f7daa8fe817fa22a91acddeb882f"
+
+[[files]]
+file = "config/slate/quests.json"
+hash = "e7bdafa8565e901cf8cb23e456e9a60dde57b707055b7a831d3b65a86023a44c"
+
+[[files]]
 file = "config/slate/quests/book.json"
 hash = "651d0ccfae0088cb5030c21ba484f4f68b7681d8ac7716eb36d490ee4f5584fb"
 
 [[files]]
 file = "config/slate/quests/chapters/ae2.json"
-hash = "c8385cfc06079be97a9ef7cbf5d6d1d6657be7251e9e8a5c6429128cbed66802"
+hash = "fd4b8503f8f7d27a3411a36870191f4f087cf83497f61b32746ea415da742bd3"
 
 [[files]]
 file = "config/slate/quests/chapters/bees.json"
@@ -554,11 +566,11 @@ hash = "2b92e88b1c8b4a05cfe6afdeaf5e05e0afc1630a58bc746148362b8fd70d6bf7"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_1_steam_steel.json"
-hash = "6cc89dba54ca40c95fa5e08725cc39b0459b7d5583b027c30819dda430e44cbe"
+hash = "ba2cdd7b74480cee7c87c091a3a95ed4b34e6c66a4d16f92cc50f58c46e615b9"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_2_electricity.json"
-hash = "a9ca75ba998b2cee9c987d8a18f404b6eafdc64fb4f94162861fa3fe104d9660"
+hash = "c2d3648ee4af671fd98aaa1014e7acb869f8b39abc0264c5ec22787742c7e716"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_3_blast_furnace.json"
@@ -1058,8 +1070,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.17.jar"
-hash = "6a9840f3aa851ea1d4ff2c808174d79217460ec93c4952bb6b22101471063be8"
+file = "mods/gtna-0.6.18.jar"
+hash = "b6f53dfc6b86df549cc4e994126790a6131cf409a950a39c315b02d896c87d31"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1346,7 +1358,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "a3fb2106ece365b14f51b484cb130a920387e9b4b08b53871addea814be4f4a2"
+hash = "4157522a7e05b40c0edeec913e1e6ae7f9a2f3fd2ad02bd60c059a0efe302f2d"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.17.jar"

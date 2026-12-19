@@ -5,10 +5,10 @@ icon = "ae2:controller"
 [entry]
 title = "Applied Energistics 2"
 subtitle = "Digital Storage, Autocrafting & ME Multiblocks"
-text = "Master AE2 channels, storage cells, ExtendedAE, GregTech ME buses/buffers, and the Nexus ME Hypercore."
+text = "Master AE2 channels, storage cells, P2P routing, Quantum Bridges, ExtendedAE, GregTech ME buses/buffers, the Nexus Assembly Forge, and the Nexus ME Hypercore."
 
 # ==============================================================================
-# CORE SPINE (y = 0.0 -> 2.5)
+# CORE SPINE & PROCESSORS (y = -2.0 -> 2.5)
 # ==============================================================================
 
 [[quest]]
@@ -23,6 +23,24 @@ size = 1.25
 task = [{ item = "ae2:certus_quartz_crystal", count = 8 }]
 text = """
 Certus Quartz is the foundation of your ME network. Charge it in an AE2 Charger or GregTech machine to unlock Fluix Crystal.
+"""
+
+[[quest]]
+key = "growth_accelerator"
+title = "Charger & Growth Accelerator"
+deps = ["certus"]
+subtitle = "AE2"
+icon = "ae2:growth_accelerator"
+x = 0.0
+y = -2.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "ae2:charger" },
+  { item = "ae2:growth_accelerator" },
+]
+text = """
+Automate charging Certus Quartz and accelerate Budding Certus crystal growth.
 """
 
 [[quest]]
@@ -56,6 +74,24 @@ Combine Charged Certus Quartz, Redstone, and Nether Quartz in water (or an Alloy
 """
 
 [[quest]]
+key = "meteorite_presses"
+title = "Sky Stone & Mysterious Cube"
+deps = ["fluix"]
+subtitle = "AE2"
+icon = "ae2:mysterious_cube"
+x = 4.0
+y = -2.0
+shape = "circle"
+size = 1.0
+task = [
+  { item = "ae2:sky_stone_block", count = 8 },
+  { item = "ae2:mysterious_cube" },
+]
+text = """
+Harvest Sky Stone and crack open Mysterious Cubes inside AE2 meteorites to gather all four Inscriber Presses.
+"""
+
+[[quest]]
 key = "inscriber"
 title = "Inscriber & Presses"
 deps = ["fluix"]
@@ -77,12 +113,32 @@ Stamp Silicon, Logic, Calculation, and Engineering circuits using the four Inscr
 """
 
 [[quest]]
-key = "processors"
-title = "ME Processors"
+key = "printed_processors"
+title = "Printed Circuits & Silicon"
 deps = ["inscriber"]
 subtitle = "AE2"
-icon = "ae2:engineering_processor"
+icon = "ae2:printed_silicon"
 x = 8.0
+y = 0.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "ae2:printed_silicon", count = 4 },
+  { item = "ae2:printed_logic_processor", count = 4 },
+  { item = "ae2:printed_calculation_processor", count = 4 },
+  { item = "ae2:printed_engineering_processor", count = 4 },
+]
+text = """
+Press Silicon and raw Gold, Certus Quartz, and Diamond plates into printed processor halves before assembling them with Redstone.
+"""
+
+[[quest]]
+key = "processors"
+title = "ME Processors"
+deps = ["printed_processors"]
+subtitle = "AE2"
+icon = "ae2:engineering_processor"
+x = 10.0
 y = 0.0
 shape = "square"
 size = 1.0
@@ -96,10 +152,58 @@ Logic, Calculation, and Engineering Processors are required for every ME bus, te
 """
 
 [[quest]]
+key = "annihilation_formation"
+title = "Formation & Annihilation Cores"
+deps = ["processors"]
+subtitle = "AE2"
+icon = "ae2:formation_core"
+x = 12.0
+y = 0.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "ae2:formation_core", count = 4 },
+  { item = "ae2:annihilation_core", count = 4 },
+]
+text = """
+Essential logic cores used in ME Interfaces, Buses, Planes, Pattern Providers, and Terminals.
+"""
+
+[[quest]]
+key = "vibration_chamber"
+title = "Vibration Chamber"
+deps = ["certus"]
+subtitle = "Power"
+icon = "ae2:vibration_chamber"
+x = 0.0
+y = 2.5
+shape = "circle"
+size = 1.0
+task = [{ item = "ae2:vibration_chamber" }]
+text = """
+A simple solid-fuel AE generator for bootstrapping a small network before wiring EU/FE through an Energy Acceptor.
+"""
+
+[[quest]]
+key = "dense_energy_cell"
+title = "Dense Energy Cell"
+deps = ["energy_acceptor"]
+subtitle = "Power"
+icon = "ae2:dense_energy_cell"
+x = 2.0
+y = 2.5
+shape = "square"
+size = 1.0
+task = [{ item = "ae2:dense_energy_cell" }]
+text = """
+Stores 8x more AE energy than a standard Energy Cell. Essential for Quantum Bridges and large autocrafting networks.
+"""
+
+[[quest]]
 key = "energy_acceptor"
 title = "Energy Acceptor & Cells"
 deps = ["fluix"]
-subtitle = "AE2"
+subtitle = "Power"
 icon = "ae2:energy_acceptor"
 x = 4.0
 y = 2.5
@@ -114,18 +218,22 @@ Converts EU/FE into AE power for your network. Add Energy Cells to buffer large 
 """
 
 [[quest]]
-key = "dense_energy_cell"
-title = "Dense Energy Cell"
+key = "network_tools"
+title = "Network Tool, Memory & Tape"
 deps = ["energy_acceptor"]
-subtitle = "AE2"
-icon = "ae2:dense_energy_cell"
-x = 2.0
+subtitle = "QoL"
+icon = "ae2:network_tool"
+x = 6.0
 y = 2.5
-shape = "square"
+shape = "circle"
 size = 1.0
-task = [{ item = "ae2:dense_energy_cell" }]
+task = [
+  { item = "ae2:network_tool" },
+  { item = "ae2:memory_card" },
+  { item = "expatternprovider:me_packing_tape" },
+]
 text = """
-Stores 8x more AE energy than a standard Energy Cell. Essential for Quantum Bridges and large autocrafting networks.
+Inspect AE power and channel usage with the Network Tool, copy bus settings with the Memory Card, and move filled interfaces or drives intact with ME Packing Tape.
 """
 
 [[quest]]
@@ -171,14 +279,53 @@ size = 1.0
 task = [
   { item = "ae2:crafting_terminal" },
   { item = "ae2:pattern_encoding_terminal" },
+  { item = "ae2:pattern_access_terminal" },
 ]
 text = """
-Craft directly from your ME network and encode Processing & Crafting Patterns.
+Craft directly from your ME network, encode Processing & Crafting Patterns, and manage every Pattern Provider from one terminal.
 """
 
 # ==============================================================================
-# STORAGE & BIG STORAGE MULTIBLOCK BRANCH (y = -2.0 -> 0.5)
+# STORAGE, SPATIAL & BIG STORAGE MULTIBLOCK BRANCH (y = -4.0 -> -1.5)
 # ==============================================================================
+
+[[quest]]
+key = "spatial_storage"
+title = "Spatial Storage"
+deps = ["me_drive"]
+subtitle = "Storage"
+icon = "ae2:spatial_io_port"
+x = 10.5
+y = -4.0
+shape = "circle"
+size = 1.0
+task = [
+  { item = "ae2:spatial_io_port" },
+  { item = "ae2:spatial_pylon", count = 2 },
+  { item = "ae2:spatial_storage_cell_2" },
+]
+text = """
+Capture entire regions of blocks into a Spatial Storage Cell and redeploy them elsewhere.
+"""
+
+[[quest]]
+key = "cell_management"
+title = "ME Chest, IO Port & View Cells"
+deps = ["cells_1k"]
+subtitle = "Storage"
+icon = "ae2:io_port"
+x = 12.5
+y = -4.0
+shape = "circle"
+size = 1.0
+task = [
+  { item = "ae2:chest" },
+  { item = "ae2:io_port" },
+  { item = "ae2:view_cell" },
+]
+text = """
+Inspect single cells in an ME Chest, dump or refill cells fast with an IO Port, and filter terminal displays with View Cells.
+"""
 
 [[quest]]
 key = "cells_1k"
@@ -187,7 +334,7 @@ deps = ["me_drive"]
 subtitle = "Storage"
 icon = "ae2:item_storage_cell_1k"
 x = 10.5
-y = -1.5
+y = -2.0
 shape = "circle"
 size = 1.0
 task = [
@@ -205,10 +352,13 @@ deps = ["cells_1k"]
 subtitle = "Storage"
 icon = "ae2:item_storage_cell_256k"
 x = 12.5
-y = -1.5
+y = -2.0
 shape = "circle"
 size = 1.0
-task = [{ item = "ae2:item_storage_cell_256k" }]
+task = [
+  { item = "ae2:item_storage_cell_64k" },
+  { item = "ae2:item_storage_cell_256k" },
+]
 text = """
 High-capacity storage cells for late-EV and IV bases.
 """
@@ -220,7 +370,7 @@ deps = ["cells_256k"]
 subtitle = "GTNA Storage"
 icon = "gtna:cell_component_1m"
 x = 14.5
-y = -1.5
+y = -2.0
 shape = "hexagon"
 size = 1.0
 task = [
@@ -241,12 +391,27 @@ deps = ["gtna_mega_cells"]
 subtitle = "GTNA Storage"
 icon = "gtna:infinite_cell_component"
 x = 16.5
-y = -1.5
+y = -2.0
 shape = "octagon"
 size = 1.25
 task = [{ item = "gtna:infinite_cell_component" }]
 text = """
 The pinnacle of GTNA storage cell engineering.
+"""
+
+[[quest]]
+key = "infinity_cells"
+title = "ExtendedAE Infinity Cells"
+deps = ["cells_256k"]
+subtitle = "ExtendedAE"
+icon = "expatternprovider:infinity_cell"
+x = 14.5
+y = -4.0
+shape = "circle"
+size = 1.0
+task = [{ item = "expatternprovider:infinity_cell" }]
+text = """
+Provides an infinite supply of Water or Cobblestone directly inside your ME network.
 """
 
 [[quest]]
@@ -256,7 +421,7 @@ deps = ["gtna_mega_cells"]
 subtitle = "AE2 Multiblock"
 icon = "gtna:me_storage"
 x = 16.5
-y = -3.5
+y = -4.0
 shape = "octagon"
 size = 1.5
 task = [{ item = "gtna:me_storage" }]
@@ -271,7 +436,7 @@ deps = ["me_storage"]
 subtitle = "AE2 Multiblock"
 icon = "gtna:me_big_storage_access_hatch"
 x = 18.5
-y = -3.5
+y = -4.0
 shape = "square"
 size = 1.0
 task = [
@@ -284,22 +449,153 @@ Add Storage Access Hatches and IO Port Hatches to expand cell slots and transfer
 """
 
 [[quest]]
-key = "infinity_cells"
-title = "ExtendedAE Infinity Cells"
-deps = ["cells_256k"]
-subtitle = "ExtendedAE"
-icon = "expatternprovider:infinity_cell"
-x = 14.5
-y = -3.5
-shape = "circle"
+key = "me_storage_cores"
+title = "Matrix Storage Modules (T1 - T5)"
+deps = ["me_storage"]
+subtitle = "GTNA Storage"
+icon = "gtna:t5_me_storage_core"
+x = 20.5
+y = -4.0
+shape = "hexagon"
 size = 1.0
-task = [{ item = "expatternprovider:infinity_cell" }]
+task = [
+  { item = "gtna:t1_me_storage_core" },
+  { item = "gtna:t2_me_storage_core" },
+  { item = "gtna:t3_me_storage_core" },
+  { item = "gtna:t4_me_storage_core" },
+  { item = "gtna:t5_me_storage_core" },
+]
 text = """
-Provides an infinite supply of Water or Cobblestone directly inside your ME network.
+Upgrade the core modules inside your ME Storage multiblock from T1 up to T5 to multiply total capacity.
 """
 
 # ==============================================================================
-# AUTOCRAFTING, EXTENDEDAE & ASSEMBLER MATRIX (y = 2.5 -> 5.0)
+# EXTENDEDAE MACHINES & LOGISTICS (y = -2.0 -> -0.5)
+# ==============================================================================
+
+[[quest]]
+key = "ex_machines"
+title = "ExtendedAE Machines"
+deps = ["inscriber"]
+subtitle = "ExtendedAE"
+icon = "expatternprovider:ex_inscriber"
+x = 6.0
+y = -2.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "expatternprovider:ex_inscriber" },
+  { item = "expatternprovider:ex_charger" },
+  { item = "expatternprovider:circuit_cutter" },
+]
+text = """
+Parallelize processor stamping, charging, and circuit cutting with ExtendedAE machines.
+"""
+
+[[quest]]
+key = "ex_utility_machines"
+title = "Crystal Fixer, Caner & Buffer"
+deps = ["ex_machines"]
+subtitle = "ExtendedAE"
+icon = "expatternprovider:crystal_fixer"
+x = 8.0
+y = -2.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "expatternprovider:crystal_fixer" },
+  { item = "expatternprovider:caner" },
+  { item = "expatternprovider:ingredient_buffer" },
+]
+text = """
+Repair damaged Budding Certus Quartz, fill containers automatically, and buffer complex crafting ingredients.
+"""
+
+[[quest]]
+key = "extended_ae"
+title = "Extended Pattern & Assembler"
+deps = ["pattern_provider"]
+subtitle = "ExtendedAE"
+icon = "expatternprovider:ex_pattern_provider"
+x = 16.5
+y = 0.0
+shape = "square"
+size = 1.25
+task = [
+  { item = "expatternprovider:ex_pattern_provider" },
+  { item = "expatternprovider:ex_molecular_assembler" },
+]
+text = """
+Upgrade to Extended Pattern Providers and Extended Molecular Assemblers for 4x pattern capacity and parallel crafting.
+"""
+
+[[quest]]
+key = "ex_logistics"
+title = "ExtendedAE Logistics"
+deps = ["extended_ae"]
+subtitle = "ExtendedAE"
+icon = "expatternprovider:ex_drive"
+x = 18.5
+y = 0.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "expatternprovider:ex_drive" },
+  { item = "expatternprovider:ex_interface" },
+  { item = "expatternprovider:oversize_interface" },
+  { item = "expatternprovider:ex_io_port" },
+  { item = "expatternprovider:pattern_modifier" },
+]
+text = """
+Extended Drives (20 cells), Oversize Interfaces, Extended IO Ports, and the Pattern Modifier for batch-editing patterns.
+"""
+
+[[quest]]
+key = "ex_buses_filters"
+title = "Extended & Tag/Mod Buses"
+deps = ["ex_logistics"]
+subtitle = "ExtendedAE"
+icon = "expatternprovider:tag_storage_bus"
+x = 20.5
+y = 0.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "expatternprovider:ex_import_bus_part" },
+  { item = "expatternprovider:ex_export_bus_part" },
+  { item = "expatternprovider:tag_storage_bus" },
+  { item = "expatternprovider:tag_export_bus" },
+  { item = "expatternprovider:mod_storage_bus" },
+  { item = "expatternprovider:precise_storage_bus" },
+  { item = "expatternprovider:precise_export_bus" },
+]
+text = """
+High-speed Extended Import/Export Buses plus Tag, Mod, and Precise-quantity Storage/Export Buses.
+"""
+
+[[quest]]
+key = "ex_terminals"
+title = "Extended Terminals"
+deps = ["ex_logistics"]
+subtitle = "ExtendedAE"
+icon = "expatternprovider:ex_crafting_terminal"
+x = 22.5
+y = 0.0
+shape = "square"
+size = 1.0
+task = [
+  { item = "expatternprovider:ex_crafting_terminal" },
+  { item = "expatternprovider:ex_pattern_access_part" },
+  { item = "expatternprovider:wireless_ex_pat" },
+]
+text = """
+Upgrade to Extended Crafting and Pattern Access Terminals (wired or wireless) to manage massive bases effortlessly.
+"""
+
+# ==============================================================================
+# AUTOCRAFTING EVOLUTION:
+#   Pattern Provider -> Assembler Matrix -> Nexus Assembly Forge
+#   Pattern Provider -> Crafting Storages -> Nexus ME Hypercore
 # ==============================================================================
 
 [[quest]]
@@ -335,128 +631,16 @@ text = """
 Place Pattern Providers against Molecular Assemblers for autocrafting, or against GregTech machines for processing.
 """
 
-[[quest]]
-key = "crafting_storage"
-title = "Crafting Storages"
-deps = ["pattern_provider"]
-subtitle = "Autocrafting"
-icon = "ae2:1k_crafting_storage"
-x = 18.5
-y = 2.5
-shape = "hexagon"
-size = 1.25
-task = [{ item = "ae2:1k_crafting_storage" }]
-text = """
-In Type Omega, every Crafting Storage has built-in Co-Processors: 1k (+2), 4k (+4), 16k (+8), 64k (+16), and 256k (+32)!
-"""
-
-[[quest]]
-key = "ex_machines"
-title = "ExtendedAE Machines"
-deps = ["inscriber"]
-subtitle = "ExtendedAE"
-icon = "expatternprovider:ex_inscriber"
-x = 6.0
-y = -2.0
-shape = "square"
-size = 1.0
-task = [
-  { item = "expatternprovider:ex_inscriber" },
-  { item = "expatternprovider:ex_charger" },
-  { item = "expatternprovider:circuit_cutter" },
-]
-text = """
-Parallelize processor stamping, charging, crystal assembly, and circuit cutting with ExtendedAE machines.
-"""
-
-[[quest]]
-key = "ex_utility_machines"
-title = "Crystal Fixer, Caner & Buffer"
-deps = ["ex_machines"]
-subtitle = "ExtendedAE"
-icon = "expatternprovider:crystal_fixer"
-x = 8.0
-y = -2.0
-shape = "square"
-size = 1.0
-task = [
-  { item = "expatternprovider:crystal_fixer" },
-  { item = "expatternprovider:caner" },
-  { item = "expatternprovider:ingredient_buffer" },
-]
-text = """
-Repair damaged Budding Certus Quartz, fill containers automatically, and buffer complex crafting ingredients.
-"""
-
-[[quest]]
-key = "extended_ae"
-title = "Extended Pattern & Assembler"
-deps = ["pattern_provider"]
-subtitle = "ExtendedAE"
-icon = "expatternprovider:ex_pattern_provider"
-x = 16.5
-y = 0.5
-shape = "square"
-size = 1.25
-task = [
-  { item = "expatternprovider:ex_pattern_provider" },
-  { item = "expatternprovider:ex_molecular_assembler" },
-]
-text = """
-Upgrade to Extended Pattern Providers and Extended Molecular Assemblers for 4x pattern capacity and parallel crafting.
-"""
-
-[[quest]]
-key = "ex_logistics"
-title = "ExtendedAE Logistics"
-deps = ["extended_ae"]
-subtitle = "ExtendedAE"
-icon = "expatternprovider:ex_drive"
-x = 18.5
-y = 0.5
-shape = "square"
-size = 1.0
-task = [
-  { item = "expatternprovider:ex_drive" },
-  { item = "expatternprovider:ex_interface" },
-  { item = "expatternprovider:oversize_interface" },
-  { item = "expatternprovider:ex_io_port" },
-  { item = "expatternprovider:pattern_modifier" },
-]
-text = """
-Extended Drives (20 cells), Oversize Interfaces, Extended IO Ports, and the Pattern Modifier for batch-editing patterns.
-"""
-
-[[quest]]
-key = "ex_buses_filters"
-title = "Extended & Tag/Mod Buses"
-deps = ["ex_logistics"]
-subtitle = "ExtendedAE"
-icon = "expatternprovider:tag_storage_bus"
-x = 20.5
-y = 0.5
-shape = "square"
-size = 1.0
-task = [
-  { item = "expatternprovider:ex_import_bus_part" },
-  { item = "expatternprovider:ex_export_bus_part" },
-  { item = "expatternprovider:tag_storage_bus" },
-  { item = "expatternprovider:tag_export_bus" },
-  { item = "expatternprovider:mod_storage_bus" },
-  { item = "expatternprovider:active_formation_plane" },
-]
-text = """
-High-speed Extended Import/Export Buses plus Tag and Mod-filtered Storage/Export Buses.
-"""
+# --- Track A: Assembler Matrix -> Nexus Assembly Forge ---
 
 [[quest]]
 key = "assembler_matrix"
 title = "Assembler Matrix Multiblock"
-deps = ["extended_ae", "crafting_storage"]
+deps = ["extended_ae", "pattern_provider"]
 subtitle = "ExtendedAE Multiblock"
 icon = "expatternprovider:assembler_matrix_crafter"
 x = 20.5
-y = 2.5
+y = 1.5
 shape = "octagon"
 size = 1.5
 task = [
@@ -468,49 +652,106 @@ task = [
   { item = "expatternprovider:assembler_matrix_speed" },
 ]
 text = """
-Replace walls of Molecular Assemblers with a single high-speed Assembler Matrix multiblock.
+Replace walls of Molecular Assemblers with a single high-speed Assembler Matrix multiblock. Evolves into the Nexus Assembly Forge!
+"""
+
+[[quest]]
+key = "assembly_forge"
+title = "Nexus Assembly Forge"
+deps = ["assembler_matrix"]
+subtitle = "AE2 Endgame"
+icon = "gtna:nexus_molecular_forge"
+x = 23.0
+y = 1.5
+shape = "octagon"
+size = 1.5
+task = [
+  { item = "gtna:nexus_molecular_forge" },
+  { item = "gtna:me_craft_pattern_hatch" },
+]
+text = """
+The evolution of the Assembler Matrix! Batches huge volumes of crafting patterns inside a single orbital forge multiblock using dedicated Nexus Craft Pattern Hatches.
+"""
+
+# --- Track B: Crafting Storages -> Nexus ME Hypercore ---
+
+[[quest]]
+key = "crafting_storage"
+title = "Crafting Storages (1k - 16k)"
+deps = ["pattern_provider"]
+subtitle = "Autocrafting"
+icon = "ae2:1k_crafting_storage"
+x = 18.5
+y = 3.5
+shape = "hexagon"
+size = 1.25
+task = [
+  { item = "ae2:crafting_unit" },
+  { item = "ae2:1k_crafting_storage" },
+  { item = "ae2:4k_crafting_storage" },
+  { item = "ae2:16k_crafting_storage" },
+  { item = "ae2:crafting_accelerator" },
+]
+text = """
+In Type Omega, every Crafting Storage has built-in Co-Processors: 1k (+2), 4k (+4), 16k (+8), 64k (+16), and 256k (+32)!
+"""
+
+[[quest]]
+key = "crafting_storage_high"
+title = "High-Capacity Crafting Units (64k - 256k)"
+deps = ["crafting_storage"]
+subtitle = "Autocrafting"
+icon = "ae2:256k_crafting_storage"
+x = 20.5
+y = 3.5
+shape = "hexagon"
+size = 1.25
+task = [
+  { item = "ae2:64k_crafting_storage" },
+  { item = "ae2:256k_crafting_storage" },
+  { item = "ae2:crafting_monitor" },
+]
+text = """
+Scale your Crafting CPUs up to 64k (+16 co-processors) and 256k (+32 co-processors) with a Crafting Monitor before upgrading to the Nexus ME Hypercore.
 """
 
 [[quest]]
 key = "hypercore"
 title = "Nexus ME Hypercore"
-deps = ["crafting_storage", "assembler_matrix"]
+deps = ["crafting_storage_high"]
 subtitle = "AE2 Endgame"
 icon = "gtna:nexus_me_hypercore"
-x = 22.5
-y = 2.5
+x = 23.0
+y = 3.5
 shape = "octagon"
 size = 1.5
 task = [{ item = "gtna:nexus_me_hypercore" }]
 text = """
-Replaces massive walls of Crafting CPUs with a single multiblock delivering millions of co-processors and parallel threads.
+The evolution of Crafting Storages! Replaces massive walls of Crafting CPUs with a single multiblock delivering millions of co-processors and parallel threads.
 """
 
 [[quest]]
 key = "hypercore_hatches"
-title = "Hypercore CPU & Pattern Hatches"
+title = "Hypercore CPU Interface"
 deps = ["hypercore"]
 subtitle = "AE2 Endgame"
-icon = "gtna:me_craft_pattern_hatch"
-x = 24.5
-y = 2.5
+icon = "gtna:crafting_cpu_interface"
+x = 25.0
+y = 3.5
 shape = "square"
 size = 1.0
-task = [
-  { item = "gtna:crafting_cpu_interface" },
-  { item = "gtna:me_craft_pattern_hatch" },
-]
+task = [{ item = "gtna:crafting_cpu_interface" }]
 text = """
-Connect Crafting CPU Interfaces and Nexus Craft Pattern Hatches to scale your Hypercore's throughput.
+Connects the Nexus ME Hypercore directly to your AE2 crafting CPU network (each Hypercore requires exactly one interface).
 """
 
 # ==============================================================================
-# NETWORKING, CHANNELS & WIRELESS BRANCH (y = 4.5 -> 6.5)
+# NETWORKING, P2P, BETTERP2P, QUANTUM BRIDGE & WIRELESS (y = 4.5 -> 8.5)
 # ==============================================================================
 
 [[quest]]
 key = "cables"
-title = "Smart & Dense Cables"
+title = "Fluix, Smart & Dense Cables"
 deps = ["controller"]
 subtitle = "Networking"
 icon = "ae2:fluix_smart_dense_cable"
@@ -519,35 +760,104 @@ y = 4.5
 shape = "square"
 size = 1.0
 task = [
+  { item = "ae2:quartz_fiber", count = 4 },
+  { item = "ae2:fluix_glass_cable", count = 8 },
   { item = "ae2:fluix_smart_cable", count = 8 },
   { item = "ae2:fluix_smart_dense_cable", count = 8 },
 ]
 text = """
-Smart Cables carry 8 channels and display channel usage; Dense Cables carry 32 channels from your ME Controller.
+Quartz Fiber shares power without merging channels. Smart Cables carry 8 channels and display usage; Dense Cables carry 32 channels from your ME Controller.
 """
 
 [[quest]]
 key = "p2p"
-title = "P2P Tunnels & BetterP2P"
+title = "ME P2P Tunnels"
 deps = ["cables"]
 subtitle = "Networking"
 icon = "ae2:me_p2p_tunnel"
 x = 10.5
 y = 4.5
+shape = "hexagon"
+size = 1.25
+task = [{ item = "ae2:me_p2p_tunnel", count = 2 }]
+text = """
+Route 32 ME channels across your base through a single sub-network cable. Use one input tunnel and link any number of output tunnels.
+"""
+
+[[quest]]
+key = "p2p_variants"
+title = "FE, Item, Fluid & Redstone P2P"
+deps = ["p2p"]
+subtitle = "Networking"
+icon = "ae2:fe_p2p_tunnel"
+x = 10.5
+y = 6.5
 shape = "square"
 size = 1.0
 task = [
-  { item = "ae2:me_p2p_tunnel", count = 2 },
-  { item = "betterp2p:advanced_memory_card" },
+  { item = "ae2:fe_p2p_tunnel" },
+  { item = "ae2:item_p2p_tunnel" },
+  { item = "ae2:fluid_p2p_tunnel" },
+  { item = "ae2:redstone_p2p_tunnel" },
+  { item = "ae2:light_p2p_tunnel" },
 ]
 text = """
-Route 32 ME channels (or EU/items/fluids) across your base through a single sub-network cable. Use the Advanced Memory Card to bind P2P links cleanly.
+Attune a P2P Tunnel by right-clicking it with an energy, item, fluid, redstone, or light item to teleport utilities cleanly through your ME network.
+"""
+
+[[quest]]
+key = "better_p2p"
+title = "BetterP2P (Advanced Memory Card)"
+deps = ["p2p"]
+subtitle = "QoL"
+icon = "betterp2p:advanced_memory_card"
+x = 12.5
+y = 6.5
+shape = "hexagon"
+size = 1.25
+task = [{ item = "betterp2p:advanced_memory_card" }]
+text = """
+Right-click any P2P tunnel (or open the GUI) to view, rename, highlight, and bind all P2P links across your entire network from one screen!
+"""
+
+[[quest]]
+key = "condenser"
+title = "Matter Condenser & Singularity"
+deps = ["cables"]
+subtitle = "Quantum"
+icon = "ae2:condenser"
+x = 10.5
+y = 8.5
+shape = "square"
+size = 1.0
+task = [
+  { item = "ae2:condenser" },
+  { item = "ae2:matter_ball", count = 8 },
+  { item = "ae2:singularity" },
+]
+text = """
+Feed excess items or infinite Water into a Matter Condenser equipped with a 64k Storage Component to crush matter into Singularities.
+"""
+
+[[quest]]
+key = "quantum_singularity"
+title = "Quantum Entangled Singularity"
+deps = ["condenser"]
+subtitle = "Quantum"
+icon = "ae2:quantum_entangled_singularity"
+x = 12.5
+y = 8.5
+shape = "circle"
+size = 1.0
+task = [{ item = "ae2:quantum_entangled_singularity", count = 2 }]
+text = """
+Drop a Singularity and Ender Pearl Dust together with a tiny explosion to produce a paired set of Quantum Entangled Singularities.
 """
 
 [[quest]]
 key = "quantum_bridge"
 title = "Quantum Ring & Link Chamber"
-deps = ["p2p"]
+deps = ["p2p", "quantum_singularity"]
 subtitle = "Networking"
 icon = "ae2:quantum_link"
 x = 12.5
@@ -559,7 +869,7 @@ task = [
   { item = "ae2:quantum_link" },
 ]
 text = """
-Link your ME network across long distances and dimensions using Quantum Entangled Singularities.
+Link your ME network across long distances and dimensions by placing paired Quantum Entangled Singularities inside two Quantum Link Chambers.
 """
 
 [[quest]]
@@ -574,6 +884,7 @@ shape = "square"
 size = 1.0
 task = [
   { item = "ae2:wireless_access_point" },
+  { item = "ae2:wireless_booster", count = 4 },
   { item = "ae2wtlib:wireless_universal_terminal" },
   { item = "ae2wtlib:quantum_bridge_card" },
 ]
@@ -587,16 +898,17 @@ title = "ExtendedAE Wireless Connectors"
 deps = ["cables"]
 subtitle = "ExtendedAE"
 icon = "expatternprovider:wireless_connect"
-x = 10.5
+x = 14.5
 y = 6.5
 shape = "square"
 size = 1.0
 task = [
   { item = "expatternprovider:wireless_connect" },
+  { item = "expatternprovider:wireless_hub" },
   { item = "expatternprovider:wireless_tool" },
 ]
 text = """
-Transmit up to 32 channels wirelessly between two points without laying long cable runs.
+Transmit up to 32 channels wirelessly between two points or link multiple connectors cleanly through a Wireless Hub.
 """
 
 [[quest]]
@@ -617,13 +929,28 @@ text = """
 Monitor ME network energy, IO rates, and wireless bindings with GTNA's Quantum Network Terminal.
 """
 
+[[quest]]
+key = "me_placement_tool"
+title = "ME Placement Tool"
+deps = ["wireless"]
+subtitle = "QoL"
+icon = "meplacementtool:me_placement_tool"
+x = 14.5
+y = 8.5
+shape = "circle"
+size = 1.0
+task = [{ item = "meplacementtool:me_placement_tool" }]
+text = """
+Build directly from your ME network without cluttering your inventory.
+"""
+
 # ==============================================================================
-# GREGTECH & TYPEOMEGA ME INTEGRATION + PATTERN BUFFERS (y = 6.5 -> 8.5)
+# GREGTECH & TYPEOMEGA ME INTEGRATION + PATTERN BUFFERS (y = 4.5 -> 8.5)
 # ==============================================================================
 
 [[quest]]
 key = "buses"
-title = "Import, Export & Storage Buses"
+title = "Interface, Import, Export & Storage"
 deps = ["controller"]
 subtitle = "Logistics"
 icon = "ae2:storage_bus"
@@ -632,12 +959,50 @@ y = 4.5
 shape = "square"
 size = 1.0
 task = [
+  { item = "ae2:interface" },
   { item = "ae2:import_bus" },
   { item = "ae2:export_bus" },
   { item = "ae2:storage_bus" },
 ]
 text = """
 Connect drawers, chests, and GregTech machine hatches directly to your ME network.
+"""
+
+[[quest]]
+key = "level_emitters"
+title = "Level Emitters & Redstone Control"
+deps = ["buses"]
+subtitle = "Automation"
+icon = "ae2:level_emitter"
+x = 2.0
+y = 4.5
+shape = "circle"
+size = 1.0
+task = [
+  { item = "ae2:level_emitter" },
+  { item = "expatternprovider:threshold_level_emitter" },
+]
+text = """
+Emit redstone signals based on ME item or fluid stock to throttle machines or maintain exact stock levels with hysteresis.
+"""
+
+[[quest]]
+key = "planes"
+title = "Formation & Annihilation Planes"
+deps = ["buses"]
+subtitle = "Automation"
+icon = "ae2:formation_plane"
+x = 2.0
+y = 6.5
+shape = "circle"
+size = 1.0
+task = [
+  { item = "ae2:formation_plane" },
+  { item = "ae2:annihilation_plane" },
+  { item = "expatternprovider:active_formation_plane" },
+]
+text = """
+Automate in-world block placement, breaking, fluid pickup, and sub-network crafting farms.
 """
 
 [[quest]]
@@ -653,9 +1018,11 @@ size = 1.0
 task = [
   { item = "typeomega:me_interface_ii" },
   { item = "typeomega:me_interface_iii" },
+  { item = "typeomega:me_interface_iv" },
+  { item = "typeomega:me_interface_v" },
 ]
 text = """
-Type Omega's tiered ME Interfaces (II through V) provide expanded configuration and buffer slots.
+Type Omega's tiered ME Interfaces (II through V) provide expanded configuration and high-capacity buffer slots.
 """
 
 [[quest]]
@@ -695,7 +1062,7 @@ task = [
   { item = "typeomega:me_requestable_input_hatch" },
 ]
 text = """
-Stocking Hatches pull directly from ME storage; Requestable Hatches can trigger autocrafting when stock runs low!
+Stocking Hatches pull directly from ME storage; Requestable Hatches trigger autocrafting when stock runs low!
 """
 
 [[quest]]
@@ -738,7 +1105,7 @@ deps = ["gt_pattern_buffer"]
 subtitle = "GTNA"
 icon = "gtna:me_ultimate_pattern_buffer"
 x = 18.5
-y = 6.5
+y = 7.5
 shape = "octagon"
 size = 1.25
 task = [
@@ -759,20 +1126,22 @@ deps = ["gtna_pattern_buffers"]
 subtitle = "GTNA"
 icon = "gtna:pattern_buffer_copy_card"
 x = 20.5
-y = 6.5
+y = 7.5
 shape = "square"
 size = 1.0
 task = [
   { item = "gtna:pattern_buffer_copy_card" },
   { item = "gtna:pattern_buffer_cut_card" },
   { item = "gtna:pattern_buffer_upgrade_21" },
+  { item = "gtna:pattern_buffer_upgrade_32" },
+  { item = "gtna:pattern_buffer_upgrade_72" },
 ]
 text = """
 Copy, cut, or upgrade GTNA Pattern Buffers in-world while preserving all encoded patterns and slot configurations.
 """
 
 # ==============================================================================
-# AUTOMATION & QOL TOOLS (y = 6.5 -> 8.5)
+# AUTOMATION & QOL TOOLS (y = 5.5 -> 8.5)
 # ==============================================================================
 
 [[quest]]
@@ -791,9 +1160,30 @@ task = [
   { item = "ae2:fuzzy_card" },
   { item = "ae2:inverter_card" },
   { item = "ae2:crafting_card" },
+  { item = "ae2:equal_distribution_card" },
+  { item = "ae2:void_card" },
+  { item = "ae2:redstone_card" },
 ]
 text = """
-Boost bus speed, expand filter slots, ignore NBT/damage, invert filters, or trigger autocrafting on export.
+Boost bus speed, expand filter slots, ignore NBT/damage, invert filters, void overflow, balance distribution, control with redstone, or trigger autocrafting on export.
+"""
+
+[[quest]]
+key = "monitors"
+title = "Storage & Conversion Monitors"
+deps = ["upgrade_cards"]
+subtitle = "QoL"
+icon = "ae2:conversion_monitor"
+x = 8.0
+y = 8.5
+shape = "circle"
+size = 1.0
+task = [
+  { item = "ae2:storage_monitor" },
+  { item = "ae2:conversion_monitor" },
+]
+text = """
+Display live item or fluid quantities on any cable face and deposit/withdraw directly by clicking a Conversion Monitor.
 """
 
 [[quest]]
@@ -803,7 +1193,7 @@ deps = ["crafting_storage"]
 subtitle = "Automation"
 icon = "merequester:requester"
 x = 18.5
-y = 4.5
+y = 5.5
 shape = "square"
 size = 1.0
 task = [
@@ -812,19 +1202,4 @@ task = [
 ]
 text = """
 Automatically keep target quantities of items and fluids stocked in your ME network via autocrafting.
-"""
-
-[[quest]]
-key = "me_placement_tool"
-title = "ME Placement Tool"
-deps = ["wireless"]
-subtitle = "QoL"
-icon = "meplacementtool:me_placement_tool"
-x = 14.5
-y = 6.5
-shape = "circle"
-size = 1.0
-task = [{ item = "meplacementtool:me_placement_tool" }]
-text = """
-Build directly from your ME network without cluttering your inventory.
 """

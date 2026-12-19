@@ -1201,23 +1201,6 @@ text = """
 An optional machine of this stage: nothing in the book waits for it.
 """
 
-[[quest]]
-key = "dobra_grande"
-title = "Large Steam Bending"
-role = "side"
-deps = ["formas", "type0_1_steam_steel:esteira_hid"]
-subtitle = "Multiblock"
-icon = "gtna:large_steam_bending"
-x = -7.5
-y = 6.0
-shape = "gear"
-size = 1.0
-optional = true
-task = [{ item = "gtna:large_steam_bending" }]
-text = """
-An optional machine of this stage: nothing in the book waits for it.
-"""
-
 [exit]
 title = "LV Turbine and LV Assembler"
 deps = ["casco_pre"]

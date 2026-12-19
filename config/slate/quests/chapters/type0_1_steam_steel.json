@@ -22,6 +22,7 @@
       "subtitle": "{typeomega.quest.164B4BE647B71EEA.subtitle}",
       "description": [
         "{typeomega.quest.164B4BE647B71EEA.desc.0}",
+        "",
         "{typeomega.quest.164B4BE647B71EEA.desc.2}"
       ],
       "icon": "gtceu:lp_steam_solid_boiler",
@@ -99,6 +100,7 @@
       "subtitle": "{typeomega.quest.6A43F76F3DEA721C.subtitle}",
       "description": [
         "{typeomega.quest.6A43F76F3DEA721C.desc.0}",
+        "",
         "{typeomega.quest.6A43F76F3DEA721C.desc.2}"
       ],
       "icon": "modernspace:personal_space_portal",
@@ -382,6 +384,7 @@
       "subtitle": "{typeomega.quest.7A7547F9E1BDC0C0.subtitle}",
       "description": [
         "{typeomega.quest.7A7547F9E1BDC0C0.desc.0}",
+        "",
         "{typeomega.quest.7A7547F9E1BDC0C0.desc.2}"
       ],
       "icon": "gtceu:steam_input_bus",
@@ -490,6 +493,7 @@
       "subtitle": "{typeomega.quest.7D9973D7A8A90315.subtitle}",
       "description": [
         "{typeomega.quest.7D9973D7A8A90315.desc.0}",
+        "",
         "{typeomega.quest.7D9973D7A8A90315.desc.2}"
       ],
       "icon": "gtceu:bronze_normal_fluid_pipe",
@@ -567,6 +571,7 @@
       "subtitle": "{typeomega.quest.0334BCDCD770E15C.subtitle}",
       "description": [
         "{typeomega.quest.0334BCDCD770E15C.desc.0}",
+        "",
         "{typeomega.quest.0334BCDCD770E15C.desc.2}"
       ],
       "icon": "gtna:output_boost_steam_output_bus",
@@ -798,6 +803,7 @@
       "subtitle": "{typeomega.quest.7C516ACFFEF8B426.subtitle}",
       "description": [
         "{typeomega.quest.7C516ACFFEF8B426.desc.0}",
+        "",
         "{typeomega.quest.7C516ACFFEF8B426.desc.2}"
       ],
       "icon": "gtceu:coke_oven",
@@ -902,6 +908,7 @@
       "subtitle": "{typeomega.quest.6AC10718196C8411.subtitle}",
       "description": [
         "{typeomega.quest.6AC10718196C8411.desc.0}",
+        "",
         "{typeomega.quest.6AC10718196C8411.desc.2}"
       ],
       "icon": "gtceu:coke_oven_brick",
@@ -979,6 +986,7 @@
       "subtitle": "{typeomega.quest.0FD19E08FEFEAFB6.subtitle}",
       "description": [
         "{typeomega.quest.0FD19E08FEFEAFB6.desc.0}",
+        "",
         "{typeomega.quest.0FD19E08FEFEAFB6.desc.2}"
       ],
       "icon": "gtceu:lp_steam_alloy_smelter",
@@ -1056,6 +1064,7 @@
       "subtitle": "{typeomega.quest.587846968F14AA65.subtitle}",
       "description": [
         "{typeomega.quest.587846968F14AA65.desc.0}",
+        "",
         "{typeomega.quest.587846968F14AA65.desc.2}"
       ],
       "icon": "gtceu:lp_steam_furnace",
@@ -1133,6 +1142,7 @@
       "subtitle": "{typeomega.quest.50EF7B4DD553FCF4.subtitle}",
       "description": [
         "{typeomega.quest.50EF7B4DD553FCF4.desc.0}",
+        "",
         "{typeomega.quest.50EF7B4DD553FCF4.desc.2}"
       ],
       "icon": "minecraft:piston",
@@ -1210,6 +1220,7 @@
       "subtitle": "{typeomega.quest.77B373DD210F836C.subtitle}",
       "description": [
         "{typeomega.quest.77B373DD210F836C.desc.0}",
+        "",
         "{typeomega.quest.77B373DD210F836C.desc.2}"
       ],
       "icon": "gtceu:lp_steam_forge_hammer",
@@ -1288,6 +1299,7 @@
       "subtitle": "{typeomega.quest.2724B083A24C27AA.subtitle}",
       "description": [
         "{typeomega.quest.2724B083A24C27AA.desc.0}",
+        "",
         "{typeomega.quest.2724B083A24C27AA.desc.2}"
       ],
       "icon": "gtceu:lp_steam_extractor",
@@ -1365,6 +1377,7 @@
       "subtitle": "{typeomega.quest.0959C50D8804C302.subtitle}",
       "description": [
         "{typeomega.quest.0959C50D8804C302.desc.0}",
+        "",
         "{typeomega.quest.0959C50D8804C302.desc.2}"
       ],
       "icon": "gtceu:steam_machine_casing",
@@ -1442,6 +1455,7 @@
       "subtitle": "{typeomega.quest.2D7253EF0029E88F.subtitle}",
       "description": [
         "{typeomega.quest.2D7253EF0029E88F.desc.0}",
+        "",
         "{typeomega.quest.2D7253EF0029E88F.desc.2}"
       ],
       "icon": "gtceu:primitive_pump",
@@ -1519,6 +1533,7 @@
       "subtitle": "{typeomega.quest.6DD3FF83516104EC.subtitle}",
       "description": [
         "{typeomega.quest.6DD3FF83516104EC.desc.0}",
+        "",
         "{typeomega.quest.6DD3FF83516104EC.desc.2}"
       ],
       "icon": "gtceu:lp_steam_compressor",
@@ -1596,6 +1611,7 @@
       "subtitle": "{typeomega.quest.203B3D513E0C8E95.subtitle}",
       "description": [
         "{typeomega.quest.203B3D513E0C8E95.desc.0}",
+        "",
         "{typeomega.quest.203B3D513E0C8E95.desc.2}"
       ],
       "icon": "gtceu:steam_oven",
@@ -1674,6 +1690,7 @@
       "subtitle": "{typeomega.quest.1B29C4CBED16529E.subtitle}",
       "description": [
         "{typeomega.quest.1B29C4CBED16529E.desc.0}",
+        "",
         "{typeomega.quest.1B29C4CBED16529E.desc.2}"
       ],
       "icon": "gtceu:lp_steam_macerator",
@@ -1751,6 +1768,7 @@
       "subtitle": "{typeomega.quest.743B12E13BB593D2.subtitle}",
       "description": [
         "{typeomega.quest.743B12E13BB593D2.desc.0}",
+        "",
         "{typeomega.quest.743B12E13BB593D2.desc.2}"
       ],
       "icon": "gtceu:wrought_iron_plate",
@@ -1931,6 +1949,7 @@
       "subtitle": "{typeomega.quest.4346B72442CBDAC2.subtitle}",
       "description": [
         "{typeomega.quest.4346B72442CBDAC2.desc.0}",
+        "",
         "{typeomega.quest.4346B72442CBDAC2.desc.2}"
       ],
       "icon": "gtceu:fireclay_dust",
@@ -2085,6 +2104,7 @@
       "subtitle": "{typeomega.quest.38C765ED930DB32A.subtitle}",
       "description": [
         "{typeomega.quest.38C765ED930DB32A.desc.0}",
+        "",
         "{typeomega.quest.38C765ED930DB32A.desc.2}"
       ],
       "icon": "gtceu:steam_grinder",
@@ -2240,6 +2260,7 @@
       "subtitle": "{typeomega.quest.4321142F932C317C.subtitle}",
       "description": [
         "{typeomega.quest.4321142F932C317C.desc.0}",
+        "",
         "{typeomega.quest.4321142F932C317C.desc.2}"
       ],
       "icon": "gtceu:primitive_blast_furnace",
@@ -2317,7 +2338,9 @@
       "title": "{typeomega.quest.6B2722D1D7162AEC.title}",
       "subtitle": "{typeomega.quest.6B2722D1D7162AEC.subtitle}",
       "description": [
-        "{typeomega.quest.6B2722D1D7162AEC.desc.0}"
+        "{typeomega.quest.6B2722D1D7162AEC.desc.0}",
+        "",
+        "{typeomega.quest.6B2722D1D7162AEC.desc.2}"
       ],
       "icon": "gtna:large_steam_crusher",
       "x": 12.5,
@@ -2498,6 +2521,7 @@
       "subtitle": "{typeomega.quest.423694DE631AB3C6.subtitle}",
       "description": [
         "{typeomega.quest.423694DE631AB3C6.desc.0}",
+        "",
         "{typeomega.quest.423694DE631AB3C6.desc.2}"
       ],
       "icon": "gtna:large_steam_compressor",
@@ -2575,6 +2599,7 @@
       "subtitle": "{typeomega.quest.69B5E42EDE84D9AA.subtitle}",
       "description": [
         "{typeomega.quest.69B5E42EDE84D9AA.desc.0}",
+        "",
         "{typeomega.quest.69B5E42EDE84D9AA.desc.2}"
       ],
       "icon": "gtna:hydraulic_motor",
@@ -2652,6 +2677,7 @@
       "subtitle": "{typeomega.quest.090F3C43F84DD599.subtitle}",
       "description": [
         "{typeomega.quest.090F3C43F84DD599.desc.0}",
+        "",
         "{typeomega.quest.090F3C43F84DD599.desc.2}"
       ],
       "icon": "gtceu:steel_ingot",
@@ -2729,6 +2755,7 @@
       "subtitle": "{typeomega.quest.48DEACDF775A1B95.subtitle}",
       "description": [
         "{typeomega.quest.48DEACDF775A1B95.desc.0}",
+        "",
         "{typeomega.quest.48DEACDF775A1B95.desc.2}"
       ],
       "icon": "gtceu:steel_plate",
@@ -3034,6 +3061,7 @@
       "subtitle": "{typeomega.quest.731EC2164C9362FD.subtitle}",
       "description": [
         "{typeomega.quest.731EC2164C9362FD.desc.0}",
+        "",
         "{typeomega.quest.731EC2164C9362FD.desc.2}"
       ],
       "icon": "gtceu:sticky_resin",
@@ -3111,6 +3139,7 @@
       "subtitle": "{typeomega.quest.32820CDEC578A20B.subtitle}",
       "description": [
         "{typeomega.quest.32820CDEC578A20B.desc.0}",
+        "",
         "{typeomega.quest.32820CDEC578A20B.desc.2}"
       ],
       "icon": "gtna:hydraulic_piston",
@@ -3264,6 +3293,7 @@
       "subtitle": "{typeomega.quest.1C469E2F95EAB539.subtitle}",
       "description": [
         "{typeomega.quest.1C469E2F95EAB539.desc.0}",
+        "",
         "{typeomega.quest.1C469E2F95EAB539.desc.2}"
       ],
       "icon": "gtceu:red_alloy_ingot",
@@ -3341,6 +3371,7 @@
       "subtitle": "{typeomega.quest.7E59F9814E34CC4D.subtitle}",
       "description": [
         "{typeomega.quest.7E59F9814E34CC4D.desc.0}",
+        "",
         "{typeomega.quest.7E59F9814E34CC4D.desc.2}"
       ],
       "icon": "gtceu:raw_rubber_dust",
@@ -3419,6 +3450,7 @@
       "subtitle": "{typeomega.quest.5A81C8BAF3DE72A9.subtitle}",
       "description": [
         "{typeomega.quest.5A81C8BAF3DE72A9.desc.0}",
+        "",
         "{typeomega.quest.5A81C8BAF3DE72A9.desc.2}"
       ],
       "icon": "gtna:clay_compound_ingot",
@@ -3573,6 +3605,7 @@
       "subtitle": "{typeomega.quest.3AFE21A6444616BE.subtitle}",
       "description": [
         "{typeomega.quest.3AFE21A6444616BE.desc.0}",
+        "",
         "{typeomega.quest.3AFE21A6444616BE.desc.2}"
       ],
       "icon": "gtceu:red_alloy_single_wire",
@@ -3650,6 +3683,7 @@
       "subtitle": "{typeomega.quest.2317CDBDF7CB37FA.subtitle}",
       "description": [
         "{typeomega.quest.2317CDBDF7CB37FA.desc.0}",
+        "",
         "{typeomega.quest.2317CDBDF7CB37FA.desc.2}"
       ],
       "icon": "gtceu:empty_mold",
@@ -4196,6 +4230,7 @@
       "subtitle": "{typeomega.quest.534EC8CA832BE653.subtitle}",
       "description": [
         "{typeomega.quest.534EC8CA832BE653.desc.0}",
+        "",
         "{typeomega.quest.534EC8CA832BE653.desc.2}"
       ],
       "icon": "gtceu:rubber_plate",
@@ -4274,6 +4309,7 @@
       "subtitle": "{typeomega.quest.1C562A93B4539A2A.subtitle}",
       "description": [
         "{typeomega.quest.1C562A93B4539A2A.desc.0}",
+        "",
         "{typeomega.quest.1C562A93B4539A2A.desc.2}"
       ],
       "icon": "gtceu:rubber_ingot",
@@ -4353,6 +4389,7 @@
       "subtitle": "{typeomega.quest.3A2208DC38311DE3.subtitle}",
       "description": [
         "{typeomega.quest.3A2208DC38311DE3.desc.0}",
+        "",
         "{typeomega.quest.3A2208DC38311DE3.desc.2}"
       ],
       "icon": "gtna:hydraulic_pump",
@@ -4431,6 +4468,7 @@
       "subtitle": "{typeomega.quest.1E808702A93D657C.subtitle}",
       "description": [
         "{typeomega.quest.1E808702A93D657C.desc.0}",
+        "",
         "{typeomega.quest.1E808702A93D657C.desc.2}"
       ],
       "icon": "gtna:large_steam_mixer",
@@ -4509,6 +4547,7 @@
       "subtitle": "{typeomega.quest.63096A79570D839C.subtitle}",
       "description": [
         "{typeomega.quest.63096A79570D839C.desc.0}",
+        "",
         "{typeomega.quest.63096A79570D839C.desc.2}"
       ],
       "icon": "gtna:precision_steam_component",
@@ -4765,6 +4804,7 @@
       "subtitle": "{typeomega.quest.125341E0F130BAA9.subtitle}",
       "description": [
         "{typeomega.quest.125341E0F130BAA9.desc.0}",
+        "",
         "{typeomega.quest.125341E0F130BAA9.desc.2}"
       ],
       "icon": "gtceu:red_alloy_single_cable",
@@ -4995,7 +5035,10 @@
       "subtitle": "{typeomega.quest.22DC215279C57978.subtitle}",
       "description": [
         "{typeomega.quest.22DC215279C57978.desc.0}",
-        "{typeomega.quest.22DC215279C57978.desc.2}"
+        "",
+        "{typeomega.quest.22DC215279C57978.desc.2}",
+        "",
+        "{typeomega.quest.22DC215279C57978.desc.4}"
       ],
       "icon": "gtceu:sulfur_dust",
       "x": 21.0,
@@ -5072,6 +5115,7 @@
       "subtitle": "{typeomega.quest.0C279A952A81DC96.subtitle}",
       "description": [
         "{typeomega.quest.0C279A952A81DC96.desc.0}",
+        "",
         "{typeomega.quest.0C279A952A81DC96.desc.2}"
       ],
       "icon": "gtna:hydraulic_arm",
@@ -5149,6 +5193,7 @@
       "subtitle": "{typeomega.quest.16061EF55BA34EF3.subtitle}",
       "description": [
         "{typeomega.quest.16061EF55BA34EF3.desc.0}",
+        "",
         "{typeomega.quest.16061EF55BA34EF3.desc.2}"
       ],
       "icon": "gtna:steam_manufacturer",
@@ -5226,6 +5271,7 @@
       "subtitle": "{typeomega.quest.44C0786964D12BC1.subtitle}",
       "description": [
         "{typeomega.quest.44C0786964D12BC1.desc.0}",
+        "",
         "{typeomega.quest.44C0786964D12BC1.desc.2}"
       ],
       "icon": "gtna:wireless_steam_output_hatch",
@@ -5379,6 +5425,7 @@
       "subtitle": "{typeomega.quest.675852E9FEC00322.subtitle}",
       "description": [
         "{typeomega.quest.675852E9FEC00322.desc.0}",
+        "",
         "{typeomega.quest.675852E9FEC00322.desc.2}"
       ],
       "icon": "gtna:hydraulic_conveyor",
@@ -5560,6 +5607,7 @@
       "subtitle": "{typeomega.quest.357AE9759AFE72EF.subtitle}",
       "description": [
         "{typeomega.quest.357AE9759AFE72EF.desc.0}",
+        "",
         "{typeomega.quest.357AE9759AFE72EF.desc.2}"
       ],
       "icon": "gtceu:vacuum_tube",
@@ -5639,6 +5687,7 @@
       "subtitle": "{typeomega.quest.2B456C9D8FD56EB8.subtitle}",
       "description": [
         "{typeomega.quest.2B456C9D8FD56EB8.desc.0}",
+        "",
         "{typeomega.quest.2B456C9D8FD56EB8.desc.2}"
       ],
       "icon": "gtceu:glass_tube",
@@ -5717,6 +5766,7 @@
       "subtitle": "{typeomega.quest.610CA7ED37D686E5.subtitle}",
       "description": [
         "{typeomega.quest.610CA7ED37D686E5.desc.0}",
+        "",
         "{typeomega.quest.610CA7ED37D686E5.desc.2}"
       ],
       "icon": "minecraft:glass",
@@ -5792,7 +5842,9 @@
       "subtitle": "{typeomega.quest.1E5A7FFE981D110B.subtitle}",
       "description": [
         "{typeomega.quest.1E5A7FFE981D110B.desc.0}",
+        "",
         "{typeomega.quest.1E5A7FFE981D110B.desc.2}",
+        "",
         "{typeomega.quest.1E5A7FFE981D110B.desc.4}"
       ],
       "icon": "gtceu:lv_machine_hull",
@@ -5989,6 +6041,31 @@
       "tags": [],
       "silent": true,
       "teamXp": -1
+    },
+    {
+      "id": "typeomega_quest_3a8659c8a7129c23",
+      "title": "{typeomega.quest.3A8659C8A7129C23.title}",
+      "x": 24.75,
+      "y": -3.75,
+      "shape": "gear",
+      "size": 1.0,
+      "subtitle": "{typeomega.quest.3A8659C8A7129C23.subtitle}",
+      "description": [
+        "{typeomega.quest.3A8659C8A7129C23.desc.0}"
+      ],
+      "icon": "gtna:large_steam_bending",
+      "deps": [
+        "typeomega_quest_675852e9fec00322"
+      ],
+      "optional": true,
+      "tasks": [
+        {
+          "type": "item",
+          "item": "gtna:large_steam_bending",
+          "count": 1,
+          "consume": true
+        }
+      ]
     }
   ],
   "decorations": []

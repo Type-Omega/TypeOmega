@@ -935,10 +935,10 @@
     },
     {
       "mod_id": "gtna",
-      "filename": "gtna-0.6.17.jar",
-      "sha256": "6a9840f3aa851ea1d4ff2c808174d79217460ec93c4952bb6b22101471063be8",
+      "filename": "gtna-0.6.18.jar",
+      "sha256": "b6f53dfc6b86df549cc4e994126790a6131cf409a950a39c315b02d896c87d31",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-d566-releases/gtna-0.6.17.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-19-releases/gtna-0.6.18.jar",
       "requires": []
     },
     {
@@ -1485,9 +1485,9 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "a3fb2106ece365b14f51b484cb130a920387e9b4b08b53871addea814be4f4a2",
+      "sha256": "4157522a7e05b40c0edeec913e1e6ae7f9a2f3fd2ad02bd60c059a0efe302f2d",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-18-star-lifter/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-19-releases/typeomega-0.1.0.jar",
       "requires": []
     },
     {

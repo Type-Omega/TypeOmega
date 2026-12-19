@@ -512,6 +512,8 @@ size = 1.25
 task = [{ item = "gtna:large_steam_crusher" }]
 text = """
 The &eLarge Steam Crusher&r crushes with &6parallels&r. The ore never saw it coming.
+
+&6Tip:&r Earth has no Sulfur veins (the Nether is gated behind Mars) — crushing ores here gives your first &eSulfur&r as a byproduct!
 """
 
 [[quest]]
@@ -998,6 +1000,8 @@ task = [{ item = "gtceu:sulfur_dust" }]
 text = """
 &eSulfur&r: smells like progress. Needed to vulcanise rubber.
 
+&6Where to find it:&r There are &cno Sulfur veins on Earth&r and the Nether is gated behind Mars. Build the &eLarge Steam Crusher&r (or crush sulfur-bearing ores in a macerator) to get your first Sulfur as a &6byproduct&r!
+
 Needed for: Rubber.
 """
 
@@ -1086,7 +1090,24 @@ task = [{ item = "gtna:hydraulic_conveyor" }]
 text = """
 The &eHydraulic Conveyor&r works as a &6cover&r that moves &eitems&r in and out of machines, like the LV conveyor. Your arms finally get a break.
 
-Needed for: Large Steam Alloy Smelter, Steam Manufacturer.
+Needed for: Large Steam Alloy Smelter, Large Steam Bending, Steam Manufacturer.
+"""
+
+[[quest]]
+key = "dobra_grande"
+title = "Large Steam Bending"
+role = "side"
+deps = ["esteira_hid"]
+subtitle = "Steam"
+icon = "gtna:large_steam_bending"
+x = 24.75
+y = -3.75
+shape = "gear"
+size = 1.0
+optional = true
+task = [{ item = "gtna:large_steam_bending" }]
+text = """
+The &eLarge Steam Bending Machine&r turns ingots into plates and foils in bulk using steam. Uses only Steam-era hydraulic parts — no LV required!
 """
 
 [[quest]]
