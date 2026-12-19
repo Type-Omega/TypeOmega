@@ -9808,6 +9808,7 @@ typeomega:conductive_alloy_single_wire
 typeomega:contact_converter
 typeomega:crushed_phase_matrix_ore
 typeomega:cryolite_dust
+typeomega:cryo_fissile_reactor
 typeomega:deepslate_phase_matrix_ore
 typeomega:diaphragm_cell
 typeomega:diorite_phase_matrix_ore
