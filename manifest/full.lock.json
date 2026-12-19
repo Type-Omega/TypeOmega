@@ -1450,17 +1450,17 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "9a3b87cb45c738332254e60bae4d5375c864a86ef1450ecb32a769ee536f3cf9",
+      "sha256": "a3fb2106ece365b14f51b484cb130a920387e9b4b08b53871addea814be4f4a2",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-d566-releases/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-18-star-lifter/typeomega-0.1.0.jar",
       "requires": []
     },
     {
       "mod_id": "typeomegalib",
-      "filename": "typeomega-lib-0.9.16.jar",
-      "sha256": "07ff5959601bb5b46fb0498bfad6a559064289ea4363736ebbe437eb2c67625f",
+      "filename": "typeomega-lib-0.9.17.jar",
+      "sha256": "64d0829527027eb5e9364735b4c6bcb0ab49f630f5c7ece0b4e1aaace8c3b9de",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-14-releases/typeomega-lib-0.9.16.jar",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-18-star-lifter/typeomega-lib-0.9.17.jar",
       "requires": []
     },
     {
