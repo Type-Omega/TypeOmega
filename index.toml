@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.pt-BR.md"
-hash = "6e7fbed520615359a08de9dd98c440a1110dcd6f8722af03e63f5255b26eec1a"
+hash = "6b6944fd32e670650253943a23e561d09ca6f1a89846fcffe6c96bb36f6c3ac0"
 
 [[files]]
 file = "README.zh-CN.md"
-hash = "02471a530e6a24b8f1c64f97f807ed2ffbd7acc7ca0f3cf1f7753e017d17ce63"
+hash = "aa4b3e42f05c51337a6da718543ca47dc6d5fb92ff2a6316ce026bcd56b52920"
 
 [[files]]
 file = "config/ModernUI/bootstrap.properties"
@@ -362,15 +362,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "0653f01ef9fbe24970cf3764735b976a2c30e55df8fc56dd548c9495d95a0148"
+hash = "ad62015074e7cc24456edc6a8a98242b08436d886f2768a2e67e5a2485ccb69c"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "d850e922fa182f8d290975fa4ee7c800379c3c8622d81d9c69ce4bb5a0cc0840"
+hash = "de25f360c8e0535147893e56a70c2025a3ec911e363be5a8e33064fad141619f"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "41b1888ebe832cde8489d2828c0947ed3e282ecc12648818d4918d85785906dd"
+hash = "1461a968213ef3298c7a35b2260fa43742e711ab0ddb0f7064ce89cd7b7a3620"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
