@@ -1799,7 +1799,7 @@
  "typeomega.quest.0AB8BFAF6C72A8F9.desc.2": "用于：月球地图。",
  "typeomega.quest.0C09B9342F8E9FBE.title": "月球地图",
  "typeomega.quest.0C09B9342F8E9FBE.subtitle": "里程碑",
- "typeomega.quest.0C09B9342F8E9FBE.desc.0": "在&6航天发射中心（480 EU/t）&r中用 &e1 个月球探测器&r和 &e1,000 mB 火箭燃料&r执行&6月球勘测&r任务，生成&e月球勘测数据&r。每位登月玩家的背包里都需要一份。",
+ "typeomega.quest.0C09B9342F8E9FBE.desc.0": "在同一维度内建成航天发射场和一座距离不超过 &e48 格的火箭组装机&r。等航天发射场显示已连接后，完成维护并接入 HV 供电。运行 &6月球勘测（480 EU/t）&r 时，投入 &e1 个月球探测器&r和 &e1,000 mB 火箭燃料&r。任务产出 &e1 份月球勘测数据&r；每位登月玩家都要携带一份。",
  "typeomega.quest.0C09B9342F8E9FBE.desc.2": "用于：登陆月球。",
  "typeomega.quest.7B9854075AA4604C.title": "月球指南",
  "typeomega.quest.7B9854075AA4604C.subtitle": "提示",

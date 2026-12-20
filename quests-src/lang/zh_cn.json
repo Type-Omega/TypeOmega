@@ -3885,7 +3885,7 @@
  "Rubidium": "铷",
  "Ruby Lens": "红宝石透镜",
  "Ruby for logic, emerald for memory, sapphire for the power chips. Exquisite gems on the MV Lathe.": "红宝石用于逻辑，绿宝石用于存储，蓝宝石用于电源芯片。在MV车床上加工精致宝石。",
- "Run the &6Lunar Survey&r mission in the &6Cosmodrome (480 EU/t)&r using &e1x Lunar Probe&r and &e1,000 mB Rocket Fuel&r to generate &eLunar Survey Data&r. Every player landing on the Moon needs a copy in inventory.": "在&6航天发射中心（480 EU/t）&r中用 &e1 个月球探测器&r和 &e1,000 mB 火箭燃料&r执行&6月球勘测&r任务，生成&e月球勘测数据&r。每位登月玩家的背包里都需要一份。",
+ "Form the Cosmodrome and a &eRocket Assembler within 48 blocks of it&r in the same dimension. Wait for the Cosmodrome to show the link, repair maintenance, and supply HV power. For &6Lunar Survey (480 EU/t)&r, load &e1 Lunar Probe&r and &e1,000 mB of Rocket Fuel&r. The mission gives &e1 Lunar Survey Data&r; every player landing on the Moon needs a copy.": "在同一维度内建成航天发射场和一座距离不超过 &e48 格的火箭组装机&r。等航天发射场显示已连接后，完成维护并接入 HV 供电。运行 &6月球勘测（480 EU/t）&r 时，投入 &e1 个月球探测器&r和 &e1,000 mB 火箭燃料&r。任务产出 &e1 份月球勘测数据&r；每位登月玩家都要携带一份。",
  "Runs &e120 EU/t&r chemical recipes, including the &6Bayer Process&r for Alumina and &6Contact Sulfuric Acid&r.": "运行 &e120 EU/t&r 的化学配方，包括制氧化铝的&6拜耳法&r和&6接触法硫酸&r。",
  "Runs multi-step chemical reactions in one multiblock with perfect overclocks.": "在一个多方块内完成多步化学反应，并享有无损超频。",
  "Ruthenium": "钌",
