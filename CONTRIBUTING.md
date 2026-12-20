@@ -4,7 +4,7 @@ Thanks for helping! The pack is in early development, so the most useful things 
 
 1. **Playtesting Start → Steam → LV.** Play from a fresh world and note where it's slow or confusing, or where a quest doesn't tell you what to do next.
 2. **Finding broken progression:** impossible recipes, circular recipes, recipes that skip a tier, rewards that make a later quest pointless.
-3. **Quest text:** tone, typos, clearer explanations. English is the main language. PT-BR and ZH come later.
+3. **Quest text:** tone, typos, clearer explanations. English is the source language. Update EN, PT-BR, and Simplified Chinese together when changing player-facing quest text.
 
 ## Reporting a problem
 
@@ -24,7 +24,7 @@ Open an issue with:
   ```
   The static check does not replace recipe reachability or a survival playtest. Use `--registry DIR` with a fresh Forge export to check simple item and fluid references.
 - **Mods:** don't add jars or `.pw.toml` files by hand. Propose the mod in an issue first. If it's accepted, it goes into the lock with `tools/pack.py lock` and `mods/` is regenerated with `tools/packwiz_sync.py`.
-- **Machines and recipes** live in Java (TypeOmega Core and GTNA). KubeJS is only for small tweaks.
+- **Machines and recipes** live in Java (TypeOmega Core and GTNA). The pack does not ship KubeJS. Players may install it for personal customizations.
 - **Art:** don't replace existing textures. Propose new ones in an issue.
 
 ## Design rules
