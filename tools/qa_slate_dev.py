@@ -3,22 +3,27 @@
 
 This is not a Slate exporter or a Forge/playthrough test. The Type Omega
 authoring TOML identifies the chapters; the shipped JSON defines gameplay.
+Project item tags are checked in the locked Core JAR. An optional Forge
+export checks registry IDs, not SNBT payloads or the runtime contents of tags.
 """
 from __future__ import annotations
 
 import argparse
 from collections import Counter, deque
 from hashlib import sha256
+from io import BytesIO
 import json
 import math
 from pathlib import Path
 import re
 import sys
 import tomllib
+from zipfile import BadZipFile, ZipFile
 
 
 SLATE = Path("config/slate/quests")
 SOURCE = Path("quests-src/book.toml")
+LOCK = Path("manifest/full.lock.json")
 LANG = Path("config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang")
 LOCALES = ("en_us", "pt_br", "zh_cn")
 # ROADMAP: First Fire precedes Steam, the Moon closes HV. Later chapters are
@@ -211,17 +216,95 @@ def registry_refs(chapters: dict[str, dict]):
             yield from item_rewards(quest.get("rewards", []), f"{context} rewards")
 
 
-def check_registry(chapters: dict[str, dict], read_export) -> dict:
+def item_base_with_snbt(value: str) -> str | None:
+    """Recognize one compound suffix without claiming to parse or validate SNBT."""
+    base, brace, tail = value.partition("{")
+    if not brace or RESOURCE_ID.fullmatch(base) is None:
+        return None
+    depth = 1
+    quote = ""
+    escaped = False
+    for i, char in enumerate(tail):
+        if quote:
+            if escaped:
+                escaped = False
+            elif char == "\\":
+                escaped = True
+            elif char == quote:
+                quote = ""
+        elif char in ("'", '"'):
+            quote = char
+        elif char == "{":
+            depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0:
+                return base if i == len(tail) - 1 else None
+    return None
+
+
+def check_project_item_tags(chapters: dict[str, dict], get, index: dict) -> dict:
+    """Check Type Omega item tag declarations in the locked, indexed Core JAR."""
+    tags: dict[str, list[str]] = {}
+    for kind, context, value in registry_refs(chapters):
+        if (kind == "item" and isinstance(value, str) and value.startswith("#typeomega:")
+                and RESOURCE_ID.fullmatch(value[1:])):
+            tags.setdefault(value[1:], []).append(context)
+    if not tags:
+        return {"references_checked": 0, "definitions_checked": []}
+
+    lock = json_object(get(LOCK), LOCK.as_posix())
+    core = [entry for entry in lock["mods"] if entry.get("mod_id") == "typeomega"]
+    require(len(core) == 1, f"{LOCK}: expected one locked Type Omega Core JAR")
+    filename = core[0]["filename"]
+    require(isinstance(filename, str) and re.fullmatch(r"[A-Za-z0-9_.+-]+\.jar", filename),
+            f"{LOCK}: invalid Type Omega Core JAR filename")
+    # The lock may record the author's local build path; check the shipped copy only.
+    jar_path = Path("mods") / filename
+    data = get(jar_path)
+    digest = sha256(data).hexdigest()
+    require(core[0].get("sha256") == digest, f"{jar_path}: SHA-256 differs from {LOCK}")
+    require(any(entry["file"] == jar_path.as_posix() and entry["hash"] == digest for entry in index["files"]),
+            f"index.toml: missing or stale hash for {jar_path}")
+
+    try:
+        with ZipFile(BytesIO(data)) as jar:
+            members = Counter(jar.namelist())
+            for tag, contexts in sorted(tags.items()):
+                namespace, path = tag.split(":", 1)
+                name = f"data/{namespace}/tags/items/{path}.json"
+                context = f"{contexts[0]}: #{tag}"
+                require(members[name] == 1, f"{context}: expected one {name} declaration in {jar_path}")
+                declaration = json_object(jar.read(name), f"{jar_path}:{name}")
+                require(isinstance(declaration.get("values"), list),
+                        f"{context}: {jar_path}:{name} must declare a values array")
+    except BadZipFile as exc:
+        raise ValueError(f"{jar_path}: invalid JAR: {exc}") from exc
+
+    return {
+        "references_checked": sum(map(len, tags.values())),
+        "definitions_checked": sorted(tags),
+        "source": jar_path.as_posix(),
+        "source_sha256": digest,
+    }
+
+
+def check_registry(chapters: dict[str, dict], read_export, verified_item_tags=()) -> dict:
     names = {"item": "items.txt", "fluid": "fluids.txt"}
     checked: Counter[str] = Counter()
     skipped: Counter[str] = Counter()
     entries: dict[str, set[str]] = {}
     digests = {}
     missing = []
+    item_bases_checked = 0
     for kind, context, value in registry_refs(chapters):
-        # Tags, SNBT/components, alternatives, implicit namespaces and other
-        # non-simple forms are not equivalent to raw registry IDs.
-        if not isinstance(value, str) or RESOURCE_ID.fullmatch(value) is None:
+        if kind == "item" and isinstance(value, str) and value.startswith("#") and value[1:] in verified_item_tags:
+            continue  # Report separately: a physical declaration is not a registry ID.
+        simple = isinstance(value, str) and RESOURCE_ID.fullmatch(value) is not None
+        base = value if simple else None
+        if not simple and kind == "item" and isinstance(value, str):
+            base = item_base_with_snbt(value)
+        if base is None:
             skipped[kind] += 1
             continue
         filename = names[kind]
@@ -232,15 +315,20 @@ def check_registry(chapters: dict[str, dict], read_export) -> dict:
                     f"{filename}: expected a nonempty registry export with one resource ID per line")
             entries[kind] = lines
             digests[filename] = sha256(payload).hexdigest()
-        checked[kind] += 1
-        if value not in entries[kind]:
-            missing.append(f"{context}: {value} not found in {filename}")
+        if simple:
+            checked[kind] += 1
+        else:
+            item_bases_checked += 1
+        if base not in entries[kind]:
+            reference = value if simple else f"base item ID {base} (SNBT suffix not checked)"
+            missing.append(f"{context}: {reference} not found in {filename}")
     if missing:
         details = "\n".join(missing[:25])
         suffix = f"\n... and {len(missing) - 25} more" if len(missing) > 25 else ""
         raise ValueError(f"{len(missing)} unknown explicit registry reference(s):\n{details}{suffix}")
     return {
         "checked": {kind: checked[kind] for kind in names},
+        "item_base_ids_checked": item_bases_checked,
         "skipped_non_simple": {kind: skipped[kind] for kind in names},
         "export_sha256": digests,
     }
@@ -261,14 +349,6 @@ def audit(root: Path, registry: Path | None = None) -> dict:
     source_bytes = get(SOURCE)
     chapters = {p.stem: json_object(data, p.as_posix()) for p, data in chapter_bytes.items()}
     report = check_book(json_object(book_bytes, book_path.as_posix()), chapters, tomllib.loads(source_bytes.decode()))
-    if registry is not None:
-        def read_export(filename: str) -> bytes:
-            try:
-                return (registry / filename).read_bytes()
-            except OSError as exc:
-                raise ValueError(f"registry export {filename}: {exc.strerror}") from exc
-
-        report["registry"] = check_registry(chapters, read_export)
     references: set[str] = set()
     for data in (book_bytes, *chapter_bytes.values()):
         references.update(TRANSLATION.findall(data.decode()))
@@ -283,6 +363,16 @@ def audit(root: Path, registry: Path | None = None) -> dict:
     index_sha256 = sha256(index_bytes).hexdigest()
     require(manifest.get("file") == "index.toml" and manifest.get("hash-format") == "sha256"
             and manifest.get("hash") == index_sha256, "pack.toml: missing or stale index.toml hash")
+    tags = check_project_item_tags(chapters, get, index)
+    report["project_item_tag_definitions"] = tags
+    if registry is not None:
+        def read_export(filename: str) -> bytes:
+            try:
+                return (registry / filename).read_bytes()
+            except OSError as exc:
+                raise ValueError(f"registry export {filename}: {exc.strerror}") from exc
+
+        report["registry"] = check_registry(chapters, read_export, tags["definitions_checked"])
     report["runtime_sha256"] = digests
     report["authoring_book_toml_sha256"] = sha256(source_bytes).hexdigest()
     report["packwiz_index_sha256"] = index_sha256
@@ -292,7 +382,7 @@ def audit(root: Path, registry: Path | None = None) -> dict:
 def main() -> int:
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1], help="modpack root")
-    cli.add_argument("--registry", type=Path, help="Forge export directory for explicit item/fluid IDs")
+    cli.add_argument("--registry", type=Path, help="Forge export directory for item/fluid registry IDs (SNBT item bases only)")
     cli.add_argument("--json", action="store_true", help="include counts and artifact SHA-256 in JSON")
     args = cli.parse_args()
     try:
@@ -308,9 +398,16 @@ def main() -> int:
         print("First Fire–HV: " + " → ".join(f"{ch} ({report['chapters'][ch]})" for ch in report["steam_to_hv_route"]))
         print(f"Locale keys: {report['locale_keys']}. Indexed book + locales: {len(report['runtime_sha256'])} files.")
         print(f"Packwiz index SHA-256: {report['packwiz_index_sha256']}")
+        tags = report["project_item_tag_definitions"]
+        if tags["references_checked"]:
+            print(f"Project item tags: {tags['references_checked']} references found in "
+                  f"{len(tags['definitions_checked'])} declarations in {tags['source']} "
+                  "(not resolved by Forge).")
         if "registry" in report:
-            print(f"Registry IDs: {report['registry']['checked']} checked; "
-                  f"{report['registry']['skipped_non_simple']} non-simple references skipped.")
+            registry = report["registry"]
+            print(f"Registry IDs: {registry['checked']} plain IDs checked; "
+                  f"{registry['item_base_ids_checked']} item base IDs checked (SNBT payloads not validated); "
+                  f"{registry['skipped_non_simple']} unsupported references skipped.")
     return 0
 
 
