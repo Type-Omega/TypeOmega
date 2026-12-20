@@ -566,7 +566,7 @@ hash = "7fbec04ae79b3d743eab9a3b9bcb422899b01defdea4684b2dd12f4d4527f96e"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_1_steam_steel.json"
-hash = "ba2cdd7b74480cee7c87c091a3a95ed4b34e6c66a4d16f92cc50f58c46e615b9"
+hash = "aa43d986a039126262fac0fdb35802a4572e556fe103fe99be7b232d42b92846"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_2_electricity.json"
