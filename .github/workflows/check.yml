@@ -1,6 +1,6 @@
 name: Check
 
-# Runs on every push and pull request: the packwiz index must be up to date and every quest must be reachable.
+# Runs on every push and pull request: verify the Packwiz index and the Slate book shipped by this checkout.
 on:
   push:
   pull_request:
@@ -19,11 +19,9 @@ jobs:
           nix develop --command packwiz refresh
           git diff --exit-code -- index.toml pack.toml \
             || { echo "::error::Run 'packwiz refresh' and commit index.toml/pack.toml"; exit 1; }
-      - name: Quest book builds and every quest is reachable
+      - name: Shipped Slate book, progression graph, translations and index
         run: |
-          python3 tools/questgen.py build
-          python3 tools/questgen.py check
-          git diff --exit-code -- config/openloader/resources/typeomega_quests quests-src/lang \
-            || { echo "::error::Run 'python3 tools/questgen.py build' and commit the generated chapters"; exit 1; }
+          python3 -B tools/qa_slate_dev.py
+          python3 -B -m unittest discover -s tools -p 'test_qa_slate_dev.py'
       - name: Book entry (Welcome and 0.0) is intact
         run: python3 tools/qa_start_quests.py

@@ -993,7 +993,7 @@
       "description": [
         "{typeomega.quest.59366F48C26D7607.desc.0}"
       ],
-      "icon": "sophisticatedbackpacks:backpack",
+      "icon": "gregpacks:basic_omnipack",
       "x": -2.5,
       "y": 6.75,
       "shape": "circle",
@@ -1015,7 +1015,7 @@
       "hideText": false,
       "hideDetails": false,
       "looseDeps": false,
-      "optional": false,
+      "optional": true,
       "tasks": [
         {
           "type": "item",
@@ -1023,7 +1023,7 @@
           "icon": "",
           "count": 1,
           "optional": false,
-          "item": "sophisticatedbackpacks:backpack",
+          "item": "gregpacks:basic_omnipack",
           "consume": false,
           "entity": "",
           "name": "",

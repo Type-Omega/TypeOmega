@@ -20,7 +20,7 @@ Type Omega 是一款以工厂为核心的引导向格雷科技整合包：幸福
 - **产线随电压等级加长：** Steam 2–3 步，LV/MV 4–6 步，HV/EV 6–10 步，IV+ 10+ 步。
 - **无需博士学位的真实化学：** 木材干馏、石灰窑、氯碱、拜耳法 + 霍尔-埃鲁法、接触法、哈伯法、索尔维法、奥斯特瓦尔德法、克劳斯法、克罗尔法、西门子法……格雷科技原本一步直达同类产物的捷径已被移除，因此每种基础化学品都必须来自其真实工厂（或作为其他产线的副产物）。
 - **没有 ULV 时代，也没有科研树。** 战役流程为 Start → Steam → LV → MV → HV → ...
-- **每个任务都可达。** 校验器会读取整合包的真实配方，如果任务要求制作当前尚未解锁的物品，构建就会失败。
+- **分阶段验证任务进度。** 静态检查覆盖实际发布的 Slate 任务书，并可利用新导出的注册表校验物品 ID。配方与实际进度仍需在生存模式中验证。
 - **单一模式：** 所有存档使用相同的完整平衡：LV 起开启维护、蒸汽走管道，所有玩家的配方、任务与奖励一致。
 - **HV 进入太空：** 在 Rocket Assembler 中建造火箭，并制作一套器官（移植自 GregTech Odyssey）以在月球生存。
 
@@ -136,7 +136,7 @@ python3 tools/packwiz_sync.py --check
 ### 配置与任务
 
 - 修改 `config/` 或 `defaultconfigs/` 下的文件后，运行 `packwiz refresh`。
-- 任务：编辑 `quests-src/*.toml`，切勿直接编辑生成的 `.snbt`。修改后运行 `python3 tools/questgen.py build && python3 tools/questgen.py check`。
+- 任务：同步维护 Slate JSON、`quests-src/` 与翻译。运行 `packwiz refresh` 和 `python3 tools/qa_slate_dev.py`。旧导出工具不会重新生成 Slate。
 
 ### 其他工具
 
@@ -152,7 +152,7 @@ python3 tools/reach.py                             # recipe reachability / short
 
 ### CI
 
-- `check.yml` 在每次 push 和 PR 时运行。若 `index.toml` 过期、任务书未重新构建或存在不可达任务，检查会失败。
+- `check.yml` 在每次 push 和 PR 时运行。它检查 Packwiz 索引、实际发布的 Slate 任务关系、语言键和起始章节，但不能替代生存模式实测。
 - `package.yml` 构建客户端与服务端压缩包：
   - 每次推送到 `main` 会更新 `nightly` 发布；
   - 手动触发并传入标签（例如 `0.1.0-dev-1`）会创建对应版本发布。

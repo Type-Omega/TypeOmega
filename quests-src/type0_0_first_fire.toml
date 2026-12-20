@@ -186,18 +186,19 @@ Grind early dusts and clay by hand once you have a Crafting Station.
 
 [[quest]]
 key = "mochila"
-title = "Backpack"
+title = "Basic OmniPack"
 role = "side"
+optional = true
 deps = ["bancada"]
 subtitle = "Material"
-icon = "sophisticatedbackpacks:backpack"
+icon = "gregpacks:basic_omnipack"
 x = -2.5
 y = 6.75
 shape = "circle"
 size = 1.0
-task = [{ item = "sophisticatedbackpacks:backpack" }]
+task = [{ item = "gregpacks:basic_omnipack" }]
 text = """
-Carry extra ores and tools back from long vein trips. Craft a Backpack from leather and string.
+Carry extra ores and tools in a Basic OmniPack. Come back after your Steam workshop can supply rubber plates, tin cables, a bronze crate, a bronze drum, and a Vacuum Tube or NAND Chip. This quest is optional.
 """
 
 [[quest]]

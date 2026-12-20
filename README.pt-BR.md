@@ -20,7 +20,7 @@ Comunidade: [Discord](https://discord.gg/TW5vugknk5) · dúvidas, relatos de bug
 - **As linhas ficam maiores a cada tier:** Steam 2–3 passos, LV/MV 4–6, HV/EV 6–10, IV+ 10+.
 - **Química real, sem precisar de PhD:** destilação de madeira, forno de cal, cloro-álcali, Bayer + Hall-Héroult, processo Contact, Haber-Bosch, Solvay, Ostwald, Claus, Kroll, Siemens... Os atalhos de um passo do GregTech para os mesmos produtos são removidos, então cada químico base vem de sua planta real (ou como subproduto de outra linha).
 - **Sem era ULV e sem árvore de pesquisa.** A campanha vai de Start → Steam → LV → MV → HV → ...
-- **Toda quest é alcançável.** Um verificador lê as receitas reais do pack e falha o build se uma quest pedir algo que você ainda não consegue fazer.
+- **A progressão é testada por etapas.** Checagens estáticas validam o livro Slate distribuído e um registro recém-exportado confere os IDs dos itens. Receitas e ritmo ainda precisam de validação em sobrevivência.
 - **Um modo único:** todo mundo joga com o mesmo balanceamento completo: manutenção a partir do LV, vapor por tubulações, as mesmas receitas, quests e recompensas para todos.
 - **Espaço no HV:** construa um foguete no Rocket Assembler e um conjunto de órgãos (portado do GregTech Odyssey) para sobreviver à Lua.
 
@@ -136,7 +136,7 @@ Um mod que o servidor dedicado não consegue carregar vai em `manifest/client-on
 ### Configs e quests
 
 - Edite arquivos em `config/` ou `defaultconfigs/`, depois execute `packwiz refresh`.
-- Quests: edite `quests-src/*.toml`, nunca os `.snbt` gerados. Depois execute `python3 tools/questgen.py build && python3 tools/questgen.py check`.
+- Quests: mantenha os JSONs Slate, `quests-src/` e as traduções alinhados. Rode `packwiz refresh` e `python3 tools/qa_slate_dev.py`; o exportador legado não regenera Slate.
 
 ### Outras ferramentas
 
@@ -152,7 +152,7 @@ python3 tools/reach.py                             # recipe reachability / short
 
 ### CI
 
-- `check.yml` roda em todo push e PR. Ele falha se `index.toml` estiver desatualizado, se o livro de quests não foi reconstruído, ou se alguma quest não for alcançável.
+- `check.yml` roda em todo push e PR. Ele verifica o índice Packwiz, o grafo Slate distribuído, as chaves dos idiomas e a entrada do livro; não substitui jogar em sobrevivência.
 - `package.yml` compila os zips de cliente e servidor:
   - todo push na `main` atualiza a release `nightly`;
   - executá-lo manualmente com uma tag (ex. `0.1.0-dev-1`) cria aquela release.

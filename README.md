@@ -20,7 +20,7 @@ Community: [Discord](https://discord.gg/TW5vugknk5) · questions, bug reports an
 - **Lines get longer every tier:** Steam 2–3 steps, LV/MV 4–6, HV/EV 6–10, IV+ 10+.
 - **Real chemistry, no PhD:** wood distillation, lime kiln, chlor-alkali, Bayer + Hall-Héroult, Contact process, Haber-Bosch, Solvay, Ostwald, Claus, Kroll, Siemens... GregTech's one-step shortcuts to the same products are removed, so each base chemical comes from its real plant (or as a by-product of another line).
 - **No ULV era and no research tree.** The campaign goes Start → Steam → LV → MV → HV → ...
-- **Every quest is reachable.** A checker reads the pack's real recipes and fails the build if a quest asks for something you can't make yet.
+- **Quest progression is tested in stages.** Static checks validate the shipped Slate book; a fresh registry export checks item references. Recipe availability and progression still need survival verification.
 - **One mode:** every world plays the same, full balance: maintenance from LV, steam through pipes, the same recipes, quests and rewards for everyone.
 - **Space in HV:** build a rocket in the Rocket Assembler and an organ set (ported from GregTech Odyssey) to survive the Moon.
 
@@ -136,7 +136,7 @@ A mod that a dedicated server can't load goes in `manifest/client-only.txt` (`to
 ### Configs and quests
 
 - Edit files under `config/` or `defaultconfigs/`, then run `packwiz refresh`.
-- Quests: edit `quests-src/*.toml`, never the generated `.snbt`. Then run `python3 tools/questgen.py build && python3 tools/questgen.py check`.
+- Quests: keep Slate JSON, `quests-src/` and translations aligned. Run `packwiz refresh` and `python3 tools/qa_slate_dev.py`; the legacy exporter does not regenerate Slate.
 
 ### Other tools
 
@@ -152,7 +152,7 @@ python3 tools/reach.py                             # recipe reachability / short
 
 ### CI
 
-- `check.yml` runs on every push and PR. It fails if `index.toml` is stale, the quest book wasn't rebuilt, or a quest isn't reachable.
+- `check.yml` runs on every push and PR. It checks Packwiz freshness, the shipped Slate graph, locale keys, and the first chapter. This is not a survival playthrough.
 - `package.yml` builds the client and server zips:
   - every push to `main` updates the `nightly` release;
   - running it by hand with a tag (e.g. `0.1.0-dev-1`) creates that release.

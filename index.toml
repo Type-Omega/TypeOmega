@@ -362,15 +362,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "236c2e124edf22becda6cdb9bdd07ca02bd20a6616062f6650a3500b43974083"
+hash = "0653f01ef9fbe24970cf3764735b976a2c30e55df8fc56dd548c9495d95a0148"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "6c9a8fd532dacd3d4018416657ccc5b969797275d7f01f346c159b608eb1c647"
+hash = "d850e922fa182f8d290975fa4ee7c800379c3c8622d81d9c69ce4bb5a0cc0840"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "1e3bb494db380f9b3ff6d4d95e27bfdb134871fced495b653fadb9ea379c6d7c"
+hash = "41b1888ebe832cde8489d2828c0947ed3e282ecc12648818d4918d85785906dd"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -562,7 +562,7 @@ hash = "23385cc3fe000d82cd1591361bd0266c48ac65336220e9dd6cf129252e9c0380"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_0_first_fire.json"
-hash = "2b92e88b1c8b4a05cfe6afdeaf5e05e0afc1630a58bc746148362b8fd70d6bf7"
+hash = "7fbec04ae79b3d743eab9a3b9bcb422899b01defdea4684b2dd12f4d4527f96e"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_1_steam_steel.json"

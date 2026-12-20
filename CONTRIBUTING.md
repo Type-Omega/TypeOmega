@@ -17,11 +17,12 @@ Open an issue with:
 
 ## Working on the pack
 
-- **Quests:** edit `quests-src/*.toml`, never the generated `config/ftbquests/quests/chapters/*.snbt`. Then run:
+- **Quests:** edit the shipped Slate JSON under `config/slate/quests/` and keep the matching authoring source in `quests-src/` and locales aligned. `questgen.py build` writes legacy formats; it does not update the Slate book. Preserve quest IDs.
   ```sh
-  python3 tools/questgen.py build && python3 tools/questgen.py check
+  packwiz refresh
+  python3 tools/qa_slate_dev.py
   ```
-  `check` must pass with no errors before a PR.
+  The static check does not replace recipe reachability or a survival playtest. Use `--registry DIR` with a fresh Forge export to check simple item and fluid references.
 - **Mods:** don't add jars or `.pw.toml` files by hand. Propose the mod in an issue first. If it's accepted, it goes into the lock with `tools/pack.py lock` and `mods/` is regenerated with `tools/packwiz_sync.py`.
 - **Machines and recipes** live in Java (TypeOmega Core and GTNA). KubeJS is only for small tweaks.
 - **Art:** don't replace existing textures. Propose new ones in an issue.
