@@ -75,7 +75,7 @@ text = """
 
 &6Output:&r 1 &eLV Energy Hatch&r; make &e2&r.
 
-&6Why two:&r 2 hatches of 32 EU/t let the EBF run 120 EU/t (MV) recipes.
+&6Why two:&r a standard LV hatch accepts 2 A at 32 V. Two hatches accepting 2 A each provide up to 128 EU/t, enough for the 120 EU/t aluminium recipe.
 """
 
 [[quest]]
@@ -186,7 +186,7 @@ shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:maintenance_hatch" }]
 text = """
-Crafted from LV Machine Hull and Tungsten Steel Buzzsaw.
+An LV Assembler makes this hatch from one LV Machine Hull with its integrated circuit set to 8 (30 EU/t, 5 s). After forming the EBF, fix all maintenance problems with duct tape or the correct tools before starting the recipe.
 
 Needed for: Electric Blast Furnace (EBF).
 """
@@ -243,7 +243,7 @@ text = """
 
 &6Input:&r 3 vanilla Blast Furnaces, a Heat Proof Casing, 3 Basic Circuits and 2 Tin Cables (crafting table), then the structure: 16 Cupronickel Coils, Heat Proof Casings, Maintenance Hatch, Muffler, Input and Output Buses and Hatches, &e2 LV Energy Hatches&r.
 
-&6Power:&r up to &e2 A of LV&r = 64 EU/t into the hatches, enough for one 120 EU/t recipe with the multiblock's two-hatch rule.
+&6Power:&r supply &e2 A at 32 V to the front of each LV Energy Hatch&r. That is &e4 A total at LV&r (128 EU/t), not 64 EU/t. With 1 A LV steam turbines, use four turbines, two per hatch, and LV cables rated for the amperage on each segment. Never send MV voltage into an LV hatch.
 
 &6Prove it:&r the controller shows the structure formed.
 """
@@ -812,7 +812,7 @@ y = 7.5
 shape = "diamond"
 size = 1.0
 text = """
-Two Energy Hatches of one tier let a multiblock run recipes of the tier above: 2 LV hatches -> &e120 EU/t&r recipes. Amperage adds up, voltage does not.
+The EBF can select the 120 EU/t aluminium recipe with two standard LV hatches. To sustain it, feed 2 A at 32 V to each hatch. Two amps total only deliver 64 EU/t. Fix all maintenance problems before running it.
 """
 
 [[quest]]

@@ -1372,6 +1372,9 @@ def cmd_check() -> int:
             errors.append(f"{where}: id {value} is not a positive 64-bit hex id FTB Quests can read")
 
     chapter_files = sorted((OUT / "chapters").glob("*.snbt"))
+    if not chapter_files:
+        print("ERROR: no generated FTB chapters; use tools/qa_slate_dev.py for the shipped Slate book")
+        return 1
     for path in chapter_files:
         chapter = snbt.loads(path.read_text(encoding="utf-8"))
         positions = []

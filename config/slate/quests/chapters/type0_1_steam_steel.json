@@ -6062,8 +6062,7 @@
         {
           "type": "item",
           "item": "gtna:large_steam_bending",
-          "count": 1,
-          "consume": true
+          "count": 1
         }
       ]
     }

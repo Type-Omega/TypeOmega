@@ -13,6 +13,7 @@ Forge and the mods when the server owner runs its install script.
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import shutil
 import subprocess
@@ -39,11 +40,26 @@ def pack_info() -> dict[str, str]:
     return {"name": get("name"), "version": get("version"), "forge": get("forge"), "minecraft": get("minecraft")}
 
 
-def staged(version: str | None) -> Path:
+def filter_local_jars(work: Path, side: str) -> None:
+    """Raw jars have no packwiz side metadata; apply the same side lists used for remote mods."""
+    opposite = {"client": "server", "server": "client"}[side]
+    lines = (work / "manifest" / f"{opposite}-only.txt").read_text(encoding="utf-8").splitlines()
+    excluded = {line.partition("#")[0].strip() for line in lines}
+    lock = json.loads((work / "manifest" / "full.lock.json").read_text(encoding="utf-8"))
+    ids = {mod["filename"]: mod["mod_id"] for mod in lock["mods"]}
+    for jar in (work / "mods").glob("*.jar"):
+        if jar.name not in ids:
+            raise ValueError(f"Local jar not in full.lock.json: {jar.name}")
+        if ids[jar.name] in excluded:
+            jar.unlink()  # Only the disposable staging copy is filtered.
+
+
+def staged(version: str | None, side: str) -> Path:
     """A copy of the pack (without git or build output) with the requested version, refreshed."""
     work = Path(tempfile.mkdtemp(prefix="typeomega-release-"))
     shutil.copytree(PACK, work, dirs_exist_ok=True,
                     ignore=shutil.ignore_patterns(".git", "__pycache__", "ftbquests", "phoenix_chronicles", "result", "server-result", "*.zip"))
+    filter_local_jars(work, side)
     if version:
         toml = work / "pack.toml"
         toml.write_text(re.sub(r'^version = ".*"$', f'version = "{version}"', toml.read_text(), count=1, flags=re.M))
@@ -56,10 +72,10 @@ def slug(name: str) -> str:
 
 
 def cmd_curseforge(out: Path, version: str | None) -> Path:
-    work = staged(version)
+    work = staged(version, "client")
     info = pack_info() if not version else {**pack_info(), "version": version}
     target = out / f"{slug(info['name'])}-{info['version']}.zip"
-    subprocess.run([packwiz(), "curseforge", "export", "-o", str(target)], cwd=work, check=True,
+    subprocess.run([packwiz(), "curseforge", "export", "--side", "client", "-o", str(target)], cwd=work, check=True,
                    stdout=subprocess.DEVNULL)
     # Prism takes the instance icon from icon.png at the zip root; without it the import gets the generic icon.
     with zipfile.ZipFile(target, "a") as z:
@@ -69,7 +85,7 @@ def cmd_curseforge(out: Path, version: str | None) -> Path:
 
 
 def cmd_server(out: Path, version: str | None) -> Path:
-    work = staged(version)
+    work = staged(version, "server")
     info = pack_info() if not version else {**pack_info(), "version": version}
     root = Path(tempfile.mkdtemp(prefix="typeomega-server-"))
     for folder in SHIPPED:

@@ -259,7 +259,7 @@ size = 1.75
 hide_lines = true
 task = [{ item = "typeomega:lunar_survey_data" }]
 text = """
-Run the &6Lunar Survey&r mission in the &6Cosmodrome (480 EU/t)&r using &e1x Lunar Probe&r and &e1,000 mB Rocket Fuel&r to generate &eLunar Survey Data&r. Every player landing on the Moon needs a copy in inventory.
+Form the Cosmodrome and a &eRocket Assembler within 48 blocks of it&r in the same dimension. Wait for the Cosmodrome to show the link, repair maintenance, and supply HV power. For &6Lunar Survey (480 EU/t)&r, load &e1 Lunar Probe&r and &e1,000 mB of Rocket Fuel&r. The mission gives &e1 Lunar Survey Data&r; every player landing on the Moon needs a copy.
 
 Needed for: Moon Landing.
 """
