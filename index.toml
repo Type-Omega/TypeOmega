@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.pt-BR.md"
-hash = "6b6944fd32e670650253943a23e561d09ca6f1a89846fcffe6c96bb36f6c3ac0"
+hash = "d39f3c612e8be2a9de8624aa98566339b3a1451f08df1cb9006e68a45691aa0d"
 
 [[files]]
 file = "README.zh-CN.md"
-hash = "aa4b3e42f05c51337a6da718543ca47dc6d5fb92ff2a6316ce026bcd56b52920"
+hash = "e3188c6b38f69ef4c9028922b1018c28e85a420a14b33cd2e49d8e1d74e46ea1"
 
 [[files]]
 file = "config/ModernUI/bootstrap.properties"
@@ -906,7 +906,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria_patcher.pw.toml"
-hash = "d7777fc047e34190757b7529ed946fd2a7a6ff1724799422cda1e037fec8201a"
+hash = "1c80276831502ef192a0e93d1e733eecf603eb0bef18c5167ddee2eff5c4f274"
 metafile = true
 
 [[files]]
