@@ -1,0 +1,333 @@
+diff --git a/README.md b/README.md
+index c880f4c23f193760816837ea8b1d582d77aa64ea..1c16bcf6008607bb1f4f67384b2fdb674716919b 100644
+--- a/README.md
++++ b/README.md
+@@ -18,7 +18,7 @@ Community: [Discord](https://discord.gg/TW5vugknk5) · questions, bug reports an
+ | --- | --- |
+ | `lang` | `Tr.of(key, en, pt, zh)` declares a text in English, Portuguese and Chinese at once. `TrLanguageProvider` writes the three lang files in datagen, so a text can't be missing in one language |
+ | `tooltip` | `MultiblockTooltip.builder()`: GTNH-style multiblock tooltip (Machine Type, coloured lines, separators, table rows, modes, pollution, the "Supports ...!" line, mod name). Its structure section (dimensions, controller, block counts, hatches with count and place, blueprint channels) is always shown; `GtceuPatterns.of(definition)` reads it from the GTCEu pattern, so the counts come from the pattern. `MultiblockTooltip.section()` appends it to an existing tooltip. `MultiblockTooltip.of(...)` keeps the older GTNA layout |
+-| `data` | `Int128` (128-bit counts, from GTLCore via GTNA), `BlockPosLongSet`, `BlockPosHashing` and `BlockPosHashMap` (fast sets and maps of positions for huge structures; the last one is a `HashMap` for code that casts to it) |
++| `data` | `Int128` (signed decimal input is range-checked; arithmetic wraps) (128-bit counts, from GTLCore via GTNA), `BlockPosLongSet`, `BlockPosHashing` and `BlockPosHashMap` (fast sets and maps of positions for huge structures; the last one is a `HashMap` for code that casts to it) |
+ | `preview` | Helpers for multiblock previews of huge structures: `PreviewCells` walks the `BlockInfo[x][y][z]` shape without paying for air, `BlockInfoCache` is `BlockState -> BlockInfo` without a throwaway block entity per cell, `PreviewLayers` picks the hologram layer and the block cap fallback |
+ | `module` | `ModuleRegistry`: multiblock modules (extra structures that unlock abilities when they match), from Java or KubeJS. GTNA checks them on every multiblock; its `GTNASubPatterns` forwards here |
+ | `perf` | `/typeomegalib bench grid <machine> <count> [input]` places a force-loaded grid of GT machines (kept running when an input item is given) and `/typeomegalib bench mspt <ticks>` logs the average tick time; used by the modpack's `tools/perf_bench.py` |
+diff --git a/src/main/java/com/typeomega/lib/data/Int128.java b/src/main/java/com/typeomega/lib/data/Int128.java
+index 7c51af4d1fd9b6eb8091b05bd7e0a4a79596b367..d6642f1e876dfe5f6f3e8c6e47e27adc32764042 100644
+--- a/src/main/java/com/typeomega/lib/data/Int128.java
++++ b/src/main/java/com/typeomega/lib/data/Int128.java
+@@ -360,66 +360,11 @@ public final class Int128 extends Number implements Comparable<Int128> {
+     }
+
+     public BigInteger toBigInteger() {
+-        if (this.isZero()) {
+-            return BigInteger.ZERO;
+-        } else {
+-            byte[] bytes = new byte[16];
+-
+-            for (int i = 0; i < 8; ++i) {
+-                bytes[i] = (byte) ((int) (this.high >>> 56 - i * 8));
+-            }
+-
+-            for (int i = 0; i < 8; ++i) {
+-                bytes[i + 8] = (byte) ((int) (this.low >>> 56 - i * 8));
+-            }
+-
+-            return new BigInteger(bytes);
+-        }
++        return Int128Codec.toBigInteger(this);
+     }
+
+     public static Int128 fromBigInteger(BigInteger value) {
+-        if (value == null) {
+-            return ZERO();
+-        } else if (value.bitLength() > 127) {
+-            throw new ArithmeticException("BigInteger too large for Int128: " + String.valueOf(value));
+-        } else if (value.equals(BigInteger.ZERO)) {
+-            return new Int128(0L, 0L);
+-        } else if (value.equals(BigInteger.ONE)) {
+-            return new Int128(0L, 1L);
+-        } else {
+-            byte[] bytes = value.toByteArray();
+-            long high = 0L;
+-            long low = 0L;
+-            int len = bytes.length;
+-
+-            for (int i = 0; i < Math.min(8, len); ++i) {
+-                int byteIndex = len - 1 - i;
+-                if (byteIndex >= 0) {
+-                    low |= (long) (bytes[byteIndex] & 255) << i * 8;
+-                }
+-            }
+-
+-            for (int i = 8; i < Math.min(16, len); ++i) {
+-                int byteIndex = len - 1 - i;
+-                if (byteIndex >= 0) {
+-                    high |= (long) (bytes[byteIndex] & 255) << (i - 8) * 8;
+-                }
+-            }
+-
+-            if (value.signum() < 0 && len < 16) {
+-                if (len <= 8) {
+-                    if (len < 8) {
+-                        low |= -1L << len * 8;
+-                    }
+-
+-                    high = -1L;
+-                } else {
+-                    high |= -1L << (len - 8) * 8;
+-                }
+-            }
+-
+-            return new Int128(high, low);
+-        }
++        return Int128Codec.fromBigInteger(value);
+     }
+
+     public String toString() {
+@@ -431,61 +376,11 @@ public final class Int128 extends Number implements Comparable<Int128> {
+     }
+
+     public static Int128 fromString(@NotNull String str) {
+-        str = str.trim();
+-        if (str.isEmpty()) {
+-            throw new NumberFormatException("empty string");
+-        } else {
+-            return fromDecimalString(str);
+-        }
++        return Int128Codec.fromString(str);
+     }
+
+     public static Int128 fromString(@NotNull String str, Int128 defaultValue) {
+-        try {
+-            return fromString(str);
+-        } catch (Exception var3) {
+-            return defaultValue;
+-        }
+-    }
+-
+-    private static Int128 fromDecimalString(@NotNull String str) {
+-        boolean negative = false;
+-        int start = 0;
+-        if (str.charAt(0) == '-') {
+-            negative = true;
+-            start = 1;
+-        } else if (str.charAt(0) == '+') {
+-            start = 1;
+-        }
+-
+-        if (start >= str.length()) {
+-            throw new NumberFormatException("no digits");
+-        } else {
+-            if (str.length() - start <= 18) {
+-                try {
+-                    long value = Long.parseLong(str.substring(start));
+-                    return new Int128(negative ? -value : value);
+-                } catch (NumberFormatException var7) {}
+-            }
+-
+-            Int128 result = new Int128();
+-            Int128 ten = new Int128(10L);
+-
+-            for (int i = start; i < str.length(); ++i) {
+-                char c = str.charAt(i);
+-                if (c < '0' || c > '9') {
+-                    throw new NumberFormatException("invalid digit: " + c);
+-                }
+-
+-                result.multiply(ten);
+-                result.add(new Int128((long) (c - 48)));
+-            }
+-
+-            if (negative) {
+-                result.negate();
+-            }
+-
+-            return result;
+-        }
++        return Int128Codec.fromString(str, defaultValue);
+     }
+
+     public static Int128 sum(Int128 a, Int128 b) {
+diff --git a/src/main/java/com/typeomega/lib/data/Int128Codec.java b/src/main/java/com/typeomega/lib/data/Int128Codec.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..27a8497120c0f31f78c67342a259ae27bda4d40b
+--- /dev/null
++++ b/src/main/java/com/typeomega/lib/data/Int128Codec.java
+@@ -0,0 +1,90 @@
++package com.typeomega.lib.data;
++
++import java.math.BigInteger;
++
++/** Conversion between the signed 128-bit representation and external values. */
++final class Int128Codec {
++
++    private Int128Codec() {}
++
++    static BigInteger toBigInteger(Int128 number) {
++        if (number.isZero()) {
++            return BigInteger.ZERO;
++        } else {
++            byte[] bytes = new byte[16];
++
++            for (int i = 0; i < 8; ++i) {
++                bytes[i] = (byte) ((int) (number.getHigh() >>> 56 - i * 8));
++            }
++
++            for (int i = 0; i < 8; ++i) {
++                bytes[i + 8] = (byte) ((int) (number.getLow() >>> 56 - i * 8));
++            }
++
++            return new BigInteger(bytes);
++        }
++    }
++
++    static Int128 fromBigInteger(BigInteger value) {
++        if (value == null) {
++            return Int128.ZERO();
++        } else if (value.bitLength() > 127) {
++            throw new ArithmeticException("BigInteger too large for Int128: " + String.valueOf(value));
++        } else if (value.equals(BigInteger.ZERO)) {
++            return new Int128(0L, 0L);
++        } else if (value.equals(BigInteger.ONE)) {
++            return new Int128(0L, 1L);
++        } else {
++            byte[] bytes = value.toByteArray();
++            long high = 0L;
++            long low = 0L;
++            int len = bytes.length;
++
++            for (int i = 0; i < Math.min(8, len); ++i) {
++                int byteIndex = len - 1 - i;
++                if (byteIndex >= 0) {
++                    low |= (long) (bytes[byteIndex] & 255) << i * 8;
++                }
++            }
++
++            for (int i = 8; i < Math.min(16, len); ++i) {
++                int byteIndex = len - 1 - i;
++                if (byteIndex >= 0) {
++                    high |= (long) (bytes[byteIndex] & 255) << (i - 8) * 8;
++                }
++            }
++
++            if (value.signum() < 0 && len < 16) {
++                if (len <= 8) {
++                    if (len < 8) {
++                        low |= -1L << len * 8;
++                    }
++
++                    high = -1L;
++                } else {
++                    high |= -1L << (len - 8) * 8;
++                }
++            }
++
++            return new Int128(high, low);
++        }
++    }
++
++    // EN: Overflow can wrap during arithmetic, not when reading signed decimal data.
++    // PT: O overflow pode dar a volta na aritmética, mas não na leitura de dados decimais.
++    // ZH: 算术运算允许溢出回绕，读取有符号十进制数据时不允许。
++    static Int128 fromString(String str) {
++        BigInteger value = new BigInteger(str.trim());
++        if (value.bitLength() > 127) throw new NumberFormatException("Decimal outside the signed 128-bit range");
++        return fromBigInteger(value);
++    }
++
++    static Int128 fromString(String str, Int128 defaultValue) {
++        if (str == null) return defaultValue;
++        try {
++            return fromString(str);
++        } catch (NumberFormatException ignored) {
++            return defaultValue;
++        }
++    }
++}
+diff --git a/src/main/java/com/typeomega/lib/tooltip/TooltipBorders.java b/src/main/java/com/typeomega/lib/tooltip/TooltipBorders.java
+index 425e05b0a1f7ab99612915fe66e123e58fedfb5f..6c300cd3065d5a62c3f4b59b189f515a8ab32f30 100644
+--- a/src/main/java/com/typeomega/lib/tooltip/TooltipBorders.java
++++ b/src/main/java/com/typeomega/lib/tooltip/TooltipBorders.java
+@@ -50,7 +50,10 @@ public final class TooltipBorders {
+     /** Resolves the tooltip border theme for {@code stack}, or {@code null} for vanilla's default border. */
+     public static TooltipTheme of(ItemStack stack) {
+         if (stack == null || stack.isEmpty()) return null;
+-        ResourceLocation id = ForgeRegistries.ITEMS.getKey(stack.getItem());
++        return resolve(ForgeRegistries.ITEMS.getKey(stack.getItem()), stack);
++    }
++
++    static TooltipTheme resolve(ResourceLocation id, ItemStack stack) {
+         if (id != null) {
+             TooltipTheme exact = BY_ID.get(id);
+             if (exact != null) return exact;
+diff --git a/src/test/java/com/typeomega/lib/data/Int128DecimalTest.java b/src/test/java/com/typeomega/lib/data/Int128DecimalTest.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..2abada6a52241008664bfd762c34d16e3d78862e
+--- /dev/null
++++ b/src/test/java/com/typeomega/lib/data/Int128DecimalTest.java
+@@ -0,0 +1,29 @@
++package com.typeomega.lib.data;
++
++import org.junit.jupiter.api.Test;
++
++import java.math.BigInteger;
++import java.util.List;
++
++import static org.junit.jupiter.api.Assertions.*;
++
++class Int128DecimalTest {
++
++    @Test
++    void signedLimitsRoundTripAndInvalidFieldsUseTheFallback() {
++        var limit = BigInteger.ONE.shiftLeft(127);
++        var sentinel = new Int128(17);
++        for (var value : List.of(limit.negate(), limit.subtract(BigInteger.ONE), BigInteger.valueOf(Long.MIN_VALUE),
++                BigInteger.valueOf(Long.MAX_VALUE), BigInteger.ZERO, BigInteger.ONE.negate())) {
++            var text = Int128.fromBigInteger(value).toString();
++            assertEquals(value, Int128.fromString(text, sentinel).toBigInteger());
++        }
++        assertEquals(12L, Int128.fromString("  +0012  ", sentinel).longValue());
++        for (String invalid : List.of("--1", "++1", "+-1", "-+1", "", "+", "-", "1.0", limit.toString(),
++                limit.negate().subtract(BigInteger.ONE).toString(), limit.shiftLeft(1).toString())) {
++            assertSame(sentinel, Int128.fromString(invalid, sentinel), invalid);
++            assertThrows(NumberFormatException.class, () -> Int128.fromString(invalid), invalid);
++        }
++        assertEquals(Int128.MIN_VALUE, Int128.MAX_VALUE.copy().add(1L));
++    }
++}
+diff --git a/src/test/java/com/typeomega/lib/tooltip/TooltipStylingTest.java b/src/test/java/com/typeomega/lib/tooltip/TooltipStylingTest.java
+index 55c6fb3801d600aafa7c2edab8ef475e146a3918..142161caf52735999a583607ea90324ea30c99a2 100644
+--- a/src/test/java/com/typeomega/lib/tooltip/TooltipStylingTest.java
++++ b/src/test/java/com/typeomega/lib/tooltip/TooltipStylingTest.java
+@@ -33,6 +33,31 @@ class TooltipStylingTest {
+         TooltipBorders.clearForTests();
+     }
+
++    @Test
++    void exactBorderThenFirstMatchingResolverThenVanilla() {
++        ResourceLocation id = ResourceLocation.fromNamespaceAndPath("typeomega", "border_test");
++        assertNull(TooltipBorders.resolve(id, null));
++        var calls = new java.util.ArrayList<String>();
++        TooltipBorders.registerResolver(stack -> {
++            calls.add("miss");
++            return null;
++        });
++        TooltipBorders.registerResolver(stack -> {
++            calls.add("first");
++            return TooltipTheme.STEEL;
++        });
++        TooltipBorders.registerResolver(stack -> {
++            throw new AssertionError("must not consult later resolvers after a match");
++        });
++        assertEquals(TooltipTheme.STEEL, TooltipBorders.resolve(id, null));
++        assertEquals(List.of("miss", "first"), calls);
++        calls.clear();
++        TooltipBorders.register(id, TooltipTheme.STEAM);
++        assertEquals(TooltipTheme.STEAM, TooltipBorders.resolve(id, null));
++        assertTrue(calls.isEmpty());
++        assertNull(TooltipBorders.of((net.minecraft.world.item.ItemStack) null));
++    }
++
+     @Test
+     void bitmapFontHas29GlyphsMatchingEnum() throws Exception {
+         assertEquals(29, TooltipIcon.values().length);

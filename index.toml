@@ -1229,7 +1229,7 @@ metafile = true
 
 [[files]]
 file = "mods/planomega-0.1.6.jar"
-hash = "1146f855959bb7e26a92c08ca4cc415e99df3be09d4466e9f971cdab8698c5e8"
+hash = "9804c26a593799f0bd8cfa08d30fd3ed6247e95906c8d7cc615ff152aa3c20b2"
 
 [[files]]
 file = "mods/polyeng.pw.toml"
@@ -1358,11 +1358,11 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "4157522a7e05b40c0edeec913e1e6ae7f9a2f3fd2ad02bd60c059a0efe302f2d"
+hash = "9bf6728e7d9ee3e0dcbc69827954ada828418b7c387e18e429c481457cb610ac"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.17.jar"
-hash = "64d0829527027eb5e9364735b4c6bcb0ab49f630f5c7ece0b4e1aaace8c3b9de"
+hash = "9fefcc4c9061177041076fd2d47ea6f2c1e9bedf8c9f87eafaa07a5df7f4ebb6"
 
 [[files]]
 file = "mods/unilib.pw.toml"
