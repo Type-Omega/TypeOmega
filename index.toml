@@ -362,15 +362,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "54d874ce619abd2a14442321a64bf83a9c155d245842eb51114cc24f7f77e88f"
+hash = "e4c4e645c9a33a55dbc9bfe2510ad0e5f48d22beac0731053be3b73d0bb988cc"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "a425029c8afd83e156813d08c22cf08c2b347347ba5572ad4596c552f4a01782"
+hash = "007241de33dc205d3460f2d6811719dd90d468f14bbe6a5191a0f575e202b01b"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "037179451ee41726d45609fc7a6207138d6cc6b49d65d7944ccfe63256b571c8"
+hash = "d23e9f7b5a983a7ee1c19d3a973396a9747807aff2b2bb89edd2b560afda8711"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
