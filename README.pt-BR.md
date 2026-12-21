@@ -30,9 +30,9 @@ Baixe a build mais recente em [Releases](https://github.com/Type-Omega/TypeOmega
 
 | Arquivo | Para que usar |
 | --- | --- |
-| `GregTech-Infinity-Ascension-<version>.zip` | **Cliente.** Importe no Prism Launcher (*Add Instance → Import*), no app do CurseForge ou no ATLauncher. |
-| `GregTech-Infinity-Ascension-server-<version>.zip` | **Servidor dedicado.** Descompacte, execute `install.sh` / `install.bat`, veja `README-SERVER.md`. |
-| `GregTech-Infinity-Ascension-<version>.mrpack` | **Android** (launcher Amethyst). Veja o [guia mobile](docs/MOBILE.md). |
+| `Type-Omega-<version>.zip` | **Cliente.** Importe no Prism Launcher (*Add Instance → Import*), no app do CurseForge ou no ATLauncher. |
+| `Type-Omega-server-<version>.zip` | **Servidor dedicado.** Descompacte, execute `install.sh` / `install.bat`, veja `README-SERVER.md`. |
+| `.mrpack` oficial, se listado nessa versão | **Android** (launcher Amethyst). Veja o [guia mobile](docs/MOBILE.md). |
 
 **Um pack para toda versão do Java.** Java 17 é o mínimo (o padrão do app do CurseForge funciona como está); **Java 25 é recomendado**, e qualquer Java 21 ou superior funciona. Os mods são os mesmos em todas as versões, apenas os argumentos do Java mudam (veja [Java e memória](#java-e-memória)). No Prism Launcher: *Edit Instance → Settings → Java*, escolha a instalação do Java e defina a memória lá. Java 26 e 27 não são versões de suporte longo; prefira o 25.
 
@@ -61,10 +61,10 @@ O repo é um Nix flake (flakes precisam estar habilitados: `experimental-feature
 
 ```sh
 git clone https://github.com/Type-Omega/TypeOmega.git
-cd GregTech-Infinity-Ascension
+cd TypeOmega
 
-nix build .#curseforge          # client zip  -> result/GregTech-Infinity-Ascension-<version>.zip
-nix build .#server -o server    # server zip  -> server/GregTech-Infinity-Ascension-server-<version>.zip
+nix build .#curseforge          # client zip  -> result/Type-Omega-<version>.zip
+nix build .#server -o server    # server zip  -> server/Type-Omega-server-<version>.zip
 nix develop                     # shell with packwiz, Python 3, JDK 17 and yq for working on the pack
 ```
 

@@ -2,7 +2,7 @@
 
 Type Omega runs on Android phones and tablets through the **Amethyst** launcher, the same way GregTech: New Horizons does.
 
-> **Status:** the mobile pack (`.mrpack`) ships with every release from 0.1.0-dev-5 on. Mods that are only on CurseForge are included inside it; if a mod's author asks us to remove theirs, we will at once.
+> **Status:** use this guide only if the release you chose lists an official `.mrpack` under **Assets**. The rolling nightly publishes desktop client and dedicated server ZIPs, not an Android package. Mods that are only on CurseForge are included inside it; if a mod's author asks us to remove theirs, we will at once.
 
 ## What you need
 
@@ -10,7 +10,7 @@ Type Omega runs on Android phones and tablets through the **Amethyst** launcher,
 | --- | --- |
 | **System** | Android 10 or newer |
 | **Launcher** | [Amethyst](https://github.com/AngelAuraMC/Amethyst-Android/releases/latest) (free, open source) |
-| **Pack** | `GregTech-Infinity-Ascension-<version>.mrpack` from the [releases page](https://github.com/Type-Omega/TypeOmega/releases) |
+| **Pack** | Official `.mrpack` asset (when available) from the [releases page](https://github.com/Type-Omega/TypeOmega/releases) |
 | **Account** | A Minecraft: Java Edition account |
 | **Memory** | **2.5 GB** on an 8 GB phone, **3 GB** on 12 GB or more (not more: see Tips). Joining a server needs about 0.5 GB less |
 | **Internet** | Wi-Fi: the first launch downloads several hundred MB |

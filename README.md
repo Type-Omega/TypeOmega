@@ -30,9 +30,9 @@ Download the latest build from [Releases](https://github.com/Type-Omega/TypeOmeg
 
 | File | Use it for |
 | --- | --- |
-| `GregTech-Infinity-Ascension-<version>.zip` | **Client.** Import it in Prism Launcher (*Add Instance → Import*), the CurseForge app or ATLauncher. |
-| `GregTech-Infinity-Ascension-server-<version>.zip` | **Dedicated server.** Unzip, run `install.sh` / `install.bat`, see `README-SERVER.md`. |
-| `GregTech-Infinity-Ascension-<version>.mrpack` | **Android** (Amethyst launcher). See the [mobile guide](docs/MOBILE.md). |
+| `Type-Omega-<version>.zip` | **Client.** Import it in Prism Launcher (*Add Instance → Import*), the CurseForge app or ATLauncher. |
+| `Type-Omega-server-<version>.zip` | **Dedicated server.** Unzip, run `install.sh` / `install.bat`, see `README-SERVER.md`. |
+| Official `.mrpack`, if listed for that release | **Android** (Amethyst launcher). See the [mobile guide](docs/MOBILE.md). |
 
 **One pack for every Java version.** Java 17 is the minimum (the CurseForge app's default works as is); **Java 25 is recommended**, and any Java 21 or newer works. The mods are the same on every version, only the Java arguments change (see [Java and memory](#java-and-memory)). In Prism Launcher: *Edit Instance → Settings → Java*, pick the Java install and set the memory there. Java 26 and 27 are not long-term releases; prefer 25.
 
@@ -61,10 +61,10 @@ The repo is a Nix flake (flakes must be enabled: `experimental-features = nix-co
 
 ```sh
 git clone https://github.com/Type-Omega/TypeOmega.git
-cd GregTech-Infinity-Ascension
+cd TypeOmega
 
-nix build .#curseforge          # client zip  -> result/GregTech-Infinity-Ascension-<version>.zip
-nix build .#server -o server    # server zip  -> server/GregTech-Infinity-Ascension-server-<version>.zip
+nix build .#curseforge          # client zip  -> result/Type-Omega-<version>.zip
+nix build .#server -o server    # server zip  -> server/Type-Omega-server-<version>.zip
 nix develop                     # shell with packwiz, Python 3, JDK 17 and yq for working on the pack
 ```
 

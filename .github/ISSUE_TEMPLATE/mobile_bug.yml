@@ -6,7 +6,9 @@ body:
     attributes: { value: "Only the Amethyst launcher with the official `.mrpack` and default configs is supported." }
   - type: input
     id: version
-    attributes: { label: Pack version }
+    attributes:
+      label: Pack version
+      description: For a nightly, paste the full .mrpack filename (including the build suffix), not just “nightly”. Include the SHA-256 if available.
     validations: { required: true }
   - type: input
     id: device
