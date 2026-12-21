@@ -12,6 +12,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 PACK = Path(__file__).resolve().parents[1]
+QUEST_LANG = Path("config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang")
 
 
 def need(ok, message):
@@ -40,6 +41,12 @@ def check(path, side, lock):
         need(included_slate == set(slate) and "config/slate/quests/book.json" in slate, f"{side}: Slate paths")
         for name, source in slate.items():
             need(z.read(prefix + name) == source.read_bytes(), f"{side}: changed {name}")
+
+        for locale in ("en_us", "pt_br", "zh_cn"):
+            path = QUEST_LANG / f"{locale}.json"
+            need(prefix + path.as_posix() in names, f"{side}: missing quest locale {locale}")
+            need(z.read(prefix + path.as_posix()) == (PACK / path).read_bytes(),
+                 f"{side}: changed quest locale {locale}")
 
         raw = {n.removeprefix(prefix + "mods/") for n in names if n.startswith(prefix + "mods/") and n.endswith(".jar")}
         for filename in raw:
