@@ -106,8 +106,7 @@ y = 2.25
 shape = "diamond"
 size = 1.0
 task = [{ checkmark = "Choose Normal" }]
-reward = [{ command = "/typeomega subsidiary choose normal", title = "Normal mode for your team", icon = "gtceu:steel_hammer" },
-          { command = "/ftbquests change_progress @s complete {quest:modo_facil}", title = "Locks the Easy choice", icon = "minecraft:barrier" }]
+reward = [{ command = "/typeomega subsidiary choose normal", title = "Normal mode for your team", icon = "gtceu:steel_hammer" }]
 text = """
 Steel tools and a small stock of coke and bronze come with the tool quests of this chapter.
 
@@ -126,8 +125,7 @@ y = 2.25
 shape = "diamond"
 size = 1.0
 task = [{ checkmark = "Choose Easy" }]
-reward = [{ command = "/typeomega subsidiary choose easy", title = "Easy mode for your team", icon = "gtceu:neutronium_hammer" },
-          { command = "/ftbquests change_progress @s complete {quest:modo_normal}", title = "Locks the Normal choice", icon = "minecraft:barrier" }]
+reward = [{ command = "/typeomega subsidiary choose easy", title = "Easy mode for your team", icon = "gtceu:neutronium_hammer" }]
 text = """
 Neutronium tools that do not wear out, four times the coke and bronze, and iron, copper and tin to start.
 
