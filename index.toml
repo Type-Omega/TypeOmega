@@ -1036,7 +1036,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion.pw.toml"
-hash = "56b8b8655500fb585a910ab1c72ec0fd87a44b139baa1dc26f8194fa3a0207fc"
+hash = "c87ca24fd7fa701ccc9d398aab6ec640e9030153f4c519e15a397a815a65781b"
 metafile = true
 
 [[files]]
