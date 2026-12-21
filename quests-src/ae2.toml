@@ -148,7 +148,7 @@ task = [
   { item = "ae2:engineering_processor", count = 4 },
 ]
 text = """
-Logic, Calculation, and Engineering Processors are required for every ME bus, terminal, drive, and controller.
+Logic, Calculation and Engineering Processors go into ME buses, terminals, drives and controllers. Check EMI to see which processor a recipe needs.
 """
 
 [[quest]]
@@ -248,7 +248,7 @@ shape = "hexagon"
 size = 1.5
 task = [{ item = "ae2:controller" }]
 text = """
-Provides 32 channels per face. Build a multiblock cube up to 7x7x7 for massive channel capacity.
+Provides 32 channels per face. Expand the controller structure within a 7 × 7 × 7 footprint to support a larger network.
 """
 
 [[quest]]

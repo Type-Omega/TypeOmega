@@ -594,7 +594,7 @@ size = 2.0
 hide_lines = true
 task = [{ item = "ad_astra:tier_1_rocket" }]
 text = """
-Assemble the &eTier 1 Rocket&r in the &6Rocket Assembler (480 EU/t)&r from &eNose Cone&r, &e4x Fins&r, &e2x Steel Tanks&r, &eSteel Engine&r, &eDouble Stainless Steel Plate&r, and &eHV Circuits&r.
+In the &6Rocket Assembler (480 EU/t)&r, assemble the &eTier 1 Rocket&r with 1 Nose Cone, 4 Fins, 2 Steel Tanks, 1 Steel Engine, 8 Double Stainless Steel Plates, 2 HV Circuits and 4 HV Electric Motors. The assembler also consumes 1,000 mB of Rocket Fuel; fuel the finished rocket separately before launch.
 """
 
 [[quest]]

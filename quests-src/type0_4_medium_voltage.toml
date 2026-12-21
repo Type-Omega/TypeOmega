@@ -551,7 +551,7 @@ task = [{ item = "minecraft:copper_ingot" }]
 text = """
 Refine &eBlister Copper&r in the &6MV Electrolyzer (120 EU/t)&r with &e50 mB Sulfuric Acid&r to recover pure Copper and &eAnode Slime&r.
 
-Plan it in Plan Omega: Alt+P on Copper Ingot (flowchart: docs/processlines/png/copper_refining.png).
+In EMI, point at the Copper Ingot product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/copper_refining.png).
 """
 
 [[quest]]
@@ -753,7 +753,7 @@ task = [{ item = "gtceu:silicon_boule" }]
 text = """
 Smelt &e32x Silicon Dust&r + &e1x Small Gallium Arsenide Dust&r (Circuit 2) in the &6EBF (120 EU/t)&r to grow a &eSilicon Boule&r.
 
-Plan it in Plan Omega: Alt+P on Silicon Boule (flowchart: docs/processlines/png/silicon.png).
+In EMI, point at the Silicon Boule product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/silicon.png).
 """
 
 [[quest]]
@@ -1085,7 +1085,7 @@ task = [{ checkmark = "Read and continue" }]
 text = """
 &7Roadmap (D-537):&r You will need &eArgon&r for &6HV Stainless Steel AOD (0.6)&r and &6Kroll Titanium (0.8)&r. Fractional distillation of &e100 B Liquid Air&r at &e480 EU/t&r yields &e1 B Argon&r in &e0.6 · Power Grid&r.
 
-Plan it in Plan Omega: Alt+P on Argon (flowchart: docs/processlines/png/argon.png).
+In EMI, point at the Argon product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/argon.png).
 """
 
 [exit]

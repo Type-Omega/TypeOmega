@@ -18,7 +18,7 @@ task = [{ checkmark = "Read and continue" }]
 text = """
 Every chemical of the pack in one tab, used as a map rather than a checklist. The Type 0 lines run from top to bottom, and the extra chemicals of each line sit to their right; the last rows hold the ones that belong to no line. Nothing here is required: each quest says where and from what the chemical is made, and opens with the chapter that brings its machine. Tick it when you have made it.
 
-Plan Omega does the math for every line: press P to open its board, hover any recipe in EMI and press Alt+P to add it. It works out how many machines and how much EU/t the line needs before you place a block, and each line here ends with that tip and its flowchart.
+Plan Omega estimates machine count and EU/t. In EMI, point at the product icon in a recipe and press F9 outside the board to add it to your plan. Press F8 in the world to open the board without adding a recipe. If you changed the keys, check Plan Omega in Controls. Each process line ends with a planning tip and its flowchart.
 """
 
 [[quest]]
@@ -286,7 +286,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Asbestos Diaphragm and Salt Water. Needed for: Hydrochloric Acid, Hypochlorous Acid, Vinyl Chloride and Chloromethane.
 
-Plan it in Plan Omega: Alt+P on Chlorine (flowchart: docs/processlines/png/chlor_alkali.png).
+In EMI, point at the Chlorine product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/chlor_alkali.png).
 """
 
 [[quest]]
@@ -428,7 +428,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Sulfur Dust, Vanadium Pentoxide Dust, Oxygen and Water. Needed for: Phosphoric Acid, Sodium Persulfate, Ethylene and Boric Acid Dust.
 
-Plan it in Plan Omega: Alt+P on Sulfuric Acid (flowchart: docs/processlines/png/sulfur_acid.png).
+In EMI, point at the Sulfuric Acid product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/sulfur_acid.png).
 """
 
 [[quest]]
@@ -528,7 +528,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Magnetite Dust, Nitrogen and Hydrogen. Needed for: Nitric Oxide, Ammonium Chloride Dust, Monochloramine and Dimethylamine.
 
-Plan it in Plan Omega: Alt+P on Ammonia (flowchart: docs/processlines/png/nitrogen.png).
+In EMI, point at the Ammonia product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/nitrogen.png).
 """
 
 [[quest]]
@@ -572,7 +572,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Nitrogen Dioxide and Water. Needed for: Aqua Regia and Platinum Group Sludge.
 
-Plan it in Plan Omega: Alt+P on Nitric Acid (flowchart: docs/processlines/png/nitrogen.png).
+In EMI, point at the Nitric Acid product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/nitrogen.png).
 """
 
 [[quest]]
@@ -630,7 +630,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Electrolyzer from Sodium Bicarbonate Dust.
 
-Plan it in Plan Omega: Alt+P on Soda Ash Dust (flowchart: docs/processlines/png/chlor_alkali.png).
+In EMI, point at the Soda Ash Dust product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/chlor_alkali.png).
 """
 
 [[quest]]
@@ -1010,7 +1010,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants. Needed for: Dimethyldichlorosilane and Trichlorosilane.
 
-Plan it in Plan Omega: Alt+P on Silicon Boule (flowchart: docs/processlines/png/silicon.png).
+In EMI, point at the Silicon Boule product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/silicon.png).
 """
 
 [[quest]]
@@ -1306,7 +1306,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Coke Oven from Aluminium Hydroxide Dust. Needed for: Aluminium Ingot.
 
-Plan it in Plan Omega: Alt+P on Alumina Dust (flowchart: docs/processlines/png/aluminium.png).
+In EMI, point at the Alumina Dust product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/aluminium.png).
 """
 
 [[quest]]
@@ -1350,7 +1350,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Electric Blast Furnace from Alumina Dust, Carbon Anode and Cryolite Dust.
 
-Plan it in Plan Omega: Alt+P on Aluminium Ingot (flowchart: docs/processlines/png/aluminium.png).
+In EMI, point at the Aluminium Ingot product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/aluminium.png).
 """
 
 [[quest]]
@@ -1506,7 +1506,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Made in the Chemical Reactor from Magnesium Dust, Titanium Tetrachloride and Argon.
 
-Plan it in Plan Omega: Alt+P on Titanium Dust (flowchart: docs/processlines/png/titanium.png).
+In EMI, point at the Titanium Dust product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/titanium.png).
 """
 
 [[quest]]
@@ -1760,7 +1760,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Comes from the world: ores, fluid veins or plants.
 
-Plan it in Plan Omega: Alt+P on Lithium Dust (flowchart: docs/processlines/png/lithium.png).
+In EMI, point at the Lithium Dust product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/lithium.png).
 """
 
 [[quest]]
@@ -1804,7 +1804,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Distilled from Liquid Air in the Distillation Tower; feeds Stainless Steel AOD (0.6) and Kroll Titanium (0.6/0.8).
 
-Plan it in Plan Omega: Alt+P on Argon (flowchart: docs/processlines/png/argon.png).
+In EMI, point at the Argon product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/argon.png).
 """
 
 [[quest]]
@@ -1862,7 +1862,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Electrorefined from blister copper in sulfuric acid to yield pure copper and anode slime.
 
-Plan it in Plan Omega: Alt+P on Copper Ingot (flowchart: docs/processlines/png/copper_refining.png).
+In EMI, point at the Copper Ingot product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/copper_refining.png).
 """
 
 [[quest]]
@@ -1934,7 +1934,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Argon-Oxygen Decarburization in the EBF; four times faster than the nitrogen route.
 
-Plan it in Plan Omega: Alt+P on Stainless Steel Ingot (flowchart: docs/processlines/png/stainless_aod.png).
+In EMI, point at the Stainless Steel Ingot product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/stainless_aod.png).
 """
 
 [[quest]]
@@ -1950,7 +1950,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Glass dust mixed with boric acid from the Zip-D line without raw boron.
 
-Plan it in Plan Omega: Alt+P on Borosilicate Glass Dust (flowchart: docs/processlines/png/borosilicate.png).
+In EMI, point at the Borosilicate Glass Dust product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/borosilicate.png).
 """
 
 [[quest]]
@@ -2022,7 +2022,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Electrolyzed deterministically from rare earth oxide in an EV Electrolyzer.
 
-Plan it in Plan Omega: Alt+P on Neodymium Dust (flowchart: docs/processlines/png/rare_earths.png).
+In EMI, point at the Neodymium Dust product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/rare_earths.png).
 """
 
 [[quest]]
@@ -2080,7 +2080,7 @@ task = [{ checkmark = "Done" }]
 text = """
 Tungsten trioxide reduced with hydrogen in an EV EBF.
 
-Plan it in Plan Omega: Alt+P on Tungsten Dust (flowchart: docs/processlines/png/tungsten.png).
+In EMI, point at the Tungsten Dust product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/tungsten.png).
 """
 
 [[quest]]
@@ -4015,7 +4015,7 @@ y = 0.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
-Acid-leach Fluorite with Sulfuric Acid to obtain Hydrofluoric Acid, then cycle SiF4 with a 5% fixed HF loss to produce Optical Silica for AE2 Quartz Glass, 2x Silicon, and Photonic Boards.
+Look up the HF route and SiF4 loop for the in-game Fluorite line in EMI. The fixed HF loss is 5% per batch. Use Optical Silica for AE2 Quartz Glass, the double-yield Silicon route, or Photonic Boards.
 """
 
 [[quest]]
@@ -4030,7 +4030,7 @@ y = 1.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
-Upgrade Diesel with Ethyl Nitrate and Borax into CBD-Ω (HV), Gasoline with Toluene and Nitric Oxide into HOG-Ω (EV, catalyzed by Pt-Re), and Hydrazine + N2O4 into Hypergolic-IV (T3 Rocket).
+In the in-game Omega fuel line, Diesel upgrades to CBD-Ω at HV and Gasoline to HOG-Ω at EV. See EMI for additives and the Pt-Re catalyst. Hypergolic-IV fuels the T3 Rocket.
 """
 
 [[quest]]
@@ -4045,7 +4045,7 @@ y = 3.0
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
-Separate Lunar Zircon using TBP Solvent (5% fixed loss) into Zirconium Dioxide and Hafnium Dioxide, then smelt Zircaloy for the Cryo-Fissile Reactor and Hafnium Carbide in the EBF.
+Look up both outputs of the Lunar Zircon separation recipe in EMI: Zirconium Dioxide and Hafnium Dioxide. Replace the 5% TBP Solvent lost per batch. The EBF recipes lead to Zircaloy for the Cryo-Fissile Reactor and to Hafnium Carbide.
 """
 
 [[quest]]
@@ -4060,7 +4060,7 @@ y = 4.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
-Roast Martian Molybdenite with Ammonia in the Reaction Furnace to obtain Ammonium Perrhenate, then smelt Rhenium-Tungstensteel or craft the Pt-Re Reforming Catalyst (90% regeneration).
+Use the Reaction Furnace in the Martian line to obtain Ammonium Perrhenate. Choose how to use the Rhenium: smelt Rhenium-Tungstensteel or craft the Pt-Re Reforming Catalyst, with 90% regeneration in the in-game recipe.
 """
 
 [[quest]]
@@ -4090,7 +4090,7 @@ y = 7.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
-Chlorinate Platinum Group Sludge in molten Salt/RockSalt, extract Pt/Pd with TBP (5% loss), fuse the residue with NaOH, and distill Os/Ru tetroxides. Produce Epoxy from Glycerol and PBI in a 5%-loss DMAc loop.
+Follow the Platinum Group Sludge outputs in EMI: the line recovers Pt/Pd and processes the Os/Ru residue. Account for the 5% TBP loss in the recipe. The polymer line produces Epoxy from Glycerol and PBI in a 5%-loss DMAc loop.
 """
 
 [[quest]]
@@ -4120,5 +4120,5 @@ y = 10.5
 task = [{ checkmark = "Done" }]
 hide_lines = true
 text = """
-Bridge Type 0 to Type I by synthesizing Astralium from Fluorite, HF, and Diborane over Pt-Re, then combine it with Rare Earth Oxide and POCl3 to form Aetherium Quiral.
+Bridge Type 0 to Type I by first producing Astralium on the Fluorite line with the Pt-Re catalyst. Check the next recipe in EMI: Astralium and Rare Earth Oxide are among the inputs for Aetherium Quiral.
 """
