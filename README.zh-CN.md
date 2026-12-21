@@ -30,9 +30,9 @@ Type Omega 是一款以工厂为核心的引导向格雷科技整合包：幸福
 
 | 文件 | 用途 |
 | --- | --- |
-| `GregTech-Infinity-Ascension-<version>.zip` | **客户端。** 在 Prism Launcher（*Add Instance → Import*）、CurseForge 客户端或 ATLauncher 中导入。 |
-| `GregTech-Infinity-Ascension-server-<version>.zip` | **专用服务器。** 解压后运行 `install.sh` / `install.bat`，参见 `README-SERVER.md`。 |
-| `GregTech-Infinity-Ascension-<version>.mrpack` | **Android**（Amethyst 启动器）。参见[移动端指南](docs/MOBILE.md)。 |
+| `Type-Omega-<version>.zip` | **客户端。** 在 Prism Launcher（*Add Instance → Import*）、CurseForge 客户端或 ATLauncher 中导入。 |
+| `Type-Omega-server-<version>.zip` | **专用服务器。** 解压后运行 `install.sh` / `install.bat`，参见 `README-SERVER.md`。 |
+| 该版本列出的官方 `.mrpack`（如有） | **Android**（Amethyst 启动器）。参见[移动端指南](docs/MOBILE.md)。 |
 
 **一个整合包适配所有 Java 版本。** 最低要求 Java 17（CurseForge 客户端默认即可）；**推荐使用 Java 25**，任何 Java 21 及以上版本均可运行。各版本的模组完全相同，仅需调整 Java 启动参数（参见 [Java 与内存](#java-与内存)）。在 Prism Launcher 中：*Edit Instance → Settings → Java*，选择 Java 安装并在该处设置内存。Java 26 与 27 非长期支持版本，请优先使用 25。
 
@@ -61,10 +61,10 @@ Type Omega 是一款以工厂为核心的引导向格雷科技整合包：幸福
 
 ```sh
 git clone https://github.com/Type-Omega/TypeOmega.git
-cd GregTech-Infinity-Ascension
+cd TypeOmega
 
-nix build .#curseforge          # client zip  -> result/GregTech-Infinity-Ascension-<version>.zip
-nix build .#server -o server    # server zip  -> server/GregTech-Infinity-Ascension-server-<version>.zip
+nix build .#curseforge          # client zip  -> result/Type-Omega-<version>.zip
+nix build .#server -o server    # server zip  -> server/Type-Omega-server-<version>.zip
 nix develop                     # shell with packwiz, Python 3, JDK 17 and yq for working on the pack
 ```
 

@@ -1,0 +1,451 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 362f906c98e3f434577d1545509380f6d6ff160e..76cb08fc8e5b2b86ab8c722f294f9aa4bc0d96f3 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,9 @@
+ # Changelog
+
++## Unreleased
++
++- When the planner cannot read the local save, autosave stays off and the original is preserved, even if the recovery backup fails. Close the client, keep a copy of the original file, then restore a known-good `planomega/plans.json` before editing again. If only one slot is unreadable, the healthy slots remain usable; the original is backed up before replacement is allowed. An explicitly empty list of plans is still valid.
++
+ ## 0.1.4 - 2026-12-09
+
+ ### Changed
+diff --git a/src/main/java/com/typeomega/planomega/api/PlanAPI.java b/src/main/java/com/typeomega/planomega/api/PlanAPI.java
+index ce52a6de4033c9244cb6b5a24c39a75d1beeaedc..7c2a64d7f885414868b364867c97632927d12053 100644
+--- a/src/main/java/com/typeomega/planomega/api/PlanAPI.java
++++ b/src/main/java/com/typeomega/planomega/api/PlanAPI.java
+@@ -66,7 +66,7 @@ public final class PlanAPI {
+     public static void save() {
+         if (Plan.sandboxed()) return;
+         final Plan plan = Plan.loaded();
+-        if (plan == null) return;
++        if (plan == null || plan.isRecoveryView()) return;
+         try {
+             PlanStorage.saveTo(plan, getSaveFile().toPath());
+         } catch (final Exception e) {
+diff --git a/src/main/java/com/typeomega/planomega/data/flowchart/Plan.java b/src/main/java/com/typeomega/planomega/data/flowchart/Plan.java
+index 88c27191203711607b94b3e1fabc192f90364d8a..e0fe71ae8c658d509cb9c6b098c1ec986f2a8c79 100644
+--- a/src/main/java/com/typeomega/planomega/data/flowchart/Plan.java
++++ b/src/main/java/com/typeomega/planomega/data/flowchart/Plan.java
+@@ -19,6 +19,7 @@ public class Plan {
+     private static Plan INSTANCE;
+
+     private final transient List<Graph> graphs = new ArrayList<>();
++    private boolean recoveryView;
+     private int activeIndex = 0;
+     private boolean snapToGrid;
+     private Summary summary = new Summary();
+@@ -35,6 +36,21 @@ public class Plan {
+         return p;
+     }
+
++    static Plan recoveryView() {
++        final Plan p = new Plan();
++        p.graphs.add(new Graph("Plan 1"));
++        p.recoveryView = true;
++        return p;
++    }
++
++    void protectOriginal() {
++        recoveryView = true;
++    }
++
++    public boolean isRecoveryView() {
++        return recoveryView;
++    }
++
+     public List<Graph> getGraphs() {
+         return graphs;
+     }
+@@ -252,8 +268,8 @@ public class Plan {
+             final Path savePath = PlanAPI.getSaveFile().toPath();
+             final Path legacyDir = savePath.getParent() != null ? savePath.getParent().resolve("plans") : null;
+             return PlanStorage.loadFrom(savePath, legacyDir);
+-        } catch (final Exception | Error ignored) {
+-            return null;
++        } catch (final Exception | LinkageError unavailable) {
++            return recoveryView();
+         }
+     }
+
+diff --git a/src/main/java/com/typeomega/planomega/data/flowchart/PlanStorage.java b/src/main/java/com/typeomega/planomega/data/flowchart/PlanStorage.java
+index 2d4e5abbbc243323761e76cdc657b8a62bf6f43d..28701abf62d15914586654e4d6e3ec96b6561c91 100644
+--- a/src/main/java/com/typeomega/planomega/data/flowchart/PlanStorage.java
++++ b/src/main/java/com/typeomega/planomega/data/flowchart/PlanStorage.java
+@@ -4,10 +4,12 @@ import java.io.IOException;
+ import java.nio.charset.StandardCharsets;
+ import java.nio.file.AtomicMoveNotSupportedException;
+ import java.nio.file.Files;
++import java.nio.file.LinkOption;
+ import java.nio.file.Path;
+ import java.nio.file.StandardCopyOption;
+ import java.util.Comparator;
+ import java.util.List;
++import java.util.UUID;
+ import java.util.logging.Level;
+ import java.util.logging.Logger;
+ import java.util.stream.Stream;
+@@ -23,6 +25,7 @@ public final class PlanStorage {
+     private PlanStorage() {}
+
+     public static void saveTo(final Plan plan, final Path target) throws IOException {
++        if (plan.isRecoveryView()) throw new IOException("Recovery view cannot replace the original plan");
+         final Path parent = target.getParent();
+         if (parent != null) Files.createDirectories(parent);
+         final String encoded = Serializer.encodePlan(plan);
+@@ -40,29 +43,43 @@ public final class PlanStorage {
+         if (Files.isRegularFile(saveFile)) {
+             try {
+                 final String data = Files.readString(saveFile, StandardCharsets.UTF_8);
+-                return Serializer.decodePlan(data);
++                final Plan decoded = Serializer.decodePlan(data);
++                if (decoded.getGraphs().stream().anyMatch(slot -> slot.getUnreadable() != null)
++                        && !backupCorrupt(saveFile, new IOException("Unreadable slot in otherwise recognizable plan"))) {
++                    decoded.protectOriginal();
++                }
++                return decoded;
+             } catch (final Exception e) {
+                 backupCorrupt(saveFile, e);
+-                return null;
++                return Plan.recoveryView();
+             }
+         }
++        if (!Files.notExists(saveFile, LinkOption.NOFOLLOW_LINKS)) {
++            return Plan.recoveryView();
++        }
+         if (legacyPlansDir != null && Files.isDirectory(legacyPlansDir)) {
+             return migrateLegacyDir(legacyPlansDir);
+         }
+         return null;
+     }
+
+-    private static void backupCorrupt(final Path saveFile, final Exception cause) {
+-        // EN: Preserve unreadable saves in a timestamped .bak before returning null so data is never lost.
+-        // PT: Preserva saves ilegíveis em um .bak com timestamp antes de retornar null para nunca perder dados.
+-        // ZH: 返回 null 前将无法读取的存档备份为带时间戳的 .bak 文件，避免玩家数据丢失。
++    private static boolean backupCorrupt(final Path saveFile, final Exception cause) {
++        // EN: The original stays protected even if the independent recovery copy fails.
++        // PT: O original continua protegido mesmo quando a cópia de recuperação falha.
++        // ZH: 即使无法创建恢复副本，原文件也不会被覆盖。
+         final Path backup = saveFile.resolveSibling(
+-                saveFile.getFileName() + ".corrupt." + System.currentTimeMillis() + ".bak");
++                saveFile.getFileName() + ".corrupt." + UUID.randomUUID() + ".bak");
+         try {
+-            Files.copy(saveFile, backup, StandardCopyOption.REPLACE_EXISTING);
+-            LOG.log(Level.WARNING, "Failed to load '" + saveFile + "'; backed up to '" + backup + "'", cause);
++            final Path first = saveFile.resolveSibling(saveFile.getFileName() + ".corrupt.bak");
++            if (Files.isRegularFile(first, LinkOption.NOFOLLOW_LINKS) && Files.mismatch(saveFile, first) == -1) return true;
++            final Path copy = Files.notExists(first) ? first : backup;
++            Files.copy(saveFile, copy);
++            LOG.log(Level.WARNING, "Failed to load '" + saveFile + "'; backed up to '" + copy + "'", cause);
++            return true;
+         } catch (final IOException ioEx) {
+-            LOG.log(Level.WARNING, "Failed to load '" + saveFile + "' and could not write backup", cause);
++            ioEx.addSuppressed(cause);
++            LOG.log(Level.WARNING, "Original left in place; could not back up '" + saveFile + "'", ioEx);
++            return false;
+         }
+     }
+
+diff --git a/src/main/java/com/typeomega/planomega/data/flowchart/Serializer.java b/src/main/java/com/typeomega/planomega/data/flowchart/Serializer.java
+index 351f6fe3408665a45059543d4a65fc5eca26f9ca..ac3cd5402201804b186bb4ff50abca6869b373e7 100644
+--- a/src/main/java/com/typeomega/planomega/data/flowchart/Serializer.java
++++ b/src/main/java/com/typeomega/planomega/data/flowchart/Serializer.java
+@@ -9,7 +9,6 @@ import com.google.gson.GsonBuilder;
+ import com.google.gson.JsonArray;
+ import com.google.gson.JsonElement;
+ import com.google.gson.JsonObject;
+-import com.typeomega.planomega.PlanOmega;
+ import com.typeomega.planomega.data.MachineConfig;
+ import com.typeomega.planomega.data.MachineProfile;
+ import com.typeomega.planomega.data.MachineProfileRegistry;
+@@ -26,6 +25,8 @@ import java.util.Base64;
+ import java.util.List;
+ import java.util.Map;
+ import java.util.UUID;
++import java.util.logging.Level;
++import java.util.logging.Logger;
+ import java.util.zip.GZIPInputStream;
+ import java.util.zip.GZIPOutputStream;
+ import org.jetbrains.annotations.NotNull;
+@@ -35,6 +36,8 @@ import org.jetbrains.annotations.NotNull;
+  */
+ public final class Serializer {
+
++    private static final Logger LOG = Logger.getLogger(Serializer.class.getName());
++
+     public static final int FORMAT_VERSION = 2;
+
+     public static final Gson GSON = new GsonBuilder()
+@@ -122,12 +125,18 @@ public final class Serializer {
+         }
+         final Plan plan = newPlan();
+         if (root.has("formatVersion")) {
+-            final int ver = root.get("formatVersion").getAsInt();
++            final int ver = root.get("formatVersion").getAsBigDecimal().intValueExact();
+             if (ver < 1 || ver > FORMAT_VERSION) {
+                 throw new IllegalArgumentException("Unsupported PlanOmega save formatVersion: " + ver);
+             }
+             decodeGraphsArray(root, plan);
+         } else if (root.has("schemaVersion") || root.has("nodes")) {
++            if (root.has("schemaVersion") && root.get("schemaVersion").getAsBigDecimal().intValueExact() != 1) {
++                throw new IllegalArgumentException("Unsupported legacy schemaVersion");
++            }
++            if (!root.has("nodes") || !root.get("nodes").isJsonArray()) {
++                throw new IllegalArgumentException("Legacy save requires a nodes array");
++            }
+             plan.getGraphs().add(LegacyPlanMigration.migrateSchemaV1(root));
+         } else if (root.has("graphs")) {
+             decodeGraphsArray(root, plan);
+@@ -146,16 +155,22 @@ public final class Serializer {
+     }
+
+     private static void decodeGraphsArray(final JsonObject root, final Plan plan) {
+-        if (!root.has("graphs") || !root.get("graphs").isJsonArray()) return;
++        if (!root.has("graphs") || !root.get("graphs").isJsonArray()) {
++            throw new IllegalArgumentException("Plan save requires a graphs array");
++        }
+         for (final JsonElement el : root.getAsJsonArray("graphs")) {
+             final JsonObject slot = el.getAsJsonObject();
+             final String name = slot.has("name") ? slot.get("name").getAsString() : "Plan";
+-            final String data = slot.has("data") ? slot.get("data").getAsString() : "";
++            final JsonElement payload = slot.get("data");
++            if (payload == null || !payload.isJsonPrimitive() || !payload.getAsJsonPrimitive().isString()) {
++                throw new IllegalArgumentException("Plan slot requires a string payload");
++            }
++            final String data = payload.getAsString();
+             Graph g;
+             try {
+                 g = decode(data);
+             } catch (final RuntimeException e) {
+-                PlanOmega.LOGGER.warn("Could not decode slot '{}'; keeping raw data", name, e);
++                LOG.log(Level.WARNING, "Could not decode slot '" + name + "'; keeping raw data", e);
+                 g = new Graph(name);
+                 g.setUnreadable(data);
+             }
+@@ -288,6 +303,20 @@ public final class Serializer {
+     }
+
+     public static Graph jsonToGraph(final JsonObject root) {
++        if (root.has("formatVersion")) {
++            final int version = root.get("formatVersion").getAsBigDecimal().intValueExact();
++            if (version < 1 || version > FORMAT_VERSION) {
++                throw new IllegalArgumentException("Unsupported graph formatVersion: " + version);
++            }
++        }
++        if (!root.has("nodes") || !root.get("nodes").isJsonArray()) {
++            throw new IllegalArgumentException("Graph requires a nodes array");
++        }
++        for (final String field : List.of("edges", "drawers", "notes", "boardGroups")) {
++            if (root.has(field) && !root.get(field).isJsonArray()) {
++                throw new IllegalArgumentException("Graph requires an array for " + field);
++            }
++        }
+         final Graph g = new Graph(root.has("name") ? root.get("name").getAsString() : "");
+         if (root.has("slot")) {
+             try {
+diff --git a/src/main/java/com/typeomega/planomega/ui/NoticeBar.java b/src/main/java/com/typeomega/planomega/ui/NoticeBar.java
+index 8dab59edb95bb68f039796bb190b104f605b49e9..30d1d7aa4e7f52e08ce88b4afbc8f0c5b4013a8e 100644
+--- a/src/main/java/com/typeomega/planomega/ui/NoticeBar.java
++++ b/src/main/java/com/typeomega/planomega/ui/NoticeBar.java
+@@ -4,8 +4,9 @@
+  */
+ package com.typeomega.planomega.ui;
+
++import com.typeomega.planomega.data.flowchart.Plan;
+ import com.typeomega.planomega.data.flowchart.balancer.Note;
+-import com.typeomega.planomega.data.flowchart.balancer.Severity;
++import com.typeomega.planomega.util.Lang;
+ import com.typeomega.planomega.ui.theme.Hyb;
+ import java.util.List;
+
+@@ -18,11 +19,17 @@ public final class NoticeBar {
+
+     public void draw(final BoardSession session, final int left, final int width, final int screenH) {
+         final List<Note> notes = session.notices();
+-        if (notes.isEmpty()) return;
+-        final Note top = notes.get(0);
++        final Plan loaded = Plan.loaded();
++        final boolean recovery = loaded != null && loaded.isRecoveryView();
++        if (!recovery && notes.isEmpty()) return;
+         final int y = screenH - HEIGHT;
+         Hyb.rect(left, y, width - left, HEIGHT, Hyb.NAMEBAR);
+         Hyb.rect(left, y, width - left, 1, Hyb.SHADOW);
++        if (recovery) {
++            Hyb.text(Hyb.fit(Lang.tr("planomega.recovery.read_only"), width - left - 16), left + 8, y + 6, Hyb.RED_INK);
++            return;
++        }
++        final Note top = notes.get(0);
+         final int color = switch (top.severity()) {
+             case ERROR -> Hyb.RED_INK;
+             case WARN -> Hyb.AMBER_INK;
+diff --git a/src/main/resources/assets/planomega/lang/en_us.json b/src/main/resources/assets/planomega/lang/en_us.json
+index 2cfa8625a1c7f08f0beb3c16740d3a565832ba47..b2fcccc19aa27331fc54456c6190fa6663683769 100644
+--- a/src/main/resources/assets/planomega/lang/en_us.json
++++ b/src/main/resources/assets/planomega/lang/en_us.json
+@@ -1,4 +1,5 @@
+ {
++  "planomega.recovery.read_only": "Autosave off: plans.json could not be read. Restore a working copy before editing.",
+   "planomega.title": "Plan Omega",
+   "key.categories.planomega": "Plan Omega",
+   "key.planomega.open_planner": "Open Production Planner",
+diff --git a/src/main/resources/assets/planomega/lang/pt_br.json b/src/main/resources/assets/planomega/lang/pt_br.json
+index e8e254e9fb6f95f943c195158e26767445939433..16b56f5d628d40be84954d3f1cde211ad909d8c8 100644
+--- a/src/main/resources/assets/planomega/lang/pt_br.json
++++ b/src/main/resources/assets/planomega/lang/pt_br.json
+@@ -1,4 +1,5 @@
+ {
++  "planomega.recovery.read_only": "Salvamento desativado: falha ao ler plans.json. Restaure uma cópia válida antes de editar.",
+   "planomega.title": "Plan Omega",
+   "key.categories.planomega": "Plan Omega",
+   "key.planomega.open_planner": "Abrir Planejador de Produção",
+diff --git a/src/main/resources/assets/planomega/lang/zh_cn.json b/src/main/resources/assets/planomega/lang/zh_cn.json
+index 42e69e957cf6a60bfd99e37b0d630f636f975c74..7dd1ce82db17521643e22d746a30209a2ca1fd04 100644
+--- a/src/main/resources/assets/planomega/lang/zh_cn.json
++++ b/src/main/resources/assets/planomega/lang/zh_cn.json
+@@ -1,4 +1,5 @@
+ {
++  "planomega.recovery.read_only": "无法读取 plans.json，已停止自动保存。请先恢复有效副本，再继续编辑。",
+   "planomega.title": "Plan Omega",
+   "key.categories.planomega": "Plan Omega",
+   "key.planomega.open_planner": "打开生产规划器",
+diff --git a/src/test/java/com/typeomega/planomega/PlanPersistenceTest.java b/src/test/java/com/typeomega/planomega/PlanPersistenceTest.java
+index 6e19b6d334d8294b2cf24e74405d0b0ffed16423..14728ddb0f9a3521832e649b81e67e6a582b6b63 100644
+--- a/src/test/java/com/typeomega/planomega/PlanPersistenceTest.java
++++ b/src/test/java/com/typeomega/planomega/PlanPersistenceTest.java
+@@ -200,7 +200,8 @@ class PlanPersistenceTest {
+         Files.writeString(saveFile, "{ not valid json", StandardCharsets.UTF_8);
+
+         final Plan loaded = PlanStorage.loadFrom(saveFile, null);
+-        assertNull(loaded);
++        assertNotNull(loaded);
++        assertTrue(loaded.isRecoveryView());
+
+         try (final Stream<Path> files = Files.list(dir)) {
+             final long backups = files
+diff --git a/src/test/java/com/typeomega/planomega/PlanRecoveryTest.java b/src/test/java/com/typeomega/planomega/PlanRecoveryTest.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..ba73fffc8864e4f8f57b4c50c6d28b0d3af5e8a5
+--- /dev/null
++++ b/src/test/java/com/typeomega/planomega/PlanRecoveryTest.java
+@@ -0,0 +1,118 @@
++package com.typeomega.planomega;
++
++import static org.junit.jupiter.api.Assertions.assertEquals;
++import static org.junit.jupiter.api.Assertions.assertNotNull;
++import static org.junit.jupiter.api.Assertions.assertThrows;
++import static org.junit.jupiter.api.Assertions.assertTrue;
++import static org.junit.jupiter.api.Assumptions.assumeFalse;
++import static org.junit.jupiter.api.Assumptions.assumeTrue;
++
++import com.typeomega.planomega.data.flowchart.Plan;
++import com.typeomega.planomega.data.flowchart.Serializer;
++import com.typeomega.planomega.data.flowchart.PlanStorage;
++import java.io.IOException;
++import java.nio.file.Files;
++import java.nio.file.Path;
++import java.nio.file.attribute.PosixFilePermissions;
++import org.junit.jupiter.api.Test;
++import org.junit.jupiter.api.io.TempDir;
++import org.junit.jupiter.params.ParameterizedTest;
++import org.junit.jupiter.params.provider.ValueSource;
++
++class PlanRecoveryTest {
++    @ParameterizedTest
++    @ValueSource(strings = {
++        "{\"formatVersion\":2}", "{\"formatVersion\":2,\"graphs\":{}}",
++        "{\"formatVersion\":2,\"graphs\":null}", "{\"graphs\":[{\"name\":\"lost payload\"}]}",
++        "{\"formatVersion\":2.5,\"graphs\":[]}", "{\"schemaVersion\":1.5,\"nodes\":[]}",
++        "{\"schemaVersion\":1,\"nodes\":{}}", "{\"schemaVersion\":99,\"nodes\":[]}"
++    })
++    void editAndCloseCannotReplaceAnIncompatibleSave(String original, @TempDir Path dir) throws IOException {
++        final Path file = Files.writeString(dir.resolve("plans.json"), original);
++        final Plan loaded = PlanStorage.loadFrom(file, null);
++        final Plan session = loaded == null ? Plan.createForTest() : loaded;
++        session.renameSlot(0, "temporary edit");
++        assertThrows(IOException.class, () -> PlanStorage.saveTo(session, file));
++        assertEquals(original, Files.readString(file));
++        try (var files = Files.list(dir)) {
++            final Path backup = files.filter(p -> p.getFileName().toString().endsWith(".bak")).findFirst().orElseThrow();
++            assertEquals(original, Files.readString(backup));
++        }
++    }
++
++    @ParameterizedTest
++    @ValueSource(strings = {"missing closing brace {", "{\"formatVersion\":2,\"graphs\":[{\"data\":\"not a graph\"}]}"})
++    void failedBackupDoesNotEnableOverwritingAfterDirectoryBecomesWritable(String original, @TempDir Path dir) throws IOException {
++        assumeTrue(Files.getFileStore(dir).supportsFileAttributeView("posix"));
++        final Path file = Files.writeString(dir.resolve("plans.json"), original);
++        final var before = Files.getPosixFilePermissions(dir);
++        final Plan loaded;
++        try {
++            Files.setPosixFilePermissions(dir, PosixFilePermissions.fromString("r-x------"));
++            assumeFalse(Files.isWritable(dir));
++            loaded = PlanStorage.loadFrom(file, null);
++        } finally {
++            Files.setPosixFilePermissions(dir, before);
++        }
++        final Plan session = loaded == null ? Plan.createForTest() : loaded;
++        assertThrows(IOException.class, () -> PlanStorage.saveTo(session, file));
++        assertEquals(original, Files.readString(file));
++        try (var files = Files.list(dir)) {
++            assertEquals(1, files.count());
++        }
++    }
++
++    @ParameterizedTest
++    @ValueSource(strings = {"not a graph", "{\"formatVersion\":2,\"nodes\":{}}",
++            "{\"formatVersion\":99,\"nodes\":[]}", "{\"formatVersion\":2,\"nodes\":[],\"edges\":{}}"})
++    void survivingSlotsStayWritableOnlyWithBackupOfUnreadableSibling(String rawGraph, @TempDir Path dir) throws IOException {
++        String payload = rawGraph;
++        if (rawGraph.startsWith("{")) {
++            final var bytes = new java.io.ByteArrayOutputStream();
++            try (var gzip = new java.util.zip.GZIPOutputStream(bytes)) {
++                gzip.write(rawGraph.getBytes(java.nio.charset.StandardCharsets.UTF_8));
++            }
++            payload = java.util.Base64.getEncoder().encodeToString(bytes.toByteArray());
++        }
++        final var json = Serializer.GSON.fromJson(
++                Serializer.encodePlan(Plan.createForTest()), com.google.gson.JsonObject.class);
++        final var slot = new com.google.gson.JsonObject();
++        slot.addProperty("name", "Damaged");
++        slot.addProperty("data", payload);
++        json.getAsJsonArray("graphs").add(slot);
++        final String original = json.toString();
++        final Path file = Files.writeString(dir.resolve("plans.json"), original);
++        final Plan plan = PlanStorage.loadFrom(file, null);
++        assertNotNull(plan);
++        assertEquals(payload, plan.getGraphs().get(1).getUnreadable());
++        plan.renameSlot(0, "Survivor");
++        plan.deleteSlot(1);
++        PlanStorage.saveTo(plan, file);
++        assertEquals("Survivor", PlanStorage.loadFrom(file, null).getGraphs().get(0).getName());
++        try (var files = Files.list(dir)) {
++            final Path backup = files.filter(p -> p.getFileName().toString().endsWith(".bak")).findFirst().orElseThrow();
++            assertEquals(original, Files.readString(backup));
++        }
++    }
++
++    @Test
++    void failedWriteDoesNotDamageAValidOriginal(@TempDir Path dir) throws IOException {
++        final String original = "{\"formatVersion\":2,\"graphs\":[]}";
++        final Path file = Files.writeString(dir.resolve("plans.json"), original);
++        final Plan plan = PlanStorage.loadFrom(file, null);
++        assertNotNull(plan);
++        Files.createDirectory(dir.resolve("plans.json.tmp"));
++        assertThrows(IOException.class, () -> PlanStorage.saveTo(plan, file));
++        assertEquals(original, Files.readString(file));
++    }
++
++    @Test
++    void explicitlyEmptyListIsWritable(@TempDir Path dir) throws IOException {
++        final Path file = Files.writeString(dir.resolve("plans.json"), "{\"formatVersion\":2,\"graphs\":[]}");
++        final Plan plan = PlanStorage.loadFrom(file, null);
++        assertNotNull(plan);
++        assertTrue(plan.renameSlot(0, "First plan"));
++        PlanStorage.saveTo(plan, file);
++        assertEquals("First plan", PlanStorage.loadFrom(file, null).getGraphs().get(0).getName());
++    }
++}

@@ -1236,9 +1236,9 @@
     {
       "mod_id": "planomega",
       "filename": "planomega-0.1.6.jar",
-      "sha256": "1146f855959bb7e26a92c08ca4cc415e99df3be09d4466e9f971cdab8698c5e8",
+      "sha256": "9804c26a593799f0bd8cfa08d30fd3ed6247e95906c8d7cc615ff152aa3c20b2",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-17-d566-releases/planomega-0.1.6.jar",
+      "path": "mods/planomega-0.1.6.jar",
       "requires": []
     },
     {
@@ -1485,17 +1485,17 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "4157522a7e05b40c0edeec913e1e6ae7f9a2f3fd2ad02bd60c059a0efe302f2d",
+      "sha256": "4f270e0083f4ad2fce2df8c03c89b11adcd865f9cec502405cf4f8080c36fd4a",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-19-releases/typeomega-0.1.0.jar",
+      "path": "mods/typeomega-0.1.0.jar",
       "requires": []
     },
     {
       "mod_id": "typeomegalib",
       "filename": "typeomega-lib-0.9.17.jar",
-      "sha256": "64d0829527027eb5e9364735b4c6bcb0ab49f630f5c7ece0b4e1aaace8c3b9de",
+      "sha256": "9fefcc4c9061177041076fd2d47ea6f2c1e9bedf8c9f87eafaa07a5df7f4ebb6",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-18-star-lifter/typeomega-lib-0.9.17.jar",
+      "path": "mods/typeomega-lib-0.9.17.jar",
       "requires": []
     },
     {

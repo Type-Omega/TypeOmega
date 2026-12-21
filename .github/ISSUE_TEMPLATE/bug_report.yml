@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Pack version
-      description: The exact version from the release you installed, e.g. 0.1.0-dev-1 or 0.1.0-dev-a1b2c3 (nightly).
+      description: For a nightly, paste the full .zip filename (including the build suffix), not just “nightly”. Include the SHA-256 if available.
     validations:
       required: true
   - type: input

@@ -298,7 +298,7 @@ shape = "diamond"
 size = 1.0
 task = [{ checkmark = "Read and continue" }]
 text = """
-Before scaling up EBFs or chemical lines, press P to open the Plan Omega board, hover over any recipe in EMI, and press Alt+P to add it to your plan. Plan Omega calculates how many EBFs and how much EU/t your line needs before you place a single block.
+Before scaling up a line, point at the product icon in an EMI recipe and press F9 outside the Plan Omega board to add it to your plan. Press F8 in the world to open the board on its own. Plan Omega estimates the EBFs and EU/t the line needs. If you remapped either key, check Plan Omega in Controls.
 """
 
 [[quest]]
@@ -837,7 +837,7 @@ text = """
 
 &6Prove it:&r hold the ingot; the MV Machine Hull needs Aluminium Plates.
 
-Plan it in Plan Omega: Alt+P on Aluminium Ingot (flowchart: docs/processlines/png/aluminium.png).
+In EMI, point at the Aluminium Ingot product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/aluminium.png).
 """
 
 [[quest]]

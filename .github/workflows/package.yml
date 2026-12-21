@@ -14,7 +14,9 @@ on:
       - 'mods/**'
       - 'pack.toml'
       - 'index.toml'
+      - 'manifest/**'
       - 'tools/release.py'
+      - 'tools/qa_release_sides.py'
       - '.github/server/**'
       - '.github/workflows/package.yml'
   workflow_dispatch:
@@ -48,6 +50,8 @@ jobs:
         run: nix build .#curseforge -o curseforge
       - name: Build server pack
         run: nix build .#server -o server
+      - name: Verify client and server ZIPs
+        run: python3 tools/qa_release_sides.py curseforge/*.zip server/*.zip
       - uses: actions/upload-artifact@v4
         with:
           name: GregTech-Infinity-Ascension-${{ steps.version.outputs.version }}

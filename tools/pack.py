@@ -195,7 +195,7 @@ def cmd_fetch(args) -> int:
     for entry in read_lock()["mods"]:
         target = CACHE / entry["filename"]
         if entry["source"] == "local-build":
-            source = Path(entry["path"])
+            source = PACK / entry["path"]
             if not source.exists():
                 print(f"MISSING local build {source}")
                 bad += 1

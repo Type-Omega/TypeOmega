@@ -15,7 +15,7 @@ shape = "circle"
 size = 2.5
 task = [{ checkmark = "Read and continue" }]
 text = """
-Needed for: Map (Xaero), Your Base (FTB Chunks), EMI: Recipes and Uses, Ultimine and Wood.
+Select “Read and continue”. “EMI: Recipes and Uses” explains how to look up items. Choose Normal or Easy, then follow the Flint Mortar quest to Wood.
 """
 
 [[quest]]
@@ -106,8 +106,7 @@ y = 2.25
 shape = "diamond"
 size = 1.0
 task = [{ checkmark = "Choose Normal" }]
-reward = [{ command = "/typeomega subsidiary choose normal", title = "Normal mode for your team", icon = "gtceu:steel_hammer" },
-          { command = "/ftbquests change_progress @s complete {quest:modo_facil}", title = "Locks the Easy choice", icon = "minecraft:barrier" }]
+reward = [{ command = "/typeomega subsidiary choose normal", title = "Normal mode for your team", icon = "gtceu:steel_hammer" }]
 text = """
 Steel tools and a small stock of coke and bronze come with the tool quests of this chapter.
 
@@ -126,8 +125,7 @@ y = 2.25
 shape = "diamond"
 size = 1.0
 task = [{ checkmark = "Choose Easy" }]
-reward = [{ command = "/typeomega subsidiary choose easy", title = "Easy mode for your team", icon = "gtceu:neutronium_hammer" },
-          { command = "/ftbquests change_progress @s complete {quest:modo_normal}", title = "Locks the Normal choice", icon = "minecraft:barrier" }]
+reward = [{ command = "/typeomega subsidiary choose easy", title = "Easy mode for your team", icon = "gtceu:neutronium_hammer" }]
 text = """
 Neutronium tools that do not wear out, four times the coke and bronze, and iron, copper and tin to start.
 
@@ -164,7 +162,7 @@ shape = "hexagon"
 size = 2.0
 task = [{ item = "typeomega:crafting_station" }]
 text = """
-Needed for: Flint Mortar, Backpack, Tool Belt, Wooden Mallet and Time to Mine.
+Use the Crafting Station to prepare tools for mining. The Tool Belt, Wooden Mallet and Time to Mine quests branch from here. Come back for the optional Basic OmniPack when your Steam workshop can supply its parts.
 """
 
 [[quest]]
@@ -181,7 +179,7 @@ size = 1.25
 task = [{ item = "gtceu:flint_mortar", consume = true }]
 reward = [{ item = "gtceu:flint_mortar", nbt = "{Unbreakable:1b}" }]
 text = """
-Grind early dusts and clay by hand once you have a Crafting Station.
+Turn in a Flint Mortar here and claim the unbreakable mortar as your reward. Use it in the crafting grid with a block of clay to make clay dust. Next, the Wood quest asks for four sticks.
 """
 
 [[quest]]

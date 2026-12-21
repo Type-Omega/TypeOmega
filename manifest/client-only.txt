@@ -4,3 +4,5 @@ oculus
 fastquit
 nolijium
 planomega  # Plan Omega: factory planner and hologram, client only
+euphoria_patcher  # Client shader patcher; targets the Minecraft client entry point.
+fusion  # Connected textures; this pinned Forge build is client-only.

@@ -1,0 +1,602 @@
+diff --git a/src/main/java/com/typeomega/core/chem/FluorineAndFuelRecipes.java b/src/main/java/com/typeomega/core/chem/FluorineAndFuelRecipes.java
+index 5159436780791fe07fb7d51c63045f79d120243e..a9c2ab6ed999ec982053848c21666b58f5dea8e1 100644
+--- a/src/main/java/com/typeomega/core/chem/FluorineAndFuelRecipes.java
++++ b/src/main/java/com/typeomega/core/chem/FluorineAndFuelRecipes.java
+@@ -12,6 +12,7 @@ import net.minecraftforge.fml.ModList;
+ import net.minecraftforge.registries.ForgeRegistries;
+
+ import com.typeomega.core.TypeOmegaMod;
++import com.typeomega.core.machine.boost.KardashevBoostHatchMachine;
+
+ import java.util.function.Consumer;
+
+@@ -48,6 +49,7 @@ public final class FluorineAndFuelRecipes {
+
+         // SiO2 + 4 HF -> SiF4 + 2 H2O
+         GTRecipeTypes.CHEMICAL_RECIPES.recipeBuilder(TypeOmegaMod.id("fluorine/sif4_from_silica"))
++                .addData(KardashevBoostHatchMachine.FIXED_FLUID_RETURNS, true)
+                 .inputItems(TagPrefix.dust, GTMaterials.SiliconDioxide)
+                 .inputFluids(GTMaterials.HydrofluoricAcid.getFluid(4000))
+                 .outputFluids(SILICON_TETRAFLUORIDE.getFluid(1000), GTMaterials.Water.getFluid(2000))
+@@ -57,6 +59,7 @@ public final class FluorineAndFuelRecipes {
+         // PT: Hidrólise devolve 3800 mB de HF (perda fixa de 5% contra 4000 mB de entrada), evitando loop infinito.
+         // ZH: 水解返还 3800 mB HF（相比 4000 mB 输入有 5% 固定损耗），防止无限循环。
+         GTRecipeTypes.CHEMICAL_RECIPES.recipeBuilder(TypeOmegaMod.id("fluorine/optical_silica_loop"))
++                .addData(KardashevBoostHatchMachine.FIXED_FLUID_RETURNS, true)
+                 .inputFluids(SILICON_TETRAFLUORIDE.getFluid(1000), GTMaterials.Water.getFluid(2000))
+                 .outputItems(TagPrefix.dust, OPTICAL_SILICA, 2)
+                 .outputFluids(GTMaterials.HydrofluoricAcid.getFluid(3800))
+diff --git a/src/main/java/com/typeomega/core/gametest/Block1ChemAndBoostGameTests.java b/src/main/java/com/typeomega/core/gametest/Block1ChemAndBoostGameTests.java
+index ab7cb0cf5e637492494157c09067926c0a57cf13..de430bdd0622bfd2014db90b787f358bb80979ac 100644
+--- a/src/main/java/com/typeomega/core/gametest/Block1ChemAndBoostGameTests.java
++++ b/src/main/java/com/typeomega/core/gametest/Block1ChemAndBoostGameTests.java
+@@ -10,7 +10,8 @@ import com.gregtechceu.gtceu.common.data.GTMaterials;
+ import net.minecraft.gametest.framework.GameTest;
+ import net.minecraft.gametest.framework.GameTestHelper;
+ import net.minecraft.resources.ResourceLocation;
+-import net.minecraftforge.fluids.FluidStack;
++import net.minecraft.world.level.material.Fluid;
++import net.minecraft.world.item.crafting.Ingredient;
+ import net.minecraftforge.gametest.GameTestHolder;
+ import net.minecraftforge.gametest.PrefixGameTestTemplate;
+
+@@ -56,29 +57,53 @@ public final class Block1ChemAndBoostGameTests {
+     @GameTest(template = "qa_empty_5x5", batch = "block1")
+     public static void kardashevBoostMassConservation(GameTestHelper h) {
+         var rm = h.getLevel().getRecipeManager();
+-        GTRecipe loopRecipe = (GTRecipe) rm
+-                .byKey(new ResourceLocation("typeomega:chemical_reactor/fluorine/optical_silica_loop")).orElseThrow();
+-        // Add HF to inputs to simulate a closed-loop recipe where HF is both input and output
+-        GTRecipe sim = loopRecipe.copy();
+-        var fluidInputs = new java.util.ArrayList<>(sim.inputs.get(FluidRecipeCapability.CAP));
+-        fluidInputs.add(new com.gregtechceu.gtceu.api.recipe.content.Content(
+-                FluidIngredient.of(new FluidStack(GTMaterials.HydrofluoricAcid.getFluid(), 4000)), 10000, 10000, 0));
+-        sim.inputs.put(FluidRecipeCapability.CAP, fluidInputs);
+-
+-        GTRecipe boosted = KardashevBoostHatchMachine.applyBoost(sim, 1.5);
+-        var euContent = boosted.tickInputs.get(EURecipeCapability.CAP).get(0).content;
+-        long eu = euContent instanceof com.gregtechceu.gtceu.api.recipe.ingredient.EnergyStack es ? es.voltage() :
+-                (Long) euContent;
+-        h.assertTrue(eu == Math.ceil(480 * 1.5 * 1.15), "EU/t must scale by 1.5 * 1.15, got " + eu);
+-
+-        var itemOut = (net.minecraft.world.item.crafting.Ingredient) boosted.outputs.get(ItemRecipeCapability.CAP)
+-                .get(0).content;
+-        h.assertTrue(itemOut.getItems()[0].getCount() == 3,
+-                "Optical Silica output (2) must scale to 3 at 1.5x, got " + itemOut.getItems()[0].getCount());
+-
+-        var hfOut = (FluidIngredient) boosted.outputs.get(FluidRecipeCapability.CAP).get(0).content;
+-        h.assertTrue(hfOut.getAmount() == 3800,
+-                "Loop HF output must stay 3800 mB (<=99% mass conservation), got " + hfOut.getAmount());
++        for (String type : new String[] { "chemical_reactor", "large_chemical_reactor" }) {
++            String prefix = "typeomega:" + type + "/fluorine/";
++            var start = (GTRecipe) rm.byKey(new ResourceLocation(prefix + "sif4_from_silica")).orElseThrow();
++            var end = (GTRecipe) rm.byKey(new ResourceLocation(prefix + "optical_silica_loop")).orElseThrow();
++            var fresh = (GTRecipe) rm.byKey(new ResourceLocation(prefix + "hf_from_fluorite")).orElseThrow();
++            var hf = GTMaterials.HydrofluoricAcid.getFluid();
++            var water = GTMaterials.Water.getFluid();
++            var carrier = com.typeomega.core.chem.FluorineAndFuelMaterials.SILICON_TETRAFLUORIDE.getFluid();
++            int[] returns = new int[4];
++            for (int mask = 0; mask < 4; mask++) {
++                var a = (mask & 2) != 0 ? KardashevBoostHatchMachine.applyBoost(start, 1.5) : start;
++                var b = (mask & 1) != 0 ? KardashevBoostHatchMachine.applyBoost(end, 1.5) : end;
++                int doses = 8000 / fluidAmount(a, true, hf);
++                int carrierMb = doses * fluidAmount(a, false, carrier);
++                int waterMb = doses * fluidAmount(a, false, water);
++                int batches = Math.min(carrierMb / fluidAmount(b, true, carrier), waterMb / fluidAmount(b, true, water));
++                returns[mask] = batches * fluidAmount(b, false, hf);
++                h.assertTrue(carrierMb == batches * fluidAmount(b, true, carrier) &&
++                        waterMb == batches * fluidAmount(b, true, water), "unaccounted intermediate in " + type);
++                Ingredient product = (Ingredient) b.outputs.get(ItemRecipeCapability.CAP).get(0).content;
++                h.assertTrue(product.getItems()[0].getCount() == ((mask & 1) == 0 ? 2 : 3), "product yield");
++                var euContent = b.tickInputs.get(EURecipeCapability.CAP).get(0).content;
++                long eu = euContent instanceof com.gregtechceu.gtceu.api.recipe.ingredient.EnergyStack es ?
++                        es.voltage() : (Long) euContent;
++                h.assertTrue(eu == ((mask & 1) == 0 ? 480 : Math.ceil(480 * 1.5 * 1.15)), "energy cost");
++            }
++            h.assertTrue(java.util.Arrays.equals(returns, new int[] { 7600, 7600, 7600, 7600 }),
++                    type + ": 2 batches must return 7600 mB in each case; got " + java.util.Arrays.toString(returns));
++            var untagged = fresh.copy();
++            untagged.data = null;
++            h.assertTrue(fluidAmount(KardashevBoostHatchMachine.applyBoost(untagged, 1.5), false, hf) == 3000,
++                    "untagged third-party output remains a product");
++            var sameStep = end.copy();
++            sameStep.data = null;
++            sameStep.inputs.put(FluidRecipeCapability.CAP, new java.util.ArrayList<>(start.inputs.get(FluidRecipeCapability.CAP)));
++            h.assertTrue(fluidAmount(KardashevBoostHatchMachine.applyBoost(sameStep, 1.5), false, hf) == 3800,
++                    "same-step recirculation stays fixed even without metadata");
++            h.assertTrue(fluidAmount(KardashevBoostHatchMachine.applyBoost(fresh, 1.5), false, hf) == 3000,
++                    "fresh material is a product, not recirculated fluid");
++        }
+         h.succeed();
+     }
++
++    private static int fluidAmount(GTRecipe recipe, boolean input, Fluid fluid) {
++        return (input ? recipe.inputs : recipe.outputs).get(FluidRecipeCapability.CAP).stream()
++                .map(c -> (FluidIngredient) c.content)
++                .filter(i -> java.util.Arrays.stream(i.getStacks()).anyMatch(s -> s.getFluid() == fluid))
++                .mapToInt(FluidIngredient::getAmount).sum();
++    }
+ }
+diff --git a/src/main/java/com/typeomega/core/gametest/OpticalLoopReactorGameTests.java b/src/main/java/com/typeomega/core/gametest/OpticalLoopReactorGameTests.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..fefcaf870874b536eacaa8a0b9bc8c277662b4ce
+--- /dev/null
++++ b/src/main/java/com/typeomega/core/gametest/OpticalLoopReactorGameTests.java
+@@ -0,0 +1,158 @@
++package com.typeomega.core.gametest;
++
++import com.gregtechceu.gtceu.api.GTValues;
++import com.gregtechceu.gtceu.api.capability.recipe.FluidRecipeCapability;
++import com.gregtechceu.gtceu.api.capability.recipe.IO;
++import com.gregtechceu.gtceu.api.capability.recipe.ItemRecipeCapability;
++import com.gregtechceu.gtceu.api.machine.MetaMachine;
++import com.gregtechceu.gtceu.api.machine.multiblock.WorkableElectricMultiblockMachine;
++import com.gregtechceu.gtceu.api.recipe.GTRecipe;
++import com.gregtechceu.gtceu.api.recipe.RecipeHelper;
++import com.gregtechceu.gtceu.api.recipe.ingredient.FluidIngredient;
++import com.gregtechceu.gtceu.common.data.GTBlocks;
++import com.gregtechceu.gtceu.common.data.GTMachines;
++import com.gregtechceu.gtceu.common.data.GTMaterials;
++import com.gregtechceu.gtceu.common.data.machines.GTMultiMachines;
++import com.gregtechceu.gtceu.common.machine.multiblock.part.EnergyHatchPartMachine;
++import com.gregtechceu.gtceu.common.machine.multiblock.part.FluidHatchPartMachine;
++import com.gregtechceu.gtceu.common.machine.multiblock.part.ItemBusPartMachine;
++
++import net.minecraft.core.BlockPos;
++import net.minecraft.gametest.framework.GameTest;
++import net.minecraft.gametest.framework.GameTestHelper;
++import net.minecraft.resources.ResourceLocation;
++import net.minecraft.world.item.ItemStack;
++import net.minecraft.world.item.crafting.Ingredient;
++import net.minecraftforge.gametest.GameTestHolder;
++import net.minecraftforge.gametest.PrefixGameTestTemplate;
++
++import com.typeomega.core.TypeOmegaMod;
++import com.typeomega.core.chem.FluorineAndFuelMaterials;
++import com.typeomega.core.machine.boost.KardashevBoostHatchMachine;
++import com.typeomega.core.machine.boost.KardashevBoostHatches;
++
++import java.util.ArrayList;
++import java.util.List;
++import java.util.Map;
++
++@GameTestHolder(TypeOmegaMod.MOD_ID)
++@PrefixGameTestTemplate(false)
++public final class OpticalLoopReactorGameTests {
++
++    private OpticalLoopReactorGameTests() {}
++
++    @GameTest(template = "qa_empty_5x5", batch = "optical_loop", timeoutTicks = 100)
++    public static void formedLcrConservesBothStages(GameTestHelper h) {
++        var level = h.getLevel();
++        var def = GTMultiMachines.LARGE_CHEMICAL_REACTOR;
++        var shape = def.getMatchingShapes().get(0).getBlocks();
++        List<BlockPos> casings = new ArrayList<>();
++        WorkableElectricMultiblockMachine reactor = null;
++        ItemBusPartMachine input = null, output = null;
++        FluidHatchPartMachine inputA = null, outputA = null;
++        EnergyHatchPartMachine energy = null;
++        for (int x = 0; x < shape.length; x++) {
++            for (int y = 0; y < shape[x].length; y++) {
++                for (int z = 0; z < shape[x][y].length; z++) {
++                    var state = shape[x][y][z].getBlockState();
++                    if (state.isAir()) continue;
++                    var pos = new BlockPos(x + 1, y + 1, z + 1);
++                    h.setBlock(pos, state);
++                    var machine = MetaMachine.getMachine(level, h.absolutePos(pos));
++                    if (machine instanceof WorkableElectricMultiblockMachine ctrl) reactor = ctrl;
++                    if (machine instanceof ItemBusPartMachine bus) {
++                        if (bus.getInventory().getHandlerIO() == IO.IN) input = bus;
++                        else output = bus;
++                    }
++                    if (machine instanceof FluidHatchPartMachine hatch) {
++                        if (hatch.tank.getHandlerIO() == IO.IN) inputA = hatch;
++                        else outputA = hatch;
++                    }
++                    if (machine instanceof EnergyHatchPartMachine) {
++                        h.setBlock(pos, GTMachines.ENERGY_INPUT_HATCH[GTValues.EV].getBlock());
++                        energy = (EnergyHatchPartMachine) MetaMachine.getMachine(level, h.absolutePos(pos));
++                    }
++                    if (state.is(GTBlocks.CASING_PTFE_INERT.get())) casings.add(pos);
++                }
++            }
++        }
++        var boostPos = casings.get(0);
++        h.setBlock(boostPos, KardashevBoostHatches.HATCHES[0].getBlock());
++        var boost = (KardashevBoostHatchMachine) MetaMachine.getMachine(level, h.absolutePos(boostPos));
++        h.setBlock(casings.get(1), GTMachines.FLUID_IMPORT_HATCH[GTValues.HV].getBlock());
++        h.setBlock(casings.get(2), GTMachines.FLUID_EXPORT_HATCH[GTValues.HV].getBlock());
++        var inputB = (FluidHatchPartMachine) MetaMachine.getMachine(level, h.absolutePos(casings.get(1)));
++        var outputB = (FluidHatchPartMachine) MetaMachine.getMachine(level, h.absolutePos(casings.get(2)));
++        h.assertTrue(reactor != null && reactor.checkPatternWithLock(), "LCR with amplifier and real ports must form");
++        reactor.onStructureFormed();
++        h.assertTrue(reactor.getParts().contains(boost) && boost.getControllers().contains(reactor), "real amplifier attached");
++        h.assertTrue(input != null && output != null && energy != null && inputA != null && outputA != null,
++                "required preview ports");
++        var rm = level.getRecipeManager();
++        String prefix = "typeomega:large_chemical_reactor/fluorine/";
++        var first = (GTRecipe) rm.byKey(new ResourceLocation(prefix + "sif4_from_silica")).orElseThrow();
++        var second = (GTRecipe) rm.byKey(new ResourceLocation(prefix + "optical_silica_loop")).orElseThrow();
++        List<Integer> recovery = new ArrayList<>();
++        for (int mask = 0; mask < 4; mask++) {
++            var a = (mask & 2) == 0 ? first : boost.modifyRecipe(first);
++            var b = (mask & 1) == 0 ? second : boost.modifyRecipe(second);
++            var item = ((Ingredient) a.inputs.get(ItemRecipeCapability.CAP).get(0).content).getItems()[0].copy();
++            item.setCount(2);
++            input.getInventory().setStackInSlot(0, item);
++            output.getInventory().setStackInSlot(0, ItemStack.EMPTY);
++            inputA.tank.setFluidInTank(0, GTMaterials.HydrofluoricAcid.getFluid(8000));
++            h.assertTrue(!RecipeHelper.matchTickRecipe(reactor, a).isSuccess(), "empty energy must reject a tick");
++            long spent = doBatch(h, reactor, energy, a) + doBatch(h, reactor, energy, a);
++            h.assertTrue(inputA.tank.getFluidInTank(0).isEmpty() && input.getInventory().getStackInSlot(0).isEmpty(),
++                    "both initial charges consumed");
++            var out1 = outputA.tank.getFluidInTank(0).copy();
++            var out2 = outputB.tank.getFluidInTank(0).copy();
++            inputA.tank.setFluidInTank(0, out1);
++            inputB.tank.setFluidInTank(0, out2);
++            int carrier = out1.getFluid() == FluorineAndFuelMaterials.SILICON_TETRAFLUORIDE.getFluid() ?
++                    out1.getAmount() : out2.getAmount();
++            var oneLoad = (FluidIngredient) b.inputs.get(FluidRecipeCapability.CAP).get(0).content;
++            int batches = carrier / oneLoad.getAmount();
++            h.assertTrue(batches >= 2 && batches <= 3, "two initial charges give two or three complete loads");
++            for (var hatch : List.of(outputA, outputB)) {
++                hatch.tank.setFluidInTank(0, GTMaterials.Water.getFluid(hatch.tank.getTankCapacity(0)));
++            }
++            h.assertFalse(RecipeHelper.matchRecipe(reactor, b).isSuccess(), "full outlets must reject the operation");
++            for (var hatch : List.of(outputA, outputB))
++                hatch.tank.setFluidInTank(0, net.minecraftforge.fluids.FluidStack.EMPTY);
++            for (int i = 0; i < batches; i++) spent += doBatch(h, reactor, energy, b);
++            int returned = outputA.tank.getFluidInTank(0).getAmount() + outputB.tank.getFluidInTank(0).getAmount();
++            recovery.add(returned);
++            h.assertTrue(inputA.tank.getFluidInTank(0).isEmpty() && inputB.tank.getFluidInTank(0).isEmpty(),
++                    "no carrier or water left over");
++            h.assertTrue(output.getInventory().getStackInSlot(0).getCount() == batches * ((mask & 1) == 0 ? 2 : 3),
++                    "boost on the product stage still raises useful output");
++            long eutA = (mask & 2) == 0 ? 480 : 828;
++            long eutB = (mask & 1) == 0 ? 480 : 828;
++            long expected = 2L * a.duration * eutA + (long) batches * b.duration * eutB;
++            h.assertTrue(spent == expected,
++                    "real hatch energy delta must match both charges and all returns");
++            for (var hatch : List.of(outputA, outputB))
++                hatch.tank.setFluidInTank(0, net.minecraftforge.fluids.FluidStack.EMPTY);
++            energy.energyContainer.setEnergyStored(0);
++        }
++        h.assertTrue(recovery.equals(List.of(7600, 7600, 7600, 7600)), "formed LCR recovered " + recovery);
++        h.succeed();
++    }
++
++    private static long doBatch(GameTestHelper h, WorkableElectricMultiblockMachine reactor, EnergyHatchPartMachine energy,
++                                GTRecipe recipe) {
++        long consumed = 0;
++        h.assertTrue(RecipeHelper.matchRecipe(reactor, recipe).isSuccess(), "inputs/outputs must match " + recipe.id);
++        h.assertTrue(RecipeHelper.handleRecipeIO(reactor, recipe, IO.IN, Map.of()).isSuccess(), "consume real input");
++        for (int tick = 0; tick < recipe.duration; tick++) {
++            energy.energyContainer.setEnergyStored(energy.energyContainer.getEnergyCapacity());
++            long before = energy.energyContainer.getEnergyStored();
++            h.assertTrue(RecipeHelper.handleTickRecipeIO(reactor, recipe, IO.IN, Map.of()).isSuccess(),
++                    "energy drain failed at tick " + tick);
++            consumed += before - energy.energyContainer.getEnergyStored();
++        }
++        h.assertTrue(RecipeHelper.handleRecipeIO(reactor, recipe, IO.OUT, Map.of()).isSuccess(), "deliver real output");
++        return consumed;
++    }
++}
+diff --git a/src/main/java/com/typeomega/core/gametest/kardashev/BoilerSteamMeterGameTests.java b/src/main/java/com/typeomega/core/gametest/kardashev/BoilerSteamMeterGameTests.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..55d4a850dcb9215752d9fb88319c579c3197f427
+--- /dev/null
++++ b/src/main/java/com/typeomega/core/gametest/kardashev/BoilerSteamMeterGameTests.java
+@@ -0,0 +1,173 @@
++package com.typeomega.core.gametest.kardashev;
++
++import com.gregtechceu.gtceu.api.capability.recipe.IO;
++import com.gregtechceu.gtceu.api.machine.MetaMachine;
++import com.gregtechceu.gtceu.common.data.GTBlocks;
++import com.gregtechceu.gtceu.common.data.machines.GTMultiMachines;
++import com.gregtechceu.gtceu.common.machine.multiblock.part.FluidHatchPartMachine;
++import com.gregtechceu.gtceu.common.machine.multiblock.steam.LargeBoilerMachine;
++import com.gregtechceu.gtceu.config.ConfigHolder;
++
++import net.minecraft.core.BlockPos;
++import net.minecraft.gametest.framework.GameTest;
++import net.minecraft.gametest.framework.GameTestHelper;
++import net.minecraft.world.level.material.Fluids;
++import net.minecraftforge.fluids.FluidStack;
++import net.minecraftforge.fml.ModList;
++import net.minecraftforge.gametest.GameTestHolder;
++import net.minecraftforge.gametest.PrefixGameTestTemplate;
++
++import com.raishxn.gtna.api.capability.SteamWirelessNetworkManager;
++import com.raishxn.gtna.common.data.GTNAMachines;
++import com.typeomega.core.TypeOmegaMod;
++import com.typeomega.core.kardashev.KardashevData;
++import com.typeomega.core.kardashev.KardashevLedger;
++
++import java.util.UUID;
++
++@GameTestHolder(TypeOmegaMod.MOD_ID)
++@PrefixGameTestTemplate(false)
++public final class BoilerSteamMeterGameTests {
++
++    private BoilerSteamMeterGameTests() {}
++
++    @GameTest(template = "qa_empty_5x5", batch = "boiler_meter", timeoutTicks = 100)
++    public static void conventionalPulse(GameTestHelper h) {
++        pulse(h, 0, false, false);
++    }
++
++    @GameTest(template = "qa_empty_5x5", batch = "boiler_meter", timeoutTicks = 100)
++    public static void queuedWirelessPulse(GameTestHelper h) {
++        pulse(h, 100, false, false);
++    }
++
++    @GameTest(template = "qa_empty_5x5", batch = "boiler_meter", timeoutTicks = 100)
++    public static void mixedPulse(GameTestHelper h) {
++        pulse(h, 50, false, false);
++    }
++
++    @GameTest(template = "qa_empty_5x5", batch = "boiler_meter", timeoutTicks = 100)
++    public static void mixedTeams(GameTestHelper h) {
++        pulse(h, 50, true, false);
++    }
++
++    @GameTest(template = "qa_empty_5x5", batch = "boiler_meter", timeoutTicks = 100)
++    public static void fullOutputsKeepExistingGrossPolicy(GameTestHelper h) {
++        pulse(h, 0, false, true);
++    }
++
++    private static void pulse(GameTestHelper h, int wirelessPercent, boolean separate, boolean full) {
++        if (!ModList.get().isLoaded("gtna")) {
++            h.succeed();
++            return;
++        }
++        var level = h.getLevel();
++        var shape = GTMultiMachines.LARGE_BOILER_BRONZE.getMatchingShapes().get(0).getBlocks();
++        BlockPos controllerPos = null, conventionalPos = null, wirelessPos = null, waterPos = null;
++        for (int x = 0; x < shape.length; x++) {
++            for (int y = 0; y < shape[x].length; y++) {
++                for (int z = 0; z < shape[x][y].length; z++) {
++                    var block = shape[x][y][z];
++                    if (block == null || block.getBlockState().isAir()) continue;
++                    var pos = new BlockPos(x + 1, y + 1, z + 1);
++                    h.setBlock(pos, block.getBlockState());
++                    var machine = MetaMachine.getMachine(level, h.absolutePos(pos));
++                    if (machine instanceof LargeBoilerMachine) controllerPos = pos;
++                    if (machine instanceof FluidHatchPartMachine hatch) {
++                        if (hatch.tank.getHandlerIO() == IO.IN) waterPos = pos;
++                        if (hatch.tank.getHandlerIO() == IO.OUT) conventionalPos = pos;
++                    }
++                    if (wirelessPos == null && block.getBlockState().is(GTBlocks.CASING_BRONZE_BRICKS.get()))
++                        wirelessPos = pos;
++                }
++            }
++        }
++        h.assertTrue(controllerPos != null && waterPos != null && wirelessPos != null && conventionalPos != null,
++                "bronze boiler preview must supply controller, water, normal output and spare casing");
++        h.setBlock(wirelessPos, GTNAMachines.WIRELESS_STEAM_OUTPUT_HATCH.getBlock());
++        var boiler = (LargeBoilerMachine) MetaMachine.getMachine(level, h.absolutePos(controllerPos));
++        var water = (FluidHatchPartMachine) MetaMachine.getMachine(level, h.absolutePos(waterPos));
++        var normal = (FluidHatchPartMachine) MetaMachine.getMachine(level, h.absolutePos(conventionalPos));
++        var wireless = (FluidHatchPartMachine) MetaMachine.getMachine(level, h.absolutePos(wirelessPos));
++        var owner = UUID.randomUUID();
++        var remote = separate ? UUID.randomUUID() : owner;
++        boiler.setOwnerUUID(owner);
++        normal.setOwnerUUID(owner);
++        wireless.setOwnerUUID(remote);
++        h.assertTrue(owner.equals(boiler.getOwnerUUID()) && remote.equals(wireless.getOwnerUUID()), "rig owners");
++        h.assertTrue(boiler.checkPatternWithLock(), "mixed output boiler must form");
++        boiler.onStructureFormed();
++        int perWater = ConfigHolder.INSTANCE.machines.largeBoilers.steamPerWater;
++        int temp = 400;
++        int waterMb = temp * LargeBoilerMachine.TICKS_PER_STEAM_GENERATION / perWater;
++        int total = waterMb * perWater;
++        int queue = total * wirelessPercent / 100;
++        int common = full ? 0 : total - queue;
++        normal.tank.getStorages()[0].setCapacity(common);
++        wireless.tank.getStorages()[0].setCapacity(queue);
++        water.tank.setFluidInTank(0, new FluidStack(Fluids.WATER, waterMb));
++        int delay = Math.toIntExact(Math.floorMod(-boiler.getOffsetTimer(), 5)) + 5;
++        h.runAfterDelay(delay, () -> {
++            h.assertTrue(boiler.getOffsetTimer() % 5 == 0, "rig must address an actual generation tick");
++            try {
++                // EN: Warm exactly one pulse without spending thousands of test ticks heating the fixture.
++                // PT: Aquece um único pulso sem gastar milhares de ticks aquecendo a instalação de teste.
++                // ZH: 只预热一个脉冲，以免测试装置花费数千刻升温。
++                var temperature = LargeBoilerMachine.class.getDeclaredField("currentTemperature");
++                var update = LargeBoilerMachine.class.getDeclaredMethod("updateCurrentTemperature");
++                temperature.setAccessible(true);
++                update.setAccessible(true);
++                temperature.setInt(boiler, temp + 1);
++                update.invoke(boiler);
++                temperature.setInt(boiler, 0);
++            } catch (ReflectiveOperationException e) {
++                throw new AssertionError("cannot produce one calibrated pulse", e);
++            }
++            h.assertTrue(water.tank.getFluidInTank(0).isEmpty(), "water consumed by boiler");
++            h.assertTrue(normal.tank.getFluidInTank(0).getAmount() == common &&
++                    wireless.tank.getFluidInTank(0).getAmount() == queue, "physical split before dispatch");
++            if (wirelessPercent == 100) {
++                wireless.setOwnerUUID(null);
++                h.runAfterDelay(2, () -> {
++                    h.assertTrue(wireless.tank.getFluidInTank(0).getAmount() == queue &&
++                            SteamWirelessNetworkManager.getUserSteam(level, remote) == 0,
++                            "disconnected queue retained, no network deposit");
++                    h.assertTrue(Math.abs(generated(h, owner)) < 0.001, "do not credit the queue before dispatch");
++                    wireless.setOwnerUUID(remote);
++                });
++            }
++            h.runAfterDelay(25, () -> {
++                long balance = SteamWirelessNetworkManager.getUserSteam(level, remote);
++                h.assertTrue(wireless.tank.getFluidInTank(0).isEmpty() && balance == queue, "queue drained into network");
++                double localEu = generated(h, owner);
++                double remoteEu = separate ? generated(h, remote) : 0;
++                h.assertTrue(Math.abs(localEu + remoteEu - total / 2.0) < 0.001,
++                        "one " + total + " mB pulse at " + wirelessPercent + "% wireless: expected " + total / 2.0 +
++                                " EU, observed " + localEu + " + " + remoteEu);
++                if (separate) h.assertTrue(Math.abs(remoteEu - queue / 2.0) < 0.001, "queue owner's credit");
++                if (queue > 0) {
++                    h.assertTrue(SteamWirelessNetworkManager.consumeSteamFromGlobalMap(level, remote, queue),
++                            "withdraw queued steam");
++                    h.assertTrue(SteamWirelessNetworkManager.getUserSteam(level, remote) == 0 &&
++                            Math.abs(KardashevLedger.pending(remote, false) - queue / 2.0) < 0.001,
++                            "withdrawal empties balance and records spent EU");
++                    h.assertTrue(Math.abs(generated(h, owner) - localEu) < 0.001 &&
++                            (!separate || Math.abs(generated(h, remote) - remoteEu) < 0.001),
++                            "withdrawal does not reduce total generated");
++                }
++                h.succeed();
++            });
++        });
++    }
++
++    private static double generated(GameTestHelper h, UUID owner) {
++        var server = h.getLevel().getServer();
++        var data = KardashevData.get(server);
++        // EN: Include the open bucket without advancing the world.
++        // PT: Inclui o balde aberto sem avançar o mundo.
++        // ZH: 计入当前桶但不推进世界时间。
++        long time = server.overworld().getGameTime() + KardashevData.BUCKET_TICKS;
++        return data.averageEuPerTick(KardashevLedger.teamOf(owner), time) * KardashevData.WINDOW_TICKS +
++                KardashevLedger.pending(owner);
++    }
++}
+diff --git a/src/main/java/com/typeomega/core/machine/boost/KardashevBoostHatchMachine.java b/src/main/java/com/typeomega/core/machine/boost/KardashevBoostHatchMachine.java
+index 25a10a3b7b4b8726d0033bcf8655f3b413e7ac98..7f0a754410ffadb53a2fea5d81a95ab0fc9d17e3 100644
+--- a/src/main/java/com/typeomega/core/machine/boost/KardashevBoostHatchMachine.java
++++ b/src/main/java/com/typeomega/core/machine/boost/KardashevBoostHatchMachine.java
+@@ -43,6 +43,8 @@ import javax.annotation.ParametersAreNonnullByDefault;
+ @MethodsReturnNonnullByDefault
+ public class KardashevBoostHatchMachine extends MultiblockPartMachine implements ITieredMachine {
+
++    public static final String FIXED_FLUID_RETURNS = "typeomega_fixed_fluid_returns";
++
+     private final int eraIndex;
+     private final int tier;
+     private final double multiplier;
+@@ -142,7 +144,10 @@ public class KardashevBoostHatchMachine extends MultiblockPartMachine implements
+
+         // Scale non-loop fluid outputs
+         List<Content> fluidOut = copy.outputs.get(FluidRecipeCapability.CAP);
+-        if (fluidOut != null && !fluidOut.isEmpty()) {
++        // EN: A multi-step loop may return a fluid absent from the inputs of this step.
++        // PT: Um ciclo com várias etapas pode devolver um fluido ausente nas entradas desta etapa.
++        // ZH: 多步骤循环可能返还本步骤没有输入的流体。
++        if (fluidOut != null && !fluidOut.isEmpty() && (recipe.data == null || !recipe.data.getBoolean(FIXED_FLUID_RETURNS))) {
+             List<Content> scaledFluids = new ArrayList<>(fluidOut.size());
+             for (Content c : fluidOut) {
+                 if (c.content instanceof FluidIngredient fing && !isLoopFluid(fing, inputFluids)) {
+diff --git a/src/main/java/com/typeomega/core/mixin/client/LoadingOverlayMixin.java b/src/main/java/com/typeomega/core/mixin/client/LoadingOverlayMixin.java
+index 5264f6a38cc98918550e48808f7180687adad175..2363f96f417d574fa87fcf9a99d11bab8a05e105 100644
+--- a/src/main/java/com/typeomega/core/mixin/client/LoadingOverlayMixin.java
++++ b/src/main/java/com/typeomega/core/mixin/client/LoadingOverlayMixin.java
+@@ -88,13 +88,16 @@ public abstract class LoadingOverlayMixin {
+         }
+
+         if (this.fadeOutStart == -1L && this.reload.isDone() && (!this.fadeIn || fadeInFrac >= 2.0F)) {
++            // EN: Quick Play may render this overlay again inside the completion callback.
++            // PT: O jogo rápido pode renderizar este overlay de novo dentro do callback de conclusão.
++            // ZH: 快速游玩可能在完成回调中再次渲染此加载界面。
++            this.fadeOutStart = Util.getMillis();
+             try {
+                 this.reload.checkExceptions();
+                 this.onFinish.accept(Optional.empty());
+             } catch (Throwable t) {
+                 this.onFinish.accept(Optional.of(t));
+             }
+-            this.fadeOutStart = Util.getMillis();
+             if (this.minecraft.screen != null) {
+                 this.minecraft.screen.init(this.minecraft, w, h);
+             }
+diff --git a/src/main/java/com/typeomega/core/mixin/kardashev/LargeBoilerMachineMixin.java b/src/main/java/com/typeomega/core/mixin/kardashev/LargeBoilerMachineMixin.java
+index 0fa2c80cd9fb97448848434b2ac658ddaecf1853..31d9bdb304ed8e7a7cbf5af34b6a4c867d1286f6 100644
+--- a/src/main/java/com/typeomega/core/mixin/kardashev/LargeBoilerMachineMixin.java
++++ b/src/main/java/com/typeomega/core/mixin/kardashev/LargeBoilerMachineMixin.java
+@@ -1,24 +1,34 @@
+ package com.typeomega.core.mixin.kardashev;
+
++import com.gregtechceu.gtceu.api.capability.recipe.IO;
++import com.gregtechceu.gtceu.api.capability.recipe.IRecipeHandler;
+ import com.gregtechceu.gtceu.api.machine.MetaMachine;
++import com.gregtechceu.gtceu.api.machine.trait.NotifiableFluidTank;
++import com.gregtechceu.gtceu.api.recipe.GTRecipe;
+ import com.gregtechceu.gtceu.common.machine.multiblock.steam.LargeBoilerMachine;
+
++import net.minecraftforge.fml.ModList;
++
++import com.raishxn.gtna.common.machine.multiblock.part.steam.WirelessSteamOutputHatch;
+ import com.typeomega.core.kardashev.KardashevLedger;
+ import com.typeomega.core.kardashev.KardashevSource;
+ import org.objectweb.asm.Opcodes;
+ import org.spongepowered.asm.mixin.Mixin;
+ import org.spongepowered.asm.mixin.Shadow;
++import org.spongepowered.asm.mixin.Unique;
+ import org.spongepowered.asm.mixin.injection.At;
+ import org.spongepowered.asm.mixin.injection.Inject;
++import org.spongepowered.asm.mixin.injection.Redirect;
+ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
++import java.util.List;
++
+ /**
+- * EN: GTCEu large boilers export steam through normal hatches, outside the wireless network; the meter counts the
+- * steam they make. Target: the second write of steamGenerated (the first one only zeroes it below 100 °C).
+- * PT: As caldeiras grandes do GTCEu exportam vapor por hatches comuns, fora da rede sem fio; o medidor conta o
+- * vapor que elas produzem. Alvo: a segunda escrita de steamGenerated (a primeira só zera abaixo de 100 °C).
+- * ZH: GTCEu 大型锅炉通过普通仓输出蒸汽，不经过无线网络；计量器统计其产出的蒸汽。
+- * 目标：steamGenerated 的第二次写入（第一次只在低于 100 °C 时归零）。
++ * EN: Wireless ingress already meters its accepted steam; reserve that share until dispatch. Leave the boiler's
++ * existing gross credit for all other steam (including unmatched output) unchanged.
++ * PT: A rede já mede o vapor aceito na entrada; reserva essa parcela até o envio. O crédito bruto da caldeira
++ * para o restante (inclusive a saída recusada) não muda.
++ * ZH: 无线网络在入网时计量；已排入无线仓的部分留待发送，其余蒸汽保留锅炉原有毛计量（包括未接收的输出）。
+  */
+ @Mixin(value = LargeBoilerMachine.class, remap = false)
+ public abstract class LargeBoilerMachineMixin {
+@@ -26,15 +36,44 @@ public abstract class LargeBoilerMachineMixin {
+     @Shadow
+     private int steamGenerated;
+
++    @Unique
++    private int typeomega$unmeteredSteam;
++
++    @Inject(method = "updateCurrentTemperature", at = @At("HEAD"))
++    private void typeomega$startPulse(CallbackInfo ci) {
++        typeomega$unmeteredSteam = 0;
++    }
++
+     @Inject(method = "updateCurrentTemperature",
+             at = @At(value = "FIELD",
+                      target = "Lcom/gregtechceu/gtceu/common/machine/multiblock/steam/LargeBoilerMachine;steamGenerated:I",
+                      opcode = Opcodes.PUTFIELD,
+                      ordinal = 1,
+                      shift = At.Shift.AFTER))
+-    private void typeomega$countSteam(CallbackInfo ci) {
+-        if (steamGenerated > 0) {
+-            KardashevLedger.recordSteam(((MetaMachine) (Object) this).getOwnerUUID(), steamGenerated,
++    private void typeomega$capturePulse(CallbackInfo ci) {
++        typeomega$unmeteredSteam = steamGenerated;
++    }
++
++    @Redirect(method = "updateCurrentTemperature",
++              at = @At(value = "INVOKE",
++                       target = "Lcom/gregtechceu/gtceu/api/capability/recipe/IRecipeHandler;handleRecipe(Lcom/gregtechceu/gtceu/api/capability/recipe/IO;Lcom/gregtechceu/gtceu/api/recipe/GTRecipe;Ljava/util/List;Z)Ljava/util/List;",
++                       ordinal = 1))
++    private List<?> typeomega$queueOutput(IRecipeHandler<?> handler, IO io, GTRecipe recipe, List<?> left,
++                                          boolean simulate) {
++        if (!simulate && io == IO.OUT && handler instanceof NotifiableFluidTank tank && ModList.get().isLoaded("gtna") &&
++                tank.getMachine() instanceof WirelessSteamOutputHatch) {
++            int before = tank.getFluidInTank(0).getAmount();
++            var remainder = handler.handleRecipe(io, recipe, left, false);
++            typeomega$unmeteredSteam -= tank.getFluidInTank(0).getAmount() - before;
++            return remainder;
++        }
++        return handler.handleRecipe(io, recipe, left, simulate);
++    }
++
++    @Inject(method = "updateCurrentTemperature", at = @At("RETURN"))
++    private void typeomega$finishPulse(CallbackInfo ci) {
++        if (typeomega$unmeteredSteam > 0) {
++            KardashevLedger.recordSteam(((MetaMachine) (Object) this).getOwnerUUID(), typeomega$unmeteredSteam,
+                     KardashevSource.BOILER);
+         }
+     }

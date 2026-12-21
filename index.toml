@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.pt-BR.md"
-hash = "6b6944fd32e670650253943a23e561d09ca6f1a89846fcffe6c96bb36f6c3ac0"
+hash = "d39f3c612e8be2a9de8624aa98566339b3a1451f08df1cb9006e68a45691aa0d"
 
 [[files]]
 file = "README.zh-CN.md"
-hash = "aa4b3e42f05c51337a6da718543ca47dc6d5fb92ff2a6316ce026bcd56b52920"
+hash = "e3188c6b38f69ef4c9028922b1018c28e85a420a14b33cd2e49d8e1d74e46ea1"
 
 [[files]]
 file = "config/ModernUI/bootstrap.properties"
@@ -362,15 +362,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "54d874ce619abd2a14442321a64bf83a9c155d245842eb51114cc24f7f77e88f"
+hash = "48ec3ddf925a33ee183897c2baa18d63c3019a4d741445879d372fb73c351f85"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "a425029c8afd83e156813d08c22cf08c2b347347ba5572ad4596c552f4a01782"
+hash = "493682ba1c290d577e70a1db8f2e6f0b86cc5459dcbd55baaedb7c25b14dffd1"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "037179451ee41726d45609fc7a6207138d6cc6b49d65d7944ccfe63256b571c8"
+hash = "84e2d5f2f0ce92c0509be98854ce59deee056c45ac42866abc0138c2057c4d0b"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -562,7 +562,7 @@ hash = "23385cc3fe000d82cd1591361bd0266c48ac65336220e9dd6cf129252e9c0380"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_0_first_fire.json"
-hash = "7fbec04ae79b3d743eab9a3b9bcb422899b01defdea4684b2dd12f4d4527f96e"
+hash = "3f5b41bbe57dd672d273c65be7a9137eb62242a537ac12120d16c0ea579a8f21"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_1_steam_steel.json"
@@ -906,7 +906,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria_patcher.pw.toml"
-hash = "d7777fc047e34190757b7529ed946fd2a7a6ff1724799422cda1e037fec8201a"
+hash = "1c80276831502ef192a0e93d1e733eecf603eb0bef18c5167ddee2eff5c4f274"
 metafile = true
 
 [[files]]
@@ -1036,7 +1036,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion.pw.toml"
-hash = "56b8b8655500fb585a910ab1c72ec0fd87a44b139baa1dc26f8194fa3a0207fc"
+hash = "c87ca24fd7fa701ccc9d398aab6ec640e9030153f4c519e15a397a815a65781b"
 metafile = true
 
 [[files]]
@@ -1229,7 +1229,7 @@ metafile = true
 
 [[files]]
 file = "mods/planomega-0.1.6.jar"
-hash = "1146f855959bb7e26a92c08ca4cc415e99df3be09d4466e9f971cdab8698c5e8"
+hash = "9804c26a593799f0bd8cfa08d30fd3ed6247e95906c8d7cc615ff152aa3c20b2"
 
 [[files]]
 file = "mods/polyeng.pw.toml"
@@ -1358,11 +1358,11 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "4157522a7e05b40c0edeec913e1e6ae7f9a2f3fd2ad02bd60c059a0efe302f2d"
+hash = "4f270e0083f4ad2fce2df8c03c89b11adcd865f9cec502405cf4f8080c36fd4a"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.17.jar"
-hash = "64d0829527027eb5e9364735b4c6bcb0ab49f630f5c7ece0b4e1aaace8c3b9de"
+hash = "9fefcc4c9061177041076fd2d47ea6f2c1e9bedf8c9f87eafaa07a5df7f4ebb6"
 
 [[files]]
 file = "mods/unilib.pw.toml"

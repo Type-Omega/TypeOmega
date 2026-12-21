@@ -901,7 +901,7 @@ Distill &e50,000 mB Liquid Air&r per cycle in the &6Distillation Tower (480 EU/t
 
 Needed for: Stainless Steel (AOD) and Kroll Titanium (0.8).
 
-Plan it in Plan Omega: Alt+P on Argon (flowchart: docs/processlines/png/argon.png).
+In EMI, point at the Argon product icon and press F9 to add the recipe to Plan Omega (flowchart: docs/processlines/png/argon.png).
 """
 
 [[quest]]
