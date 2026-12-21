@@ -1485,7 +1485,7 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "9bf6728e7d9ee3e0dcbc69827954ada828418b7c387e18e429c481457cb610ac",
+      "sha256": "4f270e0083f4ad2fce2df8c03c89b11adcd865f9cec502405cf4f8080c36fd4a",
       "source": "local-build",
       "path": "mods/typeomega-0.1.0.jar",
       "requires": []
