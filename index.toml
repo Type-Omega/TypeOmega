@@ -1070,8 +1070,8 @@ hash = "543e834c76640a1f58168debd6fdd1e39f071d90cdaf2fe82369b20539cedc70"
 metafile = true
 
 [[files]]
-file = "mods/gtna-0.6.18.jar"
-hash = "b6f53dfc6b86df549cc4e994126790a6131cf409a950a39c315b02d896c87d31"
+file = "mods/gtna-0.6.19.jar"
+hash = "a1fd627e361d3ffbfcfed78870176b43fcd28cd3be8d323077c2b95b89259e85"
 
 [[files]]
 file = "mods/guideme.pw.toml"
@@ -1228,8 +1228,8 @@ hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
 metafile = true
 
 [[files]]
-file = "mods/planomega-0.1.6.jar"
-hash = "1146f855959bb7e26a92c08ca4cc415e99df3be09d4466e9f971cdab8698c5e8"
+file = "mods/planomega-0.1.7.jar"
+hash = "c6cf0c323def0cda22d81ff44ad7c9bcf4c13560576741b22d20a4007f46b1bb"
 
 [[files]]
 file = "mods/polyeng.pw.toml"
@@ -1358,11 +1358,11 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "4157522a7e05b40c0edeec913e1e6ae7f9a2f3fd2ad02bd60c059a0efe302f2d"
+hash = "f7238e37c75916f481bf3b303ad3cea66435bc5da0f101a492467a97f8e9fad0"
 
 [[files]]
-file = "mods/typeomega-lib-0.9.17.jar"
-hash = "64d0829527027eb5e9364735b4c6bcb0ab49f630f5c7ece0b4e1aaace8c3b9de"
+file = "mods/typeomega-lib-0.9.18.jar"
+hash = "09d0c1661af26f007347eaf446c89f12b121ac20a7ef54fdbd976b183c174404"
 
 [[files]]
 file = "mods/unilib.pw.toml"
