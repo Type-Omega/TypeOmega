@@ -5,6 +5,7 @@ Type Omega does not redistribute third-party mods in this repository. `manifest/
 Type Omega's own mods:
 
 - **TypeOmega Core** (`typeomega`): LGPL-3.0.
+- Sources for the embedded Core, Lib and PlanOmega builds are listed in [the nightly source notes](docs/embedded-sources/README.md).
 - **GregTech Nexus Addon** (`gtna`): see https://github.com/Type-Omega/GregTech-Nexus-Addon.
 - **ModernSpace** (`modernspace`) and **ModernManipulator** (`modern_manipulator`): by the same author, see https://github.com/Raishxn/ModernSpace and https://github.com/Raishxn/ModernManipulator.
 
