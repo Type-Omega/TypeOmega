@@ -16,7 +16,7 @@ y = 0.0
 shape = "hexagon"
 size = 1.5
 task = [{ checkmark = "Read and continue" }]
-reward = [{ item = "modernspace:personal_space_portal", count = 2 }]
+reward = [{ item = "modernspace:personal_space_portal", count = 1 }]
 text = """
 Two &eportals&r to a &6personal dimension&r: choose the preset in the editor. Type Omega real estate, zero rent.
 

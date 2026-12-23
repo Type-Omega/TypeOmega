@@ -162,7 +162,7 @@ shape = "hexagon"
 size = 2.0
 task = [{ item = "typeomega:crafting_station" }]
 text = """
-Use the Crafting Station to prepare tools for mining. The Flint Mortar, Tool Belt, Wooden Mallet and Time to Mine quests branch from here. Come back for the optional Basic OmniPack when your Steam workshop can supply its parts.
+Use the Crafting Station to prepare tools for mining. The Flint Mortar, Tool Belt, Wooden Mallet and Time to Mine quests branch from here.
 """
 
 [[quest]]
@@ -177,9 +177,9 @@ y = 4.75
 shape = "circle"
 size = 1.25
 task = [{ item = "gtceu:flint_mortar", consume = true }]
-reward = [{ item = "gtceu:flint_mortar", nbt = "{Unbreakable:1b}" }]
+reward = [{ item = "gtceu:iron_mortar", nbt = "{Unbreakable:1b}" }]
 text = """
-Turn in a Flint Mortar here and claim the unbreakable mortar as your reward. Use it in the crafting grid with a block of clay to make clay dust.
+Turn in a Flint Mortar here and claim an unbreakable Iron Mortar as your reward. Use it in the crafting grid with a block of clay to make clay dust.
 """
 
 [[quest]]
@@ -227,7 +227,7 @@ y = 6.75
 shape = "circle"
 size = 1.0
 task = [{ item = "gtceu:wood_mallet", consume = true }]
-reward = [{ item = "gtceu:wood_mallet", nbt = "{Unbreakable:1b}" }]
+reward = [{ item = "gtceu:rubber_mallet", nbt = "{Unbreakable:1b}" }]
 text = """
 Needed for: Paper and Book.
 """
@@ -445,7 +445,7 @@ y = 13.75
 shape = "circle"
 size = 2.0
 task = [{ item = "gtceu:iron_hammer", consume = true }, { item = "gtceu:iron_file", consume = true }]
-reward = [{ command = "/typeomega subsidiary give hand_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_hammer" }, { item = "gtceu:iron_hammer", nbt = "{Unbreakable:1b}" }, { item = "gtceu:iron_file", nbt = "{Unbreakable:1b}" }]
+reward = [{ command = "/typeomega subsidiary give hand_tools", title = "Starting supplies of your subsidiary mode" , icon = "gtceu:steel_hammer" }]
 text = """
 Needed for: Bronze Plates, Wrench, Saw, Screwdriver, Wrought Iron and Ring, Screw and Rotor.
 """

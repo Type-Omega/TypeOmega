@@ -362,15 +362,15 @@ hash = "56f5633b08c82d7f9caf6d29cc5b84385752d194d10abcb684c4d4c43a92cd50"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/en_us.json"
-hash = "b752d042b15a5d8482baf1203a0db23c9d88ce1e531abe358ae41de09fd8a291"
+hash = "e11753740e02076eceb5b20349fb99c2f02331fbbb389d15ec278df7d8e710c0"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/pt_br.json"
-hash = "4397d945606410b2073e33a2c2ed989bfa2d189806a53492bfa4ff9e538764fc"
+hash = "fc2da03ee8a1ac807a33d1a54c12c3fefaa1aabf55b25347f635f2554f8ed738"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/lang/zh_cn.json"
-hash = "66ae5e9e712a83b0bb591a01d98cae62c109b4c489b8ea1443d44730c1787ef4"
+hash = "4bb9eb89eb1c4f3ab5ff95e6874eef775be4958902ef1989942617335fd269d4"
 
 [[files]]
 file = "config/openloader/resources/typeomega_quests/assets/typeomega_quests/textures/quests/agronomica_farm.png"
@@ -562,11 +562,11 @@ hash = "23385cc3fe000d82cd1591361bd0266c48ac65336220e9dd6cf129252e9c0380"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_0_first_fire.json"
-hash = "80c5f5a88162d62246a1951de8087e4ce33d88a0ba3ef546ea025e3e577a3cbd"
+hash = "37b8dd05b5a955cf832eab890a315ba290eaffdfabccdf7f4566579e0c3fb962"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_1_steam_steel.json"
-hash = "aa43d986a039126262fac0fdb35802a4572e556fe103fe99be7b232d42b92846"
+hash = "03f38874b88869ff701698dd3441b5382e6e707151703b5ab869167bec275dd5"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_2_electricity.json"
@@ -1164,8 +1164,8 @@ hash = "9e8fba78a17a6da29b34fd576270a305edf567a0b8de316e27d0157add52ac99"
 metafile = true
 
 [[files]]
-file = "mods/modernspace-0.3.2.jar"
-hash = "e11bcf9a0c5c50b3be24a234a72b39ae00b568ffd71a2c0a0006f032d704622a"
+file = "mods/modernspace-0.3.3.jar"
+hash = "814cea46d4d1be75e314f8a1bf95739036b4ba9ab3a74801d99bc37098c0fb50"
 
 [[files]]
 file = "mods/modernui.pw.toml"
@@ -1228,8 +1228,8 @@ hash = "045d582e2c534c5bb96d7336b4ae2cd12692c6de29b19ae5f1dbfd8759c03b03"
 metafile = true
 
 [[files]]
-file = "mods/planomega-0.1.7.jar"
-hash = "c6cf0c323def0cda22d81ff44ad7c9bcf4c13560576741b22d20a4007f46b1bb"
+file = "mods/planomega-0.1.8.jar"
+hash = "b0b2c8c73f445b632335b8e2781eba516fc4e3cd194b9d4841ad9a59c6b8b8f7"
 
 [[files]]
 file = "mods/polyeng.pw.toml"
@@ -1358,7 +1358,7 @@ metafile = true
 
 [[files]]
 file = "mods/typeomega-0.1.0.jar"
-hash = "f7238e37c75916f481bf3b303ad3cea66435bc5da0f101a492467a97f8e9fad0"
+hash = "d03085fbfa81e5c41789e136ac3fc88640959d379e139e097d19f2aa2a8bed0c"
 
 [[files]]
 file = "mods/typeomega-lib-0.9.18.jar"
