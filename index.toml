@@ -746,6 +746,10 @@ hash = "2362e168d550f0a3a3bea1715a495d7c54fe6e9f159b948981eae15c53df597c"
 metafile = true
 
 [[files]]
+file = "mods/amazingtrophies-0.1.0.jar"
+hash = "b3ee9c0a2f21e800c8aa3a02471f972f744931a1a44187a0423ea98797c21c9f"
+
+[[files]]
 file = "mods/architectury.pw.toml"
 hash = "16444ff02bc8bc8169fbad39a317fceb4a5cb30fc121589e817b7ba544bc3723"
 metafile = true

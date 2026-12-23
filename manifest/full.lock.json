@@ -284,6 +284,14 @@
       "requires": []
     },
     {
+      "mod_id": "amazingtrophies",
+      "filename": "amazingtrophies-0.1.0.jar",
+      "sha256": "b3ee9c0a2f21e800c8aa3a02471f972f744931a1a44187a0423ea98797c21c9f",
+      "source": "local-build",
+      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-23-releases/amazingtrophies-0.1.0.jar",
+      "requires": []
+    },
+    {
       "mod_id": "architectury",
       "filename": "architectury-9.2.14-forge.jar",
       "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
