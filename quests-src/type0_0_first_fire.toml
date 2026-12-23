@@ -15,7 +15,7 @@ shape = "circle"
 size = 2.5
 task = [{ checkmark = "Read and continue" }]
 text = """
-Select “Read and continue”. “EMI: Recipes and Uses” explains how to look up items. Choose Normal or Easy, then follow the Flint Mortar quest to Wood.
+Select “Read and continue”. “EMI: Recipes and Uses” explains how to look up items. Choose Normal or Easy, then follow Wood to Crafting Station.
 """
 
 [[quest]]
@@ -162,7 +162,7 @@ shape = "hexagon"
 size = 2.0
 task = [{ item = "typeomega:crafting_station" }]
 text = """
-Use the Crafting Station to prepare tools for mining. The Tool Belt, Wooden Mallet and Time to Mine quests branch from here. Come back for the optional Basic OmniPack when your Steam workshop can supply its parts.
+Use the Crafting Station to prepare tools for mining. The Flint Mortar, Tool Belt, Wooden Mallet and Time to Mine quests branch from here. Come back for the optional Basic OmniPack when your Steam workshop can supply its parts.
 """
 
 [[quest]]
@@ -179,7 +179,7 @@ size = 1.25
 task = [{ item = "gtceu:flint_mortar", consume = true }]
 reward = [{ item = "gtceu:flint_mortar", nbt = "{Unbreakable:1b}" }]
 text = """
-Turn in a Flint Mortar here and claim the unbreakable mortar as your reward. Use it in the crafting grid with a block of clay to make clay dust. Next, the Wood quest asks for four sticks.
+Turn in a Flint Mortar here and claim the unbreakable mortar as your reward. Use it in the crafting grid with a block of clay to make clay dust.
 """
 
 [[quest]]
