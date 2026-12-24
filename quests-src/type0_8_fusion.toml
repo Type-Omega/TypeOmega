@@ -159,7 +159,7 @@ shape = "circle"
 size = 1.0
 optional = true
 task = [{ item = "gtceu:hv_titanium_drill", consume = true }, { item = "gtceu:titanium_pickaxe", consume = true }, { item = "gtceu:hv_titanium_wrench", consume = true }]
-reward = [{ item = "gtceu:hv_titanium_drill", nbt = "{Unbreakable:1b}" }, { item = "gtceu:titanium_pickaxe", nbt = "{Unbreakable:1b}" }, { item = "gtceu:hv_titanium_wrench", nbt = "{Unbreakable:1b}" }]
+reward = [{ item = "gtceu:hv_titanium_drill", nbt = "{Unbreakable:1b,GT.Behaviours:{AoEColumn:2,AoELayer:4,AoERow:2,MaxAoEColumn:2,MaxAoELayer:4,MaxAoERow:2}}" }, { item = "gtceu:titanium_pickaxe", nbt = "{Unbreakable:1b}" }, { item = "gtceu:hv_titanium_wrench", nbt = "{Unbreakable:1b}" }]
 text = """
 High-durability Titanium tools and HV mining drill for lunar and Mars excavation.
 """

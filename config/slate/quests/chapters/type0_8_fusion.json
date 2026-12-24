@@ -767,7 +767,7 @@
           "type": "item",
           "title": "",
           "icon": "",
-          "item": "gtceu:hv_titanium_drill{Unbreakable:1b}",
+          "item": "gtceu:hv_titanium_drill{Unbreakable:1b,GT.Behaviours:{AoEColumn:2,AoELayer:4,AoERow:2,MaxAoEColumn:2,MaxAoELayer:4,MaxAoERow:2}}",
           "count": 1,
           "bonus": 0,
           "xp": 0,

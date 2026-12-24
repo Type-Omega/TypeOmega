@@ -3026,7 +3026,7 @@
           "type": "item",
           "title": "",
           "icon": "",
-          "item": "gtceu:lv_steel_drill{Unbreakable:1b}",
+          "item": "gtceu:lv_steel_drill{Unbreakable:1b,GT.Behaviours:{AoEColumn:1,AoELayer:0,AoERow:1,MaxAoEColumn:1,MaxAoELayer:0,MaxAoERow:1}}",
           "count": 1,
           "bonus": 0,
           "xp": 0,

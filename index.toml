@@ -570,7 +570,7 @@ hash = "03f38874b88869ff701698dd3441b5382e6e707151703b5ab869167bec275dd5"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_2_electricity.json"
-hash = "c2d3648ee4af671fd98aaa1014e7acb869f8b39abc0264c5ec22787742c7e716"
+hash = "254c667f47437b5be376069561c4652b694ac6ba1877b77809ce1f848ab9c4a6"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_3_blast_furnace.json"
@@ -594,11 +594,11 @@ hash = "632ec439c6034e4322c366f4ccfb126a0594db801a3507505e114bb00128bd16"
 
 [[files]]
 file = "config/slate/quests/chapters/type0_8_fusion.json"
-hash = "39a8776f77149bc0cf0c2ce65f7496964ecc89767f5fbab886b6e33074aff11e"
+hash = "b3aee304b49b78d2f213191e339546c1d1418bbb835757c9e27e204a93144654"
 
 [[files]]
 file = "config/slate/quests/chapters/welcome.json"
-hash = "cea3c21bdda41d90d316c2e26149d11672fed2b49a2d46723abdca846a3e8c4b"
+hash = "4226b0e055a5f7da94b4167a9a6fba8fb26e5c455d1175e719c7584f83725106"
 
 [[files]]
 file = "config/slate/quests/chapters/wireless.json"

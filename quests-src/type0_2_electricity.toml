@@ -627,7 +627,7 @@ shape = "circle"
 size = 1.0
 optional = true
 task = [{ item = "gtceu:lv_steel_drill", consume = true }]
-reward = [{ item = "gtceu:lv_steel_drill", nbt = "{Unbreakable:1b}" }]
+reward = [{ item = "gtceu:lv_steel_drill", nbt = "{Unbreakable:1b,GT.Behaviours:{AoEColumn:1,AoELayer:0,AoERow:1,MaxAoEColumn:1,MaxAoELayer:0,MaxAoERow:1}}" }]
 text = """
 Mine entire veins fast without burning through hand picks. Assemble the LV Drill from a drill head, battery, and LV motor.
 """

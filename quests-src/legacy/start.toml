@@ -391,7 +391,7 @@ both_subtitle = "Fortune works on GregTech ores."
 both_text = "A steel pickaxe with Fortune III, Unbreaking III and Efficiency III, and a Steel Mining Hammer for 3 x 3 tunnels. Fortune multiplies the raw ore of every GregTech ore, as it does in vanilla."
 both = [
     { item = "gtceu:steel_pickaxe", nbt = '{Enchantments:[{id:"minecraft:fortune",lvl:3s},{id:"minecraft:unbreaking",lvl:3s},{id:"minecraft:efficiency",lvl:3s}]}' },
-    { item = "gtceu:steel_mining_hammer" },
+    { item = "gtceu:steel_mining_hammer", nbt = '{GT.Behaviours:{AoEColumn:1,AoELayer:0,AoERow:1,MaxAoEColumn:1,MaxAoELayer:0,MaxAoERow:1}}' },
 ]
 
 [[kit_reward]]
