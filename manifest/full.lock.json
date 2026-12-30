@@ -944,9 +944,9 @@
     {
       "mod_id": "gtna",
       "filename": "gtna-0.6.19.jar",
-      "sha256": "a1fd627e361d3ffbfcfed78870176b43fcd28cd3be8d323077c2b95b89259e85",
+      "sha256": "53699993fdde56ef8669627045c166a8611770c94ea6acf0ef6d85aaa3803806",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-22-releases/gtna-0.6.19.jar",
+      "path": "/home/raishxn/MineProjects/GregTech-Nexus-Addon/build/libs/gtna-0.6.19.jar",
       "requires": []
     },
     {
@@ -1493,17 +1493,17 @@
     {
       "mod_id": "typeomega",
       "filename": "typeomega-0.1.0.jar",
-      "sha256": "d03085fbfa81e5c41789e136ac3fc88640959d379e139e097d19f2aa2a8bed0c",
+      "sha256": "7e29e3dd60c3b3c0ebcbf1ac27e22eee87278ac4431d4b7ee8ba6db6bd69debd",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-23-releases/typeomega-0.1.0.jar",
+      "path": "/home/raishxn/MineProjects/GTIA/core/build/libs/typeomega-0.1.0.jar",
       "requires": []
     },
     {
       "mod_id": "typeomegalib",
       "filename": "typeomega-lib-0.9.18.jar",
-      "sha256": "09d0c1661af26f007347eaf446c89f12b121ac20a7ef54fdbd976b183c174404",
+      "sha256": "ebaec2e934569391408384348611c1784296e14e33fba9ffc8fcbc889d7dffad",
       "source": "local-build",
-      "path": "/home/raishxn/MineProjects/GTIA-arquivo/jar-backups/2026-12-22-releases/typeomega-lib-0.9.18.jar",
+      "path": "/home/raishxn/MineProjects/TypeOmega-Lib/build/libs/typeomega-lib-0.9.18.jar",
       "requires": []
     },
     {
